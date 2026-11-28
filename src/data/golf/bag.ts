@@ -27,4 +27,12 @@ export const bag: BagItem[] = [
     why: "Nicknamed Kobe. Purple and gold.",
     verdict: "Made it through all nine holes at Harpeth Valley without getting lost.",
   },
+  {
+    id: "putter-lab-df3i",
+    category: "putter",
+    club: "putter",
+    brand: "L.A.B. Golf",
+    model: "DF3i (Red)",
+    verdict: "Saved a couple of shots in its first rounds at Harpeth Valley, but still takes some getting used to.",
+  },
 ];
