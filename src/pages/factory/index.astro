@@ -46,11 +46,12 @@ const items = (await getCollection('factory')).sort(
 					});
 					return (
 						<article class="factory-card tinkerings-grid-item group relative flex flex-col bg-slate-50 dark:bg-slate-800">
-							<div class="aspect-[40/21] overflow-hidden">
-								<FactoryCover
-									{...item.data}
-									class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
-								/>
+							<div class="px-6 pt-6 md:px-8 md:pt-8">
+								<div class="factory-card__plate">
+									<div class="factory-card__shot aspect-[40/21] overflow-hidden">
+										<FactoryCover {...item.data} class="h-full w-full object-cover object-top" />
+									</div>
+								</div>
 							</div>
 							<div class="flex flex-1 flex-col p-6 md:p-8">
 								<p class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
@@ -94,6 +95,55 @@ const items = (await getCollection('factory')).sort(
 	.factory-card:has(.factory-card__link:focus-visible) {
 		outline: 2px solid #b91c1c;
 		outline-offset: -2px;
+	}
+
+	.factory-card__plate {
+		position: relative;
+	}
+
+	.factory-card__plate::before {
+		background-image: repeating-linear-gradient(-45deg, transparent, transparent 4px, #cbd5e1 4px, #cbd5e1 5px);
+		content: '';
+		inset: 0;
+		position: absolute;
+		transform: translate(6px, 6px);
+	}
+
+	.factory-card__shot {
+		background: #fff;
+		border: 1px solid #cbd5e1;
+		position: relative;
+		transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.25s ease;
+	}
+
+	:global(.dark) .factory-card__plate::before {
+		background-image: repeating-linear-gradient(-45deg, transparent, transparent 4px, #334155 4px, #334155 5px);
+	}
+
+	:global(.dark) .factory-card__shot {
+		background: #0f172a;
+		border-color: #334155;
+	}
+
+	@media (hover: hover) {
+		.factory-card:hover .factory-card__shot {
+			border-color: #b91c1c;
+			transform: translate(-3px, -3px);
+		}
+
+		:global(.dark) .factory-card:hover .factory-card__shot {
+			border-color: #f87171;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.factory-card__shot {
+			transition: border-color 0.25s ease;
+		}
+
+		.factory-card:hover .factory-card__shot {
+			transform: none;
+		}
 	}
 
 	.factory-card__action {
