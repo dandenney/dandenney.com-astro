@@ -68,7 +68,7 @@ function section(md: string, heading: string): string {
 }
 
 function paragraph(text: string): string {
-  return text.split(/\n\s*\n/)[0].replace(/\s*\n\s*/g, " ").replace(/`([^`]+)`/g, "$1").trim();
+  return text.split(/\n\s*\n/)[0].replace(/\s*\n\s*/g, " ").replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/`([^`]+)`/g, "$1").trim();
 }
 
 function readmeSummary(readme: string): string {
@@ -76,7 +76,7 @@ function readmeSummary(readme: string): string {
   for (const block of afterTitle.split(/\n\s*\n/)) {
     const text = block.trim();
     if (!text || /^(Live:|```|!\[|[-*]\s|\$|<)/.test(text)) continue;
-    return text.replace(/\s*\n\s*/g, " ").replace(/`([^`]+)`/g, "$1");
+    return text.replace(/\s*\n\s*/g, " ").replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/`([^`]+)`/g, "$1");
   }
   return "";
 }

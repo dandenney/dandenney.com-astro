@@ -1,6 +1,6 @@
 ---
 title: "Drawn Up"
-summary: "One repo, drawn twice. Six diagrams of [Side by Side](https://github.com/dandenney/side-by-side), our two-person household app, made with Cathryn Lavery's [diagram-design](https://github.com/cathrynlavery/diagram-design) skill and shown next to the default-theme Mermaid an agent hands you, drawn from the same facts. Flip any diagram between the two, or show both."
+summary: "One repo, drawn twice. Six diagrams of Side by Side, our two-person household app, made with Cathryn Lavery's diagram-design skill and shown next to the default-theme Mermaid an agent hands you, drawn from the same facts. Flip any diagram between the two, or show both."
 pubDate: 2026-11-30
 ideaId: 199
 ideaTitle: "Drawn Up: one repo drawn with diagram-design next to the Mermaid an agent gives you"

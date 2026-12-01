@@ -1,6 +1,6 @@
 ---
 title: "Nashville in 3D"
-summary: "Downtown Nashville as a 3D model you can spin around in your browser. It was built from open data with [OpenGeoWorld](https://github.com/perezjoan/opengeoworld): lidar terrain from the USGS, an aerial photo, and 569 buildings from OpenStreetMap. Fly to the Ryman, Lower Broadway, the Batman Building or Nissan Stadium, take the tour, and send someone a link to the exact view you're looking at."
+summary: "Downtown Nashville as a 3D model you can spin around in your browser. It was built from open data with OpenGeoWorld: lidar terrain from the USGS, an aerial photo, and 569 buildings from OpenStreetMap. Fly to the Ryman, Lower Broadway, the Batman Building or Nissan Stadium, take the tour, and send someone a link to the exact view you're looking at."
 pubDate: 2026-11-28
 ideaId: 197
 ideaTitle: "Nashville in 3D: Downtown Built from Open Data"
