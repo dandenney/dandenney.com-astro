@@ -1,0 +1,234 @@
+{
+  "spotifyId": "4va645L73FmWWMpMGSHcyw",
+  "reviewedAt": "2026-12-01T04:28:01.038Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-2.5-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/5775436"
+  },
+  "listening": "Pass 1:\nInstruments:\nDrums play a driving, mid-tempo beat with a prominent snare on beats 2 and 4. Electric guitar plays a distorted, rhythmic chord progression. Bass guitar plays a simple, root-note line.\n\nTempo and Groove:\nMid-tempo, driving feel. The groove is energetic and propulsive.\n\nVocals:\nA male-sounding voice sings with a raw, slightly strained character. The delivery is passionate. There are layered harmonies, with multiple voices singing the same melody, creating a full, almost shouting effect.\n\nProduction:\nThe sound is raw and unpolished. There's a sense of a live room, with some natural reverb. The texture is gritty and full.\n\nArrangement:\nThe excerpt begins with all instruments playing. The vocals enter shortly after, singing a melodic phrase. The vocals then transition to a sustained, harmonized \"oh\" sound, which continues to the end of the excerpt. The instrumentation remains consistent throughout.\n\nPass 2:\nInstruments:\nA drum kit plays a driving, mid-tempo beat with a prominent snare on beats two and four. A bass guitar plays a simple, repeating line. An electric guitar plays a sustained, distorted chord.\n\nTempo and Groove:\nThe tempo is mid-tempo. The groove is driving and energetic.\n\nVocals:\nA single voice sings with a slightly strained, raw character. The delivery is passionate and full-throated. There are no harmonies.\n\nProduction:\nThe sound is raw and unpolished, with a live feel. The texture is full and slightly distorted. The room sounds like a medium-sized, untreated space.\n\nArrangement:\nThe excerpt begins with all instruments playing. The vocals enter shortly after the start. All elements remain consistent throughout the excerpt.\n\nPass 3:\nInstruments:\nA drum kit plays a driving, mid-tempo beat with a prominent snare drum and cymbal crashes. An electric guitar plays a distorted, rhythmic riff. A bass guitar plays a simple, foundational line.\n\nTempo and Groove:\nThe tempo is mid-tempo. The groove feels energetic and driving.\n\nVocals:\nA male voice sings with a raw, slightly strained character. The delivery is passionate and full-throated. There are layered harmonies, with additional voices joining in unison or close harmony, particularly on sustained notes.\n\nProduction:\nThe production sounds raw and unpolished. The texture is full, with instruments blending together. The room sound is somewhat open, suggesting a live recording.\n\nArrangement:\nThe excerpt begins with all instruments playing. The vocals enter shortly after, with harmonies joining in. The arrangement remains consistent throughout, with no instruments dropping out or building significantly.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"I Woke Up Today\" is track 1 on Port O'Brien's 2008 album All We Could Do Was Sing and was written by Van Pierszalowski.",
+        "source": "https://www.discogs.com/release/10246683-Port-OBrien-All-We-Could-Do-Was-Sing"
+      },
+      {
+        "claim": "The album's credited players are Van Pierszalowski (guitar, vocals), Cambria Goodwin (banjo, vocals), Caleb Nichols (bass, vocals) and Josh Barnhart (drums, vocals). Robe Barnhart played cello and arranged the strings, and Evan Price, Jeremy Cohen and Joe Hedert played violin. The credits are listed for the album as a whole, not track by track.",
+        "source": "https://www.discogs.com/release/10246683-Port-OBrien-All-We-Could-Do-Was-Sing"
+      },
+      {
+        "claim": "Aaron Prellwitz recorded tracks 1, 2, 6, 7, 9 and 11 of the album, and the album notes say tracks not recorded at Pan-American or on Kodiak Island, plus the strings, were recorded at Tiny Telephone. This puts track 1 at Tiny Telephone.",
+        "source": "https://www.discogs.com/release/10246683-Port-OBrien-All-We-Could-Do-Was-Sing"
+      },
+      {
+        "claim": "The album was recorded in San Francisco by two engineers: Aaron Prellwitz at Tiny Telephone, and Jason Quever of Papercuts at his Pan-American Recording Studios.",
+        "source": "https://store.cdbaby.com/cd/portobrien"
+      },
+      {
+        "claim": "The album's songs came out of summer work at a remote Alaskan cannery. The band described it as their first studio-recorded album.",
+        "source": "https://store.cdbaby.com/cd/portobrien"
+      },
+      {
+        "claim": "Van Pierszalowski said his summers fishing salmon in Kodiak, Alaska (up to 20-hour days in the cold) were a main inspiration for many songs on All We Could Do Was Sing.",
+        "source": "https://www.thevpme.com/interviews/fishermans-blues-port-obrien-interview/"
+      },
+      {
+        "claim": "The song was used in Dulux paint television advertisements in Australia. Pierszalowski described the placement as unexpected and helpful to a band struggling to break even, and it was the group's commercial breakthrough there.",
+        "source": "https://danielherborn.com/2013/06/"
+      },
+      {
+        "claim": "An earlier version of \"I Woke Up Today\" appeared on the 2007 compilation The Wind and the Swell, released by Shawnee Waters.",
+        "source": "https://www.shazam.com/song/279809282/i-woke-up-today"
+      },
+      {
+        "claim": "Port O'Brien began in 2005 as a folk duo of Van Pierszalowski and Cambria Goodwin. They later added Caleb Nichols and Joshua Barnhart as a rhythm section.",
+        "source": "https://en.wikipedia.org/wiki/Port_O'Brien"
+      },
+      {
+        "claim": "The band is named after a bay on Kodiak Island, Alaska, with a now-abandoned cannery where Pierszalowski's parents met. M. Ward called them his favorite new band, and the band split in 2011.",
+        "source": "https://www.discogs.com/artist/1079885-Port-OBrien"
+      }
+    ],
+    "lineage": "Port O'Brien sits in the Bay Area indie-folk and folk-rock scene, with sea- and fishing-themed songs drawn from the members' summers working in Alaska.",
+    "genres": [
+      "indie folk",
+      "folk rock",
+      "indie rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Tiny Telephone Recording Studios",
+        "city": "San Francisco",
+        "state": "California",
+        "country": "United States",
+        "source": "https://www.discogs.com/release/10246683-Port-OBrien-All-We-Could-Do-Was-Sing"
+      }
+    ]
+  },
+  "draft": "**I Woke Up Today** opens with a line so plain it almost dares you to look past it: \"I woke up today in a very simple way.\" Port O'Brien don't sing it like something simple. The drums drive at a mid-tempo, with the snare hard on two and four. A distorted electric guitar churns underneath, and the bass holds the root. The voice comes in raw and a little strained, pushing at the top of its range, and other voices pile on until the whole thing sounds like a crew singing over engine noise. The sound is unpolished and roomy, with the players bleeding into one another. It sounds like a band in a room together, not a band assembled on a screen.\n\nThat crew image comes from the song's background. Van Pierszalowski wrote it, and he has said his summers fishing salmon off Kodiak, Alaska, with days that could run 20 hours in the cold, fed many of the songs on *All We Could Do Was Sing*. The band takes its name from a bay on Kodiak Island with a now-abandoned cannery where his parents met. So when the lyric says \"all I could do was sing,\" it reads less like a mood and more like what a tired body has left at the start of a long shift. The album's title comes from that phrase, and the song is its first track.\n\nThe writing is loose and trusting. The ocean \"always knows,\" the narrator sings, and it will turn up whatever you've lost, even a golden ring. Then the song admits something harder: \"I cannot live on this land.\" That sounds like a restless person settling an argument with themselves, but the next line asks whether that really means they've seen everything there is to see. The pride and the doubt sit right next to each other. The verse ends on an odd split, with the narrator staying put \"in the oven\" while someone else kneels to pray and wades into a river. The song never explains who chose the better ritual.\n\nThe band started in 2005 as a folk duo of Pierszalowski and Cambria Goodwin, later adding Caleb Nichols and Joshua Barnhart as a rhythm section. You can hear that growth here: a Bay Area folk song with a sea shanty's bones, played loud. Aaron Prellwitz recorded it at Tiny Telephone in San Francisco. It later turned up in Australian Dulux paint ads and became the band's commercial breakthrough there, which makes sense for a song that sounds this much like a good morning.\n\nThe last verse is just the opening line sung four times. By the end, one plain sentence has become a chant, and you find yourself shouting it with them, as if saying you got up today were already worth celebrating.",
+  "factCheck": [
+    {
+      "claim": "Opening lyric quote: \"I woke up today in a very simple way.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Drums drive at a mid-tempo with the snare hard on two and four",
+      "verdict": "supported",
+      "note": "All three passes agree on a driving mid-tempo beat with a prominent snare. Passes 1 and 2 specify beats 2 and 4."
+    },
+    {
+      "claim": "A distorted electric guitar churns underneath",
+      "verdict": "supported",
+      "note": "All three passes describe distorted electric guitar."
+    },
+    {
+      "claim": "The bass holds the root",
+      "verdict": "corrected",
+      "note": "Only pass 1 says root-note. The passes agree on a simple bass line, so the wording was changed to that."
+    },
+    {
+      "claim": "The voice is raw and a little strained",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "The voice pushes at the top of its range",
+      "verdict": "removed",
+      "note": "No pass mentions range or register."
+    },
+    {
+      "claim": "Other voices pile on",
+      "verdict": "supported",
+      "note": "Passes 1 and 3 describe layered harmonies. Pass 2 disagrees, but two passes agree."
+    },
+    {
+      "claim": "Sounds like a crew singing over engine noise",
+      "verdict": "corrected",
+      "note": "Engine noise is not in the notes. It was reduced to a crew singing together, which is interpretation based on the layered voices."
+    },
+    {
+      "claim": "Unpolished and roomy, with the players bleeding into one another",
+      "verdict": "corrected",
+      "note": "Raw, unpolished, live and roomy are supported by all three passes. Instrument bleed is not, so it was removed."
+    },
+    {
+      "claim": "Van Pierszalowski wrote it",
+      "verdict": "supported",
+      "note": "Researched facts."
+    },
+    {
+      "claim": "He has said his summers fishing salmon off Kodiak, Alaska, with days up to 20 hours in the cold, fed many songs on All We Could Do Was Sing",
+      "verdict": "supported",
+      "note": "Matches the VPME interview fact."
+    },
+    {
+      "claim": "The band takes its name from a bay on Kodiak Island with a now-abandoned cannery where his parents met",
+      "verdict": "supported",
+      "note": "Discogs artist page fact."
+    },
+    {
+      "claim": "The album's title comes from the lyric \"all I could do was sing\"",
+      "verdict": "removed",
+      "note": "No source says where the title comes from."
+    },
+    {
+      "claim": "The song is the album's first track",
+      "verdict": "supported",
+      "note": "Track 1."
+    },
+    {
+      "claim": "The lyric \"all I could do was sing\"",
+      "verdict": "supported",
+      "note": "Appears in line 2 of the lyrics."
+    },
+    {
+      "claim": "The ocean \"always knows\" and will show the way to whatever you've lost, even a golden ring",
+      "verdict": "supported",
+      "note": "Lyrics support the quote and the reading."
+    },
+    {
+      "claim": "Quote: \"I cannot live on this land\" followed by a line asking whether the narrator has seen all that can be seen",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "The narrator stays \"in the oven\" while someone else kneels to pray and wades into a river",
+      "verdict": "corrected",
+      "note": "In the lyrics the narrator is the one who wades, and \"you\" sits down to pray. Kneeling and the wading attribution were fixed."
+    },
+    {
+      "claim": "The band started in 2005 as a folk duo of Pierszalowski and Cambria Goodwin, later adding Caleb Nichols and Joshua Barnhart as a rhythm section",
+      "verdict": "supported",
+      "note": "Wikipedia fact."
+    },
+    {
+      "claim": "A Bay Area folk song with a sea shanty's bones, played loud",
+      "verdict": "supported",
+      "note": "Interpretive comparison. The Bay Area indie-folk lineage and sea themes are supported, and the loud, driving sound is supported by the listening notes."
+    },
+    {
+      "claim": "Aaron Prellwitz recorded it at Tiny Telephone in San Francisco",
+      "verdict": "supported",
+      "note": "Prellwitz recorded track 1, which the notes place at Tiny Telephone. The album was recorded in San Francisco."
+    },
+    {
+      "claim": "It later turned up in Australian Dulux paint ads and became the band's commercial breakthrough there",
+      "verdict": "corrected",
+      "note": "Supported, but \"later\" was dropped because no date is given."
+    },
+    {
+      "claim": "The last verse is the opening line sung four times",
+      "verdict": "supported",
+      "note": "The lyrics' structure shows the final stanza repeating the line four times."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2444,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-2.5-flash",
+        "usd": 0.0014556,
+        "detail": "1095 in / 184 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-2.5-flash",
+        "usd": 0.0014006,
+        "detail": "1095 in / 162 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-2.5-flash",
+        "usd": 0.0014931,
+        "detail": "1095 in / 199 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.13255,
+        "detail": "42650 in / 1725 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.05552,
+        "detail": "3705 in / 2035 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.051938,
+        "detail": "4834 in / 4227 out"
+      }
+    ]
+  }
+}
