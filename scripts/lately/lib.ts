@@ -10,7 +10,7 @@ export const EVIDENCE_DIR = "src/data/lately/evidence";
 
 export const WRITER_MODEL = process.env.LATELY_WRITER_MODEL || "claude-opus-5-5";
 export const RESEARCH_MODEL = process.env.LATELY_RESEARCH_MODEL || "claude-sonnet-5-5";
-export const LISTEN_MODEL = process.env.LATELY_LISTEN_MODEL || "google/gemini-2.5-flash";
+export const LISTEN_MODEL = process.env.LATELY_LISTEN_MODEL || "google/gemini-3.8-flash";
 
 // USD per million tokens (input, output); web search is $10 per 1,000.
 const ANTHROPIC_PRICES: Record<string, [number, number]> = {
