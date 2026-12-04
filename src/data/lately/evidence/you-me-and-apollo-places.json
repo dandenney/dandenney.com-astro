@@ -1,0 +1,173 @@
+{
+  "spotifyId": "3DJTbwk7xknFKSXYC9wsbo",
+  "reviewedAt": "2026-12-04T00:55:16.467Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/15144548"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Places\" and \"Finding Peace\" were released together as a two-track single on January 20, 2015, with a 5:57 runtime for \"Places\". The release is credited to the label You Me & Apollo.",
+        "source": "https://music.apple.com/us/album/places-finding-peace-single/947882904"
+      },
+      {
+        "claim": "An official music video for \"Places\" was released.",
+        "source": "https://www.shazam.com/song/947882914/places"
+      },
+      {
+        "claim": "You Me & Apollo performed \"Places\" on Audiotree Live on September 9, 2014, before the single came out.",
+        "source": "https://www.youtube.com/watch?v=brZq8IM2pE4"
+      },
+      {
+        "claim": "Audiotree Live sessions are recorded at the company's in-house studio in Chicago.",
+        "source": "http://www.lornebehrman.com/audiotree"
+      },
+      {
+        "claim": "You Me & Apollo began as a solo project of Brent Cowles in 2007 in Fort Collins, Colorado. It later grew into a five-member band.",
+        "source": "http://www.kexp.org/read/2014/09/24/song-of-the-day-you-me-apollo-dont-sleep-for-free/"
+      },
+      {
+        "claim": "The band announced on Dec. 1, 2014 that it would break up after a farewell show at Hodi's Half Note on Dec. 20. The single came out about a month after that show.",
+        "source": "https://www.cpr.org/2014/12/08/three-notable-colorado-bands-call-it-quits/"
+      },
+      {
+        "claim": "Drummer Tyler Kellogg said the members had different ideas about how to run the band's business. He said the breakup came from that disagreement.",
+        "source": "https://www.cpr.org/2014/12/08/three-notable-colorado-bands-call-it-quits/"
+      },
+      {
+        "claim": "The band's previous album, Sweet Honey (May 2014), was produced and engineered by Jeff Powell at Ardent Studios in Memphis, Tennessee. The musicians were Tyler Kellogg, Jonathan Alonzo, Morgan Travis and others.",
+        "source": "https://thebandmom.com/2014/06/14/you-me-apollo-sweet-honey-is-tearing-up-top-200-radio-now/"
+      },
+      {
+        "claim": "Cowles has described the band's sound as increasingly shaped by soul and Motown. He said his song skeletons turn groovy once drummer Tyler Kellogg lays down a beat.",
+        "source": "https://www.westword.com/music/brent-cowles-and-tyler-kellogg-of-you-me-and-apollo-on-the-influence-of-soul-and-motown-5679102/"
+      },
+      {
+        "claim": "After the breakup, Brent Cowles launched a solo career. He performed in the CPR Performance Studio in 2016.",
+        "source": "https://www.cpr.org/2016/05/05/brent-cowles-returns-after-you-me-apollo-to-launch-his-solo-career/"
+      }
+    ],
+    "lineage": "The band sits in the Fort Collins, Colorado roots, Americana and indie-rock scene, with doo-wop, soul and alt-country influences.",
+    "genres": [
+      "indie rock",
+      "americana",
+      "soul"
+    ],
+    "recordedAt": []
+  },
+  "draft": "**Places** opens on a posture before it gets to a story: a kid holding his head the way a preacher's kid is supposed to, told not to look down, not to make a sound. Two lines later the head becomes a gun, and the lesson becomes the wound. \"Then I let him down,\" You Me and Apollo sing, and the whole song spends its length trying to live with that sentence.\n\nWhat follows is a runaway's ledger. The narrator falls south, flees, admits to not being cut out for the life laid out for him, and blames it on a cloth switched \"accidentally,\" a sly bit of clergy language that makes failure sound like a laundry mix-up. That's the self-justification. The pain sits right next to it in the family portrait that becomes the chorus: \"My mother's got heart but her back can't rest,\" and a brother who found God and a fire in his chest. Those are the people who stayed and kept faith, and the narrator measures himself against both without saying so. He doesn't ask forgiveness. He asks, over and over, \"Save my spot for a good one,\" a plea that works two ways: hold my place at the table, and hold it for the better person I might still become.\n\nThe second verse brings money into it. Collections are calling, and what got spent was \"our sweet honey,\" later \"all our honey.\" The phrase shares its name with the band's previous album, *Sweet Honey*, made in Memphis at Ardent Studios with producer Jeff Powell, back when Brent Cowles was talking about his song sketches turning toward soul and Motown once drummer Tyler Kellogg found a beat. Whatever the line means to them, in the song it's sweetness sold off to cover a debt.\n\nThe lyrics also show the shape of the ending. The verses fall away and the family couplet gets cut down to its bones, mother's got heart, brother found god, again and again, until only the unfinished \"If you're taking one down\" is left hanging. Nothing resolves. The mother still can't rest. The narrator still isn't cut out.\n\nThe timing adds a shadow. The band, which began as Cowles's solo project in Fort Collins, Colorado, before growing to five members, had already played \"Places\" on Audiotree Live in Chicago that September. In December they announced they were breaking up, played a farewell show at Hodi's Half Note, and put the single out about a month later. Kellogg pinned the split on disagreements over the business. So a song about leaving home and hoping the door stays open arrived after the door had closed.\n\nIt sticks because it lets you hold guilt and longing in the same breath, the way you do when you love the people you ran from and still can't go back.",
+  "factCheck": [
+    {
+      "claim": "The song opens with the line about holding one's head like a preacher's kid, told not to look down or make a sound.",
+      "verdict": "supported",
+      "note": "Matches the lyrics. 'A kid' and 'his' were rephrased so no gender or age is assumed for the narrator."
+    },
+    {
+      "claim": "Two lines later the head becomes a gun.",
+      "verdict": "corrected",
+      "note": "The gun line comes three lines after the first line, so this now says 'a few lines later'."
+    },
+    {
+      "claim": "\"Then I let him down,\" You Me and Apollo sing",
+      "verdict": "supported",
+      "note": "Exact lyric. Artist name matches the metadata."
+    },
+    {
+      "claim": "The narrator falls south, flees, says he isn't cut out, and blames a cloth switched \"accidentally\".",
+      "verdict": "supported",
+      "note": "Matches 'I fell south, ran like hell out', 'I ain't cut out must've switched a cloth / Accidentally'. The clergy and laundry readings are interpretation. 'Him' was removed to avoid assuming gender."
+    },
+    {
+      "claim": "The people who stayed and kept faith (mother and brother).",
+      "verdict": "corrected",
+      "note": "The lyrics don't say the mother kept faith or that they 'stayed'. Reworded to what the lyrics show: the narrator measures against them."
+    },
+    {
+      "claim": "\"My mother's got heart but her back can't rest,\" and a brother who found God and a fire in his chest.",
+      "verdict": "supported",
+      "note": "Matches the lyrics. The repeated refrain is shown by the lyrics' structure."
+    },
+    {
+      "claim": "\"Save my spot for a good one\" is repeated over and over.",
+      "verdict": "supported",
+      "note": "Exact lyric, repeated many times."
+    },
+    {
+      "claim": "Collections are calling; \"our sweet honey\" was spent, later \"all our honey.\"",
+      "verdict": "supported",
+      "note": "Lyrics: 'I done spent on our sweet honey' and 'I sold all our honey'."
+    },
+    {
+      "claim": "The phrase shares its name with the band's previous album Sweet Honey, made in Memphis at Ardent Studios with producer Jeff Powell.",
+      "verdict": "supported",
+      "note": "Album (May 2014), studio, location and producer are all in the facts."
+    },
+    {
+      "claim": "Back when Cowles was talking about his song sketches turning toward soul and Motown once Kellogg found a beat.",
+      "verdict": "corrected",
+      "note": "'Back when' puts a date on the interview that the facts don't give, and the paraphrase blurred two statements. Reworded to what Cowles said: the sound is increasingly shaped by soul and Motown, and his song skeletons turn groovy once Kellogg lays down a beat."
+    },
+    {
+      "claim": "The lyrics fall away to the family couplet, repeated, until only \"If you're taking one down\" is left.",
+      "verdict": "supported",
+      "note": "Shown by the lyric structure; 'again and again' softened to match the repetition on the page."
+    },
+    {
+      "claim": "The band began as Cowles's solo project in Fort Collins, Colorado, and grew to five members.",
+      "verdict": "supported",
+      "note": "KEXP source."
+    },
+    {
+      "claim": "The band played \"Places\" on Audiotree Live in Chicago that September.",
+      "verdict": "supported",
+      "note": "Sept 9, 2014; sessions are recorded at Audiotree's Chicago studio. Year added for clarity."
+    },
+    {
+      "claim": "In December they announced they were breaking up, played a farewell show at Hodi's Half Note, and put the single out about a month later.",
+      "verdict": "corrected",
+      "note": "The facts support the Dec. 1 announcement of a Dec. 20 farewell show and a single about a month after. They don't confirm the show took place, so the wording now says it was announced."
+    },
+    {
+      "claim": "Kellogg pinned the split on disagreements over the business.",
+      "verdict": "supported",
+      "note": "He said members had different ideas about running the band's business and the breakup came from that."
+    },
+    {
+      "claim": "The song arrived after the door had closed; it sticks because it lets you hold guilt and longing together.",
+      "verdict": "supported",
+      "note": "Interpretation resting on supported facts."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.3413,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.24117,
+        "detail": "87420 in / 1633 out / 5 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.048044,
+        "detail": "2916 in / 1819 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.052092,
+        "detail": "4056 in / 4398 out"
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "spotifyId": "3jyAT4XPbs3QsANHfOuNnm",
+  "reviewedAt": "2026-12-04T00:50:58.402Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/11339762"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "The Glorious Sons released \"Sometimes on a Sunday\" digitally on October 30, 2015, as a self-produced stand-alone single.",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
+      },
+      {
+        "claim": "The song was produced at North of Princess Studio in Kingston, Ontario.",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
+      },
+      {
+        "claim": "Songwriting credits go to Adam Paquette, Brayden McLean, Brett Emmons, Charles Silvestri, Chris Huot, Chris Koster and Jay Emmons.",
+        "source": "https://lyricsondemand.com/glorious_sons/sometimes_on_a_sunday"
+      },
+      {
+        "claim": "The song peaked at #2 on the Canadian rock radio charts.",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
+      },
+      {
+        "claim": "The track first came out digitally only. It got a physical release in November 2017 on a limited-edition 7-inch paired with \"Kill the Lights\".",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
+      },
+      {
+        "claim": "An official video for the song was released from the re-issue of the album The Union.",
+        "source": "https://www.youtube.com/watch?v=UQXgHZ-Jz8Y"
+      },
+      {
+        "claim": "The Glorious Sons are a rock band from Kingston, Ontario. They formed in 2011 and signed with Black Box in 2013.",
+        "source": "https://top40-charts.com/artist.php?aid=20111"
+      },
+      {
+        "claim": "Their debut album The Union (2014) was recorded at Catherine North Studios in Hamilton, Ontario. John-Angus MacDonald of The Trews produced most of it, and Gavin Brown produced \"Heavy\" and \"Lightning\".",
+        "source": "https://theglorioussons.bandcamp.com/"
+      },
+      {
+        "claim": "The Union was nominated for a Juno Award for Rock Album of the Year.",
+        "source": "https://kingstonlive.ca/the_glorious_sons"
+      },
+      {
+        "claim": "Keyboardist, guitarist and vocalist Chris Koster, a co-writer on the song, left the band in August 2023.",
+        "source": "https://en.wikipedia.org/wiki/Chris_Koster_(musician)"
+      }
+    ],
+    "lineage": "The Glorious Sons are a blue-collar Canadian rock and roll band from Kingston, Ontario, and the song sits in that radio-friendly, no-frills rock tradition.",
+    "genres": [
+      "rock",
+      "alternative rock",
+      "hard rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "North of Princess Studio",
+        "city": "Kingston",
+        "state": "Ontario",
+        "country": "Canada",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
+      }
+    ]
+  },
+  "draft": "The trick of **Sometimes On A Sunday** is that it never once talks about the person singing it. Every confession gets handed to God. He loves cars and sex and liquor and cigarettes, he's \"a fool for the rush just like the rest of us,\" and the reason the song gives is the most human one there is: \"God is scared of his own death.\" It starts out sounding like a dare, the kind of line you'd say to get a rise out of a church crowd. By the chorus it has turned into something gentler. The Glorious Sons aren't mocking God. They're keeping Him company.\n\nThe key word is \"bet.\" \"I bet it gets lonely in heaven,\" \"I bet that God gets lost too.\" That is how you talk about someone you can't see but feel sure about, the way you'd guess at a friend who's gone quiet. Nothing here claims to know. The narrator is guessing, and the guesses all point toward loneliness. When God sneaks His vices in on a Sunday, it happens \"when the choir stops singing, and the kids ain't watchin',\" which is exactly when people do it too. The irreverence and the tenderness sit side by side, and the song never picks one.\n\nThe second verse sharpens the picture. God loves Audrey Hepburn and Marilyn Monroe for scenes \"no one really knows,\" a fan alone with his private favorites. Then He's on the top floor of a hotel, flirting with His own reflection, which is vanity and isolation in a single image. The verse lands on the line the whole song is built around: \"sometimes the Devil's all he's got.\" It isn't a fall from grace. It's what happens when you need a friend and the only one who picks up is bad news.\n\nThen the pronoun moves. Late in the song the refrain changes from \"he's got\" to \"the Devil's all you got,\" and it repeats over and over until God's problem has become the listener's. Everything the narrator pinned on heaven was really about the narrator all along.\n\nThe song came out of Kingston, Ontario. The band produced it themselves at North of Princess Studio, and the writing credit is shared across seven names, Brett and Jay Emmons, Chris Koster and Adam Paquette among them. It belongs to the blue-collar, radio-ready Canadian rock tradition the band comes from, and that plainness helps it. No metaphor needs decoding, only bar-stool theology said straight. Canadian rock radio took it to number two, and two years later it got a limited 7-inch, paired with \"Kill the Lights.\"\n\nIt lets you feel sorry for God, and by the time you notice who you're really feeling sorry for, the refrain has already said it for you.",
+  "factCheck": [
+    {
+      "claim": "Lyric quote: \"a fool for the rush just like the rest of us\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. Turned into a paraphrase to stay within the three-quote limit."
+    },
+    {
+      "claim": "Lyric quote: \"God is scared of his own death\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. Kept."
+    },
+    {
+      "claim": "Lyric quotes: \"I bet it gets lonely in heaven\" and \"I bet that God gets lost too\"",
+      "verdict": "supported",
+      "note": "Both match the lyrics. Kept only the first to stay within the quote limit."
+    },
+    {
+      "claim": "Lyric quote: \"when the choir stops singing, and the kids ain't watchin'\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. Turned into a paraphrase to stay within the quote limit."
+    },
+    {
+      "claim": "Lyric quote: \"no one really knows\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. Turned into a paraphrase to stay within the quote limit."
+    },
+    {
+      "claim": "Lyric quote: \"sometimes the Devil's all he's got\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. Now paraphrased in the body."
+    },
+    {
+      "claim": "The refrain changes from \"he's got\" to \"the Devil's all you got\" and repeats",
+      "verdict": "corrected",
+      "note": "\"He's got\" appears in a verse line, not the refrain. Reworded as a line that changes pronoun. The \"you got\" repetition is supported."
+    },
+    {
+      "claim": "God is in a hotel on the top floor flirting with his reflection",
+      "verdict": "corrected",
+      "note": "The lyric has him seducing himself in the mirror on the top floor of the Marriott. Reworded closer to the lyric."
+    },
+    {
+      "claim": "Second verse with Audrey Hepburn and Marilyn Monroe",
+      "verdict": "supported",
+      "note": "Lyrics structure supports this."
+    },
+    {
+      "claim": "Produced by the band themselves at North of Princess Studio in Kingston, Ontario",
+      "verdict": "supported",
+      "note": "Self-produced and recorded at North of Princess Studio in Kingston."
+    },
+    {
+      "claim": "Seven writers, including Brett and Jay Emmons, Chris Koster and Adam Paquette",
+      "verdict": "supported",
+      "note": "Matches the credits."
+    },
+    {
+      "claim": "Blue-collar, radio-ready Canadian rock tradition",
+      "verdict": "supported",
+      "note": "Matches the lineage note."
+    },
+    {
+      "claim": "Peaked at number two on Canadian rock radio",
+      "verdict": "supported",
+      "note": "Supported by the researched facts."
+    },
+    {
+      "claim": "Two years later a limited 7-inch paired with \"Kill the Lights\"",
+      "verdict": "supported",
+      "note": "The release was in November 2017, about two years after October 2015."
+    },
+    {
+      "claim": "\"No metaphor needs decoding\"",
+      "verdict": "corrected",
+      "note": "This is an interpretation, but the song's God-as-a-person conceit is itself a figure. Reworded to say the plain phrasing helps."
+    },
+    {
+      "claim": "Interpretive readings (bet as guessing, loneliness, pronoun shift, gentler turn)",
+      "verdict": "supported",
+      "note": "Opinion resting on the lyrics. Kept."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.1627,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.0791,
+        "detail": "22830 in / 1344 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.041476,
+        "detail": "2854 in / 1503 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.042166,
+        "detail": "4003 in / 3416 out"
+      }
+    ]
+  }
+}

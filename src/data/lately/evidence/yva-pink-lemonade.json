@@ -1,0 +1,173 @@
+{
+  "spotifyId": "0LzZODjShiUohVPd9fMltu",
+  "reviewedAt": "2026-12-04T00:49:59.063Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/13071684"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "YVA's \"Pink Lemonade\" was released on 11 January 2019 on Little Brave Records as a one-track single running 3:50.",
+        "source": "https://www.shazam.com/song/1444152856/pink-lemonade"
+      },
+      {
+        "claim": "It is YVA's own arrangement of James Bay's song \"Pink Lemonade\", not an original. Bay's version is on his 2018 album Electric Light.",
+        "source": "https://www.mothsandgiraffes.com/theactualcontent/nt4m1t581k6g1jm6itik3flm7w5awh"
+      },
+      {
+        "claim": "Shazam's credits list the songwriters of YVA's version as James Bay and Anthony Mazzone, and YVA as performer. Other sources credit the writers as James Bay and Jon Green.",
+        "source": "https://www.shazam.com/song/1444152856/pink-lemonade"
+      },
+      {
+        "claim": "Jamie Macneal is credited as producer of YVA's version.",
+        "source": "https://www.shazam.com/song/1444152856/pink-lemonade"
+      },
+      {
+        "claim": "YVA described the recording on YouTube as her arrangement of James Bay's single and \"the first song in a long, long, long journey\". She said it was co-produced and mixed by a friend.",
+        "source": "https://www.youtube.com/watch?v=AyFct27w4wI"
+      },
+      {
+        "claim": "The song was later collected on the 2019 EP Don't Miss It, released 23 August 2019. The EP also has covers of The Beach Boys' \"You Still Believe In Me\" and Villagers' \"A Trick of the Light\".",
+        "source": "https://www.mothsandgiraffes.com/theactualcontent/nt4m1t581k6g1jm6itik3flm7w5awh"
+      },
+      {
+        "claim": "YVA's first music under that name was this 2019 cover of \"Pink Lemonade\". Her debut EP Hype Machine followed in 2021.",
+        "source": "https://www.last.fm/music/Yva/Pink+Lemonade"
+      },
+      {
+        "claim": "Revamp Magazine reports that \"Pink Lemonade\" amassed millions of streams before Hype Machine arrived in 2021.",
+        "source": "https://www.revamp-magazine.co.uk/yva"
+      },
+      {
+        "claim": "YVA (pronounced Eeh-vah) is a project of Newcastle artist Amy Holford, who previously released music as Eva Stone.",
+        "source": "https://www.mothsandgiraffes.com/theactualcontent/nt4m1t581k6g1jm6itik3flm7w5awh"
+      },
+      {
+        "claim": "Amy Holford has toured supporting James Morrison, Paolo Nutini and George Ezra, and has been part of Nitin Sawhney's band.",
+        "source": "https://www.mothsandgiraffes.com/theactualcontent/nt4m1t581k6g1jm6itik3flm7w5awh"
+      }
+    ],
+    "lineage": "A UK singer-songwriter's reworking of a contemporary pop-rock hit, released as the first step of a covers-led run (Don't Miss It) before her original alternative material on Hype Machine.",
+    "genres": [
+      "alternative",
+      "pop",
+      "singer-songwriter"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The chorus of **Pink Lemonade** argues with itself in four lines. It asks \"Do you wanna talk?\" twice, then answers on the other person's behalf before they can open their mouth:\n\n> I don't have anything on my mind\n> I don't wanna talk to you\n\nThat's the whole emotional problem of the song, sung over and over until the repetition starts to sound like a person trying to convince themselves. The verses are a list of prohibitions: don't fall into my arms, don't ask me to repeat it, don't suffocate my heart. Then comes the line that gives the game away: \"I don't know how I'm feeling.\" The narrator isn't cold. They're overwhelmed, and they've decided distance is the responsible thing to offer. \"I'll only disappoint you and let you down\" is framed as a warning, but it reads more like a confession of fear.\n\nThen the third verse breaks the pattern. Instead of instructions, the song hands us a wish list: waking up hungover in bed together, someone's favorite song on repeat until neither can stand it, pink lemonade and movie trailers late into the night. It's the most specific and tender writing here. Even inside the daydream, the plan is to memorize \"all the words\" that will break their hearts. Intimacy and the end of it get booked for the same evening.\n\nThe closing section strips the defenses down to one claim, \"I'm protecting you,\" said three times. Then the last line undoes the whole act: \"'Cause I don't wanna walk away.\" Self-protection and love sit side by side, and the song doesn't decide which one is telling the truth.\n\nThe song belongs to James Bay, who released it on his 2018 album *Electric Light*. YVA, the project of Newcastle artist Amy Holford (pronounced Eeh-vah, and formerly releasing as Eva Stone), put out her own arrangement in January 2019, produced by Jamie Macneal. She called it \"the first song in a long, long, long journey.\" It started a covers-led stretch that ended up on the *Don't Miss It* EP next to versions of The Beach Boys' \"You Still Believe In Me\" and Villagers' \"A Trick of the Light\". It also built an audience: millions of streams before her original EP, *Hype Machine*, came out in 2021. Holford had already spent years supporting James Morrison, Paolo Nutini and George Ezra and playing in Nitin Sawhney's band. Choosing a song this fresh as a new name's first statement was a bet on the lyric, a bet that someone else's words could carry what she wanted to say.\n\nThe song sticks because it lets you hear someone push love away in the same breath they beg it to stay, and recognize that voice as your own.",
+  "factCheck": [
+    {
+      "claim": "Chorus quote 'I don't have anything on my mind / I don't wanna talk to you' and the repeated 'Do you wanna talk?'",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly. The two-line quote stays within the limit. The 'Do you wanna talk?' line is now paraphrased to keep quoted lines at three."
+    },
+    {
+      "claim": "The verses list prohibitions: don't fall into my arms, don't ask me to repeat it, don't suffocate my heart; 'I don't know how I'm feeling'",
+      "verdict": "supported",
+      "note": "All in verse 1. The direct quote of 'I don't know how I'm feeling' became a paraphrase to stay within the three-quoted-line cap."
+    },
+    {
+      "claim": "'I'll only disappoint you and let you down' is framed as a warning",
+      "verdict": "supported",
+      "note": "Matches the lyric, which is followed by 'all I do is warn you'. Now paraphrased to cut quoted lines."
+    },
+    {
+      "claim": "Third verse is a wish list: waking up 'hungover' in bed together",
+      "verdict": "corrected",
+      "note": "The lyric says 'wake up heavy head lying in my bed with you naked'. 'Hungover' is an inference, so it now reads 'heavy-headed'."
+    },
+    {
+      "claim": "Someone's favorite song on repeat until neither can stand it; pink lemonade and movie trailers late into the night",
+      "verdict": "supported",
+      "note": "Matches 'put that song on that you love on repeat until we can't take it' and 'drink pink lemonade watching movie trailers 'til it's late'."
+    },
+    {
+      "claim": "The plan is to memorize 'all the words' that will break their hearts",
+      "verdict": "corrected",
+      "note": "The lyric says 'remember all the words'. Now paraphrased accurately as remembering the words."
+    },
+    {
+      "claim": "Closing section: 'I'm protecting you' said three times; last line 'Cause I don't wanna walk away'",
+      "verdict": "supported",
+      "note": "Repeated three times in the lyrics, and the final line matches. The structure comes from the lyric order."
+    },
+    {
+      "claim": "'sung over and over until the repetition starts to sound like a person trying to convince themselves'",
+      "verdict": "corrected",
+      "note": "No listening notes exist, so no sound claims. Reworded to describe the repetition on the page."
+    },
+    {
+      "claim": "The song is James Bay's, from his 2018 album Electric Light",
+      "verdict": "supported",
+      "note": "Packet: YVA's version is her arrangement of Bay's song, which is on Electric Light (2018)."
+    },
+    {
+      "claim": "YVA is Newcastle artist Amy Holford, pronounced Eeh-vah, formerly Eva Stone",
+      "verdict": "supported",
+      "note": "Matches the packet."
+    },
+    {
+      "claim": "Her arrangement came out in January 2019, produced by Jamie Macneal",
+      "verdict": "supported",
+      "note": "Released 11 January 2019. Macneal is credited as producer."
+    },
+    {
+      "claim": "She called it 'the first song in a long, long, long journey'",
+      "verdict": "supported",
+      "note": "Quote from her YouTube description."
+    },
+    {
+      "claim": "It led into the Don't Miss It EP alongside The Beach Boys' 'You Still Believe In Me' and Villagers' 'A Trick of the Light'",
+      "verdict": "supported",
+      "note": "Matches the packet. The EP came out in August 2019."
+    },
+    {
+      "claim": "Millions of streams before Hype Machine in 2021",
+      "verdict": "supported",
+      "note": "Revamp Magazine reports this."
+    },
+    {
+      "claim": "Holford had already spent years supporting James Morrison, Paolo Nutini and George Ezra and playing in Nitin Sawhney's band",
+      "verdict": "corrected",
+      "note": "The packet says she has toured supporting those artists and has been in Sawhney's band. It gives no timing, so 'already' and 'years' were removed."
+    },
+    {
+      "claim": "Choosing the song as a new name's first statement was a bet on the lyric",
+      "verdict": "supported",
+      "note": "Interpretation resting on the fact that this was her first music as YVA."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2328,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.13611,
+        "detail": "45535 in / 1504 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.045876,
+        "detail": "2904 in / 1713 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.050824,
+        "detail": "4077 in / 4267 out"
+      }
+    ]
+  }
+}

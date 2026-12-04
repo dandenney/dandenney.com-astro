@@ -1,0 +1,153 @@
+{
+  "spotifyId": "188rKyWMsC4WsKKZ85lnUO",
+  "reviewedAt": "2026-12-04T01:09:55.326Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/3221199"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "Lorde released 'Hold No Grudge' and 'Helen of Troy' as bonus tracks from the Solar Power deluxe edition on November 5, 2021. They were not initially available on streaming services.",
+        "source": "https://www.billboard.com/articles/columns/pop/9655830/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy/"
+      },
+      {
+        "claim": "Lorde co-wrote 'Hold No Grudge' with Malay. Lorde, Malay and Jack Antonoff produced it.",
+        "source": "https://www.billboard.com/articles/columns/pop/9655830/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy/"
+      },
+      {
+        "claim": "Lorde described 'Hold No Grudge' as a composite portrait of when relationships turn sour, being trapped in the ice but remembering the warmth.",
+        "source": "https://www.hotpress.com/music/listen-lord-shares-two-bonus-track-from-deluxe-edition-of-solar-power-22879147"
+      },
+      {
+        "claim": "In a newsletter to fans, Lorde called the two bonus tracks the 'black sheep' of the album, saying they were fun explorations on the album journey.",
+        "source": "https://www.billboard.com/articles/columns/pop/9655830/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy/"
+      },
+      {
+        "claim": "Wikipedia's list of Lorde's recorded songs credits 'Hold No Grudge' to Ella Yelich-O'Connor (Lorde), Malay and Jack Antonoff, on Solar Power, 2021.",
+        "source": "https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Lorde"
+      },
+      {
+        "claim": "Lyrically, the song is about a former relationship. The narrator says she can't hold a grudge and has grown up, and she ends by wishing the other person well.",
+        "source": "https://readdork.com/lyrics/lorde-hold-no-grudge-bonus-track"
+      },
+      {
+        "claim": "The track is listed with Universal Music New Zealand Limited as the label, and was released 2021-11-05.",
+        "source": "https://www.youtube.com/watch?v=4hzvDigx-JM"
+      },
+      {
+        "claim": "Solar Power is Lorde's third studio album. It was recorded 2019–2021 at Electric Lady (New York), Conway (Los Angeles), Roundhead (Auckland) and Rough Customer (Brooklyn), and produced by Lorde, Jack Antonoff and Malay.",
+        "source": "https://en.wikipedia.org/wiki/Solar_Power_(album)"
+      },
+      {
+        "claim": "Antonoff had also co-written and co-produced Lorde's previous album, Melodrama. Lorde chose him to expand her artistry beyond the Joel Little-produced Pure Heroine.",
+        "source": "https://en.wikipedia.org/wiki/Melodrama_(Lorde_album)"
+      },
+      {
+        "claim": "Lorde's real name is Ella Marija Lani Yelich-O'Connor. She is a New Zealand singer-songwriter.",
+        "source": "https://www.hotpress.com/music/listen-lord-shares-two-bonus-track-from-deluxe-edition-of-solar-power-22879147"
+      }
+    ],
+    "lineage": "The song sits in Lorde's Antonoff-and-Malay-produced Solar Power era of introspective, folk-leaning art-pop, as a deluxe-edition companion to the album's relaxed, acoustic-driven sound.",
+    "genres": [
+      "pop",
+      "art pop",
+      "folk pop"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The line that cuts deepest in **Hold No Grudge** is a small one. The narrator used to count down to this person's birthday, and now admits, \"Now I'm not sure if it's June or July, isn't that sad?\" It isn't played as tragedy. The question hangs there half-shrugged, which is how forgetting actually feels: not a wound so much as a blank spot where something used to live.\n\nLorde co-wrote the song with Malay, and the two of them produced it with Jack Antonoff, the same circle that shaped Solar Power. Lorde called it a composite portrait of relationships turning sour, being trapped in the ice while remembering the warmth. That's the whole emotional engine. The verses are all warmth: singing in a bedroom before a mother got home, waking at dawn in an old Citroën, swimming with no one around and coming up from the cold water feeling born again. The best image comes early: \"Our voices were lovers in the same bed.\" Two people who made a sound together, and now neither knows what that sound would be.\n\nThen the ice. Someone new is singing on the old partner's song. A message was sent years ago and never answered, and the narrator says so twice, the repetition doing what a confession would. This is where the title starts to feel more like a vow than a fact. The chorus insists there's no list and no grudge, that both people probably did some growing up, that some things were said and done but the world is different now. It's generous. It also arrives right after the unanswered message, and the song lets the two sit side by side. The hurt is still there, and so is the choice not to feed it. Neither one wins.\n\nWhat tips the balance is the turn in the chorus, where the narrator goes to close the gates for good and realizes the fault isn't all on one side. That's a harder admission than forgiveness. It means giving up the clean story where you were simply wronged.\n\nLorde called this and its companion bonus track the \"black sheep\" of the album, fun explorations along the way, and you can hear why it's a side room rather than the main house. It wanders through its memories without forcing a big statement. The closing lines earn that looseness, though. \"Actin' my age, not my horoscope,\" the narrator says, calls it growing up, and sends love wherever the other person is now.\n\nThe song holds out its hand to someone who never wrote back, and you feel how much it costs to keep that hand open.",
+  "factCheck": [
+    {
+      "claim": "Lyric quote: \"Now I'm not sure if it's June or July, isn't that sad?\" and the narrator used to count down to the person's birthday",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "The line \"isn't played as tragedy\" and the question \"hangs there half-shrugged\"",
+      "verdict": "removed",
+      "note": "Claims about vocal delivery have no listening notes behind them. Reworded as a reading of how the line is phrased."
+    },
+    {
+      "claim": "Lorde co-wrote the song with Malay, and the two produced it with Jack Antonoff, the same circle that shaped Solar Power",
+      "verdict": "supported",
+      "note": "Billboard and the Solar Power album credits."
+    },
+    {
+      "claim": "Lorde called it a composite portrait of relationships turning sour, being trapped in the ice while remembering the warmth",
+      "verdict": "supported",
+      "note": "Hot Press."
+    },
+    {
+      "claim": "Memories of singing in a bedroom before a mother got home, waking at dawn in an old Citroën, swimming with no one around, feeling born again",
+      "verdict": "supported",
+      "note": "All in the lyrics. \"Verses\" changed to \"memories\" to avoid a structural claim."
+    },
+    {
+      "claim": "Lyric quote: \"Our voices were lovers in the same bed\"; \"best image comes early\"",
+      "verdict": "supported",
+      "note": "Quote matches and sits in the first verse. \"Neither knows what that sound would be\" corrected, because the lyric says only the narrator is unsure."
+    },
+    {
+      "claim": "Someone new is singing on the old partner's song; a message was sent years ago and never answered; the narrator says so twice",
+      "verdict": "supported",
+      "note": "\"There's a new girl on your song\"; \"I never heard back\" appears twice."
+    },
+    {
+      "claim": "The chorus insists on no list and no grudge, mentions both people growing up, things said and done, and a different world",
+      "verdict": "supported",
+      "note": "Matches the lyrics. \"Right after the unanswered message\" loosened to \"after\" because other lines come in between."
+    },
+    {
+      "claim": "The narrator, going to close the gates, realizes the fault isn't all on one side; this is the turn in the chorus and a harder admission than forgiveness",
+      "verdict": "corrected",
+      "note": "The lyric is \"I realize that it isn't me\" and never says what \"it\" is, so \"fault on both sides\" is not supported as stated. The turn comes just before the chorus, not in it. Rewritten as an open reading of the ambiguous line."
+    },
+    {
+      "claim": "Lorde called this and its companion bonus track the \"black sheep\" of the album, fun explorations",
+      "verdict": "supported",
+      "note": "Billboard, from her newsletter."
+    },
+    {
+      "claim": "\"You can hear why it's a side room\"; it wanders without forcing a big statement",
+      "verdict": "corrected",
+      "note": "\"You can hear\" implies a sound claim with no support. Reframed as a reading of the lyrics."
+    },
+    {
+      "claim": "Lyric quote: \"Actin' my age, not my horoscope\"; narrator calls it growing up and sends love wherever the other person is",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.1786,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.08066,
+        "detail": "22250 in / 1616 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.05118,
+        "detail": "3230 in / 1913 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.046802,
+        "detail": "4286 in / 3823 out"
+      }
+    ]
+  }
+}

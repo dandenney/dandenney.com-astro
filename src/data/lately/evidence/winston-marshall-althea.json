@@ -1,0 +1,172 @@
+{
+  "spotifyId": "6I9Vtgzze0V2jlVNvfWy0q",
+  "reviewedAt": "2026-12-04T01:10:55.682Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/1556307"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "'Althea' by Winston Marshall, Kodiak Blue and Shura was released on May 20, 2016 by 4AD as part of the compilation Day of the Dead.",
+        "source": "https://www.shazam.com/song/1545434692/althea-feat-kodiak-blue-and-shura"
+      },
+      {
+        "claim": "'Althea' is a cover of a Grateful Dead song written by Jerry Garcia (music) and Robert Hunter (lyrics). The Dead first released it in 1980.",
+        "source": "https://secondhandsongs.com/performance/615015/all"
+      },
+      {
+        "claim": "Day of the Dead was created and curated by Aaron and Bryce Dessner of The National. It contains 59 tracks by more than 60 artists, took four years to record, and benefits the Red Hot Organization.",
+        "source": "https://northerntransmissions.com/national-announce-day-dead-compilation-grateful-dead-tribute-4ad/"
+      },
+      {
+        "claim": "Aaron Dessner is credited as producer on this track and plays Rhodes. Jonathan Low is credited as recording engineer and mixer.",
+        "source": "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
+      },
+      {
+        "claim": "Winston Marshall sings and plays electric guitar on the track. Aleksandra Denton (Shura) sings. Harrison Cargill is credited with drum programming, synthesizer and keyboards, and as producer, recording engineer and mixer.",
+        "source": "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
+      },
+      {
+        "claim": "Shazam's credits list Winston Marshall on vocals, Kodiak Blue and Shura as performers, and Aaron Dessner on keyboards.",
+        "source": "https://www.shazam.com/song/1545434692/althea-feat-kodiak-blue-and-shura"
+      },
+      {
+        "claim": "A Tomorrow's Verse ranking placed the track 43rd of the 59. It described the cover as a laid-back, almost R&B version with an indietronica feel that adds a female vocalist, and noted Marshall is Mumford & Sons' banjoist.",
+        "source": "https://tomorrowsverse.com/story/-436-34822.html"
+      },
+      {
+        "claim": "Winston Marshall is an English musician and a member of Mumford & Sons. On Apple Music the track appears alongside his 2017 album Silk.",
+        "source": "https://snapshot.apple.com/us/person/6621261529"
+      },
+      {
+        "claim": "Winston Marshall also plays electric guitar and sings on Mumford & Sons' 'Friend of the Devil' on the same compilation.",
+        "source": "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
+      },
+      {
+        "claim": "The track runs 5:02 and is track 7 on the digital sequence of Day of the Dead.",
+        "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead_(2016_album)"
+      }
+    ],
+    "lineage": "The track is an indie, electronic-leaning reinterpretation of a Grateful Dead song, made for a Red Hot Organization benefit compilation of indie-rock Dead covers curated by The National's Dessner brothers.",
+    "genres": [
+      "indietronica",
+      "alternative rock"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The joke at the center of **Althea** comes in its last story verse. The narrator announces he's a born bachelor, a free spirit, and Althea doesn't argue. She just says fine. Then: \"So now I'm out trying to catch her.\" It's the oldest reversal in the book, wanting someone the moment they stop needing you, and Robert Hunter tucks it in so lightly you almost miss how much it gives away.\n\nHunter wrote the words and Jerry Garcia the music, and the Grateful Dead first released the song in 1980. It's a song about a man who comes looking for sympathy and gets a diagnosis. He tells Althea he's lost, that treachery is tearing him \"limb from limb,\" and she tells him to cool down. Then she reads him: maybe a clown in the burying ground, maybe Ophelia drifting toward Hamlet's sleep and dream, \"honest to the point of recklessness,\" self-centered to the extreme. The line that lands hardest is the plainest: \"Ain't nobody messin with you but you.\" He came in blaming the world, and she hands the blame back without any cruelty. She even leaves him a soft landing. When the smoke clears, she says, he'll want a bed and a little sympathy. She isn't refusing him care. She's saying he hasn't earned it yet.\n\nWhat keeps the song from being a lecture is the final turn. \"Can't talk to you without talking to me,\" it goes, and suddenly the accuser is in the dock too. They're both guilty of \"talking a lot about less and less,\" and of forgetting the love they bring. Pride, self-pity, and a real wish to be understood all sit there together, and nobody gets to win.\n\nThis version comes from *Day of the Dead*, the 59-track Red Hot Organization benefit that Aaron and Bryce Dessner of The National spent four years assembling. Winston Marshall of Mumford & Sons sings and plays electric guitar, and Shura sings alongside him. That pairing suits a song built as a conversation. Aaron Dessner produced and plays Rhodes, and Harrison Cargill adds drum programming, synths, and keyboards. Tomorrow's Verse heard it as laid-back and almost R&B, with an indietronica feel, and ranked it 43rd of the 59. That's a middling spot in a crowded field. But moving the Dead's loose, conversational sway toward programmed drums and electric piano is a reasonable bet for a lyric this intimate. It's a song about two people in a room, and it doesn't need a jam band's sprawl.\n\nYou come for the guy who thinks he's the wronged party, and you stay because Althea sees right through him and still offers him a bed.",
+  "factCheck": [
+    {
+      "claim": "The narrator announces he's a born bachelor and Althea says fine; the final reversal is \"So now I'm out trying to catch her.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly. The reading of the reversal is interpretation."
+    },
+    {
+      "claim": "Robert Hunter wrote the words and Jerry Garcia the music; the Grateful Dead first released the song in 1980.",
+      "verdict": "supported",
+      "note": "Matches the SecondHandSongs fact."
+    },
+    {
+      "claim": "Quote \"limb from limb\"",
+      "verdict": "removed",
+      "note": "The lyric matches, but the review had more than three quoted lines. Paraphrased to stay within the limit."
+    },
+    {
+      "claim": "Quote \"honest to the point of recklessness\"",
+      "verdict": "removed",
+      "note": "The lyric matches, but it was cut as a quote to stay within the three-line limit. Paraphrased."
+    },
+    {
+      "claim": "Ophelia \"drifting toward Hamlet's sleep and dream\"",
+      "verdict": "corrected",
+      "note": "The lyric only says \"the fate of Ophelia / Sleeping and perchance to dream.\" Reworded to stay with the lyric's own image."
+    },
+    {
+      "claim": "Quote \"Ain't nobody messin with you but you.\"",
+      "verdict": "supported",
+      "note": "Exact match."
+    },
+    {
+      "claim": "When the smoke clears she says he'll want a bed and a little sympathy.",
+      "verdict": "supported",
+      "note": "Accurate paraphrase of the lyric."
+    },
+    {
+      "claim": "Quote \"Can't talk to you without talking to me\"",
+      "verdict": "supported",
+      "note": "Exact match."
+    },
+    {
+      "claim": "Quote \"talking a lot about less and less\"",
+      "verdict": "removed",
+      "note": "The lyric matches, but it was cut as a quote to stay within the three-line limit. Paraphrased."
+    },
+    {
+      "claim": "Day of the Dead is a 59-track Red Hot Organization benefit that the Dessners spent four years assembling.",
+      "verdict": "corrected",
+      "note": "The Dessners created and curated it, and it took four years to record. Reworded to match."
+    },
+    {
+      "claim": "Winston Marshall of Mumford & Sons sings and plays electric guitar; Shura sings.",
+      "verdict": "supported",
+      "note": "Matches the RateYourMusic and other credits."
+    },
+    {
+      "claim": "Aaron Dessner produced and plays Rhodes; Harrison Cargill adds drum programming, synths and keyboards.",
+      "verdict": "supported",
+      "note": "Matches the credits."
+    },
+    {
+      "claim": "Tomorrow's Verse called it laid-back, almost R&B, with an indietronica feel.",
+      "verdict": "removed",
+      "note": "This is a sound description, and no listening passes back it up. Dropped."
+    },
+    {
+      "claim": "Tomorrow's Verse ranked it 43rd of the 59.",
+      "verdict": "supported",
+      "note": "Matches the ranking fact."
+    },
+    {
+      "claim": "The Dead's \"loose, conversational sway\" and a \"jam band's sprawl\"",
+      "verdict": "removed",
+      "note": "These are unsupported claims about the original's sound and the band's genre. Replaced with a point grounded in the credits."
+    },
+    {
+      "claim": "Programmed drums and electric piano on this version",
+      "verdict": "supported",
+      "note": "Follows from the drum programming and Rhodes credits."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2608,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.168014,
+        "detail": "54872 in / 1827 out / 4 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.04202,
+        "detail": "2895 in / 1522 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.050742,
+        "detail": "4076 in / 4259 out"
+      }
+    ]
+  }
+}

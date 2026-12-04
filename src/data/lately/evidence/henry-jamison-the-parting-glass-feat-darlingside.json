@@ -1,0 +1,182 @@
+{
+  "spotifyId": "5AylUadxwKFO7wY5jPJg4K",
+  "reviewedAt": "2026-12-04T00:57:16.296Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/32971968"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"The Parting Glass (feat. Darlingside)\" by Henry Jamison and Darlingside is a one-track single, 2:51 long, released 30 December 2020 on Ultra Records.",
+        "source": "https://www.deezer.com/us/album/499564241"
+      },
+      {
+        "claim": "The writing credit on the recording is \"Traditional\", so it is an arrangement of the old folk song and not an original composition.",
+        "source": "https://www.deezer.com/us/album/499564241"
+      },
+      {
+        "claim": "The recording is copyrighted as ℗ 2020 Color Study / Ultra Records, LLC.",
+        "source": "https://www.youtube.com/watch?v=snaOFpRQ65s"
+      },
+      {
+        "claim": "The traditional song \"The Parting Glass\" is a Scottish song, often sung at the end of a gathering of friends. It was the most popular parting song in Scotland before Robert Burns wrote \"Auld Lang Syne\".",
+        "source": "https://en.wikipedia.org/wiki/The_Parting_Glass"
+      },
+      {
+        "claim": "Iowa Source describes the collaboration between Jamison and the four members of the Boston-based indie-folk band Darlingside as having subtle mixing of vocal harmonies. It also describes the track as having a cappella three-part harmonies with Irish flavors.",
+        "source": "https://www.iowasource.com/2022/02/14/henry-jamison/"
+      },
+      {
+        "claim": "Darlingside also appeared on Jamison's 2020 EP Tourism, on the track \"I Forget Myself\". The EP's other guests included Joseph and Fenne Lily.",
+        "source": "https://www.allmusic.com/artist/henry-jamison-mn0003071984/biography"
+      },
+      {
+        "claim": "Jamison spent much of 2018 touring with Boston's Darlingside, a group he has long had a personal connection to.",
+        "source": "https://www.sevendaysvt.com/music/on-new-album-gloria-duplex-henry-jamison-considers-toxic-masculinity-25338606/"
+      },
+      {
+        "claim": "Jamison was born in Burlington, Vermont. AllMusic describes him as coming from an ancestry of writers and composers. His albums include The Wilds (2017) and Gloria Duplex (2019).",
+        "source": "https://www.allmusic.com/artist/henry-jamison-mn0003071984/biography"
+      },
+      {
+        "claim": "Jamison is the son of a classical composer and a literature professor. His ancestors include the Civil War-era songwriter George Frederick Root and the 14th-century poet John Gower.",
+        "source": "https://www.iowasource.com/2022/02/14/henry-jamison/"
+      },
+      {
+        "claim": "Jamison's song \"Real Peach\" became a surprise 2017 Spotify hit that established him on the national folk scene.",
+        "source": "https://www.sevendaysvt.com/music/on-new-album-gloria-duplex-henry-jamison-considers-toxic-masculinity-25338606/"
+      }
+    ],
+    "lineage": "The track is a Darlingside-assisted, harmony-driven take on a traditional Scottish/Irish parting song, and it fits within the New England indie-folk scene that AllMusic places Jamison in.",
+    "genres": [
+      "indie folk",
+      "folk"
+    ],
+    "recordedAt": []
+  },
+  "draft": "\"Alas, 'twas done to none but me.\" That's the line where **The Parting Glass** shows its hand. The narrator is settling accounts on the way out the door. The money went to good company, the damage stayed home, and anything foolish has slipped conveniently out of memory. It's a generous goodbye, and a slightly self-serving one. Whoever is singing wants to leave the room clean, with nobody owing anything and nobody blamed. You can hear pride in that and some guilt too, and the song never makes you choose between them.\n\nThe song is old. It's a Scottish leave-taking, sung at the close of a gathering, and it was Scotland's favorite parting song until Robert Burns wrote \"Auld Lang Syne.\" Henry Jamison and the four members of the Boston indie-folk band Darlingside take it as a traditional, credited to no one. They sing it a cappella in three-part harmony with an Irish lilt. That fits the song. A goodbye that has been passed hand to hand for centuries should be carried by more than one voice.\n\nThe pairing makes sense. Jamison spent much of 2018 on the road with Darlingside, a band he's long been close to, and they turned up again on \"I Forget Myself\" from his 2020 EP *Tourism*. He grew up in Burlington, Vermont, the son of a classical composer and a literature professor. His family tree includes the Civil War songwriter George Frederick Root and the medieval poet John Gower. So a folk standard with no author lands in the hands of someone descended from people whose names stayed on their work.\n\nThe second verse is where the feeling sharpens. \"That I should rise and you should not\" can mean getting up from the table, or it can mean something much more final. The song lets both readings stand. Then the narrator promises to \"gently rise\" and \"softly call,\" and the tenderness points outward. The one leaving is comforting the ones who stay. The third verse loosens into a run of maybes: you can drink without getting drunk, fight without being killed, court someone and be welcomed back. It's a gambler's catalogue of narrow escapes, and it ends with an acceptance that this time the luck has run out.\n\nIt came out on December 30, 2020, the second-to-last day of a year that held plenty of goodbyes nobody got to say properly. Here was a song built for saying them well, sung by friends.\n\nThe song sticks because it teaches you how to leave: take the blame quietly, raise the glass, and spend your last breath wishing joy on everyone you're leaving behind.",
+  "factCheck": [
+    {
+      "claim": "Quote: \"Alas, 'twas done to none but me.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: \"That I should rise and you should not\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quotes \"gently rise\" and \"softly call\" as separate fragments",
+      "verdict": "corrected",
+      "note": "Both words come from the lyrics, but the fragments pushed the quote count past three. Replaced with the single line \"I'll gently rise and I'll softly call.\""
+    },
+    {
+      "claim": "The song is a Scottish leave-taking sung at the close of a gathering",
+      "verdict": "supported",
+      "note": "Wikipedia fact: a Scottish song, often sung at the end of a gathering of friends."
+    },
+    {
+      "claim": "It was Scotland's favorite parting song until Robert Burns wrote \"Auld Lang Syne\"",
+      "verdict": "supported",
+      "note": "The packet says it was the most popular parting song in Scotland before Burns wrote it."
+    },
+    {
+      "claim": "Jamison and the four members of Boston indie-folk band Darlingside",
+      "verdict": "supported",
+      "note": "Iowa Source fact."
+    },
+    {
+      "claim": "Credited as traditional, to no one",
+      "verdict": "supported",
+      "note": "Writing credit is \"Traditional\"."
+    },
+    {
+      "claim": "They sing it a cappella in three-part harmony with an Irish lilt",
+      "verdict": "corrected",
+      "note": "The packet gives a cappella three-part harmonies with Irish flavors. \"Lilt\" changed to \"flavors\"."
+    },
+    {
+      "claim": "A goodbye that has been passed hand to hand for centuries",
+      "verdict": "corrected",
+      "note": "\"Centuries\" is not stated in the packet. Reworded to \"a goodbye this old\"."
+    },
+    {
+      "claim": "Jamison spent much of 2018 on the road with Darlingside, a band he's long been close to",
+      "verdict": "supported",
+      "note": "Seven Days fact."
+    },
+    {
+      "claim": "Darlingside appeared on \"I Forget Myself\" from his 2020 EP Tourism",
+      "verdict": "supported",
+      "note": "AllMusic fact."
+    },
+    {
+      "claim": "Grew up in Burlington, Vermont",
+      "verdict": "corrected",
+      "note": "The packet says he was born in Burlington, not that he grew up there. Changed to \"born.\""
+    },
+    {
+      "claim": "Son of a classical composer and a literature professor; ancestors include Civil War songwriter George Frederick Root and medieval poet John Gower",
+      "verdict": "supported",
+      "note": "Iowa Source fact. Gower is a 14th-century poet, so \"medieval\" is fair."
+    },
+    {
+      "claim": "The second verse sharpens the feeling; \"rise\" can mean leaving the table or something final",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lyrics and their verse order."
+    },
+    {
+      "claim": "The third verse is a run of maybes about drinking, fighting and courting",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "It ends with an acceptance that this time the luck has run out",
+      "verdict": "supported",
+      "note": "Interpretive reading of \"a time to rise and a time to fall.\" Softened so it isn't stated as fact."
+    },
+    {
+      "claim": "Released December 30, 2020, the second-to-last day of a year full of goodbyes nobody got to say properly",
+      "verdict": "removed",
+      "note": "The date is supported, but the claim about 2020's goodbyes is outside the packet and the release date is padding. Paragraph removed."
+    },
+    {
+      "claim": "Banned words and mentions of evidence",
+      "verdict": "supported",
+      "note": "None found."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2374,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.144986,
+        "detail": "45383 in / 1422 out / 4 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.046848,
+        "detail": "2747 in / 1793 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.045568,
+        "detail": "3864 in / 3784 out"
+      }
+    ]
+  }
+}

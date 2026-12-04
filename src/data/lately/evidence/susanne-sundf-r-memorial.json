@@ -1,0 +1,188 @@
+{
+  "spotifyId": "2nvo8yolT9aQW9c8Uilw3m",
+  "reviewedAt": "2026-12-04T01:07:53.443Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/698315"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Memorial\" is a Susanne Sundfør song on her album Ten Love Songs, released 13 February 2015 by WM Norway; it runs 10:06.",
+        "source": "https://www.shazam.com/song/932429247/memorial"
+      },
+      {
+        "claim": "Susanne Sundfør wrote \"Memorial\". Credits list Anthony Gonzalez (M83) and Sundfør as producers.",
+        "source": "https://readdork.com/lyrics/susanne-sundfr-memorial"
+      },
+      {
+        "claim": "Of the album's three collaborations, \"Memorial\" is the one with Anthony Gonzalez of M83. The others are \"Accelerate\" with Jonathan Bates and \"Silencer\" with Lars Horntveth.",
+        "source": "https://www.releasemagazine.net/reviews/susanne-sundfor-ten-love-songs/"
+      },
+      {
+        "claim": "Sundfør says Gonzalez asked her to sing on a soundtrack he made, and they stayed in touch afterwards. This was the M83 title track for the film Oblivion. She had also supported M83 at a London gig at Somerset House.",
+        "source": "https://www.musicomh.com/features/interviews/susanne-sundfor"
+      },
+      {
+        "claim": "MusicOMH describes \"Memorial\" as the 10-minute centrepiece of Ten Love Songs, a chamber orchestra fantasia that sweeps aside pop convention.",
+        "source": "https://www.musicomh.com/features/interviews/susanne-sundfor"
+      },
+      {
+        "claim": "Treble describes \"Memorial\" as built on almost orchestral layers of synth, with an actual orchestra in its second half. Reviewer Jeff Terich says this turns a pop song into a symphonic piece.",
+        "source": "https://www.treblezine.com/22089-susanne-sundfor-ten-love-songs-review/"
+      },
+      {
+        "claim": "Music Feeds says \"Memorial\" opens as a conventional power ballad, then turns into a Bond-theme-like passage and then light classical.",
+        "source": "https://musicfeeds.com.au/album/review-susanne-sundfor-ten-love-songs/"
+      },
+      {
+        "claim": "A review credits the album with a string arrangement on \"Memorial\". The Ten Love Songs musician credits include the Trondheimsolistene Chamber Ensemble, Anthony Gonzalez, Röyksopp's Svein Berge and Torbjørn Brundtland, and Lars Horntveth.",
+        "source": "https://theprogressiveaspect.net/blog/2016/01/13/susanne-sundfor-ten-love-songs/"
+      },
+      {
+        "claim": "Sundfør began writing Ten Love Songs in 2012 intending it to be about violence. Themes of love and relationships took over the songs, so she titled it Ten Love Songs.",
+        "source": "https://en.wikipedia.org/wiki/Ten_Love_Songs"
+      },
+      {
+        "claim": "Sundfør's teenage opera studies colour her career. Her debut album came in 2007 and was folk-inspired. Ten Love Songs was a synth-pop turn, and 2017's Music for People in Trouble returned to a folk singer-songwriter style.",
+        "source": "https://en.wikipedia.org/wiki/Music_for_People_in_Trouble"
+      }
+    ],
+    "lineage": "Norwegian art-pop and synth-pop with 1980s influences and orchestral, progressive-leaning structures, shaped by collaborations with M83, Röyksopp and Jaga Jazzist's Lars Horntveth.",
+    "genres": [
+      "synth-pop",
+      "art pop",
+      "orchestral pop"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The most devastating image in **Memorial** has nothing cosmic about it. Around it, stars explode, planets collide and gods come down from the sky, but the line that cuts is a domestic one: \"'Cause you took off my dress / And you never put it on again.\" The narrator was undressed and then left that way. The intimacy was taken and nothing was given back, no tenderness, no covering. Susanne Sundfør sets that small, specific wound against an apocalypse, and the scale gap is the whole song.\n\nGrief often works like this. The world can be ending in the sky, \"but all I could hear was your last goodbye.\" The narrator knows the lover is heartless and says so twice, yet still hopes for a return. The phrasing shifts slightly between verses, from \"even though I know\" to \"even now I know.\" The knowledge stays the same, and so does the hope, and neither gives way. In between comes a brittle little shrug, \"It's overrated, it doesn't do it for me.\" It reads like someone trying out indifference and not believing it. Then the plainest line on the record lands: \"But all I ever wanted was for you to want me.\" There's no metaphor in it and nowhere to hide.\n\nThe last verse closes the door on hope, \"You won't come back again.\" Then it makes a vow anyway, promising that no one else will be let in even if the world should end. That's where the title earns itself. A memorial is something you build for what is already gone, and you keep tending it. The narrator chooses loyalty to an absence and seems almost proud of it. Pride and self-erasure sit in the same breath.\n\nSundfør wrote it and co-produced it with Anthony Gonzalez of M83. The two had stayed in touch since she sang on his title track for the film *Oblivion*. It's the longest piece on *Ten Love Songs*, running past ten minutes, and MusicOMH called it the album's centrepiece, a chamber-orchestra fantasia that sweeps pop convention aside. Critics trace its shape from a conventional power ballad into something like a Bond theme and then into light classical. Treble's Jeff Terich heard almost orchestral layers of synth giving way to an actual orchestra in the second half, with the Trondheimsolistene Chamber Ensemble among the album's credits. That fits an artist whose teenage opera studies run through her whole career. Sundfør has said the album began as a record about violence before love took it over, and you can still hear that origin here, a heartbreak staged as a war in the sky.\n\nThe song makes the end of the world feel smaller than one person not coming back, and you believe it.",
+  "factCheck": [
+    {
+      "claim": "\"'Cause you took off my dress / And you never put it on again\" is a quoted lyric.",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly; two consecutive lines."
+    },
+    {
+      "claim": "Stars explode, planets collide and gods come down from the sky.",
+      "verdict": "corrected",
+      "note": "The lyrics say the narrator 'dreamt the gods descended', so it is a dream. Reworded."
+    },
+    {
+      "claim": "\"but all I could hear was your last goodbye\" is quoted.",
+      "verdict": "removed",
+      "note": "The quote matched, but it pushed the review past the three-line quote limit. Paraphrased instead."
+    },
+    {
+      "claim": "The narrator calls the lover heartless twice and still hopes for a return.",
+      "verdict": "supported",
+      "note": "Both verses have 'Hope you'll come back again' followed by 'you are heartless'."
+    },
+    {
+      "claim": "The phrasing shifts from 'even though I know' to 'even now I know'.",
+      "verdict": "supported",
+      "note": "Matches the first and second verses. Reduced to a short paraphrase for quote economy."
+    },
+    {
+      "claim": "\"It's overrated, it doesn't do it for me\" is quoted.",
+      "verdict": "removed",
+      "note": "The quote matched, but it exceeded the quote limit. Paraphrased. The reading of indifference stays as interpretation."
+    },
+    {
+      "claim": "\"But all I ever wanted was for you to want me\" is quoted, and called the plainest line on the record.",
+      "verdict": "corrected",
+      "note": "The quote is exact. 'On the record' changed to 'in the song', since the claim is about this song."
+    },
+    {
+      "claim": "The last verse says \"You won't come back again\" and vows no one else will come in even if the world ends.",
+      "verdict": "supported",
+      "note": "Matches the final stanza. The direct quote was turned into a paraphrase."
+    },
+    {
+      "claim": "Sundfør wrote it and co-produced it with Anthony Gonzalez of M83.",
+      "verdict": "supported",
+      "note": "Writing and producer credits are in the packet."
+    },
+    {
+      "claim": "The two stayed in touch since she sang on his title track for the film Oblivion.",
+      "verdict": "supported",
+      "note": "From the MusicOMH interview facts."
+    },
+    {
+      "claim": "It's the longest piece on Ten Love Songs, running past ten minutes.",
+      "verdict": "corrected",
+      "note": "It runs 10:06 and is called a 10-minute centrepiece, but nothing says it is the longest track. Removed 'longest'."
+    },
+    {
+      "claim": "MusicOMH called it the album's centrepiece, a chamber-orchestra fantasia that sweeps pop convention aside.",
+      "verdict": "supported",
+      "note": "Matches the MusicOMH description."
+    },
+    {
+      "claim": "Critics trace its shape from a conventional power ballad into something like a Bond theme and then light classical.",
+      "verdict": "supported",
+      "note": "Music Feeds."
+    },
+    {
+      "claim": "Treble's Jeff Terich heard almost orchestral synth layers giving way to an actual orchestra in the second half.",
+      "verdict": "supported",
+      "note": "Treble review."
+    },
+    {
+      "claim": "The Trondheimsolistene Chamber Ensemble is among the album's credits.",
+      "verdict": "supported",
+      "note": "Listed in the Ten Love Songs musician credits."
+    },
+    {
+      "claim": "Her teenage opera studies run through her whole career.",
+      "verdict": "supported",
+      "note": "Packet says they 'colour her career'. Wording adjusted slightly."
+    },
+    {
+      "claim": "Sundfør has said the album began as a record about violence before love took it over.",
+      "verdict": "corrected",
+      "note": "The packet says she began writing in 2012 intending it to be about violence, and love took over. It does not say she said this in an interview. Reworded as plain fact."
+    },
+    {
+      "claim": "You can still hear that origin as a heartbreak staged as a war in the sky.",
+      "verdict": "supported",
+      "note": "Interpretation resting on the 'cosmic war' lyric and the album background."
+    },
+    {
+      "claim": "No listening notes are available, and the review makes no sound claims beyond the researched facts.",
+      "verdict": "supported",
+      "note": "All sound descriptions are attributed to critics."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2705,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.181034,
+        "detail": "60587 in / 1986 out / 4 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.04528,
+        "detail": "2810 in / 1702 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.044196,
+        "detail": "3948 in / 3630 out"
+      }
+    ]
+  }
+}

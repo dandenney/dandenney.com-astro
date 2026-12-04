@@ -1,0 +1,196 @@
+{
+  "spotifyId": "4RYTi6AJnzLu6qYtkjZGvZ",
+  "reviewedAt": "2026-12-04T01:02:24.055Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/742"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "Parker McCollum wrote \"Hell of a Year\"; the Discogs credits for the album list the song as written by him.",
+        "source": "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+      },
+      {
+        "claim": "Lloyd Maines produced the album, and the Discogs credits list him on steel guitar, dobro, mandolin, baritone guitar and acoustic guitar. John Silva is credited as recording engineer.",
+        "source": "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+      },
+      {
+        "claim": "Probably Wrong was recorded at Cedar Creek Studio, per the CD notes. The Amazon editorial text, quoting McCollum, says sessions began on Valentine's Day with Lloyd Maines at the helm.",
+        "source": "https://www.amazon.com/Probably-Wrong-Parker-McCollum/dp/B0776K3MTW"
+      },
+      {
+        "claim": "Wikipedia lists the album as co-produced by Lloyd Maines and McCollum. Maines is a Grammy-winning producer.",
+        "source": "https://en.wikipedia.org/wiki/Probably_Wrong"
+      },
+      {
+        "claim": "McCollum wrote \"Hell of a Year\" last among the album's songs, in a Whataburger parking lot at 3 a.m. He changed the line \"I had a hell of a year\", which had been the first line of \"I Can't Breathe\", for this song.",
+        "source": "https://www.beaumontenterprise.com/news/article/Conroe-native-keeps-music-real-honest-13906342.php"
+      },
+      {
+        "claim": "McCollum took six weeks off at the end of 2015 to write the songs for Probably Wrong. They center on the breakup of a two-year relationship that he blamed on choosing music and the road over her.",
+        "source": "https://www.beaumontenterprise.com/news/article/Conroe-native-keeps-music-real-honest-13906342.php"
+      },
+      {
+        "claim": "\"Hell of a Year\" and \"Learn to Fly\" were the two previously unreleased tracks added to the full album. It also includes all songs from Session One and Session Two.",
+        "source": "https://www.amazon.com/Probably-Wrong-Parker-McCollum/dp/B0776K3MTW"
+      },
+      {
+        "claim": "Probably Wrong first came out as two EPs, Session One on July 7, 2017 and Session Two on September 8, 2017. The full album followed on November 10, 2017.",
+        "source": "https://en.wikipedia.org/wiki/Parker_McCollum"
+      },
+      {
+        "claim": "\"Hell of a Year\" was released as a single on December 1, 2017. It is certified Gold by the RIAA and reached No. 14 on the Texas Regional chart.",
+        "source": "https://en.wikipedia.org/wiki/Parker_McCollum_discography"
+      },
+      {
+        "claim": "McCollum was born June 15, 1992 in Conroe, Texas, and his origin is listed as Austin. His first two independent records, The Limestone Kid (2015) and Probably Wrong (2017), blended folk and alt-country with a Texas twist.",
+        "source": "https://holler.country/news/breaking/parker-mccollums-hell-of-a-year-and-i-cant-breathe-are-certified-gold/"
+      }
+    ],
+    "lineage": "The song sits in the Texas country / Red Dirt singer-songwriter tradition, as an independent Austin release produced by Texas veteran Lloyd Maines, with folk and alt-country leanings.",
+    "genres": [
+      "texas country",
+      "country",
+      "alt-country"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Cedar Creek Studio",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "United States",
+        "source": "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+      }
+    ]
+  },
+  "draft": "\"I swore that I'd never leave again, and I lied.\" Most breakup songs take a verse or two to work up to a line like that. Parker McCollum puts it in the middle of the second verse of **Hell of a Year** and doesn't explain it. The lie just sits there, owned, between a heart that's \"out of love\" and a refrain that keeps calling the whole stretch of time a hell of a year, as if naming the weather could stand in for an apology.\n\nThe song came last. McCollum took six weeks off at the end of 2015 to write the songs that became *Probably Wrong*, most of them circling the end of a two-year relationship he blamed on choosing music and the road over her. This one he finished at 3 a.m. in a Whataburger parking lot, borrowing its title phrase from the first line of another song, \"I Can't Breathe.\" That setting fits. This is a song written by someone who isn't home, about why he isn't home.\n\nWhat makes it land is how the narrator's feelings refuse to line up. He admits he's the one who left, then frames her leaving as \"the weight of the world / You settin' me free,\" which is self-justification and relief tangled together. The best line in the song is the meanest and the saddest at once: \"You can't sleep alone, and you ain't sleepin' with me.\" It isn't really an accusation. It's jealousy and loneliness, both of them his, coming out as one sentence. In the third verse, \"I smoke you away, and then you drink 'til you drown\" shows two people numbing the same wound in separate rooms, and then comes the split that holds the whole record: \"I love this home but now I hate this house.\" The life was worth having. The place where it fell apart can't be lived in anymore.\n\nThe opening question, \"How did you see,\" gives her credit for seeing who he'd become before he did. The chorus's shrug of \"probably wrong\" gave the album its title, and the hedge is the point. He can't even commit to his own guilt.\n\nIt's a Texas record through and through: an independent Austin release, made at Cedar Creek Studio with sessions that started on Valentine's Day, co-produced by McCollum and Lloyd Maines, the Grammy-winning Texas veteran who is credited across the album on steel guitar, dobro, mandolin and baritone and acoustic guitar. It sits in the Red Dirt singer-songwriter tradition of plain confession, with folk and alt-country leanings. The song reached No. 14 on the Texas Regional chart and has since gone Gold, which suggests plenty of people recognized the year he was describing.\n\nIt sticks because it lets you hold someone's guilt and their self-defense in the same breath, and admit that both are true.",
+  "factCheck": [
+    {
+      "claim": "Lyric quote: \"I swore that I'd never leave again, and I lied.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The line sits in the middle of the second verse",
+      "verdict": "corrected",
+      "note": "It is the second line of the second verse. Changed to 'in the second verse'."
+    },
+    {
+      "claim": "Most breakup songs take a verse or two to work up to a line like that",
+      "verdict": "removed",
+      "note": "Unsupported generalization about the genre."
+    },
+    {
+      "claim": "Heart that's 'out of love'; refrain repeats 'hell of a year'",
+      "verdict": "supported",
+      "note": "Matches the lyrics. The 'out of love' quote was dropped to stay within the quote limit."
+    },
+    {
+      "claim": "The song came last among the album's songs",
+      "verdict": "supported",
+      "note": "Beaumont Enterprise article."
+    },
+    {
+      "claim": "McCollum took six weeks off at the end of 2015 to write the songs for Probably Wrong, centered on the end of a two-year relationship he blamed on choosing music and the road",
+      "verdict": "supported",
+      "note": "Beaumont Enterprise article."
+    },
+    {
+      "claim": "He finished the song at 3 a.m. in a Whataburger parking lot",
+      "verdict": "corrected",
+      "note": "The source says he wrote it there, not that he finished it there. Changed to 'wrote'."
+    },
+    {
+      "claim": "Title phrase borrowed from the first line of 'I Can't Breathe'",
+      "verdict": "corrected",
+      "note": "The source says he changed the line 'I had a hell of a year', which had opened 'I Can't Breathe', for this song. Reworded."
+    },
+    {
+      "claim": "The setting fits a song written by someone who isn't home, about why he isn't home",
+      "verdict": "corrected",
+      "note": "Recast as interpretation of the narrator, who wishes he could go home, instead of the artist's situation."
+    },
+    {
+      "claim": "Quotes: 'the weight of the world / You settin' me free' and 'I smoke you away, and then you drink 'til you drown'",
+      "verdict": "corrected",
+      "note": "The quotes were accurate, but the review exceeded the three-line quote limit. Both are now paraphrased. The 'frames her leaving' reading was also corrected: the lyric says she is setting him free."
+    },
+    {
+      "claim": "Lyric quote: \"You can't sleep alone, and you ain't sleepin' with me.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly. The reading of it as jealousy and loneliness is interpretation."
+    },
+    {
+      "claim": "Two people numbing the same wound in separate rooms",
+      "verdict": "corrected",
+      "note": "'Separate rooms' is not in the lyrics. Reworded to stay with what the verse says."
+    },
+    {
+      "claim": "Lyric quote: \"I love this home but now I hate this house.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly. 'Split that holds the whole record' was narrowed to this song."
+    },
+    {
+      "claim": "The 'probably wrong' hedge gave the album its title",
+      "verdict": "removed",
+      "note": "The packet doesn't say where the album title came from. Replaced with the supported observation that the phrase appears in the lyric and the album is titled Probably Wrong."
+    },
+    {
+      "claim": "'How did you see' opens the song",
+      "verdict": "supported",
+      "note": "In the lyrics. The reading is interpretation."
+    },
+    {
+      "claim": "Independent Austin release made at Cedar Creek Studio, sessions started on Valentine's Day",
+      "verdict": "supported",
+      "note": "CD notes and Amazon editorial text quoting McCollum."
+    },
+    {
+      "claim": "Co-produced by McCollum and Lloyd Maines, a Grammy-winning Texas veteran credited on steel guitar, dobro, mandolin, baritone guitar and acoustic guitar",
+      "verdict": "supported",
+      "note": "Wikipedia, Discogs and the lineage note."
+    },
+    {
+      "claim": "Red Dirt singer-songwriter tradition with folk and alt-country leanings",
+      "verdict": "supported",
+      "note": "Lineage note and holler.country."
+    },
+    {
+      "claim": "Reached No. 14 on the Texas Regional chart and is certified Gold",
+      "verdict": "supported",
+      "note": "Wikipedia discography."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.25,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.14982800000000002,
+        "detail": "51539 in / 1675 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.04564,
+        "detail": "2880 in / 1706 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.054488,
+        "detail": "4044 in / 4640 out"
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "spotifyId": "2Yf0pyviYpntBXnLEhqfIr",
+  "reviewedAt": "2026-12-04T01:01:13.606Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/9084220"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Hindman\" is track 12 on Sundy Best's album Almar Sky. It runs 4:36 and was released December 16, 2016.",
+        "source": "https://www.deezer.com/us/track/2452866385"
+      },
+      {
+        "claim": "Deezer credits Nick Jamerson and Kris Bentley as the composers of \"Hindman\".",
+        "source": "https://www.deezer.com/us/track/2452866385"
+      },
+      {
+        "claim": "Almar Sky came out on the ALMAR label, which is the ℗/© holder, and is a 12-track album running about 49 minutes.",
+        "source": "https://uk.7digital.com/artist/sundy-best/release/almar-sky-6053618"
+      },
+      {
+        "claim": "Wikipedia lists Almar Sky as a December 16, 2016 release on ALMAR, issued as a music download.",
+        "source": "https://en.wikipedia.org/wiki/Sundy_Best"
+      },
+      {
+        "claim": "The song's lyrics are a first-person story about heading to the town of Hindman for a night out to see a woman named Anna. They mention a diner owned by her Aunt Bonnie and life after war and wine.",
+        "source": "https://www.shazam.com/song/1707359867/hindman"
+      },
+      {
+        "claim": "Sundy Best is a country duo of Nicholas Jamerson and Kris Bentley from Prestonsburg, Kentucky. Jamerson sings and plays guitar, and Bentley plays cajón.",
+        "source": "https://en.wikipedia.org/wiki/Sundy_Best"
+      },
+      {
+        "claim": "The two have been friends since elementary school. Their sound mixes country, Appalachian folk, bluegrass, rock, soul and R&B, built around Jamerson's acoustic guitar, Bentley's cajón and their vocal blend.",
+        "source": "https://centerstagemag.com/article/1547/Lucy-and-Ethel-Go-To-Bulls-Bands--Barrels-with-Sundy-Best"
+      },
+      {
+        "claim": "Sundy Best signed with eOne Music in 2013. Before Almar Sky they had released a deluxe edition of Door Without a Screen, plus Bring Up the Sun and Salvation City.",
+        "source": "https://centerstagemag.com/article/1547/Lucy-and-Ethel-Go-To-Bulls-Bands--Barrels-with-Sundy-Best"
+      },
+      {
+        "claim": "Rolling Stone reported that Almar Sky was released December 16, 2016. It noted that Jamerson and Bentley were both exploring solo projects around that time.",
+        "source": "https://www.rollingstone.com/music/music-country/see-sundy-bests-nicholas-jamersons-funky-new-veterans-day-117849/"
+      },
+      {
+        "claim": "Whiskey Riff calls Almar Sky the duo's last album before their 2020 reunion. It says the album closed a four-year run of four albums, a live album and several singles. It also lists \"Hindman\" among the duo's classics.",
+        "source": "https://www.whiskeyriff.com/2023/01/28/sundy-best-reveal-tracklist-for-upcoming-album-feel-good-country/"
+      }
+    ],
+    "lineage": "Sundy Best sits in the Appalachian and Eastern Kentucky roots scene, blending country, Appalachian folk, bluegrass and rock in a stomping back-porch duo sound.",
+    "genres": [
+      "country",
+      "appalachian folk",
+      "rock"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The narrator of **Hindman** walks into a diner run by his girl's Aunt Bonnie and is so nervous he spills beans down his clothes. That's the detail that sells the whole song. It's a love song about a man who has been through a war, and its key romantic moment is him wearing his supper in front of the family.\n\nSundy Best, the Eastern Kentucky duo of Nicholas Jamerson and Kris Bentley, friends since elementary school and both credited as writers here, built their name on country, Appalachian folk and bluegrass played close to the bone. \"Hindman\" sits squarely in that tradition of songs that name real places, and it treats a small Kentucky town the way older country songs treated a church. The refrain isn't \"thank God for Anna.\" It's \"Thank God for Hindman,\" gratitude aimed at the town itself: the drive-in shows, the beautician school she went to, the route numbers he rattles off to get there.\n\nThe heavy part comes in one line, and the song never explains it. He was searching for something \"From life after war and life after wine.\" Putting the two in a single rhyme, set side by side as equals, says a lot about where he's been without dwelling there. Then comes the bargain. He'd give up the cigarettes and the cursing if he could just hold her hand. It's the deal a man makes when he knows he's rough around the edges and isn't sure he deserves the girl. The beauty-school verse turns that worry into something sweet. He'll let her cut his hair, he'll try to sit still, but he admits he probably won't stop staring.\n\nThe last chorus is where the writing earns its keep. The search ends: \"'Til I wrangled your love and you gave into mine.\" \"Wrangled\" is a funny, honest verb, and the line makes the love go both ways. \"I'd give up\" becomes \"I swore off,\" so the promise has been kept. But the final line stays in the conditional, still \"if I could just hold your hand,\" as if winning her hasn't quite convinced him it's real. Relief and disbelief sit together, and the song leaves them that way.\n\n\"Hindman\" closes *Almar Sky*, the duo's last album before a long break, made while both men were working on solo projects. Fans count it among their classics, and it's easy to hear why. It sounds like home, written by people who know the roads.\n\nIt sticks because it lets you feel what grace looks like to someone who didn't expect any: a small town, a nervous dinner, and a girl who said yes.",
+  "factCheck": [
+    {
+      "claim": "The narrator walks into a diner that her Aunt Bonnie owned and spills beans on his clothes.",
+      "verdict": "supported",
+      "note": "Matches the lyrics. 'Run by' changed to 'owned by' to match the lyric."
+    },
+    {
+      "claim": "He is a man who has been through a war.",
+      "verdict": "supported",
+      "note": "Read from the lyric 'life after war'. Kept as interpretation, worded closer to the lyric."
+    },
+    {
+      "claim": "He is 'wearing his supper in front of the family.'",
+      "verdict": "corrected",
+      "note": "'Supper' is not in the lyrics. Only beans and Aunt Bonnie's diner are. Reworded."
+    },
+    {
+      "claim": "Sundy Best is the Eastern Kentucky duo of Nicholas Jamerson and Kris Bentley, friends since elementary school, both credited as writers.",
+      "verdict": "supported",
+      "note": "Supported by the Wikipedia and Deezer credits, the Center Stage article, and the Eastern Kentucky lineage note."
+    },
+    {
+      "claim": "They built their name on country, Appalachian folk and bluegrass played 'close to the bone'.",
+      "verdict": "corrected",
+      "note": "The genre mix is supported, and rock and soul are also listed. 'Close to the bone' is a sound claim with no listening notes, and 'built their name' is unsupported. Dropped both."
+    },
+    {
+      "claim": "'Hindman' sits in a tradition of songs that name real places and treats a small Kentucky town the way older country songs treated a church.",
+      "verdict": "removed",
+      "note": "The genre-history claim is unsupported. The packet doesn't say the town is in Kentucky or that it is small. Replaced with a reading of the lyrics."
+    },
+    {
+      "claim": "The refrain is 'Thank God for Hindman', not 'thank God for Anna', and it names the drive-in shows, the beautician school she went to, and route numbers.",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "'From life after war and life after wine' is a single rhyme.",
+      "verdict": "corrected",
+      "note": "The quote is exact, but war and wine don't rhyme. They are paired in one line. Changed 'rhyme' to 'line'."
+    },
+    {
+      "claim": "He'd give up the cigarettes and the cursing if he could hold her hand.",
+      "verdict": "supported",
+      "note": "Paraphrase of the lyrics."
+    },
+    {
+      "claim": "He'll let her cut his hair, try to sit still, and probably won't stop staring.",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Final chorus: 'Til I wrangled your love and you gave into mine'; 'I'd give up' becomes 'I swore off'; the final line stays conditional.",
+      "verdict": "supported",
+      "note": "Quotes are exact and match the lyric structure."
+    },
+    {
+      "claim": "'Hindman' closes Almar Sky.",
+      "verdict": "supported",
+      "note": "Track 12 on a 12-track album."
+    },
+    {
+      "claim": "Almar Sky was the duo's last album before a long break, made while both men were working on solo projects.",
+      "verdict": "corrected",
+      "note": "Supported: the last album before the 2020 reunion, and both were exploring solo projects around that time. 'Made while' overstated the timing, so it was softened."
+    },
+    {
+      "claim": "Fans count it among their classics.",
+      "verdict": "corrected",
+      "note": "Only one outlet lists it among the duo's classics. Rephrased to avoid claiming fan opinion."
+    },
+    {
+      "claim": "It sounds like home, written by people who know the roads.",
+      "verdict": "removed",
+      "note": "A sound claim with no listening notes, and the 'roads' biography is unsupported. Replaced with a lyric-based line."
+    },
+    {
+      "claim": "Closing line: a small town, a nervous dinner, a girl who said yes.",
+      "verdict": "corrected",
+      "note": "Scene is a diner, not a dinner, and 'small' is unsupported. Interpretation otherwise kept."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2292,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.131266,
+        "detail": "43698 in / 1387 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.0519,
+        "detail": "2890 in / 2017 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.046056,
+        "detail": "3988 in / 3808 out"
+      }
+    ]
+  }
+}

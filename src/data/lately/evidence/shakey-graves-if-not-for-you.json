@@ -1,0 +1,186 @@
+{
+  "spotifyId": "3eE9wIgVghZruTDQzky0XG",
+  "reviewedAt": "2026-12-04T01:04:39.403Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/5875133"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"If Not For You\" is track 10 on Shakey Graves' album And The War Came, and it runs 5:10.",
+        "source": "https://shakeygraves.bandcamp.com/album/and-the-war-came"
+      },
+      {
+        "claim": "Dualtone Music Group released the album, and sources give its release date as October 7, 2014, not July 10.",
+        "source": "https://www.shazam.com/song/950359495/if-not-for-you"
+      },
+      {
+        "claim": "Chris Boosahda and Alejandro Rose-Garcia (Shakey Graves) produced the album.",
+        "source": "https://towerrecords.com/products/shakey-graves-the-war-came-1"
+      },
+      {
+        "claim": "Shazam's metadata lists Alejandro Rose-Garcia as the song's writer. The Discogs credits for the album give him writing, performing and producing credits, and Esmé Patterson's co-writing credit covers only tracks A3, B1 and B5, not this song.",
+        "source": "https://www.discogs.com/release/22682183-Shakey-Graves-And-The-War-Came"
+      },
+      {
+        "claim": "Boosahda is credited with producing, mixing and engineering the album. Esmé Patterson, Kelsey Wilson, Patrick O'Connor, Will Van Horn and Macon Terry are credited on other tracks, not on \"If Not For You\".",
+        "source": "https://www.discogs.com/release/22682183-Shakey-Graves-And-The-War-Came"
+      },
+      {
+        "claim": "For the album, Boosahda brought his gear to Rose-Garcia's house and turned the space into a large open studio.",
+        "source": "https://www.shakeygraves.com/music/and-the-war-came"
+      },
+      {
+        "claim": "Rose-Garcia said he and Boosahda made And the War Came mostly at his house. He met Boosahda when Boosahda ran sound for one of his South by Southwest sets.",
+        "source": "https://www.thrashermagazine.com/articles/music-interviews/shakey-graves-interview/"
+      },
+      {
+        "claim": "Rose-Garcia called the album \"a doorframe album, as we're going into a new building.\"",
+        "source": "https://www.shakeygraves.com/music/and-the-war-came"
+      },
+      {
+        "claim": "The album was first planned as a double album. Other instrumentalists joined and the songs were tried in several very different arrangements.",
+        "source": "https://www.shakeygraves.com/music/and-the-war-came"
+      },
+      {
+        "claim": "The album follows his 2011 self-released debut Roll the Bones. That record established his one-man-band sound of guitar plus a handmade kick drum built from an old suitcase.",
+        "source": "https://shakey-graves.bandcamp.com/album/and-the-war-came"
+      }
+    ],
+    "lineage": "The song sits in the Austin, Texas folk, blues and alt-country tradition, drawing on the one-man-band approach of Shakey Graves' early work and moving toward a fuller band sound.",
+    "genres": [
+      "folk",
+      "alt-country",
+      "indie rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": null,
+        "city": "Austin",
+        "state": "Texas",
+        "country": "USA",
+        "source": "https://www.thrashermagazine.com/articles/music-interviews/shakey-graves-interview/"
+      }
+    ]
+  },
+  "draft": "Seven times in a row, the last lines of **If Not For You** say the same thing: \"And not by you.\" By the third repetition the denial has stopped sounding like a statement and started sounding like a person talking themselves into it. By the seventh, you don't believe it, and you suspect the narrator doesn't either.\n\nAlejandro Rose-Garcia, the songwriter behind Shakey Graves, builds toward that ending with a song that keeps changing its mind. The early verses are loose and half-sketched: a sun that \"comes around, after the moon goes down\" just to have some fun before the day is done, a figure who shows up for the good part and leaves. Then the narrator turns host, open-armed and a little reckless: \"If you come around i hope you stay the whole damn night.\" Bring friends, bring foes, tell some jokes. It's a party invitation, and almost in the same breath it takes itself back: \"Mmm never seems like a good idea.\" Wanting someone close and knowing it'll go badly sit right next to each other, and neither wins.\n\nThe chorus is where the hurt shows. \"If not for you,\" the narrator says, the lights would all say stop, the oceans would drop, and they'd always feel on top. It's a backhanded line, half tribute and half blame. You were the thing in the way, and also the thing holding the world up. Then time passes, the oceans rise instead, and the narrator admits to feeling \"so hypnotized,\" which is when that stubborn refrain kicks in. Pride is doing the talking. Grief is what it's covering for.\n\nThe song comes from *And The War Came*, the record where Shakey Graves stepped past the one-man-band setup of his self-released debut, *Roll the Bones*, which was built on guitar and a kick drum made from an old suitcase. Rose-Garcia made the new album mostly at his house with Chris Boosahda, a sound engineer he met when Boosahda ran sound at one of his South by Southwest sets. Boosahda hauled his gear in and turned the house into a large open studio. The album was first planned as a double album, and its songs went through several very different arrangements. Rose-Garcia called it \"a doorframe album, as we're going into a new building.\" The guest players credited elsewhere on the record don't appear on this track. That suits a song about one person alone with their own argument, rooted in Austin's folk, blues and alt-country tradition and its knack for heartbreak that won't admit to being heartbreak.\n\nThe song sticks because it lets you hear someone lie to themselves out loud, and every \"not by you\" makes the truth plainer.",
+  "factCheck": [
+    {
+      "claim": "Seven times in a row, the last lines say 'And not by you.'",
+      "verdict": "corrected",
+      "note": "The lyrics have the phrase once at the end of the 'hypnotized' line, followed by six standalone 'And not by you' lines. Changed to six repetitions and adjusted the later 'seventh' reference."
+    },
+    {
+      "claim": "Quote: \"And not by you.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Quote: \"comes around, after the moon goes down\"",
+      "verdict": "supported",
+      "note": "Matches the lyric 'he comes around, after the moon goes down'."
+    },
+    {
+      "claim": "Quote: \"If you come around i hope you stay the whole damn night.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: \"Mmm never seems like a good idea.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Quote: \"so hypnotized\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Paraphrases of the sun, the invitation (friends, foes, jokes), the lights/oceans stanza and the rising oceans",
+      "verdict": "supported",
+      "note": "All follow the lyrics. Calling the stanza 'the chorus' is a structural claim the lyrics don't establish, so it was reworded."
+    },
+    {
+      "claim": "Alejandro Rose-Garcia is the songwriter behind Shakey Graves",
+      "verdict": "supported",
+      "note": "Shazam and Discogs credit him as writer."
+    },
+    {
+      "claim": "Rose-Garcia made the album mostly at his house with Chris Boosahda, whom he met when Boosahda ran sound at a South by Southwest set",
+      "verdict": "supported",
+      "note": "Thrasher interview."
+    },
+    {
+      "claim": "Boosahda hauled his gear in and turned the house into a large open studio",
+      "verdict": "supported",
+      "note": "Official site: he brought his gear to the house and turned the space into a large open studio."
+    },
+    {
+      "claim": "The album was first planned as a double album and its songs went through several very different arrangements",
+      "verdict": "supported",
+      "note": "Official site."
+    },
+    {
+      "claim": "Quote: \"a doorframe album, as we're going into a new building.\"",
+      "verdict": "supported",
+      "note": "Matches the quoted statement."
+    },
+    {
+      "claim": "Debut Roll the Bones was self-released and built on guitar and a kick drum made from an old suitcase",
+      "verdict": "supported",
+      "note": "Bandcamp/facts list. The 2011 date is not used in the draft."
+    },
+    {
+      "claim": "Guest players credited elsewhere on the record don't appear on this track",
+      "verdict": "supported",
+      "note": "Discogs credits list them only on other tracks. Kept without further inference about the track being solo."
+    },
+    {
+      "claim": "Song is rooted in Austin's folk, blues and alt-country tradition",
+      "verdict": "supported",
+      "note": "Lineage statement in the packet."
+    },
+    {
+      "claim": "The song suits 'one person alone with their own argument'",
+      "verdict": "supported",
+      "note": "Interpretation tied to the lyrics. Reworded slightly to avoid implying a verified solo performance."
+    },
+    {
+      "claim": "Narrator readings (pride covering grief, backhanded tribute, lying to oneself)",
+      "verdict": "supported",
+      "note": "Interpretation grounded in the quoted lyrics."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2341,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.147982,
+        "detail": "49771 in / 1844 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.042596,
+        "detail": "2604 in / 1609 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.043556,
+        "detail": "3743 in / 3607 out"
+      }
+    ]
+  }
+}

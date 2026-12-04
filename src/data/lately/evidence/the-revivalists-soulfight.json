@@ -1,0 +1,216 @@
+{
+  "spotifyId": "3TQxkQsyJS03EUwl02Qaub",
+  "reviewedAt": "2026-12-04T01:06:53.095Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/3565988"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Soulfight\" is the closing track (track 5, 6:32) on The Revivalists' self-titled 5-song EP, released August 7, 2008 on streaming services.",
+        "source": "https://itunes.apple.com/us/album/the-revivalists-ep/1169801950"
+      },
+      {
+        "claim": "Streaming metadata lists Concord Records as the label for the 2008 release. The 2014 reissue is credited to The Revivalists LLC under exclusive license to Wind-up Records, a division of Concord Music Group.",
+        "source": "https://www.shazam.com/song/1440628518/soulfight"
+      },
+      {
+        "claim": "The Bandcamp page for the EP gives a release date of September 12, 2008. It says all songs are Revivalists originals recorded at Axistudio in New Orleans, Louisiana.",
+        "source": "https://therevivalists.bandcamp.com/album/the-revivalists-e-p"
+      },
+      {
+        "claim": "The EP credits are Mike Brun on bass, Andrew Campanelli on drums, Zack Feinberg on guitar, Nick Offenberg on Hammond organ and Nord Electro 2, and David Shaw on vocals and guitar.",
+        "source": "https://therevivalists.bandcamp.com/album/the-revivalists-e-p"
+      },
+      {
+        "claim": "The band's official store describes the EP as the group's first studio project, released in 2008 and recorded at Axistudio in New Orleans.",
+        "source": "https://store.therevivalists.com/products/the-revivalists-ep-black-vinyl"
+      },
+      {
+        "claim": "Lyric databases credit David Shaw as the writer of \"Soulfight\".",
+        "source": "https://www.letras.com/the-revivalists/soulfight/"
+      },
+      {
+        "claim": "The Revivalists formed in New Orleans, Louisiana, and have been active since 2007. Their earliest lineup played its first show at Checkpoint Charlie's Laundromat/Bar on Esplanade Avenue.",
+        "source": "https://en.wikipedia.org/wiki/The_Revivalists"
+      },
+      {
+        "claim": "The band released its first few records independently, including the self-titled EP.",
+        "source": "https://en.wikipedia.org/wiki/The_Revivalists"
+      },
+      {
+        "claim": "The band's later albums include City of Sound (self-released 2012, reissued by Wind-up in 2014) and Men Amongst Mountains (2015, produced by Ben Ellman of Galactic).",
+        "source": "https://en.wikipedia.org/wiki/The_Revivalists"
+      },
+      {
+        "claim": "\"Soulfight\" is one of the band's most-streamed early songs, with over 68 million Spotify plays.",
+        "source": "https://open.spotify.com/track/0m3HgF7pZaY67ggYf1yHI9"
+      }
+    ],
+    "lineage": "The Revivalists are a New Orleans band working in alternative rock and roots rock, tagged on Bandcamp as alternative, indie and jam rock.",
+    "genres": [
+      "alternative rock",
+      "roots rock",
+      "jam rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Axistudio",
+        "city": "New Orleans",
+        "state": "Louisiana",
+        "country": "United States",
+        "source": "https://therevivalists.bandcamp.com/album/the-revivalists-e-p"
+      }
+    ]
+  },
+  "draft": "Halfway through **Soulfight**, the narrator stops arguing with the room and starts praying. Mother Mary gets asked for a song that lasts all night, because the noose is pulling tight and morning feels too far off to wait for. It's the most naked moment in a song that spends most of its length dodging. Then it doubles back to the chorus as if nothing were said.\n\nDavid Shaw wrote it, and the lyric reads like a young man's ledger of reasons not to talk. He's twenty-two, he says, and still can't see why the people around him can't get along. He's watching someone lean on the bottle. Then the line that drops the floor out: \"Wrecked my car then I totaled my life.\" It's delivered almost as a shrug, followed by the same \"uh-huh\" that closes the other verses, and that casualness is the tell. A near-death gets the same weight as a cold night.\n\nThe refrain carries the song's real confession. If he ever said the things she wanted to hear, he'd have to find something else to do. Love would mean leaving, or at least admitting he can't stay. So instead he stands by her fire because it's cold out, and offers a coined word for the whole mess: \"I'm taking care of soulfight.\" He doesn't ask questions and he doesn't tell lies, which sounds like honesty until you notice it's mostly an agreement not to look too closely. Gratitude and avoidance sit in the same breath. She's the reason he's holding on, and he can't say so plainly.\n\nThe bridge is where the self-justification cracks. He'd scratch until he bled, he says, and then: \"I didn't want her,\" repeated against not needing her either, before he leaves it alone. Nobody insists that hard on not wanting something. The song lets the contradiction stand.\n\nThis was the closing track on the band's first studio project, a five-song EP of originals cut at Axistudio in New Orleans. Shaw is on vocals and guitar there, with Zack Feinberg on guitar, Mike Brun on bass, Andrew Campanelli on drums, and Nick Offenberg on Hammond organ and Nord Electro 2. The band, tagged alternative, indie and jam rock, played its first show at a laundromat bar on Esplanade Avenue. This early song from that EP has since passed 68 million Spotify plays, more than most of their early catalog.\n\nIts pull is the chorus's quiet deal: you stand close to someone's warmth precisely because you can't tell them what it means, and the song lets you feel both the comfort and the cowardice at once.",
+  "factCheck": [
+    {
+      "claim": "Halfway through the song the narrator turns to prayer / Mother Mary section",
+      "verdict": "corrected",
+      "note": "The lyrics show the Mother Mary section comes after the second chorus and before the final choruses, but 'halfway' is an unsupported position claim. Changed to 'Deep into'."
+    },
+    {
+      "claim": "Mother Mary is asked for a song that lasts all night; the noose is pulling tight",
+      "verdict": "supported",
+      "note": "Lyrics: 'come sing a song for me? And make it last all damn night' and 'this noose pulls me so tight'. The 'morning feels too far off' gloss was dropped and replaced with the lyric's own 'can't hang on'."
+    },
+    {
+      "claim": "The song returns to the chorus after that section",
+      "verdict": "supported",
+      "note": "Lyric structure shows the 'stand here by your fire' chorus returning after the Mother Mary lines."
+    },
+    {
+      "claim": "David Shaw wrote it",
+      "verdict": "supported",
+      "note": "Lyric databases credit David Shaw as writer."
+    },
+    {
+      "claim": "'a young man's ledger'",
+      "verdict": "corrected",
+      "note": "The narrator's gender is not established by the facts. Changed to a twenty-two-year-old's ledger, and narrator pronouns were neutralized."
+    },
+    {
+      "claim": "Narrator is twenty-two and doesn't see why people can't get along",
+      "verdict": "supported",
+      "note": "Lyrics: 'I'm twenty-two and I still don't see, why / All of you people can't get along, anymore'."
+    },
+    {
+      "claim": "Someone is leaning on the bottle",
+      "verdict": "supported",
+      "note": "Lyric: 'Your only crutch be the bottle of brew'."
+    },
+    {
+      "claim": "Quote: 'Wrecked my car then I totaled my life.'",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Line is 'delivered almost as a shrug'",
+      "verdict": "removed",
+      "note": "Claim about vocal delivery. No listening notes are available."
+    },
+    {
+      "claim": "Followed by the same 'uh-huh' that closes the other verses",
+      "verdict": "supported",
+      "note": "'So I'm gonna find something else to do, uh-huh' follows the car-wreck line and other verses."
+    },
+    {
+      "claim": "If the narrator said the things the addressee wanted, they'd have to find something else to do",
+      "verdict": "supported",
+      "note": "Lyric: 'All them things that you wanted me to, love / I'd have to find something else to do'. Reworded to avoid assuming the addressee's gender or a 'wanted to hear' meaning."
+    },
+    {
+      "claim": "Stands by her fire because it's cold",
+      "verdict": "corrected",
+      "note": "The lyric says 'your fire' and 'a cold one tonight'. Gendered 'her' removed."
+    },
+    {
+      "claim": "'a coined word' for the mess",
+      "verdict": "removed",
+      "note": "Nothing in the facts says the word 'soulfight' was coined."
+    },
+    {
+      "claim": "Quote: 'I'm taking care of soulfight.'",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Doesn't ask questions, doesn't tell lies",
+      "verdict": "supported",
+      "note": "Lyric: 'I don't ask questions and I don't tell no lies'. The 'agreement not to look' reading is interpretation."
+    },
+    {
+      "claim": "'She's the reason he's holding on'",
+      "verdict": "corrected",
+      "note": "The lyric says 'you're the reason why', not that the narrator is holding on. Reworded to the lyric."
+    },
+    {
+      "claim": "'He'd scratch until he bled'",
+      "verdict": "corrected",
+      "note": "Lyric: 'scratch and bleed from my fingernails / 'Til every bit of me was gone'. Reworded."
+    },
+    {
+      "claim": "Quote: 'I didn't want her' paired with not needing her, then 'leaves it alone'",
+      "verdict": "supported",
+      "note": "Lyrics: 'I didn't want her / And I didn't need her / So now I leave it alone'. The section is no longer called a 'bridge'."
+    },
+    {
+      "claim": "Closing track on the band's first studio project, a five-song EP of originals recorded at Axistudio in New Orleans",
+      "verdict": "supported",
+      "note": "Track 5 of a 5-song EP. Bandcamp and the band store confirm the originals, Axistudio, and first studio project."
+    },
+    {
+      "claim": "Credits: Shaw vocals and guitar, Feinberg guitar, Brun bass, Campanelli drums, Offenberg Hammond organ and Nord Electro 2",
+      "verdict": "supported",
+      "note": "Matches the Bandcamp credits."
+    },
+    {
+      "claim": "Band tagged alternative, indie and jam rock",
+      "verdict": "supported",
+      "note": "Bandcamp tags per the packet."
+    },
+    {
+      "claim": "Played its first show at a laundromat bar on Esplanade Avenue",
+      "verdict": "corrected",
+      "note": "The facts say the earliest lineup played the first show at Checkpoint Charlie's Laundromat/Bar on Esplanade Avenue. Reworded to 'earliest lineup'."
+    },
+    {
+      "claim": "Has passed 68 million Spotify plays, more than most of their early catalog",
+      "verdict": "corrected",
+      "note": "The facts support over 68 million plays and 'one of the most-streamed early songs'. 'More than most' was changed to match."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.1845,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.072104,
+        "detail": "18987 in / 1413 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.052216,
+        "detail": "3154 in / 1980 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.06021,
+        "detail": "4280 in / 5165 out"
+      }
+    ]
+  }
+}

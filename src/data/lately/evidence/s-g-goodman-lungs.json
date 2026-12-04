@@ -1,0 +1,176 @@
+{
+  "spotifyId": "59yvm9n65pPkykLU3e0Kf0",
+  "reviewedAt": "2026-12-04T01:05:48.345Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/13559236"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "S.G. Goodman's \"Lungs\" is a cover of a Townes Van Zandt song. Van Zandt wrote it and first released it on his 1969 album Townes Van Zandt.",
+        "source": "https://secondhandsongs.com/performance/1593780"
+      },
+      {
+        "claim": "Goodman's version was released as a digital single on Verve Forecast on July 16, 2021.",
+        "source": "https://secondhandsongs.com/label/2313/all"
+      },
+      {
+        "claim": "The track was first released on October 30, 2020 as \"Lungs (Amazon Original)\", part of Amazon Music's Amazon Original series. The 2021 Verve Forecast single is the same 2:57 recording.",
+        "source": "https://music.amazon.in/tracks/B08LPJKCKG"
+      },
+      {
+        "claim": "Matt Ross-Spang produced Goodman's cover.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "Goodman says she recorded the track with her band and Matt Ross-Spang at Fame Studios, which she called \"legendary\".",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "Goodman said she is not normally one to do covers. She chose \"Lungs\" because of Townes Van Zandt's odd connection to where she lives.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "Goodman said a local man, Mr. Jimmy, was a friend of Van Zandt's and used to tell of Van Zandt's visits to Murray. She also said Van Zandt played a few times at a bar where she cut her teeth as a performer.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "American Blues Scene described the cover as equal parts fired-up garage rock and haunted Americana-gothic sweep.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "Goodman recorded the cover at Fame Studios in Muscle Shoals, Alabama, during the first year of the pandemic. This was before she made her second album, Teeth Marks.",
+        "source": "https://floodmagazine.com/111779/s-g-goodman-teeth-marks-feature/"
+      },
+      {
+        "claim": "Goodman is a farmer's daughter who was raised mostly in Hickman, Kentucky. She moved to Murray for college and fell in with the city's alternative scene.",
+        "source": "https://www.allmusic.com/artist/sg-goodman-mn0003916108"
+      }
+    ],
+    "lineage": "A Kentucky roots-rock and Americana artist reinterprets a song by the Texas songwriter Townes Van Zandt, whom AllMusic calls an alt-country godfather, in a fired-up garage-rock and Americana-gothic arrangement.",
+    "genres": [
+      "americana",
+      "roots rock",
+      "garage rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "FAME Studios",
+        "city": "Muscle Shoals",
+        "state": "Alabama",
+        "country": "United States",
+        "source": "https://floodmagazine.com/111779/s-g-goodman-teeth-marks-feature/"
+      }
+    ]
+  },
+  "draft": "**Lungs** opens with a favor nobody can grant: \"Oh, won't you lend your lungs to me? Mine are collapsin'.\" It's the most physical plea a person can make, and the narrator makes it knowing the answer. The rest of the song tries to get by without the breath it asked for. The narrator plants their feet and \"bitterly\" breathes out the passing hours, praying the day isn't poison, standing with \"the ones that live in lonely indecision.\" This is not dramatic despair. It's the grim work of staying upright.\n\nTownes Van Zandt wrote \"Lungs\" and first released it on his 1969 self-titled album. S.G. Goodman has said she's not normally one for covers. She picked this one because of Van Zandt's odd connection to Murray, Kentucky, where she lives. A local man, Mr. Jimmy, was Van Zandt's friend and used to tell stories of his visits. Van Zandt also played a few times at a bar where Goodman cut her teeth as a performer. So this isn't a tribute from a distance. It's a song passed down through a barroom and a neighbor's memory. She cut it with her band and producer Matt Ross-Spang at Fame Studios in Muscle Shoals, a room she called \"legendary,\" during the first year of the pandemic. A song that begs to borrow someone's breath, recorded in that year, carries extra weight whether anyone intended it or not.\n\nVan Zandt's lyric keeps turning on the narrator. The second verse is all self-mockery: \"Gather up the gold you've found, you fool, it's only moonlight.\" Wanting something is treated as a fool's mistake, and the dream is something to leave alone before it melts in your hands. Then the song widens into an apocalypse. Salvation crosses herself and calls the Devil \"Partner,\" and wisdom burns on a shelf. The last verse pulls back to two people shutting the door: \"And I, for one, and you, for two, ain't got the time for outside.\" Defiance and defeat sit in the same line. That couple refusing the world's pain is also a couple that will \"tell the world that we tried,\" and the song never says whether they did. Then everything drops away except the plea, repeated four times, as if the arguments ran out and only need was left.\n\nAmerican Blues Scene heard Goodman's take as equal parts fired-up garage rock and Americana-gothic sweep, which suits a song that's half sermon and half gasp.\n\nWhat sticks is the shame of the ask: the song makes you feel what it is to need something as basic as air from another person, and to keep asking after you've stopped expecting an answer.",
+  "factCheck": [
+    {
+      "claim": "Opening quote: \"Oh, won't you lend your lungs to me? Mine are collapsin'.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The narrator plants their feet and \"bitterly\" breathes out the passing hours",
+      "verdict": "corrected",
+      "note": "The lyric is \"bitterly breathe up the time that's passin'\". Changed \"breathes out\" to \"breathes up\"."
+    },
+    {
+      "claim": "Quote: \"the ones that live in lonely indecision\"",
+      "verdict": "corrected",
+      "note": "The quote is accurate, but the draft quoted more than three lyric lines in total. Converted to paraphrase."
+    },
+    {
+      "claim": "Quote: \"Gather up the gold you've found, you fool, it's only moonlight.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: \"And I, for one, and you, for two, ain't got the time for outside.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: \"tell the world that we tried\"",
+      "verdict": "corrected",
+      "note": "Accurate, but the draft was over the three-line quote limit. Converted to paraphrase."
+    },
+    {
+      "claim": "Salvation crosses herself and calls the Devil \"Partner\"; wisdom burns on a shelf",
+      "verdict": "supported",
+      "note": "Matches verse three."
+    },
+    {
+      "claim": "Van Zandt wrote \"Lungs\" and first released it on his 1969 self-titled album",
+      "verdict": "supported",
+      "note": "Researched facts: 1969 album Townes Van Zandt."
+    },
+    {
+      "claim": "Goodman is not normally one for covers and chose the song because of Van Zandt's odd connection to where she lives (Murray, Kentucky)",
+      "verdict": "corrected",
+      "note": "The cover and connection claims are supported. The packet never states that Murray is in Kentucky, so \"Kentucky\" was dropped."
+    },
+    {
+      "claim": "A local man, Mr. Jimmy, was Van Zandt's friend and told of his visits; Van Zandt played a few times at a bar where Goodman cut her teeth",
+      "verdict": "supported",
+      "note": "Matches the American Blues Scene account."
+    },
+    {
+      "claim": "The song was passed down through \"a neighbor's memory\"",
+      "verdict": "corrected",
+      "note": "Mr. Jimmy is described as a local man, not a neighbor. Reworded."
+    },
+    {
+      "claim": "Cut with her band and producer Matt Ross-Spang at Fame Studios in Muscle Shoals, which she called \"legendary\", in the first year of the pandemic",
+      "verdict": "supported",
+      "note": "Supported by the American Blues Scene and Flood sources."
+    },
+    {
+      "claim": "American Blues Scene described the cover as equal parts fired-up garage rock and Americana-gothic sweep",
+      "verdict": "supported",
+      "note": "The attribution is accurate; the draft omits \"haunted\"."
+    },
+    {
+      "claim": "The plea is repeated four times at the end",
+      "verdict": "supported",
+      "note": "The lyrics show the refrain line four times in the closing stanza."
+    },
+    {
+      "claim": "Readings of self-mockery, defiance and defeat, the door shutting, and the weight of recording in a pandemic year",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lyrics and supported facts."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.3975,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.298006,
+        "detail": "114563 in / 1888 out / 5 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.049632,
+        "detail": "2873 in / 1907 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.04983,
+        "detail": "4025 in / 4178 out"
+      }
+    ]
+  }
+}

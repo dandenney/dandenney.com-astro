@@ -1,0 +1,179 @@
+{
+  "spotifyId": "7t5N1mr2mX2VY7gHEUJLn7",
+  "reviewedAt": "2026-12-04T01:12:54.697Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/12035151"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"friends like these\" was released October 22, 2021 as a single, with a 2021 Lost Dreamers copyright.",
+        "source": "https://music.apple.com/us/album/friends-like-these-single/1587335135"
+      },
+      {
+        "claim": "The song was written by Rachel Brassfield, who records as Brassie.",
+        "source": "https://www.deezer.com/en/album/261153772"
+      },
+      {
+        "claim": "Bandcamp credits list Elijah Cruise as producer, Asher Coker on drums and Tyler Stooksbury on guitar.",
+        "source": "https://brassie.bandcamp.com/"
+      },
+      {
+        "claim": "Brent Kolatalo mixed the track, and Will Borza and Cary Wu mastered it.",
+        "source": "https://brassie.bandcamp.com/"
+      },
+      {
+        "claim": "The lyrics are about social media and online surveillance. They say a phone and Facebook know the narrator better than any person does, and the narrator would rather be lonely than keep friends like these.",
+        "source": "https://brassie.bandcamp.com/"
+      },
+      {
+        "claim": "A demo of the song was released on Bandcamp on May 6, 2021, ahead of the produced single. It is tagged alternative, folk, garage pop and singer-songwriter.",
+        "source": "https://brassie.bandcamp.com/track/friends-like-these-demo"
+      },
+      {
+        "claim": "Brassie's earlier The Airstream EP (Nov 2019) was co-produced by Erik Deutsch and Spencer Zahn. Phil Weinrobe tracked and mixed it, and Rachel Brassfield sang and played acoustic guitar.",
+        "source": "https://brassie.bandcamp.com/album/the-airstream-ep"
+      },
+      {
+        "claim": "Brassie is a Washington, D.C.-based singer-songwriter who performs solo acoustic with folk and pop influences. She has played Sofar Sounds shows in Washington D.C., NYC and Philadelphia.",
+        "source": "https://www.sofarsounds.com/artists/brassie"
+      },
+      {
+        "claim": "A DC Music Rocks podcast episode describes her as a solo pop artist known as Brassie, whose sound mixes Adele- and Lana Del Rey-style vocal boldness and lyrical darkness with Virginia charm. In it she says she has never written a happy song.",
+        "source": "https://www.iheart.com/podcast/269-capitol-groove-collective-78081947/"
+      }
+    ],
+    "lineage": "Brassie's music sits in the Washington, D.C. singer-songwriter scene, blending folk and pop with dark, confessional lyrics, and this single moved from a folk/garage-pop demo to a produced alternative release.",
+    "genres": [
+      "alternative",
+      "folk pop",
+      "singer-songwriter"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The most chilling line in **friends like these** arrives disguised as reassurance. Brassie has just imagined dying \"by my own hand,\" and how her friends would be shocked while Google and Instagram would not. Then she promises she'd never really do it, and undercuts the promise in the next breath: \"Incognito Mode knows I've already thought through it.\" The private browser window, the one place meant to leave no trace, turns out to be the only witness to the thought she hasn't told a single person. That is the song's whole wound in one line. The machines know her. The people don't.\n\nRachel Brassfield, who records as Brassie, wrote it, and she once said on a DC Music Rocks podcast that she has never written a happy song. This one bears her out. What makes it more than a complaint about phones is that she refuses to stand outside the problem. She admits she wants to make it big and calls the feed a necessary evil, and then, mid-rant, catches herself thinking about TikTok: \"It makes me sick, it makes me viral.\" Disgust and hunger share one breath. Later she asks the listener outright to like the song and leave a comment, the protest song begging for the very approval it protests. She doesn't resolve that, and she's right not to. The honesty is in leaving the hypocrisy in plain view.\n\nWatch the chorus shift too. It starts with preferring loneliness to friends like these, then gives up the pretense and admits she's lonely already. The kiss-off that closes each pass is crude and funny and a little desperate, the sound of someone who knows anger is easier to say than hurt. In the last verse the anger drops away: every step upstairs takes her down another flight, and she concedes \"the solution's hard to see.\" It's the least defiant moment in the song and the most open.\n\nThe song began as a demo on Bandcamp in May 2021, tagged folk and garage pop, before Brassie brought it to producer Elijah Cruise with Asher Coker on drums and Tyler Stooksbury on guitar, and Brent Kolatalo mixing. That path fits an artist from the Washington, D.C. singer-songwriter scene, someone who has played solo acoustic sets at Sofar shows, pushing a confessional folk lyric toward a fuller alternative record. The comparisons to Adele and Lana Del Rey that follow her make sense here for their darkness, not their gloss.\n\nIt sticks because it says out loud what scrolling at 2 a.m. feels like: being watched closely by everything and seen by no one, and still reaching for the phone.",
+  "factCheck": [
+    {
+      "claim": "Brassie imagines dying \"by my own hand\"",
+      "verdict": "supported",
+      "note": "Matches the lyric \"tragically by my own hand\"."
+    },
+    {
+      "claim": "Her friends would be shocked while Google and Instagram would not",
+      "verdict": "corrected",
+      "note": "The lyric says \"Everybody would be shocked / But not Google or the Gram.\" It doesn't say friends specifically, so the wording now follows the lyric."
+    },
+    {
+      "claim": "\"Incognito Mode knows I've already thought through it.\"",
+      "verdict": "supported",
+      "note": "Exact lyric."
+    },
+    {
+      "claim": "Incognito is the only witness to a thought she hasn't told anyone",
+      "verdict": "supported",
+      "note": "Interpretation of the lyric, kept but softened."
+    },
+    {
+      "claim": "Rachel Brassfield, who records as Brassie, wrote it",
+      "verdict": "supported",
+      "note": "Deezer credit in the facts."
+    },
+    {
+      "claim": "She said on a DC Music Rocks podcast that she has never written a happy song",
+      "verdict": "supported",
+      "note": "Stated in the podcast fact."
+    },
+    {
+      "claim": "She calls the feed a necessary evil",
+      "verdict": "corrected",
+      "note": "The lyric is \"I wanna make it big, I'm bound to necessary evil.\" The feed isn't named, so the line now says she's bound to necessary evil."
+    },
+    {
+      "claim": "\"It makes me sick, it makes me viral.\" after the TikTok line",
+      "verdict": "supported",
+      "note": "Exact lyric, and the TikTok line precedes it."
+    },
+    {
+      "claim": "She asks the listener to like the song and leave a comment",
+      "verdict": "supported",
+      "note": "\"So like my shit, leave a comment / Validate me while I sing.\""
+    },
+    {
+      "claim": "The chorus moves from preferring loneliness to admitting she's already lonely",
+      "verdict": "supported",
+      "note": "Matches the chorus lyrics."
+    },
+    {
+      "claim": "The kiss-off closes each pass",
+      "verdict": "corrected",
+      "note": "Reworded to \"each chorus\", which is what the lyrics show."
+    },
+    {
+      "claim": "In the last verse she says every step upstairs takes her down another flight and \"the solution's hard to see\"",
+      "verdict": "corrected",
+      "note": "The quote is accurate, but another verse follows this one, so \"last verse\" was wrong. Replaced with a description of the verse's content."
+    },
+    {
+      "claim": "The song began as a Bandcamp demo in May 2021, tagged folk and garage pop",
+      "verdict": "supported",
+      "note": "Demo released May 6, 2021, tagged alternative, folk, garage pop and singer-songwriter."
+    },
+    {
+      "claim": "Brassie brought it to producer Elijah Cruise",
+      "verdict": "corrected",
+      "note": "Cruise is credited as producer, but \"brought it to\" is not in the facts. Reworded to a plain credit."
+    },
+    {
+      "claim": "Asher Coker on drums, Tyler Stooksbury on guitar, Brent Kolatalo mixing",
+      "verdict": "supported",
+      "note": "Bandcamp credits."
+    },
+    {
+      "claim": "An artist from the Washington, D.C. singer-songwriter scene who has played solo acoustic sets at Sofar shows",
+      "verdict": "corrected",
+      "note": "The facts say she performs solo acoustic and has played Sofar Sounds shows, but don't say her Sofar sets were solo acoustic. The two claims are now separate."
+    },
+    {
+      "claim": "Pushing a confessional folk lyric toward a fuller alternative record",
+      "verdict": "corrected",
+      "note": "\"Fuller\" implies a sound claim with no support. Changed to a produced alternative release, which the lineage note backs."
+    },
+    {
+      "claim": "Comparisons to Adele and Lana Del Rey follow her, and make sense here for darkness, not gloss",
+      "verdict": "corrected",
+      "note": "A podcast description pairs her with Adele and Lana Del Rey for vocal boldness and lyrical darkness. \"Follow her\" overstated that, and \"gloss\" was an unsupported sound claim. Both are removed."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2424,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.149032,
+        "detail": "47931 in / 1317 out / 4 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.045736,
+        "detail": "2984 in / 1690 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.047636,
+        "detail": "4108 in / 3942 out"
+      }
+    ]
+  }
+}

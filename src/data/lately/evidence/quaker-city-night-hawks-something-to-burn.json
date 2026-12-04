@@ -1,0 +1,181 @@
+{
+  "spotifyId": "0glLzCndjir1JUV46QXmJI",
+  "reviewedAt": "2026-12-04T00:53:12.872Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/26818210"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Something to Burn\" is track 4 on Quaker City Night Hawks' album El Astronauta, released May 20, 2016 on Lightning Rod Records, and runs 3:09.",
+        "source": "https://www.shazam.com/en-us/song/1093993884/something-to-burn"
+      },
+      {
+        "claim": "Sam Anderson is credited as the songwriter of \"Something to Burn\".",
+        "source": "https://www.shazam.com/en-us/song/1093993884/something-to-burn"
+      },
+      {
+        "claim": "The song's music publisher is listed as Thick Side.",
+        "source": "https://m.youtube.com/watch?v=puGfD3Wsf30"
+      },
+      {
+        "claim": "Discogs credits Beau Bedford as producer, engineer and recording engineer on El Astronauta. It also lists him on organ and piano. Mastering was by Pete Lyman at Infrasonic Sound.",
+        "source": "https://www.discogs.com/release/8555815-Quaker-City-Night-Hawks-El-Astronauta"
+      },
+      {
+        "claim": "El Astronauta was tracked song-by-song with Beau Bedford at Modern Electric Sound Recorders in Dallas and mixed by Jordan Richardson at Electric Barryland. About half the songs are re-recordings of material from the earlier Anahuac sessions.",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      },
+      {
+        "claim": "Lone Star Music Magazine's review says the Pink Floyd influence can be heard in the hot wind blowing through \"Something to Burn\".",
+        "source": "https://lonestarmusicmagazine.com/quaker-city-night-hawks-el-astronauta/"
+      },
+      {
+        "claim": "At the time of El Astronauta the band was Sam Anderson and David Matsler (co-frontmen and guitarists), bassist Pat Adams, drummer Aaron Haynes and keyboardist Daniel Creamer.",
+        "source": "https://lonestarmusicmagazine.com/quaker-city-night-hawks-el-astronauta/"
+      },
+      {
+        "claim": "El Astronauta is a concept album about a shady character named Queso Blanco who lives in Mexico but works in space.",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      },
+      {
+        "claim": "The band formed in Fort Worth, Texas, in 2009 when singer-songwriters Sam Anderson and David Matsler decided to start a rock band. Their influences include ZZ Top, Led Zeppelin and the Band.",
+        "source": "https://www.amazon.com/Something-to-Burn/dp/B01D27T8NC"
+      },
+      {
+        "claim": "The band's name is partly taken from Mark Twain's 1867 travel book The Innocents Abroad. Their 2012 debut was Torquila Torquila!, and their songs were used on season five of Sons of Anarchy. They later signed to Nashville's Lightning Rod Records, and El Astronauta was their first release for the label.",
+        "source": "https://music.apple.com/ca/artist/quaker-city-night-hawks/536022674"
+      }
+    ],
+    "lineage": "The band plays raw, old-school Texas Southern rock and blues-rock in the vein of ZZ Top, with psychedelic Pink Floyd-style space-rock touches.",
+    "genres": [
+      "southern rock",
+      "blues rock",
+      "psychedelic rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Modern Electric Sound Recorders",
+        "city": "Dallas",
+        "state": "Texas",
+        "country": "United States",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      }
+    ]
+  },
+  "draft": "The question shows up five times and never gets an answer: \"Why can't I be the lover that you came here for?\" It isn't really a question. **Something to Burn** opens on a narrator who has already done the math. Someone walked in looking for a particular kind of person, found this one instead, and both of them can tell. What's left is the asking, over and over, and that repetition does the emotional work.\n\nSam Anderson wrote it, and he built the verses the way the blues builds them: state the line, state it again, then land the consequence. Here the consequence is \"If you leave me now, you leave me laying 'cross the floor.\" It's a frank image, a little theatrical, and it puts the narrator's whole weight on the other person. There's pride buried in there too. This narrator would rather describe being flattened than admit to plain fear of being alone, and the song lets both sit side by side.\n\nThen the middle stanza changes tone. The narrator stops pleading and starts offering permission: \"Don't be afraid to make a couple wrong turns.\" Is that advice for the lover, or a pitch? Probably both. If you're going to make a mistake tonight, make it here. The old proverb that follows, where there's smoke there's fire, usually points toward guilt. Anderson turns it toward appetite: \"And we all got something to burn.\" The line shrinks the narrator's desperation into something everyone shares, which is generous and self-serving at the same time. It's the most honest moment in the song because it doesn't pick one.\n\nThe last verse leaves something out. It runs the question twice, then the floor line, and stops. The question never gets its final repeat, so the song ends on the picture of being left rather than on the hope of being chosen.\n\nThe track sits fourth on *El Astronauta*, the Fort Worth band's first record for Nashville's Lightning Rod Records. It's a concept album about a shady figure named Queso Blanco who lives in Mexico and works in space. That's a strange setting for a lyric this bare, and the contrast helps. The band recorded it song by song with Beau Bedford at Modern Electric Sound Recorders in Dallas, and Jordan Richardson mixed it. Quaker City Night Hawks come out of Texas Southern rock, with ZZ Top and the Band among their influences. Lone Star Music Magazine heard a Pink Floyd-style hot wind blowing through this one, which fits a band that likes to tilt its boogie toward the sky.\n\nWhat sticks is the plea's lopsided math: you can hear someone who knows they aren't the answer keep asking anyway, and for three minutes you want them to be.",
+  "factCheck": [
+    {
+      "claim": "The question 'Why can't I be the lover that you came here for?' shows up five times",
+      "verdict": "supported",
+      "note": "Three times in the first stanza and twice in the last, per the lyrics."
+    },
+    {
+      "claim": "Sam Anderson wrote it",
+      "verdict": "supported",
+      "note": "Credited as songwriter."
+    },
+    {
+      "claim": "He built the verses the way the blues builds them: state the line, state it again, then land the consequence",
+      "verdict": "corrected",
+      "note": "The repeat-then-consequence pattern is in the opening stanza's lyrics. The claim about how 'the blues' builds verses has no support, and 'verses' overstated it. Reworded to describe the lyric pattern only."
+    },
+    {
+      "claim": "Quote: 'If you leave me now, you leave me laying 'cross the floor.'",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: 'Don't be afraid to make a couple wrong turns.'",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: 'And we all got something to burn.'",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The old proverb 'usually points toward guilt'",
+      "verdict": "removed",
+      "note": "A claim about the proverb's usual meaning, with no support in the packet. Kept the reading that the song turns it toward appetite."
+    },
+    {
+      "claim": "The last verse runs the question twice, then the floor line, and stops; the song ends on the picture of being left",
+      "verdict": "corrected",
+      "note": "The final stanza's three lines are in the lyrics. Claims about how the song ends or stops are not supported. Reworded to what the stanza contains."
+    },
+    {
+      "claim": "Track sits fourth on El Astronauta",
+      "verdict": "supported",
+      "note": "Track 4."
+    },
+    {
+      "claim": "Fort Worth band; first record for Nashville's Lightning Rod Records",
+      "verdict": "supported",
+      "note": "Band formed in Fort Worth. El Astronauta was their first release for the label."
+    },
+    {
+      "claim": "Concept album about a shady figure named Queso Blanco who lives in Mexico and works in space",
+      "verdict": "supported",
+      "note": "Matches the Fort Worth Weekly facts."
+    },
+    {
+      "claim": "The band recorded it song by song with Beau Bedford at Modern Electric Sound Recorders in Dallas, and Jordan Richardson mixed it",
+      "verdict": "corrected",
+      "note": "The album was tracked song by song and mixed by Richardson. About half the album is re-recordings, so the claim is tied to the album rather than this track."
+    },
+    {
+      "claim": "Come out of Texas Southern rock, with ZZ Top and the Band among their influences",
+      "verdict": "supported",
+      "note": "Supported by the lineage note and the Amazon bio."
+    },
+    {
+      "claim": "Lone Star Music Magazine heard a Pink Floyd-style hot wind blowing through this one",
+      "verdict": "corrected",
+      "note": "The review says the Pink Floyd influence can be heard in the hot wind blowing through the song. Reworded to match."
+    },
+    {
+      "claim": "A band that likes to tilt its boogie toward the sky",
+      "verdict": "corrected",
+      "note": "'Boogie' is unsupported. Replaced with the supported description of space-rock touches in Southern rock."
+    },
+    {
+      "claim": "Opinions: the plea's lopsided math, the pride next to fear, the contrast with the concept-album setting, 'for three minutes'",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lyrics and the supported facts. Runtime is about three minutes."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.1725,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.07726,
+        "detail": "20320 in / 1662 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.049828,
+        "detail": "2662 in / 1959 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.045444,
+        "detail": "3807 in / 3783 out"
+      }
+    ]
+  }
+}

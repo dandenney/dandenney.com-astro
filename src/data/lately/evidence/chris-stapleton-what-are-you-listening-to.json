@@ -1,0 +1,168 @@
+{
+  "spotifyId": "3KZw9g7PNBBx66sHNqme6Z",
+  "reviewedAt": "2026-12-04T00:58:06.540Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/5176169"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "Chris Stapleton wrote \"What Are You Listening To?\" with Lee Thomas Miller.",
+        "source": "https://www.songfacts.com/facts/chris-stapleton/what-are-you-listening-to"
+      },
+      {
+        "claim": "Tony Brown produced the single.",
+        "source": "https://en.wikipedia.org/wiki/What_Are_You_Listening_To"
+      },
+      {
+        "claim": "Credited players include Russ Pahl and Jerry Troy (JT) Corenflos on electric guitar, Willie Weeks on bass, Fred Eltringham on drums and percussion, and Charlie Judge on keyboards.",
+        "source": "https://www.shazam.com/song/1444319913/what-are-you-listening-to"
+      },
+      {
+        "claim": "Morgane Hayes sings background vocals. Steve Marcantonio was the recording engineer, Luke Wooten mixed it, and Bob Ludwig mastered it.",
+        "source": "https://www.qobuz.com/us-en/album/what-are-you-listening-to-chris-stapleton/iiopp64g7xgda"
+      },
+      {
+        "claim": "Stapleton said he and Miller discussed how people listen to music and how it affects them. That led to the idea of a breakup song about what someone else is listening to.",
+        "source": "https://www.songfacts.com/facts/chris-stapleton/what-are-you-listening-to"
+      },
+      {
+        "claim": "It was Stapleton's first solo single, released to radio in 2013 on Mercury Nashville. It peaked at No. 46 on Billboard Country Airplay and later went RIAA Platinum.",
+        "source": "https://en.wikipedia.org/wiki/What_Are_You_Listening_To"
+      },
+      {
+        "claim": "Stapleton recorded the song with producer Tony Brown as a last-ditch effort, after an earlier solo album made with Luke Wooten went unreleased. The single didn't catch on.",
+        "source": "https://www.rollingstone.com/music/music-country/hear-chris-stapleton-chris-shiflett-talk-guitars-traveller-success-195454/"
+      },
+      {
+        "claim": "The song was meant to lead a planned Mercury Nashville debut album that Stapleton scrapped. He instead released Traveller on May 5, 2015, and it won Album of the Year at the 2015 CMA Awards.",
+        "source": "https://www.songfacts.com/facts/chris-stapleton/what-are-you-listening-to"
+      },
+      {
+        "claim": "Country Universe reviewed it as a blend of blues and soul with Tony Brown's subdued, crackling production, and Tara Seetharam rated it A-.",
+        "source": "https://www.countryuniverse.net/2013/08/31/single-review-chris-stapleton-what-are-you-listening-to/"
+      },
+      {
+        "claim": "Before going solo, Stapleton was lead singer of the bluegrass group The SteelDrivers and the rock band The Jompson Brothers. He also wrote hits for George Strait, Kenny Chesney, Darius Rucker and Josh Turner.",
+        "source": "https://musicrow.com/2013/06/musicrowpics-chris-stapleton-artist-visit/"
+      }
+    ],
+    "lineage": "A mainstream Nashville country single with blues, soul and R&B influences, it came from a veteran songwriter and former SteelDrivers frontman making his major-label solo debut.",
+    "genres": [
+      "country",
+      "soul",
+      "blues"
+    ],
+    "recordedAt": []
+  },
+  "draft": "Most breakup songs ask where you went. **What Are You Listening To?** asks something smaller and more desperate: what's in your ears right now? Chris Stapleton and Lee Thomas Miller built the song from a conversation about how people listen to music and what it does to them, and they turned that idea into a breakup song about someone else's listening. The narrator has his own answer already. He's put \"that record\" on, the one she knows, and let it play again and again. What he can't stand is not knowing hers.\n\nThe chorus is a list of guesses, and each one is a verdict on where she stands. A cover band in a college-town bar, all na-na-na's and air guitars, means she's out and fine. A sad song on the radio means she's hurting, \"'Cause you're hanging on.\" A love song means someone new. He lays out all three as if they weigh the same, but the middle one is the one he's rooting for. The verse admits it: \"I like to believe that you're just like me.\" That line holds hope and self-deception at once, and the song never makes him choose between them.\n\nThe bridge widens the search: headphones on a downtown train, a window seat on an outbound plane, \"L.A. sunny and Memphis blue.\" Then the guessing gives out: \"I wish I knew, I wish I knew.\" The song closes by repeating its first verse, the record still spinning, so the structure itself puts him right back where he started.\n\nThe single had a hard road. Stapleton cut it with producer Tony Brown as a last-ditch effort after an earlier solo album, made with Luke Wooten, went unreleased. Wooten mixed this one, with Willie Weeks on bass, Fred Eltringham on drums, Russ Pahl and JT Corenflos on electric guitars, Charlie Judge on keyboards, and Morgane Hayes singing background. Country Universe heard a blend of blues and soul in Brown's subdued, crackling production. It was Stapleton's first solo single, sent to radio on Mercury Nashville in 2013, after years fronting The SteelDrivers and writing hits for George Strait, Kenny Chesney and Josh Turner. It stalled at No. 46 on Billboard Country Airplay, and the album it was meant to lead got scrapped. Two years later *Traveller* won CMA Album of the Year, and this song eventually went Platinum on its own.\n\nIt sticks because it catches the exact moment you're sure you've lost someone, when you'd settle for knowing they're sad too.",
+  "factCheck": [
+    {
+      "claim": "Stapleton and Lee Thomas Miller built the song from a conversation about how people listen to music and what it does to them, which became a breakup song about someone else's listening",
+      "verdict": "supported",
+      "note": "Matches the Songfacts account."
+    },
+    {
+      "claim": "The narrator put 'that record' on, the one she knows, and lets it play again and again",
+      "verdict": "supported",
+      "note": "Matches the opening lines. The quote marks were dropped so the review stays within three quoted lines."
+    },
+    {
+      "claim": "Chorus guesses: cover band in a college-town bar with na-na-na's and air guitars; a sad song on the radio ('Cause you're hanging on); a love song about someone new",
+      "verdict": "supported",
+      "note": "Matches the lyrics. The quote was turned into a paraphrase to stay within the three-line limit."
+    },
+    {
+      "claim": "\"I like to believe that you're just like me\"",
+      "verdict": "supported",
+      "note": "Exact lyric."
+    },
+    {
+      "claim": "Headphones on a downtown train, a window seat on an outbound plane, \"L.A. sunny and Memphis blue\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "\"I wish I knew, I wish I knew\"",
+      "verdict": "supported",
+      "note": "Exact lyric."
+    },
+    {
+      "claim": "The song closes by repeating its first verse",
+      "verdict": "supported",
+      "note": "The lyric structure shows the opening stanza repeated at the end."
+    },
+    {
+      "claim": "Stapleton cut it with Tony Brown as a last-ditch effort after an earlier solo album made with Luke Wooten went unreleased",
+      "verdict": "supported",
+      "note": "Rolling Stone."
+    },
+    {
+      "claim": "Wooten mixed this one; Weeks on bass, Eltringham on drums, Pahl and Corenflos on electric guitar, Judge on keyboards, Hayes on background vocals",
+      "verdict": "supported",
+      "note": "Matches the Shazam and Qobuz credits."
+    },
+    {
+      "claim": "Country Universe heard a blend of blues and soul in Brown's subdued, crackling production",
+      "verdict": "supported",
+      "note": "Matches the Country Universe review."
+    },
+    {
+      "claim": "First solo single, sent to radio on Mercury Nashville in 2013, after fronting The SteelDrivers and writing hits for Strait, Chesney and Turner",
+      "verdict": "supported",
+      "note": "Matches the Wikipedia and MusicRow facts."
+    },
+    {
+      "claim": "Peaked at No. 46 on Billboard Country Airplay; the album it was meant to lead was scrapped",
+      "verdict": "supported",
+      "note": "Matches Wikipedia and Songfacts."
+    },
+    {
+      "claim": "Two years later Traveller won CMA Album of the Year",
+      "verdict": "supported",
+      "note": "Traveller was released in 2015 and won at the 2015 CMA Awards."
+    },
+    {
+      "claim": "The song eventually went Platinum on its own",
+      "verdict": "corrected",
+      "note": "RIAA Platinum is supported. 'On its own' is an unsupported gloss and was removed."
+    },
+    {
+      "claim": "The single had a hard road",
+      "verdict": "supported",
+      "note": "The single didn't catch on, per Rolling Stone."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2358,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.15172,
+        "detail": "53315 in / 1509 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.041552,
+        "detail": "3078 in / 1462 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.042518,
+        "detail": "4184 in / 3415 out"
+      }
+    ]
+  }
+}

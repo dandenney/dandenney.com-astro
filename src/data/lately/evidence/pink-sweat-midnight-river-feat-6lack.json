@@ -1,0 +1,167 @@
+{
+  "spotifyId": "5HphhcOuLFWBj9IghbrKJB",
+  "reviewedAt": "2026-12-04T00:54:10.013Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/31130526"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Midnight River (feat. 6LACK)\" was released on December 10, 2021 by Atlantic Records as a single running 3:04.",
+        "source": "https://www.qobuz.com/us-en/album/midnight-river-feat-6lack-pink-sweat/rrrqypootqzhc"
+      },
+      {
+        "claim": "The song was produced by Jayson DeZuzio and Kenneth Wright, with additional production credited to Geoffro. Pink Sweat$ is credited as executive producer.",
+        "source": "https://www.shazam.com/song/1606714237/midnight-river-feat-6lack"
+      },
+      {
+        "claim": "The writing credits are Jayson DeZuzio, Geoff Earley, Kenneth Wright, Aleksei Savchenko, David Bowden (Pink Sweat$' legal name) and Ricardo Valdez Valentine Jr.",
+        "source": "https://www.deezer.com/en/track/1576497042?autoplay=true"
+      },
+      {
+        "claim": "Manny Marroquin mixed the track and Chris Gehringer mastered it. Zach Pereyra and Anthony Vilchis assisted on the mix, and Aleksei Savchenko is credited as engineer.",
+        "source": "https://www.shazam.com/song/1606714237/midnight-river-feat-6lack"
+      },
+      {
+        "claim": "Pink Sweat$ wrote on Instagram that the creativity between him and 6LACK was special.",
+        "source": "https://ratedrnb.com/2021/12/pink-sweats-taps-6lack-for-new-song-midnight-river/"
+      },
+      {
+        "claim": "Rated R&B describes the track as built on guitar strums, with 6LACK singing harmonies under Pink Sweat$' vocal before delivering a verse. Soulbounce describes strings and acoustic guitar setting the mood.",
+        "source": "https://ratedrnb.com/2021/12/pink-sweats-taps-6lack-for-new-song-midnight-river/"
+      },
+      {
+        "claim": "At the time of release, the song was reported as the second offering from Pink Sweat$' upcoming Pink Moon EP, expected in early 2022 via Atlantic Records. It followed the single \"Nothing Feels Better\".",
+        "source": "https://ratedrnb.com/2021/12/pink-sweats-taps-6lack-for-new-song-midnight-river/"
+      },
+      {
+        "claim": "Pink Sweat$' debut album Pink Planet came out in February 2021. He was touring in support of it when \"Midnight River\" was released.",
+        "source": "https://en.wikipedia.org/wiki/Pink_Sweats"
+      },
+      {
+        "claim": "Pink Sweat$ is an artist, songwriter and producer from Philadelphia. He spent about 7 years working behind the scenes before launching as a solo artist in July 2018, and his music is rooted in R&B and soul.",
+        "source": "https://www.bandsintown.com/a/15382668"
+      },
+      {
+        "claim": "Pink Sweat$ is known for sparse R&B ballads that are often little more than voice and guitar. He debuted in July 2018 with \"Honesty\" and \"No Replacing You\", which appeared on his first EP, Volume 1.",
+        "source": "https://www.amazon.com/Midnight-River-feat-6LACK-Sweat/dp/B09N16SJCR"
+      }
+    ],
+    "lineage": "The song sits in contemporary, stripped-back R&B and soul ballads built on guitar and voice, with a hip-hop-inflected guest verse from Atlanta R&B artist 6LACK.",
+    "genres": [
+      "r&b",
+      "soul"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The question at the center of **Midnight River** is asked twice before anyone gets to float anywhere: \"Tell me it's love / You're not just craving my touch.\" It's a plea, and an exposed one. Pink Sweat$ has spent the first verse admitting that this person makes a wrong feel like a right, which is a sweet line until you notice the confession folded inside it. Something here is a wrong. The narrator knows it, wants the nights anyway, and can't quite trust that the other person wants more than the nights.\n\nWhat makes the song stick is how that doubt sits right next to devotion without either one winning. In the same breath as the plea comes a promise to stay while the other person faces their fears, and an offhand admission that there are \"some things to clean up.\" The chorus is pure escape, a river at midnight and a flight through the moonlit sky for the rest of their lives. It reads like a fantasy built to drown out the question that came just before it.\n\nThe sound suits that kind of private bargaining. Pink Sweat$, a Philadelphia songwriter and producer who spent about seven years behind the scenes before debuting in 2018 with \"Honesty,\" built his name on R&B ballads that are often little more than voice and guitar. This one starts from guitar strums and adds strings, a slightly wider room than his barest work. Jayson DeZuzio and Kenneth Wright produced, Geoffro added production, and Manny Marroquin mixed.\n\n6LACK is more than a guest stop. The Atlanta R&B artist first sings harmonies under Pink Sweat$' lead, then takes a verse with a hip-hop lilt, all internal rhymes and momentum, where the chorus floats. That verse argues with the song's anxiety, telling the listener to let go of insecurities because they don't matter. Then it lands right back in hope rather than certainty: \"It's love and I just hope you get the message.\" Even the confident voice is still waiting for an answer. Pink Sweat$ wrote that the creativity between the two of them was special, and you can hear it in that handoff, two people circling the same uncertain feeling from different angles.\n\nThe structure gives the last word away. The final pass of the chorus stops at the river and never reaches \"the rest of our lives.\"\n\nThe song leaves you suspended in that drift, close enough to someone to promise everything and not sure enough to stop asking whether it's real.",
+  "factCheck": [
+    {
+      "claim": "The question 'Tell me it's love / You're not just craving my touch' is asked twice before anyone gets to float anywhere",
+      "verdict": "corrected",
+      "note": "The lyrics repeat the line three times in total, once before the first chorus. Reworded to say it keeps coming back."
+    },
+    {
+      "claim": "Lyric quotes: 'Tell me it's love / You're not just craving my touch', 'some things to clean up', 'It's love and I just hope you get the message', 'the rest of our lives'",
+      "verdict": "supported",
+      "note": "All match the lyrics. No quote runs longer than two lines."
+    },
+    {
+      "claim": "The lyric 'make a wrong feel like a right' appears in the first verse",
+      "verdict": "supported",
+      "note": "It is in the opening verse of the lyrics."
+    },
+    {
+      "claim": "Reading that the narrator knows something is wrong and doubts the other person wants more than the nights",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lyrics."
+    },
+    {
+      "claim": "Pink Sweat$ is a Philadelphia songwriter and producer who spent about seven years behind the scenes before debuting in 2018 with 'Honesty'",
+      "verdict": "supported",
+      "note": "Bandsintown and Amazon: about 7 years behind the scenes, debut July 2018 with 'Honesty' and 'No Replacing You'."
+    },
+    {
+      "claim": "He built his name on R&B ballads often little more than voice and guitar",
+      "verdict": "supported",
+      "note": "Amazon bio."
+    },
+    {
+      "claim": "The song starts from guitar strums and adds strings",
+      "verdict": "corrected",
+      "note": "Guitar strums and strings with acoustic guitar are sourced. 'Starts from' is a placement claim, so it now says the song is built on guitar strums with strings."
+    },
+    {
+      "claim": "A slightly wider room than his barest work",
+      "verdict": "corrected",
+      "note": "Kept only as a comparison based on the sourced strings. Reworded so it is not a direct sound claim."
+    },
+    {
+      "claim": "Jayson DeZuzio and Kenneth Wright produced, Geoffro added production, Manny Marroquin mixed",
+      "verdict": "supported",
+      "note": "Shazam credits."
+    },
+    {
+      "claim": "6LACK is an Atlanta R&B artist who sings harmonies under Pink Sweat$' lead, then takes a verse",
+      "verdict": "supported",
+      "note": "Rated R&B and the lineage note."
+    },
+    {
+      "claim": "The verse has a hip-hop lilt, with internal rhymes and momentum",
+      "verdict": "supported",
+      "note": "Hip-hop-inflected per the lineage note. Internal rhymes are visible in the lyrics."
+    },
+    {
+      "claim": "The verse tells the listener to let go of insecurities because they don't matter",
+      "verdict": "supported",
+      "note": "Lyric: 'Let go of insecurities, they don't matter'."
+    },
+    {
+      "claim": "Pink Sweat$ wrote that the creativity between the two of them was special",
+      "verdict": "supported",
+      "note": "Instagram post cited by Rated R&B."
+    },
+    {
+      "claim": "'You can hear it in that handoff'",
+      "verdict": "corrected",
+      "note": "There are no listening notes to back a claim about hearing the chemistry. Recast as interpretation of the lyrics."
+    },
+    {
+      "claim": "The final chorus stops at the river and never reaches 'the rest of our lives'",
+      "verdict": "supported",
+      "note": "The lyrics end on 'And we can float on a midnight river'."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.1734,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.077518,
+        "detail": "21084 in / 1535 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.052352,
+        "detail": "3148 in / 1988 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.043548,
+        "detail": "4219 in / 3511 out"
+      }
+    ]
+  }
+}

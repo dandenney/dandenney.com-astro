@@ -1,0 +1,183 @@
+{
+  "spotifyId": "4Q8JkGO6EnyAz0GHugMigw",
+  "reviewedAt": "2026-12-04T01:11:59.573Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/1411763"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Beautifully Broken\" is track 11 on Gov't Mule's The Deep End, Volume 1, released October 23, 2001, and runs about 6:01.",
+        "source": "https://en.wikipedia.org/wiki/The_Deep_End,_Volume_1"
+      },
+      {
+        "claim": "The song was written by Warren Haynes and Danny Louis. The publishers are Buzzard Rock Music and Normorto Music.",
+        "source": "https://musicbrainz.org/recording/6cfa29b0-1d2f-4697-8060-c81c0381767e"
+      },
+      {
+        "claim": "Stefan Lessard played guest bass on the track. Danny Louis played organ and Wurlitzer electric piano.",
+        "source": "https://en.m.wikipedia.org/wiki/The_Deep_End,_Volume_1"
+      },
+      {
+        "claim": "Warren Haynes is credited as producer on the track. The album's wider production team includes Michael Barbiero, John Cutler and David Z, with Stefani Scamardo as executive producer.",
+        "source": "https://www.shazam.com/en-us/song/203065397/beautifully-broken"
+      },
+      {
+        "claim": "The Deep End, Volume 1 has a different bass guest on most tracks. It followed the 2000 death of original Gov't Mule bassist Allen Woody, and Haynes and drummer Matt Abts recorded with bass players Woody had admired.",
+        "source": "https://en.wikipedia.org/wiki/The_Deep_End,_Volume_1"
+      },
+      {
+        "claim": "Haynes first played the song as a new piece with Phil Lesh & Friends on June 30, 2001, before the album came out.",
+        "source": "https://www.whitegum.com/songfile/BEAUTBRO.HTM"
+      },
+      {
+        "claim": "Haynes told Ultimate Classic Rock that he knew the song was complete once the lyric for the second bridge came to him. He also said he first played it impromptu at a solo acoustic gig and kept working on it because it went over well.",
+        "source": "https://ultimateclassicrock.com/top-10-warren-haynes-songs/"
+      },
+      {
+        "claim": "JamBase reports that the song has been a staple of both Gov't Mule and Warren Haynes setlists since 2001.",
+        "source": "https://www.jambase.com/article/warren-haynes-danny-louis-beautifully-broken-video"
+      },
+      {
+        "claim": "Gov't Mule performed the song live as a medley with Prince's \"When Doves Cry\", with George Porter Jr. on bass, at the May 3, 2003 New Orleans concert released as The Deepest End, Live in Concert.",
+        "source": "https://en.wikipedia.org/wiki/The_Deepest_End,_Live_in_Concert"
+      },
+      {
+        "claim": "Gov't Mule began as a power trio of guitarist Warren Haynes, bassist Allen Woody (both formerly of the Allman Brothers Band) and drummer Matt Abts. Their sound blends bluesy hard rock with improvisation.",
+        "source": "https://www.amazon.com/Deep-End-Vol-1/dp/B000W1Q54W"
+      }
+    ],
+    "lineage": "The song sits in the jam-band and Southern blues-rock tradition of Gov't Mule, a band formed by former Allman Brothers Band members that blends bluesy hard rock riffing with improvisation.",
+    "genres": [
+      "southern rock",
+      "blues-rock",
+      "jam rock"
+    ],
+    "recordedAt": []
+  },
+  "draft": "\"Visibly shaken, but never stirred.\" The best line in **Beautifully Broken** flips James Bond's martini order into a portrait of a woman who looks rattled on the outside and stays unmoved underneath. That's the whole problem for the narrator. The tremble draws them in, and the stillness under it is what will leave them stranded.\n\nWarren Haynes and Danny Louis wrote the song as a confession dressed up as a character study. Most of the verses are spent watching: she plays her men, casts her spell, moves from star to star, discards them when she's done. The narrator sees all of it clearly and still wants her name. There's no illusion here, and that's what makes the feeling honest. Desire sits right next to full knowledge of how it ends, and neither one wins.\n\nThe chorus admits the real mechanism. She's flawed, but the flaw is hard to see \"especially from a distance,\" followed by the sharpest self-diagnosis in the song: \"Which is always how I fall.\" The narrator isn't in love with a person so much as with a picture, and the opening verse said as much, calling her beauty \"captured in a frame.\" Then the chorus shrugs and closes on a weary admission that it's happening again.\n\nThe bridge goes darker, and it's where the song earns its title. The narrator asks why they lie to themselves, why they \"pretend that I can break her,\" and then realizes she's already broken. It's a startling thing to own up to. Under the longing sits a wish to be the one who finally gets through, a little possessive and a little ugly, and the song lets that sit in plain view next to something close to pity. When the bridge comes back, the words shift slightly, \"can\" softening to \"could,\" as if the fantasy is already losing its grip. Haynes has said the song only felt finished once the lyric for the second bridge arrived.\n\nThe track comes from The Deep End, Volume 1, the record Haynes and drummer Matt Abts made after the death of founding bassist Allen Woody, inviting a run of bass players Woody admired. Here it's Dave Matthews Band's Stefan Lessard, with Louis on organ and Wurlitzer. It sits in the Southern blues-rock and jam lineage Gov't Mule carried out of the Allman Brothers, a song built to be stretched onstage. Haynes first tried it impromptu at a solo acoustic gig and kept working on it because the room responded. It has stayed in his and the band's sets ever since, at one point folded into a medley with Prince's \"When Doves Cry.\"\n\nThe song sticks because it never pretends the narrator is a victim: you watch someone see the trap clearly, name their own worst motive, and walk in anyway.",
+  "factCheck": [
+    {
+      "claim": "\"Visibly shaken, but never stirred.\" quote",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The line flips James Bond's martini order",
+      "verdict": "corrected",
+      "note": "The Bond connection is not in the packet as fact. Recast as the critic's comparison ('recalls the old phrase') rather than a stated allusion."
+    },
+    {
+      "claim": "Warren Haynes and Danny Louis wrote the song",
+      "verdict": "supported",
+      "note": "MusicBrainz credit."
+    },
+    {
+      "claim": "Verses describe her playing her men, casting a spell, moving star to star, discarding them",
+      "verdict": "supported",
+      "note": "Paraphrase of the lyrics."
+    },
+    {
+      "claim": "\"especially from a distance\" and \"captured in a frame\" quotes",
+      "verdict": "corrected",
+      "note": "Both match the lyrics, but the draft quoted more than three lines in total. Turned these two into paraphrase and kept three quotes."
+    },
+    {
+      "claim": "\"Which is always how I fall\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "The 'chorus' holds the 'Which is always how I fall' line and closes on 'here I go again'",
+      "verdict": "corrected",
+      "note": "The 'distance/fall' lines come after the 'beautifully broken' refrain, not inside it. Reworded to match the lyric structure."
+    },
+    {
+      "claim": "\"pretend that I can break her\"; later 'can' shifts to 'could'",
+      "verdict": "supported",
+      "note": "First pass says 'can', repeat says 'could'."
+    },
+    {
+      "claim": "Haynes said the song felt finished once the lyric for the second bridge came",
+      "verdict": "supported",
+      "note": "Ultimate Classic Rock interview. Reworded so it doesn't imply which passage it was."
+    },
+    {
+      "claim": "Record made by Haynes and Matt Abts after the death of founding bassist Allen Woody, with bass players Woody admired",
+      "verdict": "supported",
+      "note": "Wikipedia and Amazon facts."
+    },
+    {
+      "claim": "Stefan Lessard is Dave Matthews Band's bassist",
+      "verdict": "removed",
+      "note": "Band affiliation is not in the packet. Lessard's guest bass credit is supported."
+    },
+    {
+      "claim": "Louis on organ and Wurlitzer",
+      "verdict": "supported",
+      "note": "Wikipedia credit."
+    },
+    {
+      "claim": "Southern blues-rock and jam lineage carried out of the Allman Brothers",
+      "verdict": "supported",
+      "note": "Lineage line and band history."
+    },
+    {
+      "claim": "A song built to be stretched onstage",
+      "verdict": "removed",
+      "note": "Not supported by any fact in the packet."
+    },
+    {
+      "claim": "Haynes first tried it impromptu at a solo acoustic gig and kept working on it because it went over well",
+      "verdict": "supported",
+      "note": "Ultimate Classic Rock."
+    },
+    {
+      "claim": "Staple of his and the band's sets since 2001",
+      "verdict": "supported",
+      "note": "JamBase."
+    },
+    {
+      "claim": "Folded into a medley with Prince's \"When Doves Cry\" at one point",
+      "verdict": "supported",
+      "note": "2003 New Orleans concert, The Deepest End."
+    },
+    {
+      "claim": "Interpretive readings (narrator loves a picture, possessive wish to break her, pity, no victim)",
+      "verdict": "supported",
+      "note": "Critic's interpretation resting on the lyrics."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2486,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.150702,
+        "detail": "51611 in / 1748 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.050836,
+        "detail": "2844 in / 1973 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.047086,
+        "detail": "4013 in / 3906 out"
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "spotifyId": "7thhWP37F1tHFcrnwLNaao",
+  "reviewedAt": "2026-12-04T00:56:16.365Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": null
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/2657160"
+  },
+  "listening": null,
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Rainforest\" was produced by The Kount and features additional vocals from Adam Ness.",
+        "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
+      },
+      {
+        "claim": "Noname released \"Rainforest\" on February 26, 2021. It was her first new material of 2021, and the Chicago rapper was expected to follow it with the album Factory Baby.",
+        "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
+      },
+      {
+        "claim": "Noname's previous release was the Madlib-produced \"Song 33\" in 2020, a response track to J. Cole's \"Snow on tha Bluff\".",
+        "source": "https://stereogum.com/2117490/noname-rainforest/music"
+      },
+      {
+        "claim": "Noname tweeted on February 1, 2021 that her song Rainforest would drop in a few weeks.",
+        "source": "https://hustlefranklins.com/uncategorized/noname-lets-her-thoughts-fly-with-the-wind-on-her-introspective-rainforest-single/"
+      },
+      {
+        "claim": "Noname asked fans to stream and share the single to help fund the album. She said streaming income is her main source of income as an independent artist who couldn't tour during the pandemic.",
+        "source": "https://vocalo.org/noname-rainforest"
+      },
+      {
+        "claim": "Lyrically the song is anti-capitalist. It includes the lines 'How you make excuses for billionaires, you broke on the bus?' and 'Dyin' on stolen land for a dollar like that ain't fucked up'.",
+        "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
+      },
+      {
+        "claim": "The hook runs 'When rainforest cries, everybody dies a little' and is followed by 'And I just wanna dance tonight'. Nylon called the song perhaps her most direct and radical, and her most tightly written.",
+        "source": "https://www.nylon.com/entertainment/noname-shares-new-song-rainforest"
+      },
+      {
+        "claim": "Noname tweeted that anyone who listened to her new song Rainforest should read and share an accompanying piece about rainforest destruction.",
+        "source": "https://omny.fm/shows/kexp-song-of-the-day/noname-rainforest"
+      },
+      {
+        "claim": "Noname (Fatimah Nyeema Warner, born September 18, 1991) is a Chicago rapper. Since her 2018 debut album Room 25 she has focused on social justice and in 2019 launched the Noname Book Club.",
+        "source": "https://omny.fm/shows/kexp-song-of-the-day/noname-rainforest"
+      },
+      {
+        "claim": "Noname once performed as 'Noname Gypsy' and appeared on early Chance the Rapper and Mick Jenkins mixtapes before releasing Telefone.",
+        "source": "https://thepartae.com/noname-shares-new-song-rainforest-announces-new-album-factory-baby/"
+      }
+    ],
+    "lineage": "The song sits in Noname's jazz-inflected, politically conscious Chicago rap tradition, pairing acoustic, samba-flavored loops with anti-capitalist lyrics tied to her Noname Book Club activism.",
+    "genres": [
+      "conscious hip hop",
+      "jazz rap"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The chorus of **Rainforest** opens with three questions. How do you get closer to love? How do you let go of sadness while you're opening up? How do you make excuses for billionaires while you're broke on the bus? The first two are private and the third is political, and Noname asks them all in the same breath, as if they were one problem. Then the reason comes: \"When a rainforest cries / Everybody dies a little.\" Then the relief: \"I just wanna dance tonight.\"\n\nThat last line is where the song's feeling sits. It isn't escapism. It's what a tired person says after carrying the world's grief too long. Noname wants friends nearby, smoke in the air, a reason to move. The want is real, and so is the anger that keeps cutting it short.\n\nThe verses carry both. One minute she calls herself \"the emptiest hallelujah,\" a worship with nothing left in it, and asks a lover to empty out their love and then carve it in stone. The next minute the flesh is temporary and her shoulder blades are shattered wings that carry her home. The tenderness and the sense of mortality never cancel each other out. By the last verse the grief has turned to fury: dying on stolen land for a dollar, a flag planted on the moon, people as the only animal that ravages everything in its path. She promises to curse their money on every song until the revolution comes. The anger is plain, but it grows out of the same sadness the chorus asks how to get rid of.\n\nNylon called it perhaps her most direct and radical song, and her most tightly written, and the density bears that out. Frantz Fanon gets a name-check. A line about every blade of grass reframes ownership itself. The Kount produced the track, and Adam Ness adds vocals. The lyrics show the hook's lines echoed back, so the chorus becomes a call answered.\n\nThis is the Chicago rapper who came up on Chance the Rapper and Mick Jenkins tapes, made *Telefone*, and has turned toward social justice since *Room 25*, launching the Noname Book Club in 2019. \"Rainforest\" followed her Madlib-produced \"Song 33\" and was meant to lead into the album *Factory Baby*. She told listeners to read and share a piece on rainforest destruction. She also asked them to stream the single to help fund the album, because streaming was her main income as an independent artist who couldn't tour during the pandemic. That puts a hard edge on her line about making money for money's sake: the anti-capitalist anthem had to pay her rent too.\n\nThe song makes you feel grief and refusal in the same body, and lets you want to dance anyway without calling that a betrayal.",
+  "factCheck": [
+    {
+      "claim": "The song opens with three questions: getting closer to love, eliminating sadness when opening up, making excuses for billionaires while broke on the bus",
+      "verdict": "corrected",
+      "note": "The lyrics support this. The paraphrase 'let go of sadness' was changed to 'get rid of' to stay close to 'eliminate'."
+    },
+    {
+      "claim": "Quote: 'When a rainforest cries / Everybody dies a little' and 'I just wanna dance tonight'",
+      "verdict": "supported",
+      "note": "Matches the lyrics. It is two consecutive lines, within the limit."
+    },
+    {
+      "claim": "Noname wants friends nearby, smoke in the air, a reason to move",
+      "verdict": "supported",
+      "note": "Based on 'I need niggas around me rollin' up and smokin' me up' and the dance line. This is interpretation."
+    },
+    {
+      "claim": "Quote 'the emptiest hallelujah'; asks a lover to empty out their love and chisel the stone",
+      "verdict": "supported",
+      "note": "Matches 'I'm the emptiest hallelujah' and 'empty out your love for me, then chisel the stone'. The addressee 'baby' is read as a lover, which is interpretation."
+    },
+    {
+      "claim": "Flesh is temporary; shoulder blades are shattered wings that carry her home",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Last verse: dying on stolen land for a dollar, a flag planted on the moon, the only animal that ravages everything in its path, curse their money every song until the revolution",
+      "verdict": "supported",
+      "note": "All appear in the lyrics. The 'stolen land' line is also in the researched facts."
+    },
+    {
+      "claim": "Nylon called it perhaps her most direct and radical song, and her most tightly written",
+      "verdict": "supported",
+      "note": "Stated in the Nylon fact."
+    },
+    {
+      "claim": "Frantz Fanon gets a name-check",
+      "verdict": "corrected",
+      "note": "The lyric says only 'baby Fanon'. The first name 'Frantz' is not in the evidence, so it was removed."
+    },
+    {
+      "claim": "A line about every blade of grass reframes ownership",
+      "verdict": "supported",
+      "note": "Based on the lyric 'every blade of grass on earth, we don't actually own'. This is interpretation."
+    },
+    {
+      "claim": "The Kount produced the track and Adam Ness adds vocals",
+      "verdict": "supported",
+      "note": "Stated in the Fader fact."
+    },
+    {
+      "claim": "The hook's lines are echoed back, so the chorus becomes a call answered",
+      "verdict": "removed",
+      "note": "This is a claim about how the vocals sound, and there are no listening notes. It was replaced with lyric imagery (the rabbit in the hat, the angel all dressed up)."
+    },
+    {
+      "claim": "Noname came up on Chance the Rapper and Mick Jenkins tapes and made Telefone",
+      "verdict": "corrected",
+      "note": "She appeared on early Chance the Rapper and Mick Jenkins mixtapes before releasing Telefone. The wording was changed to match."
+    },
+    {
+      "claim": "Focused on social justice since Room 25; launched the Noname Book Club in 2019",
+      "verdict": "supported",
+      "note": "Stated in the KEXP fact."
+    },
+    {
+      "claim": "Followed Madlib-produced 'Song 33'; expected to lead into Factory Baby",
+      "verdict": "supported",
+      "note": "Stated in the Stereogum and Fader facts."
+    },
+    {
+      "claim": "She told listeners to read and share a piece on rainforest destruction",
+      "verdict": "supported",
+      "note": "Stated in the fact from her tweet."
+    },
+    {
+      "claim": "She asked listeners to stream the single to fund the album; streaming was her main income as an independent artist who couldn't tour during the pandemic",
+      "verdict": "supported",
+      "note": "Stated in the Vocalo fact."
+    },
+    {
+      "claim": "The anti-capitalist anthem had to pay her rent too",
+      "verdict": "corrected",
+      "note": "'Rent' is not in the evidence. It was changed to funding the album, which is supported. The 'money's sake' line is quoted accurately."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.1818,
+    "steps": [
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.076338,
+        "detail": "20969 in / 1440 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.052604,
+        "detail": "3411 in / 1948 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.052856,
+        "detail": "4558 in / 4374 out"
+      }
+    ]
+  }
+}
