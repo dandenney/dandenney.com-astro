@@ -8,39 +8,39 @@ spotifyUrl: "https://open.spotify.com/track/4RYTi6AJnzLu6qYtkjZGvZ"
 spotifyId: "4RYTi6AJnzLu6qYtkjZGvZ"
 albumArt: "https://i.scdn.co/image/ab67616d0000b27314ab9c63e92cd787d606c601"
 duration: 232653
-genres: ["texas country", "red dirt", "alt-country"]
+genres: ["texas country", "americana", "country ballad"]
 pubDate: "2026-12-04"
-tags: ["parker-mccollum", "texas-country", "red-dirt", "alt-country", "2017"]
+tags: ["parker-mccollum", "texas-country", "americana", "country-ballad", "2017"]
 pipeline: "lately"
 sources:
-  - title: "discogs.com"
-    url: "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
-  - title: "Wikipedia: Probably Wrong"
-    url: "https://en.wikipedia.org/wiki/Probably_Wrong"
   - title: "beaumontenterprise.com: Client Challenge"
     url: "https://www.beaumontenterprise.com/news/article/Conroe-native-keeps-music-real-honest-13906342.php"
-  - title: "Wikipedia: Parker McCollum"
-    url: "https://en.wikipedia.org/wiki/Parker_McCollum"
+  - title: "Stars Scholarship Fund: Artist Bio"
+    url: "https://starsscholarship.org/artistbio/"
+  - title: "discogs.com"
+    url: "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+  - title: "randysrecords.com"
+    url: "https://randysrecords.com/UPC/859723317335"
   - title: "Wikipedia: Parker McCollum discography"
     url: "https://en.wikipedia.org/wiki/Parker_McCollum_discography"
-  - title: "holler.country: Parker McCollum"
-    url: "https://holler.country/news/breaking/parker-mccollums-hell-of-a-year-and-i-cant-breathe-are-certified-gold/"
+  - title: "Wikipedia: Parker McCollum"
+    url: "https://en.wikipedia.org/wiki/Parker_McCollum"
 recordedAt:
   - studio: "Cedar Creek Studio"
     city: "Austin"
     state: "Texas"
-    country: "United States"
+    country: "USA"
     source: "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
 aiGenerated: true
 ---
-"I swore that I'd never leave again, and I lied." Parker McCollum drops that line into the second verse of **Hell of a Year** and doesn't explain it. The lie just sits there, owned, next to a heart that's out of love and a refrain that keeps calling the whole stretch of time a hell of a year, as if naming the weather could stand in for an apology.
+**Hell of a Year** turns on a hedge. "I could've been right / Was probably wrong," Parker McCollum sings, and the second line refuses to commit even to its own guilt. It's the sound of someone who knows the answer and still can't quite say it out loud. That half-step back from a full confession gave the album its title, and it's the emotional key to the whole record.
 
-The song came last. McCollum took six weeks off at the end of 2015 to write the songs that became *Probably Wrong*, most of them circling the end of a two-year relationship he blamed on choosing music and the road over her. He wrote this one at 3 a.m. in a Whataburger parking lot, reworking a line that had opened another song, "I Can't Breathe." That setting suits a narrator who spends the whole song wishing he could go home.
+The songs on *Probably Wrong* circle a two-year relationship that ended, and McCollum blamed himself for it: he chose music and the road over her. This one he wrote last, at 3 a.m. in a Whataburger parking lot, at the end of a six-week writing stretch he called the lowest point of that time. You can hear the hour in it. The verses are short, blunt and tired. He admits he swore he'd never leave again, and that he lied, and he doesn't dress the lie up. The third verse is the most honest picture of a relationship going sour, two people numbing out in different ways, one smoking, the other drinking, and then the line that hurts most: "I love this home but now I hate this house." The place is the same. What it holds has changed. He still loves the life they built and can't stand being inside it, and the song leaves both feelings standing.
 
-What makes it land is how the narrator's feelings refuse to line up. He admits he's the one who broke his word, then describes being let go as the weight of the world lifting, which is self-justification and relief tangled together. The best line is the meanest and the saddest at once: "You can't sleep alone, and you ain't sleepin' with me." It isn't really an accusation. It's jealousy and loneliness, both of them his, coming out as one sentence. In the third verse he smokes and she drinks, two people numbing the same wound in their own ways, and then comes the split at the center of the song: "I love this home but now I hate this house." The life was worth having. The place where it fell apart can't be lived in anymore.
+Self-justification and regret sit next to each other the whole way. The line about who he was and who he was going to be can read as a man who outgrew the relationship, or as one who failed to become who he promised. McCollum doesn't pick. The refrain does the rest, repeated until "hell of a year" stops sounding like a figure of speech and starts sounding like a person trying to sum up something too big to sum up.
 
-The opening question, "How did you see," gives her credit for seeing who he'd become before he did. And the hedge of "probably wrong" is the point. The same words give the album its title, and he can't even commit to his own guilt.
+The sound stays out of the way. There are no drums, just steel-string acoustic guitar, fingerpicked and lightly strummed at a slow ballad pace, with a warm pad and faint swells sitting low underneath. McCollum's voice carries it: a twangy, raspy lead with no harmonies to soften it. He lets held high notes ring out with vibrato and a wash of reverb, then moves to a close, dry, almost spoken register with a catch of vocal fry. That contrast matters. The big note sounds like the feeling, and the quiet talk around it sounds like the man explaining himself.
 
-It's a Texas record through and through: an independent Austin release, made at Cedar Creek Studio with sessions that started on Valentine's Day, co-produced by McCollum and Lloyd Maines, the Grammy-winning Texas veteran credited across the album on steel guitar, dobro, mandolin, and baritone and acoustic guitar. It sits in the Red Dirt singer-songwriter tradition of plain confession, with folk and alt-country leanings. The song reached No. 14 on the Texas Regional chart and has since gone Gold, which suggests plenty of people recognized the year he was describing.
+The album was recorded at Cedar Creek Studio in Austin with Lloyd Maines, the veteran Texas producer and steel player, who co-produced with McCollum. That sets the song squarely in the Texas singer-songwriter tradition of saying the hard thing plainly over very little, before McCollum's later turn toward the Nashville major-label sound. As the album's closer, it works as a final accounting.
 
-It sticks because it lets you hold someone's guilt and their self-defense in the same breath, and admit that both are true.
+It sticks because it lets you admit fault without fully surrendering, and you come away knowing "probably" is the most human word in the song.

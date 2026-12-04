@@ -1,172 +1,200 @@
 {
   "spotifyId": "3DJTbwk7xknFKSXYC9wsbo",
-  "reviewedAt": "2026-12-04T00:55:16.467Z",
+  "reviewedAt": "2026-12-04T01:37:27.899Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/15144548"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Arrangement & Instrumentation:** \nThe excerpt begins as a purely unaccompanied solo vocal. Near the end, a steel-string acoustic guitar enters with rhythmic, percussive chord strumming to establish a full accompaniment.\n\n**Tempo & Groove:** \nStarts in unmetered free time (rubato), dictated entirely by the vocal phrasing. It shifts into a steady, mid-tempo groove once the acoustic guitar enters with a rhythmic strumming pattern.\n\n**Vocals:** \nA single vocal track with no audible harmonies. The vocal delivery moves between a low, resonant chest register with wide vibrato and higher, strained, slightly raspy belted notes with dynamic swells. Breaths and mouth sounds are clearly audible between phrases.\n\n**Production:** \nIntimate, organic, and relatively raw. The vocal features close-mic presence paired with a subtle, warm room reverb. The incoming acoustic guitar sounds crisp, dry, and centrally placed in the mix.\n\nPass 2:\n- **Instruments & Arrangement:** The excerpt begins entirely a cappella with solo vocals. Near the end, an acoustic guitar enters playing rhythmic strums alongside a sharp, dry percussive beat (resembling a foot stomp or wood rim strike), abruptly shifting the track into an accompanied arrangement.\n- **Tempo & Groove:** Starts in free time (rubato) with no underlying beat or pulse. A slow, steady tempo is established only upon the entrance of the guitar and percussion.\n- **Vocals:** A single lead vocal in a lower/mid register. Delivery features sustained vowel notes, pitch slides, natural vibrato at the ends of phrases, and occasional low vocal fry. No vocal harmonies are present.\n- **Production:** Organic, minimally produced, and raw. The vocal has prominent room reverb that decays in the silences between phrases, while the incoming guitar and percussive strike sound dry, up-front, and close-mic'd.\n\nPass 3:\n- **Instruments:** Solo voice for the majority of the excerpt. An acoustic guitar enters near the end, strumming a rhythmic chord progression alongside percussive handclaps.\n- **Tempo & Groove:** Begins completely freeform and rubato with no beat. Establishes a steady, mid-tempo acoustic groove once the guitar and claps enter.\n- **Vocals:** Unaccompanied lead voice with no backing harmonies. Highly dynamic delivery shifting between a resonant, gravelly low chest register and high, breathy falsetto leaps with sustained vibrato and pitch slides. \n- **Arrangement:** Sparse and minimalist. Starts entirely a cappella; rhythmic acoustic guitar and handclaps enter simultaneously toward the end of the clip, introducing the song's pulse.\n- **Production:** Intimate, raw, and organic aesthetic. The vocal is captured relatively close-mic'd with moderate natural room reverb, lacking heavy compression or modern synthetic processing.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"Places\" and \"Finding Peace\" were released together as a two-track single on January 20, 2015, with a 5:57 runtime for \"Places\". The release is credited to the label You Me & Apollo.",
+        "claim": "\"Places\" is a 5:57 track on the two-song single \"Places / Finding Peace\" by You Me & Apollo, released January 20, 2015 (℗ 2015 You Me & Apollo).",
         "source": "https://music.apple.com/us/album/places-finding-peace-single/947882904"
       },
       {
-        "claim": "An official music video for \"Places\" was released.",
-        "source": "https://www.shazam.com/song/947882914/places"
+        "claim": "Brent Cowles is credited as songwriter on \"Places\" (You Me and Apollo, Jan 20, 2015).",
+        "source": "https://credits.muso.ai/profile/86faa5de-e2f8-4db7-85f2-f4955f3dde15"
       },
       {
-        "claim": "You Me & Apollo performed \"Places\" on Audiotree Live on September 9, 2014, before the single came out.",
-        "source": "https://www.youtube.com/watch?v=brZq8IM2pE4"
-      },
-      {
-        "claim": "Audiotree Live sessions are recorded at the company's in-house studio in Chicago.",
-        "source": "http://www.lornebehrman.com/audiotree"
-      },
-      {
-        "claim": "You Me & Apollo began as a solo project of Brent Cowles in 2007 in Fort Collins, Colorado. It later grew into a five-member band.",
-        "source": "http://www.kexp.org/read/2014/09/24/song-of-the-day-you-me-apollo-dont-sleep-for-free/"
-      },
-      {
-        "claim": "The band announced on Dec. 1, 2014 that it would break up after a farewell show at Hodi's Half Note on Dec. 20. The single came out about a month after that show.",
+        "claim": "The single came out weeks after the band announced its breakup. On Dec. 1, 2014 the Fort Collins group said it would split after a farewell show at Hodi's Half Note on Dec. 20.",
         "source": "https://www.cpr.org/2014/12/08/three-notable-colorado-bands-call-it-quits/"
       },
       {
-        "claim": "Drummer Tyler Kellogg said the members had different ideas about how to run the band's business. He said the breakup came from that disagreement.",
-        "source": "https://www.cpr.org/2014/12/08/three-notable-colorado-bands-call-it-quits/"
-      },
-      {
-        "claim": "The band's previous album, Sweet Honey (May 2014), was produced and engineered by Jeff Powell at Ardent Studios in Memphis, Tennessee. The musicians were Tyler Kellogg, Jonathan Alonzo, Morgan Travis and others.",
-        "source": "https://thebandmom.com/2014/06/14/you-me-apollo-sweet-honey-is-tearing-up-top-200-radio-now/"
-      },
-      {
-        "claim": "Cowles has described the band's sound as increasingly shaped by soul and Motown. He said his song skeletons turn groovy once drummer Tyler Kellogg lays down a beat.",
+        "claim": "You Me & Apollo started as the solo project of Brent Cowles, who recorded songs in a rented basement room when he was seventeen.",
         "source": "https://www.westword.com/music/brent-cowles-and-tyler-kellogg-of-you-me-and-apollo-on-the-influence-of-soul-and-motown-5679102/"
       },
       {
-        "claim": "After the breakup, Brent Cowles launched a solo career. He performed in the CPR Performance Studio in 2016.",
+        "claim": "The band played its first show as a full band on July 13, 2011, at Hodi's Half Note in Fort Collins. Before that, Cowles had performed as a solo artist under the name.",
+        "source": "https://www.westword.com/music/quickly-rising-colorado-band-you-me-and-apollo-is-breaking-up-6044923/"
+      },
+      {
+        "claim": "The band's second full-length album, Sweet Honey (May 9, 2014), was produced and engineered by Jeff Powell at Ardent Studios in Memphis, TN. The band raised over $20,000 through a community funding campaign to cover recording costs.",
+        "source": "https://thebandmom.com/2014/06/14/you-me-apollo-sweet-honey-is-tearing-up-top-200-radio-now/"
+      },
+      {
+        "claim": "The Sweet Honey lineup was Brent Cowles (vocals/guitar), Tyler Kellogg (drums), Jonathan Alonzo, Morgan Travis and Dave Cole.",
+        "source": "https://youmeandapollo.bandcamp.com/track/i-dont-want-to-be-loved"
+      },
+      {
+        "claim": "In 2014 the band released Sweet Honey, played the main stage at SnowBall Music Festival, and won a national award for the song \"I Don't Want to Be Loved\".",
+        "source": "https://www.cpr.org/2014/12/08/three-notable-colorado-bands-call-it-quits/"
+      },
+      {
+        "claim": "Cowles said the band had been writing and touring for eight years. In that time it sold out Red Rocks, got a publishing deal and wrote music for a major movie.",
+        "source": "https://www.cpr.org/2014/12/08/three-notable-colorado-bands-call-it-quits/"
+      },
+      {
+        "claim": "Cowles began as a solo act in 2007 with the EP How To Swim, How To Rot. After the 2014 breakup he went solo under his own name and signed to Denver's Greater Than Collective.",
         "source": "https://www.cpr.org/2016/05/05/brent-cowles-returns-after-you-me-apollo-to-launch-his-solo-career/"
       }
     ],
-    "lineage": "The band sits in the Fort Collins, Colorado roots, Americana and indie-rock scene, with doo-wop, soul and alt-country influences.",
+    "lineage": "The band was a Fort Collins, Colorado act playing roots rock, blues, soul and Americana with Motown influences.",
     "genres": [
-      "indie rock",
+      "roots rock",
       "americana",
-      "soul"
+      "indie rock"
     ],
     "recordedAt": []
   },
-  "draft": "**Places** opens on a posture before it gets to a story: a kid holding his head the way a preacher's kid is supposed to, told not to look down, not to make a sound. Two lines later the head becomes a gun, and the lesson becomes the wound. \"Then I let him down,\" You Me and Apollo sing, and the whole song spends its length trying to live with that sentence.\n\nWhat follows is a runaway's ledger. The narrator falls south, flees, admits to not being cut out for the life laid out for him, and blames it on a cloth switched \"accidentally,\" a sly bit of clergy language that makes failure sound like a laundry mix-up. That's the self-justification. The pain sits right next to it in the family portrait that becomes the chorus: \"My mother's got heart but her back can't rest,\" and a brother who found God and a fire in his chest. Those are the people who stayed and kept faith, and the narrator measures himself against both without saying so. He doesn't ask forgiveness. He asks, over and over, \"Save my spot for a good one,\" a plea that works two ways: hold my place at the table, and hold it for the better person I might still become.\n\nThe second verse brings money into it. Collections are calling, and what got spent was \"our sweet honey,\" later \"all our honey.\" The phrase shares its name with the band's previous album, *Sweet Honey*, made in Memphis at Ardent Studios with producer Jeff Powell, back when Brent Cowles was talking about his song sketches turning toward soul and Motown once drummer Tyler Kellogg found a beat. Whatever the line means to them, in the song it's sweetness sold off to cover a debt.\n\nThe lyrics also show the shape of the ending. The verses fall away and the family couplet gets cut down to its bones, mother's got heart, brother found god, again and again, until only the unfinished \"If you're taking one down\" is left hanging. Nothing resolves. The mother still can't rest. The narrator still isn't cut out.\n\nThe timing adds a shadow. The band, which began as Cowles's solo project in Fort Collins, Colorado, before growing to five members, had already played \"Places\" on Audiotree Live in Chicago that September. In December they announced they were breaking up, played a farewell show at Hodi's Half Note, and put the single out about a month later. Kellogg pinned the split on disagreements over the business. So a song about leaving home and hoping the door stays open arrived after the door had closed.\n\nIt sticks because it lets you hold guilt and longing in the same breath, the way you do when you love the people you ran from and still can't go back.",
+  "draft": "A preacher's kid learns two postures early, and **Places** names both: the bowed head, and the gun. \"I hold my gun like a preacher's son,\" Brent Cowles writes, and the next breath admits the father taught it and the son let him down. The song is a confession by someone who was handed a script, read it wrong, and ran. He fell south, he says, ran like hell out, and he can only explain the failure as a mix-up: he must have been cut from a different cloth by accident. That word, accidentally, carries a lot of guilt and a little bit of relief.\n\nWhat the narrator can't stop circling is the family he left standing. \"My mother's got heart but her back can't rest.\" It's a line about love and wear in the same body, and it doesn't pick between them. Then the brother, who found god and a fire in his chest, the son who stayed on script. There's no bitterness toward him, only distance. The refrain, \"Save my spot for a good one,\" sounds like a request and a dodge at once. Hold my place, because I'm not ready to be the one you wanted.\n\nThe second verse turns to money. Collections are calling, the bank account is drained, and the narrator has spent and finally sold \"our sweet honey.\" Sweet Honey was the title of the band's second album, made at Ardent Studios in Memphis on more than $20,000 raised from fans. The echo is hard to miss, and it gives the debt a \"we\" that the first verse doesn't have. This single arrived weeks after the Fort Collins band announced it was done. The song never says it's about that, but the lines about letting people down and asking them to keep a spot open land differently given the timing.\n\nThe sound matches the confession. The voice stands alone and unaccompanied, in free time, a single track with no harmonies, recorded close in a room whose reverb hangs in the gaps. It sits in a low, resonant chest register with gravel at the edges and vibrato on the held vowels, then slides and leaps into higher, rawer notes. When the acoustic guitar comes in strumming, with a dry percussive hit beside it, the free time locks into a steady groove. The band's roots-and-soul grounding is there, but the church in the lyrics comes through in that bare voice before any band.\n\nYou keep coming back to it because the song lets someone be ashamed and still ask to be loved, and doesn't make them choose.",
   "factCheck": [
     {
-      "claim": "The song opens with the line about holding one's head like a preacher's kid, told not to look down or make a sound.",
+      "claim": "Brent Cowles writes the song",
       "verdict": "supported",
-      "note": "Matches the lyrics. 'A kid' and 'his' were rephrased so no gender or age is assumed for the narrator."
+      "note": "Cowles is credited as songwriter on \"Places\"."
     },
     {
-      "claim": "Two lines later the head becomes a gun.",
+      "claim": "Quote: \"I hold my gun like a preacher's son\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The next breath admits the father taught it and the son let him down",
       "verdict": "corrected",
-      "note": "The gun line comes three lines after the first line, so this now says 'a few lines later'."
+      "note": "The lyrics say \"He showed me how / Then I let him down\" and never name a father. Reworded as a reading, not a stated fact."
     },
     {
-      "claim": "\"Then I let him down,\" You Me and Apollo sing",
+      "claim": "He fell south, ran like hell out; cut from a different cloth by accident",
       "verdict": "supported",
-      "note": "Exact lyric. Artist name matches the metadata."
+      "note": "Matches \"I fell south, ran like hell out\" and \"I ain't cut out must've switched a cloth / Accidentally\"."
     },
     {
-      "claim": "The narrator falls south, flees, says he isn't cut out, and blames a cloth switched \"accidentally\".",
+      "claim": "Quote: \"My mother's got heart but her back can't rest.\"",
       "verdict": "supported",
-      "note": "Matches 'I fell south, ran like hell out', 'I ain't cut out must've switched a cloth / Accidentally'. The clergy and laundry readings are interpretation. 'Him' was removed to avoid assuming gender."
+      "note": "Exact match."
     },
     {
-      "claim": "The people who stayed and kept faith (mother and brother).",
+      "claim": "Brother found god and a fire in his chest",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "Refrain \"Save my spot for a good one\"",
+      "verdict": "supported",
+      "note": "Exact match."
+    },
+    {
+      "claim": "Collections calling, narrator spent and sold \"our sweet honey\"",
+      "verdict": "supported",
+      "note": "Lyrics: \"Collections calling my bank account\", \"I done spent on our sweet honey\", \"I sold all our honey\". \"Second verse\" changed to \"next section\" and \"drained\" dropped as unsupported detail."
+    },
+    {
+      "claim": "Sweet Honey was the band's second album, made at Ardent Studios in Memphis",
+      "verdict": "supported",
+      "note": "Matches the research."
+    },
+    {
+      "claim": "More than $20,000 raised from fans",
       "verdict": "corrected",
-      "note": "The lyrics don't say the mother kept faith or that they 'stayed'. Reworded to what the lyrics show: the narrator measures against them."
+      "note": "The research says a community funding campaign raised over $20,000. \"Fans\" is not stated, so it now says community funding campaign."
     },
     {
-      "claim": "\"My mother's got heart but her back can't rest,\" and a brother who found God and a fire in his chest.",
+      "claim": "Single arrived weeks after the Fort Collins band announced it was done",
       "verdict": "supported",
-      "note": "Matches the lyrics. The repeated refrain is shown by the lyrics' structure."
+      "note": "The breakup was announced Dec 1, 2014 and the single came out Jan 20, 2015."
     },
     {
-      "claim": "\"Save my spot for a good one\" is repeated over and over.",
+      "claim": "Voice alone and unaccompanied, in free time, single track, no harmonies, close-mic'd",
       "verdict": "supported",
-      "note": "Exact lyric, repeated many times."
+      "note": "All three passes agree."
     },
     {
-      "claim": "Collections are calling; \"our sweet honey\" was spent, later \"all our honey.\"",
-      "verdict": "supported",
-      "note": "Lyrics: 'I done spent on our sweet honey' and 'I sold all our honey'."
-    },
-    {
-      "claim": "The phrase shares its name with the band's previous album Sweet Honey, made in Memphis at Ardent Studios with producer Jeff Powell.",
-      "verdict": "supported",
-      "note": "Album (May 2014), studio, location and producer are all in the facts."
-    },
-    {
-      "claim": "Back when Cowles was talking about his song sketches turning toward soul and Motown once Kellogg found a beat.",
+      "claim": "Reverb hangs in the gaps",
       "verdict": "corrected",
-      "note": "'Back when' puts a date on the interview that the facts don't give, and the paraphrase blurred two statements. Reworded to what Cowles said: the sound is increasingly shaped by soul and Motown, and his song skeletons turn groovy once Kellogg lays down a beat."
+      "note": "All three passes mention room reverb, but only one says it decays in the silences. Reduced to room reverb."
     },
     {
-      "claim": "The lyrics fall away to the family couplet, repeated, until only \"If you're taking one down\" is left.",
-      "verdict": "supported",
-      "note": "Shown by the lyric structure; 'again and again' softened to match the repetition on the page."
-    },
-    {
-      "claim": "The band began as Cowles's solo project in Fort Collins, Colorado, and grew to five members.",
-      "verdict": "supported",
-      "note": "KEXP source."
-    },
-    {
-      "claim": "The band played \"Places\" on Audiotree Live in Chicago that September.",
-      "verdict": "supported",
-      "note": "Sept 9, 2014; sessions are recorded at Audiotree's Chicago studio. Year added for clarity."
-    },
-    {
-      "claim": "In December they announced they were breaking up, played a farewell show at Hodi's Half Note, and put the single out about a month later.",
+      "claim": "Low resonant chest register with gravel at the edges",
       "verdict": "corrected",
-      "note": "The facts support the Dec. 1 announcement of a Dec. 20 farewell show and a single about a month after. They don't confirm the show took place, so the wording now says it was announced."
+      "note": "Low resonant chest register is supported by two passes. Gravel is not firmly agreed, so it was dropped."
     },
     {
-      "claim": "Kellogg pinned the split on disagreements over the business.",
-      "verdict": "supported",
-      "note": "He said members had different ideas about running the band's business and the breakup came from that."
+      "claim": "Vibrato on held vowels, then slides and leaps into higher, rawer notes",
+      "verdict": "corrected",
+      "note": "Vibrato, pitch slides and higher strained notes are supported. \"Then\" implies sequence and \"leaps\" has one source, so both were removed."
     },
     {
-      "claim": "The song arrived after the door had closed; it sticks because it lets you hold guilt and longing together.",
+      "claim": "Guitar comes in strumming with a dry percussive hit; free time locks into steady groove",
+      "verdict": "corrected",
+      "note": "Acoustic guitar, percussion and a steady groove are agreed. \"Dry percussive hit\" is not (stomp, rim strike, handclaps), so it now says percussion."
+    },
+    {
+      "claim": "The band's roots-and-soul grounding is there in the sound",
+      "verdict": "removed",
+      "note": "A genre claim about the sound isn't backed by the listening notes."
+    },
+    {
+      "claim": "The church in the lyrics comes through in that bare voice",
       "verdict": "supported",
-      "note": "Interpretation resting on supported facts."
+      "note": "Critic's interpretation, kept."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.3413,
+    "totalUsd": 0.3608,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00366525,
+        "detail": "887 in / 800 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.003774,
+        "detail": "887 in / 829 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0050565,
+        "detail": "887 in / 1171 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.24117,
-        "detail": "87420 in / 1633 out / 5 searches"
+        "usd": 0.23571599999999998,
+        "detail": "83958 in / 1780 out / 5 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.048044,
-        "detail": "2916 in / 1819 out"
+        "usd": 0.061384,
+        "detail": "4121 in / 2245 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.052092,
-        "detail": "4056 in / 4398 out"
+        "usd": 0.051184,
+        "detail": "5177 in / 4083 out"
       }
     ]
   }

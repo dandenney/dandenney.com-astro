@@ -8,37 +8,43 @@ spotifyUrl: "https://open.spotify.com/track/0IAuU49bpY24saPlYBoMDG"
 spotifyId: "0IAuU49bpY24saPlYBoMDG"
 albumArt: "https://i.scdn.co/image/ab67616d0000b2738c17fa397a2245b8171a5216"
 duration: 189082
-genres: ["hip-hop", "r&b", "jazz rap"]
+genres: ["hip-hop", "jazz rap", "neo-soul"]
 pubDate: "2026-12-04"
-tags: ["mick-jenkins", "hip-hop", "r-and-b", "jazz-rap", "2021"]
+tags: ["mick-jenkins", "hip-hop", "jazz-rap", "neo-soul", "2021"]
 pipeline: "lately"
 sources:
   - title: "themickjenkins.bandcamp.com: Client Challenge"
     url: "https://themickjenkins.bandcamp.com/track/gucci-tried-to-tell-me"
+  - title: "Audiomack: Elephant in the Room by Mick Jenkins: Listen on Audiomack"
+    url: "https://audiomack.com/mickjenkins/album/elephant-in-the-room"
+  - title: "eLyrics.net: GUCCI TRIED TO TELL ME Lyrics - MICK JENKINS"
+    url: "https://www.elyrics.net/read/m/mick-jenkins-lyrics/gucci-tried-to-tell-me-lyrics.html"
   - title: "Wikipedia: Elephant in the Room (album)"
     url: "https://en.wikipedia.org/wiki/Elephant_in_the_Room_(album)"
   - title: "HotNewHipHop: Mick Jenkins Is Lost In The Sauce On \"Gucci Tried To Tell Me\""
     url: "https://www.hotnewhiphop.com/364238-mick-jenkins-is-lost-in-the-sauce-on-gucci-tried-to-tell-me-new-song"
   - title: "thissongissick.com"
     url: "https://thissongissick.com/post/mick-jenkins-elephant-in-the-room/"
+  - title: "Magnetic Magazine: Album Review: Mick Jenkins - Elephant in the Room"
+    url: "https://magneticmag.com/2021/11/album-review-mick-jenkins-elephant-in-the-room/"
   - title: "brooklynvegan.com"
     url: "https://www.brooklynvegan.com/mick-jenkins-announces-new-album-elephant-in-the-room-shares-contacts/"
   - title: "Vocalo: Mick Jenkins Directs the Conversation with 'Elephant in the Room'"
     url: "https://vocalo.org/mick-jenkins-elephant"
-  - title: "Parle Mag: [LISTEN] Mick Jenkins Reveals 'Elephant In The Room' Album"
-    url: "https://parlemag.com/2021/10/listen-mick-jenkins-elephant-in-the-room-album/"
-  - title: "Wikipedia: The Patience"
-    url: "https://en.wikipedia.org/wiki/The_Patience"
+  - title: "Our Generation Music: Mick Jenkins speaks on the ‘Elephant In The Room’ on new album"
+    url: "https://ourgenerationmusic.com/news/mick-jenkins-wants-to-talk-about-the-elephant-in-the-room-on-his-new-album/"
+  - title: "Wikipedia: Mick Jenkins"
+    url: "https://en.wikipedia.org/wiki/Mick_Jenkins"
 aiGenerated: true
 ---
-Gucci Mane meant it as a warning. In a 2013 Noisey Raps interview he cautioned about getting lost in the sauce. Mick Jenkins takes that phrase and turns it into a confession of happy surrender on **Gucci Tried to Tell Me**: "Lost in the sauce and that sauce is yours." He knew the risk, the title admits it, and he went back for more anyway. "I double dipped," he says. That's the whole emotional setup in one hook. The song is about being warned and choosing to fall regardless.
+The hook borrows from Gucci Mane's 2013 Noisey Raps interview, the "lost in the sauce" line. Mick Jenkins takes it and points it at one person. On **Gucci Tried to Tell Me**, the sauce belongs to her, and he admits he double dipped. The title works as a shrug and a confession: someone warned him, and he went in anyway.
 
-Jenkins, Alabama-born and Chicago-raised, has been a staple of lyrical, jazz-inflected hip-hop since the early 2010s, and the writing here is dense with wordplay. But the play keeps tipping into something softer. "I'm no Randy Moss, but I'm catching feels one day" is a joke built on a football image, and it's also an admission slipped in sideways, the way people confess things they aren't sure they should say out loud. Elsewhere he calls his heart a kamikaze and says she stole his soul. He wasn't even smoking strong, he says, and still he's gone. The bravado and the helplessness sit in the same bar, and neither cancels the other.
+What makes the song stick is how much worry is packed into a love song this relaxed. Jenkins says he has no facade and can't change course, then raises the stakes right away: "A titanic lost, if we lose this vibe." That's a man calling a mood the whole ship. He calls his heart a kamikaze. He jokes that he's no Randy Moss but he's catching feels anyway, which plays the fall down while still admitting to it. The lines that land hardest are the humble ones. He'll be "By her side or in her shadows," and he doesn't seem to mind which. Pride and surrender sit in the same breath, and the song doesn't sort them out.
 
-What makes the infatuation believable is how ordinary its pictures are. Staying in, putting on Blu-rays, blending a smoothie, playing Ella Mai and imagining being boo'd up, all of it on an ordinary Tuesday. Names and puns pile up as he reaches for ways to say she's got him: Kool-Aid, Kool G, Al B. One critic singled out Jenkins' singing on this track as a gorgeous alto, and singing a feeling like this one is its own kind of exposure.
+The domestic details make the feeling real. They stay in, watch Blu-rays, blend smoothies, and play Ella Mai, and he calls it just a Tuesday. The romance lives in ordinary days. He says she got him gone when he wasn't even smoking strong, which is the whole thesis said plainly. Then the last lines turn: "Flag on the play I'm moving on," before the hook comes back once more. Maybe it's a retreat, maybe a bluff. Either way, he ends up lost in the sauce again.
 
-Context matters. Jenkins described *Elephant in the Room*, his third studio album, as an attempt to say unspoken things: the estrangement from his father, friendships that changed, the simple act of admitting he needs help. He recorded almost nothing for most of the pandemic, then felt the songs come out of him in June, and he wanted a different production focus than the producers he'd long relied on. lophiile produced this one. Next to those heavier admissions, this is the lighter one, though it's still an admission: someone has him, and he can't pretend otherwise.
+lophiile's beat is soft as a couch cushion. Warm Rhodes-style chords sit over a deep, rounded bassline, with a crisp snare on the backbeat and closed hi-hats keeping a laid-back, mid-tempo swing. Jenkins slips between a low, half-sung line and a fast, tightly enunciated rap, his deep voice close and dry, with no harmonies stacked around it. The calm groove against the busy rhymes matches the lyric: the body is relaxed while the mind races.
 
-Near the end, he says, "Flag on the play I'm moving on." He doesn't explain it. It might be a joke. It might be the warning finally landing. The song lets the swoon and the doubt stand together.
+Jenkins started going to open mics at Young Chicago Authors at 17, and that poet's ear for internal rhyme is all over this verse. It sits comfortably in the jazz-inflected Chicago lyrical tradition he came out of. He told Vocalo that these songs all came out of him in June 2021, after a pandemic stretch without recording, and that he wanted to move away from his usual group of producers. On an album about unspoken truths, including his relationship with his father, this track sits in the softer middle stretch, where the hard truth is simply that he's gone on somebody.
 
-It sticks because you can hear someone who knows exactly how this could go wrong, and loves the feeling too much to stop.
+It sticks because it lets you hear a person bracing for heartbreak while still leaning all the way in.

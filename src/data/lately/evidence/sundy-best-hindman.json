@@ -1,61 +1,61 @@
 {
   "spotifyId": "2Yf0pyviYpntBXnLEhqfIr",
-  "reviewedAt": "2026-12-04T01:01:13.606Z",
+  "reviewedAt": "2026-12-04T01:34:45.017Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/9084220"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Instruments & Playing Style:**\n- Acoustic guitar: Strummed in an open, rhythmic folk/country style, featuring low-bass note emphasis followed by full chord strums. Unsure if a subtle foot tap or low percussion pulse is present.\n\n**Tempo & Groove:**\n- Slow-to-mid tempo (around 70–75 BPM). \n- Steady, unhurried 4/4 acoustic groove with a slight swing/lilt.\n\n**Vocals:**\n- Lead vocal: Raspy, throaty timbre with noticeable gravel and nasal twang. \n- Delivery: Sustained phrasing at line ends with natural vibrato; dynamic, conversational phrasing.\n- Harmonies: None; solo vocal throughout.\n\n**Production:**\n- Raw, intimate, and organic aesthetic.\n- Close-mic capture with minimal processing; subtle, warm room reverb on the vocal. \n- Unpolished, live-in-the-room texture.\n\n**Arrangement:**\n- Begins with a brief acoustic guitar chord progression.\n- Solo lead vocal enters and carries the melody over continuous acoustic guitar accompaniment.\n- Sparse arrangement throughout; no other instruments or vocal layers enter or drop out within the excerpt.\n\nPass 2:\n**Instrumentation:**\n* Acoustic guitar: played with rhythmic picking and strumming, featuring prominent low bass notes followed by ringing chord strums.\n* Percussion: a low, muted bass drum or foot-stomp pattern providing a simple downbeat pulse.\n\n**Tempo & Groove:**\n* Slow-to-medium tempo.\n* Steady, unhurried, grounded folk/country pulse.\n\n**Vocals:**\n* Solo lead vocal; no backing vocals or harmonies present.\n* Timbre is raspy, throaty, and resonant with pronounced regional twang.\n* Delivery is measured and sustained, holding long vowels across the ends of melodic phrases.\n\n**Production:**\n* Organic, raw, live-in-room feel rather than heavily polished or layered.\n* Medium natural room reverb applied to both the acoustic guitar and the vocal.\n* Warm, direct capture with clear separation between guitar, vocal, and low-end stomp.\n\n**Arrangement:**\n* Starts with unaccompanied solo acoustic guitar.\n* Vocal and low percussion pulse enter together early in the excerpt.\n* The arrangement remains minimal and static throughout the rest of the clip, maintaining just guitar, vocal, and percussion without further additions.\n\nPass 3:\n**Instrumentation & Groove**\n* Steel-string acoustic guitar: Played with rhythmic strumming, alternating bass-note picking, and percussive accents.\n* Subtle low-end thump: Steady, soft beat beneath the guitar (unsure if foot stomp, guitar body strike, or kick drum).\n* Tempo: Mid-tempo, relaxed pulse with an acoustic Americana/country swing.\n\n**Vocals**\n* Lead vocal: Solo, upfront in the mix; raspy, gritty, and chest-resonant timbre with vocal fry and a pronounced regional drawl.\n* Delivery: Sustained vowel extensions at phrase ends; deliberate, unhurried cadence.\n* Harmonies: None present in this excerpt.\n\n**Production & Texture**\n* Room/Acoustics: Intimate and raw, featuring a clean, dry close-mic capture with minimal, transparent room reverb. \n* Texture: Organic, warm, and live-in-the-room feel with high dynamic clarity and zero heavy processing.\n\n**Arrangement**\n* Acoustic guitar establishes the chordal groove alone.\n* Lead vocal enters over the established rhythm.\n* Sparse, two-element structure remains constant with no additional instrument entries, major builds, or dropouts throughout the excerpt.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"Hindman\" is track 12 on Sundy Best's album Almar Sky. It runs 4:36 and was released December 16, 2016.",
-        "source": "https://www.deezer.com/us/track/2452866385"
-      },
-      {
-        "claim": "Deezer credits Nick Jamerson and Kris Bentley as the composers of \"Hindman\".",
-        "source": "https://www.deezer.com/us/track/2452866385"
-      },
-      {
-        "claim": "Almar Sky came out on the ALMAR label, which is the ℗/© holder, and is a 12-track album running about 49 minutes.",
+        "claim": "\"Hindman\" is track 12 on Sundy Best's album Almar Sky, released December 16, 2016, and runs 4:36.",
         "source": "https://uk.7digital.com/artist/sundy-best/release/almar-sky-6053618"
       },
       {
-        "claim": "Wikipedia lists Almar Sky as a December 16, 2016 release on ALMAR, issued as a music download.",
-        "source": "https://en.wikipedia.org/wiki/Sundy_Best"
+        "claim": "Deezer credits \"Hindman\" to Nick Jamerson and Kris Bentley as composers.",
+        "source": "https://www.deezer.com/us/track/2452866385"
       },
       {
-        "claim": "The song's lyrics are a first-person story about heading to the town of Hindman for a night out to see a woman named Anna. They mention a diner owned by her Aunt Bonnie and life after war and wine.",
+        "claim": "Almar Sky was released on the ALMAR label, and ALMAR holds the ℗ and © lines.",
+        "source": "https://uk.7digital.com/artist/sundy-best/release/almar-sky-6053618"
+      },
+      {
+        "claim": "The lyrics of \"Hindman\" are about heading to Hindman for a night out to see a girl named Anna. The narrator describes a search for something missing after war and drinking, and a diner owned by her Aunt Bonnie.",
         "source": "https://www.shazam.com/song/1707359867/hindman"
       },
       {
-        "claim": "Sundy Best is a country duo of Nicholas Jamerson and Kris Bentley from Prestonsburg, Kentucky. Jamerson sings and plays guitar, and Bentley plays cajón.",
+        "claim": "Sundy Best uploaded an official YouTube audio video for \"Hindman\" from Almar Sky, tagged #kinfolk.",
+        "source": "https://www.youtube.com/watch?v=H5ePA48YmIQ"
+      },
+      {
+        "claim": "Whiskey Riff listed \"Hindman\" among its picks of Sundy Best classics. It described Almar Sky as the duo's last album before 2023's Feel Good Country.",
+        "source": "https://www.whiskeyriff.com/2023/01/28/sundy-best-reveal-tracklist-for-upcoming-album-feel-good-country/"
+      },
+      {
+        "claim": "Sundy Best are Nicholas Jamerson and Kris Bentley of Prestonsburg, Kentucky. They have been friends since elementary school and formed the duo in 2010.",
+        "source": "https://centerstagemag.com/article/1547/Lucy-and-Ethel-Go-To-Bulls-Bands--Barrels-with-Sundy-Best"
+      },
+      {
+        "claim": "The duo's sound is built on Jamerson's acoustic guitar, Bentley's cajón and their vocal blend. It mixes country, Appalachian folk, bluegrass, rock, soul and R&B.",
+        "source": "https://centerstagemag.com/article/1547/Lucy-and-Ethel-Go-To-Bulls-Bands--Barrels-with-Sundy-Best"
+      },
+      {
+        "claim": "Sundy Best raised $15,000 on Kickstarter in December 2011 to fund their first studio album, Door Without a Screen. They later signed to E1 Music.",
         "source": "https://en.wikipedia.org/wiki/Sundy_Best"
       },
       {
-        "claim": "The two have been friends since elementary school. Their sound mixes country, Appalachian folk, bluegrass, rock, soul and R&B, built around Jamerson's acoustic guitar, Bentley's cajón and their vocal blend.",
-        "source": "https://centerstagemag.com/article/1547/Lucy-and-Ethel-Go-To-Bulls-Bands--Barrels-with-Sundy-Best"
-      },
-      {
-        "claim": "Sundy Best signed with eOne Music in 2013. Before Almar Sky they had released a deluxe edition of Door Without a Screen, plus Bring Up the Sun and Salvation City.",
-        "source": "https://centerstagemag.com/article/1547/Lucy-and-Ethel-Go-To-Bulls-Bands--Barrels-with-Sundy-Best"
-      },
-      {
-        "claim": "Rolling Stone reported that Almar Sky was released December 16, 2016. It noted that Jamerson and Bentley were both exploring solo projects around that time.",
-        "source": "https://www.rollingstone.com/music/music-country/see-sundy-bests-nicholas-jamersons-funky-new-veterans-day-117849/"
-      },
-      {
-        "claim": "Whiskey Riff calls Almar Sky the duo's last album before their 2020 reunion. It says the album closed a four-year run of four albums, a live album and several singles. It also lists \"Hindman\" among the duo's classics.",
-        "source": "https://www.whiskeyriff.com/2023/01/28/sundy-best-reveal-tracklist-for-upcoming-album-feel-good-country/"
+        "claim": "Almar Sky followed Door Without a Screen (deluxe), Bring Up the Sun and Salvation City. Sundy Best announced their break-up in March 2018.",
+        "source": "https://en.wikipedia.org/wiki/Sundy_Best"
       }
     ],
-    "lineage": "Sundy Best sits in the Appalachian and Eastern Kentucky roots scene, blending country, Appalachian folk, bluegrass and rock in a stomping back-porch duo sound.",
+    "lineage": "Sundy Best sit in the Kentucky Appalachian roots scene, a back-porch blend of country, Appalachian folk, bluegrass and rock.",
     "genres": [
       "country",
       "appalachian folk",
@@ -63,110 +63,158 @@
     ],
     "recordedAt": []
   },
-  "draft": "The narrator of **Hindman** walks into a diner run by his girl's Aunt Bonnie and is so nervous he spills beans down his clothes. That's the detail that sells the whole song. It's a love song about a man who has been through a war, and its key romantic moment is him wearing his supper in front of the family.\n\nSundy Best, the Eastern Kentucky duo of Nicholas Jamerson and Kris Bentley, friends since elementary school and both credited as writers here, built their name on country, Appalachian folk and bluegrass played close to the bone. \"Hindman\" sits squarely in that tradition of songs that name real places, and it treats a small Kentucky town the way older country songs treated a church. The refrain isn't \"thank God for Anna.\" It's \"Thank God for Hindman,\" gratitude aimed at the town itself: the drive-in shows, the beautician school she went to, the route numbers he rattles off to get there.\n\nThe heavy part comes in one line, and the song never explains it. He was searching for something \"From life after war and life after wine.\" Putting the two in a single rhyme, set side by side as equals, says a lot about where he's been without dwelling there. Then comes the bargain. He'd give up the cigarettes and the cursing if he could just hold her hand. It's the deal a man makes when he knows he's rough around the edges and isn't sure he deserves the girl. The beauty-school verse turns that worry into something sweet. He'll let her cut his hair, he'll try to sit still, but he admits he probably won't stop staring.\n\nThe last chorus is where the writing earns its keep. The search ends: \"'Til I wrangled your love and you gave into mine.\" \"Wrangled\" is a funny, honest verb, and the line makes the love go both ways. \"I'd give up\" becomes \"I swore off,\" so the promise has been kept. But the final line stays in the conditional, still \"if I could just hold your hand,\" as if winning her hasn't quite convinced him it's real. Relief and disbelief sit together, and the song leaves them that way.\n\n\"Hindman\" closes *Almar Sky*, the duo's last album before a long break, made while both men were working on solo projects. Fans count it among their classics, and it's easy to hear why. It sounds like home, written by people who know the roads.\n\nIt sticks because it lets you feel what grace looks like to someone who didn't expect any: a small town, a nervous dinner, and a girl who said yes.",
+  "draft": "A man walks into a diner to see a girl, and he's so jittery he dumps a plate on himself. \"I spilled beans on my clothes\" might be the least dignified line in **Hindman**, and it's the one that makes the song. Sundy Best could have written a straight courting song about a night on the town. Instead they let the narrator be clumsy in front of Aunt Bonnie, who owns the place, and that small humiliation tells you how much the visit matters.\n\nThe weight underneath comes in the chorus. The narrator has been \"thirstin' for somethin',\" and names where he looked: \"From life after war and life after wine.\" The line slides by on its rhyme, but it holds a whole history. He came home from a war and filled the gap with drinking, and neither one gave him what he needed. The song never says more about it. That silence is the point. He isn't asking anyone to understand the war. He's asking to hold a girl's hand.\n\nSo he bargains. He offers to quit smoking and clean up his dirty mouth, if he could just take Anna out. It's a boyish deal from someone who has clearly seen things that weren't boyish. The bridge stays small and local on purpose: drive-in shows, the beauty school Anna went to, a drive on 80 to 15 so she can cut his hair while he tries to sit still and can't promise he won't stare. Nobody writes that much detail about a place unless the place saved them.\n\nLook at the last chorus. \"'Til I wrangled your love and you gave into mine\" closes the search, and \"I'd give up\" becomes \"I swore off.\" He kept his word. But the next line is still \"if I could just hold your hand.\" Even with the girl won, the want hasn't gone anywhere. The gratitude and the old hunger sit right next to each other.\n\nThe sound matches how small and personal the story is. An acoustic guitar starts alone, hitting low bass notes before ringing out the full chord. A soft low thump keeps the downbeat. The voice is raspy and throaty, heavy with regional twang, and it leans on the long vowels at the end of each line, taking its time. There are no harmonies and no polish. It sounds like it was recorded in a room with the door shut.\n\nNick Jamerson and Kris Bentley, friends since elementary school in Prestonsburg, Kentucky, wrote it together. It comes from the back-porch Appalachian roots scene, where country, folk and bluegrass blend together. \"Hindman\" landed as track 12 on *Almar Sky*, the last album before the duo split in 2018. Whiskey Riff later counted it among their classics.\n\nYou come for the spilled beans and stay because, behind the joke, a man back from war has found the one town where he can finally sit still.",
   "factCheck": [
     {
-      "claim": "The narrator walks into a diner that her Aunt Bonnie owned and spills beans on his clothes.",
-      "verdict": "supported",
-      "note": "Matches the lyrics. 'Run by' changed to 'owned by' to match the lyric."
-    },
-    {
-      "claim": "He is a man who has been through a war.",
-      "verdict": "supported",
-      "note": "Read from the lyric 'life after war'. Kept as interpretation, worded closer to the lyric."
-    },
-    {
-      "claim": "He is 'wearing his supper in front of the family.'",
+      "claim": "The narrator walks into a diner and is so jittery he 'dumps a plate on himself.'",
       "verdict": "corrected",
-      "note": "'Supper' is not in the lyrics. Only beans and Aunt Bonnie's diner are. Reworded."
+      "note": "Lyrics say he was nervous and 'spilled beans on my clothes.' No plate is mentioned. Reworded to match."
     },
     {
-      "claim": "Sundy Best is the Eastern Kentucky duo of Nicholas Jamerson and Kris Bentley, friends since elementary school, both credited as writers.",
+      "claim": "Quote: \"I spilled beans on my clothes\"",
       "verdict": "supported",
-      "note": "Supported by the Wikipedia and Deezer credits, the Center Stage article, and the Eastern Kentucky lineage note."
+      "note": "Exact lyric."
     },
     {
-      "claim": "They built their name on country, Appalachian folk and bluegrass played 'close to the bone'.",
-      "verdict": "corrected",
-      "note": "The genre mix is supported, and rock and soul are also listed. 'Close to the bone' is a sound claim with no listening notes, and 'built their name' is unsupported. Dropped both."
-    },
-    {
-      "claim": "'Hindman' sits in a tradition of songs that name real places and treats a small Kentucky town the way older country songs treated a church.",
-      "verdict": "removed",
-      "note": "The genre-history claim is unsupported. The packet doesn't say the town is in Kentucky or that it is small. Replaced with a reading of the lyrics."
-    },
-    {
-      "claim": "The refrain is 'Thank God for Hindman', not 'thank God for Anna', and it names the drive-in shows, the beautician school she went to, and route numbers.",
+      "claim": "Aunt Bonnie owns the diner; the visit is a night on the town to see a girl (Anna)",
       "verdict": "supported",
       "note": "Matches the lyrics."
     },
     {
-      "claim": "'From life after war and life after wine' is a single rhyme.",
-      "verdict": "corrected",
-      "note": "The quote is exact, but war and wine don't rhyme. They are paired in one line. Changed 'rhyme' to 'line'."
-    },
-    {
-      "claim": "He'd give up the cigarettes and the cursing if he could hold her hand.",
+      "claim": "Quote: \"From life after war and life after wine\"",
       "verdict": "supported",
-      "note": "Paraphrase of the lyrics."
+      "note": "Exact lyric."
     },
     {
-      "claim": "He'll let her cut his hair, try to sit still, and probably won't stop staring.",
-      "verdict": "supported",
-      "note": "Matches the lyrics."
-    },
-    {
-      "claim": "Final chorus: 'Til I wrangled your love and you gave into mine'; 'I'd give up' becomes 'I swore off'; the final line stays conditional.",
-      "verdict": "supported",
-      "note": "Quotes are exact and match the lyric structure."
-    },
-    {
-      "claim": "'Hindman' closes Almar Sky.",
-      "verdict": "supported",
-      "note": "Track 12 on a 12-track album."
-    },
-    {
-      "claim": "Almar Sky was the duo's last album before a long break, made while both men were working on solo projects.",
-      "verdict": "corrected",
-      "note": "Supported: the last album before the 2020 reunion, and both were exploring solo projects around that time. 'Made while' overstated the timing, so it was softened."
-    },
-    {
-      "claim": "Fans count it among their classics.",
-      "verdict": "corrected",
-      "note": "Only one outlet lists it among the duo's classics. Rephrased to avoid claiming fan opinion."
-    },
-    {
-      "claim": "It sounds like home, written by people who know the roads.",
+      "claim": "Quote: \"thirstin' for somethin'\"",
       "verdict": "removed",
-      "note": "A sound claim with no listening notes, and the 'roads' biography is unsupported. Replaced with a lyric-based line."
+      "note": "Quote count trimmed to three lines. Paraphrased instead."
     },
     {
-      "claim": "Closing line: a small town, a nervous dinner, a girl who said yes.",
+      "claim": "He 'came home from a war' and filled the gap with drinking",
       "verdict": "corrected",
-      "note": "Scene is a diner, not a dinner, and 'small' is unsupported. Interpretation otherwise kept."
+      "note": "Lyrics only say 'life after war and life after wine.' Returning home is not stated. Softened to a reading of the line."
+    },
+    {
+      "claim": "He offers to quit smoking and clean up his dirty mouth if he could take Anna out",
+      "verdict": "supported",
+      "note": "Matches the chorus."
+    },
+    {
+      "claim": "A 'bridge' covers drive-in shows, beauty school, and 80 to 15",
+      "verdict": "corrected",
+      "note": "The lyrics don't show a bridge. Called it a later verse instead. Details (drive-in shows, beautician school, 80 to 15, haircut, staring) are supported."
+    },
+    {
+      "claim": "Quote: \"'Til I wrangled your love and you gave into mine\"; 'I'd give up' becomes 'I swore off'",
+      "verdict": "supported",
+      "note": "Exact lyric. The shift in wording is in the lyrics. The 'I'd give up' and 'I swore off' fragments are now paraphrased."
+    },
+    {
+      "claim": "Quote: \"if I could just hold your hand\"",
+      "verdict": "removed",
+      "note": "Quote count trimmed to three lines. Paraphrased instead."
+    },
+    {
+      "claim": "An acoustic guitar starts alone",
+      "verdict": "removed",
+      "note": "This is a claim about where something happens in the song. The excerpt's position is unknown."
+    },
+    {
+      "claim": "Guitar hits low bass notes before ringing chord strums",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "A soft low thump keeps the downbeat",
+      "verdict": "supported",
+      "note": "Passes 2 and 3 agree on a low thump or stomp. Pass 1 is unsure."
+    },
+    {
+      "claim": "Voice is raspy, throaty, with regional twang, and holds long vowels at the ends of phrases",
+      "verdict": "corrected",
+      "note": "The timbre and sustained phrase-ends are supported. 'Each line' was overstated, so it now says phrase ends."
+    },
+    {
+      "claim": "No harmonies",
+      "verdict": "removed",
+      "note": "Passes only confirm a solo lead vocal. The duo is known for vocal blend. Reworded to 'one voice out front.'"
+    },
+    {
+      "claim": "Raw, unpolished, live-in-the-room feel",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Jamerson and Bentley, friends since elementary school in Prestonsburg, Kentucky, wrote it",
+      "verdict": "corrected",
+      "note": "Friendship and Prestonsburg are supported. Deezer credits them as composers, so reworded to 'credited as composers.'"
+    },
+    {
+      "claim": "Back-porch Appalachian roots scene blending country, folk and bluegrass",
+      "verdict": "supported",
+      "note": "Matches the lineage note and the duo's profile."
+    },
+    {
+      "claim": "Track 12 on Almar Sky",
+      "verdict": "supported",
+      "note": "Matches the metadata and research."
+    },
+    {
+      "claim": "Almar Sky was the last album before the duo split in 2018",
+      "verdict": "corrected",
+      "note": "Whiskey Riff calls it the last album before 2023's Feel Good Country. The break-up was announced in March 2018. Reworded to the supported version."
+    },
+    {
+      "claim": "Whiskey Riff later counted it among their classics",
+      "verdict": "supported",
+      "note": "Whiskey Riff listed it among its picks of Sundy Best classics."
+    },
+    {
+      "claim": "Closing: a man back from war has found the town where he can finally sit still",
+      "verdict": "corrected",
+      "note": "Kept as interpretation, but 'back from war' is softened to match the lyrics."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2292,
+    "totalUsd": 0.2558,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.003099,
+        "detail": "887 in / 649 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.004809,
+        "detail": "887 in / 1105 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005229,
+        "detail": "887 in / 1217 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.131266,
-        "detail": "43698 in / 1387 out / 3 searches"
+        "usd": 0.129138,
+        "detail": "42984 in / 1317 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.0519,
-        "detail": "2890 in / 2017 out"
+        "usd": 0.053488,
+        "detail": "4167 in / 1841 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.046056,
-        "detail": "3988 in / 3808 out"
+        "usd": 0.060026,
+        "detail": "5348 in / 4933 out"
       }
     ]
   }

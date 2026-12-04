@@ -1,65 +1,65 @@
 {
   "spotifyId": "0kStXrlhkH9So4KCFWRCQM",
-  "reviewedAt": "2026-12-04T01:03:39.771Z",
+  "reviewedAt": "2026-12-04T01:29:18.955Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/2718"
   },
-  "listening": null,
+  "listening": "Pass 1:\n- **Instruments:** Acoustic piano playing sparse, sustained chords and resonant low bass notes with heavy sustain pedal; a faint, low-register ambient drone or synth pad sits underneath. No percussion or bass guitar.\n- **Tempo and groove:** Very slow, rubato tempo. The pulse is loose and unmetered, dictated by piano chord changes and vocal phrasing with no fixed rhythmic grid.\n- **Vocals:** Solo voice, mid-register, close-mic’d and intimate. Delivery is conversational and breathy, featuring subtle vocal fry at phrase tails, swelling dynamically on higher melodic peaks. No backing vocals or harmonies.\n- **Production:** Raw and organic acoustic space. Vocals and piano feature moderate natural room reverb. Audible mechanical sounds from piano dampers and pedal releases contribute to an unpolished, live-in-the-room texture. \n- **Arrangement:** Minimal vocal-and-piano duet with subtle ambient drone throughout. No instruments enter or drop out; the dynamic intensity builds slightly toward the end as the vocal range ascends and piano chords ring out longer.\n\nPass 2:\n**Instruments & Playing Style:** \nAcoustic piano plays sparse, sustained chords with gentle dynamics and heavy pedal resonance. A low sustained bass/synth drone enters midway, accompanied by subtle, bowed string or synth pads providing sustained harmonic backing. No drums or percussion.\n\n**Tempo & Groove:** \nVery slow tempo with a free, rubato feel. No steady pulse or beat; rhythm is dictated by vocal phrasing and piano chord changes.\n\n**Vocals:** \nSingle lead vocal, centered and dryly positioned in the front of the mix. Delivery is conversational and recitative, shifting between breathy, intimate low notes and a clearer, resonant mid-register with light vibrato on sustained phrase endings. No vocal harmonies.\n\n**Production:** \nIntimate, acoustic, and relatively raw production. Close-mic vocal capture reveals subtle breath sounds and uncompressed dynamic variation. The piano features a natural, medium room reverb with prominent decay. \n\n**Arrangement:** \nStarts as an austere duet between voice and solo piano. Mid-excerpt, a low-frequency drone enters to anchor the bottom end, followed by faint, swelling strings/pads that softly expand the harmonic density toward the end.\n\nPass 3:\n**Instruments & Playing Style:**\n* Acoustic piano: Deliberate, sustained chordal playing with resonant low-register bass notes and gentle middle-register accompaniment.\n* Subtle ambient synth pad or low-end drone swell enters softly underneath.\n* No drums or percussion.\n\n**Tempo & Groove:**\n* Very slow, rubato feel.\n* No fixed percussive tempo; rhythm floats flexibly with the piano phrasing.\n\n**Vocals:**\n* Lead vocal only; no backing vocals or harmonies.\n* Delivery is close-mic’d, quiet, breathy, and conversational, transitioning into sustained notes with slight natural vibrato.\n\n**Production:**\n* Spacious and natural acoustic texture with modern clarity.\n* Generous hall or plate reverb applied to both the piano and vocal tracks, creating a wide sense of room depth while retaining close vocal proximity.\n* Uncompressed, dynamic sound with prominent vocal breath sounds.\n\n**Arrangement:**\n* Starts sparsely with solitary piano chords beneath the solo vocal.\n* Sustains a minimalist structure throughout, with piano arpeggiation slightly increasing and a low ambient texture swelling beneath the progression toward the end.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "'The Ride' is the 10:13 opening vocal song on Amanda Palmer's third solo studio album There Will Be No Intermission, released March 8, 2019. It was released on 8ft. Records, licensed to Cooking Vinyl in Europe.",
-        "source": "https://en.wikipedia.org/wiki/There_Will_Be_No_Intermission"
-      },
-      {
-        "claim": "All songs on the album, including 'The Ride', were written by Amanda Palmer and published by Eight Foot Music. The only exception is 'Look Mummy, No Hands', written by Dillie Keane.",
-        "source": "https://blog.amandapalmer.net/will-no-intermission-today-worldwide-mega-post/"
-      },
-      {
-        "claim": "The album was produced, mixed and engineered by John Congleton, with Tyler Karmen as studio assistant. It was recorded at 64 Sound in Los Angeles, mixed at Elmwood West and mastered by Greg Calbi at Sterling Sound, New York.",
+        "claim": "All songs on There Will Be No Intermission were written by Amanda Palmer and published by Eight Foot Music. The only exception is \"Look Mummy, No Hands\", which was written by Dillie Keane.",
         "source": "https://www.patreon.com/posts/25219616"
       },
       {
-        "claim": "The album's musicians are Amanda Palmer (piano, ukulele, organ, synths, vocals), Jherek Bischoff (double bass, guitar, vibraphone, prepared piano, backing vocals), John Congleton (drums, synths, sequencing), Max Henry (synths), Joey Waronker (drums) and Jason Webley (accordion). The credits are album-wide and do not list players track by track.",
-        "source": "https://amandapalmer.bandcamp.com/album/there-will-be-no-intermission"
+        "claim": "The album was produced, mixed and engineered by John Congleton, with Tyler Karmen as studio assistant.",
+        "source": "https://www.patreon.com/posts/25219616"
       },
       {
-        "claim": "Palmer first released 'The Ride' on October 26, 2017. She wrote it in the 36 hours after reading 1,183 fan comments on a post asking what they were afraid of.",
-        "source": "https://amandapalmer.net/discography/the-ride/"
+        "claim": "Album credits: Jherek Bischoff (double bass, guitar, vibraphone, prepared piano, backing vocals), John Congleton (drums, synths, sequencing), Max Henry (synths), Joey Waronker (drums), Jason Webley (accordion) and Amanda Palmer (piano, ukulele, organ, synths, vocals). The credits are listed for the album as a whole, not track by track.",
+        "source": "https://www.patreon.com/posts/25219616"
       },
       {
-        "claim": "Palmer said the Bill Hicks monologue 'It's Just a Ride', mentioned by a commenter, gave her the song's metaphor. She said she put the commenters' fears in the seats on the ride, so 'the community co-wrote that song with me'.",
+        "claim": "The album was recorded at 64 Sound in Los Angeles, mixed at Elmwood West and mastered by Greg Calbi at Sterling Sound in New York.",
+        "source": "https://www.patreon.com/posts/25219616"
+      },
+      {
+        "claim": "The album was recorded over a single month in Los Angeles. It was entirely crowd-funded by about 12,000 patrons on Patreon.",
+        "source": "https://www.amazon.com/There-Will-Be-No-Intermission/dp/B07L9DWQZS"
+      },
+      {
+        "claim": "A standalone version of \"The Ride\" was first released to Patreon supporters on Oct 26, 2017. Discogs notes it was recorded in one take.",
+        "source": "https://www.discogs.com/release/13985487-Amanda-Palmer-The-Ride"
+      },
+      {
+        "claim": "Palmer wrote \"The Ride\" with her patrons' help. She asked them what they were afraid of and worked their comments about fear and grief into the song.",
+        "source": "https://www.axs.com/artists/107612/amanda-palmer-tickets"
+      },
+      {
+        "claim": "The song's central metaphor comes from Bill Hicks' monologue \"It's Just a Ride\". Palmer has called the song one of her personal favorites.",
         "source": "https://www.thelineofbestfit.com/features/longread/amanda-palmer-no-intermission-interview"
       },
       {
-        "claim": "Album press material calls 'The Ride' the epic, Bill-Hicks-inspired opener. It says Palmer wrote it with the help of her patrons, turning their comments about fear and grief into a snapshot of her community.",
-        "source": "https://livemusicnewsandreview.com/2018/12/amanda-palmer-releases-new-album-and-tour-dates/"
+        "claim": "Palmer told audiences the song grew out of roughly a thousand messages from supporters. She closes live shows with it and quotes Hicks' line about life being just a ride.",
+        "source": "https://brightonsource.co.uk/reviews/brighton-festival-review-amanda-palmer/"
       },
       {
-        "claim": "Musicomh described 'The Ride' as a laid-back meditation on life that references Hicks's 'it's just a ride' line. It also noted the song runs over 10 minutes and could use editing.",
-        "source": "https://www.musicomh.com/reviews/albums/amanda-palmer-there-will-be-no-intermission"
-      },
-      {
-        "claim": "Palmer closed the shows on the There Will Be No Intermission tour with 'The Ride'. At those shows she quoted Bill Hicks and said she wrote it after asking Patreon supporters what they feared.",
-        "source": "https://thelinknewspaper.ca/article/concert-review-amanda-palmer-is-the-goddess-we-need"
-      },
-      {
-        "claim": "Palmer called the album's songs 'exercises in survival' about loss and death. Its themes include abortion, miscarriage, cancer, grief and the darker sides of parenthood. Her 2012 Kickstarter for Theatre Is Evil raised almost $1.2 million, and the album was also crowdfunded by fans.",
-        "source": "https://www.axs.com/artists/107612/amanda-palmer-tickets"
+        "claim": "Reviewers describe the song as a dark carnival ballad, a waltzing, fairground-like melody, and a piece of nihilistic vaudeville that ends as a sing-along sea shanty. It runs 10:13 on the album and opens the album's songs after the instrumental overture \"All The Things\".",
+        "source": "https://louderthanwar.com/amanda-palmer-will-no-intermission-album-review/"
       }
     ],
-    "lineage": "The song sits in Amanda Palmer's piano-led 'cabaret punk' singer-songwriter tradition, with confessional storytelling and fan-community crowdfunding. It is her most personal and stripped-back work, compared with her two earlier solo albums.",
+    "lineage": "The song sits in Palmer's dark, theatrical punk-cabaret piano-songwriting tradition, which began with the Dresden Dolls in Boston and which later became a Patreon-funded solo practice.",
     "genres": [
+      "dark cabaret",
       "alternative singer/songwriter",
-      "cabaret",
-      "piano rock"
+      "alternative/indie rock"
     ],
     "recordedAt": [
       {
@@ -67,139 +67,147 @@
         "city": "Los Angeles",
         "state": "California",
         "country": "USA",
-        "source": "https://amandapalmer.bandcamp.com/album/there-will-be-no-intermission"
+        "source": "https://www.patreon.com/posts/25219616"
       }
     ]
   },
-  "draft": "Somewhere in the second half of **The Ride**, Amanda Palmer slips a lullaby's cadence over the cruelest sentence on the album. Everything is going to be just fine, the song promises. Then: \"Everyone you love is gonna die.\" She doesn't take either line back. The comfort and the fact sit in the same breath, and the song asks you to hold both.\n\nThat's the whole method. Palmer wrote it in the 36 hours after reading 1,183 fan comments on a post asking what they were afraid of, and she has said she put those fears in the seats on the ride, so that \"the community co-wrote that song with me.\" You can hear the crowd in the verses. Every line starts with \"everyone\": everyone's frightened, everyone's reaching for a seatbelt that isn't there. People are scared to have children and scared to let go of the ones they have. There's a frog-in-a-pot joke, and a gallows tally of suicide, homicide and genocide that turns into a crack about how many sides there are to choose from. The humor isn't a deflection. It's how people who are scared talk to each other.\n\nThe metaphor came from Bill Hicks, whose \"It's Just a Ride\" monologue a commenter mentioned. Hicks offered the line as a cosmic shrug. Palmer turns it into company. Her chorus keeps the escape hatch open: you can get off any time, and the other choice is nothingness. But the pre-chorus is where the feeling lives: \"isn't it nice when we're all afraid at the same time?\" Each pass swaps the verb, from afraid to scream to cry. It works as a list of what people can do together when they can't fix anything.\n\nIn the middle the narrator steps out of the crowd and admits wanting someone to hold her. It's the most private moment in a public song, and it's what keeps the comfort from sounding like a sermon.\n\nThe closing litany gets personal: the sister you miss, the father you can't write to, the lover you left. Then it lands on \"From the baby you lost\" and goes straight to the one still growing, and Palmer coaxes that child to come out and not cry. On an album she called \"exercises in survival,\" about miscarriage, grief and the harder parts of parenthood, it's a welcome spoken from inside loss.\n\nAt ten minutes, the song asks a lot. Musicomh thought it could use editing, and the third verse-and-chorus cycle does test your patience. Palmer opens the record with it and closed her tour shows with it, which says she knows exactly how much it asks.\n\nIt sticks because it doesn't tell you the fear is wrong; it just makes room for you to be scared beside everyone else.",
+  "draft": "Halfway through **The Ride**, Amanda Palmer sets a lullaby's promise beside a funeral notice and gives them the same weight: \"Everything is gonna be just fine / Everyone you love is gonna die.\" Neither line cancels the other. Over ten minutes, the song argues that both are true at once and that the only sane response is to hold someone's hand while you say them.\n\nThe idea comes from Bill Hicks' monologue \"It's Just a Ride.\" The details come from Palmer's patrons. She asked them what they were afraid of, and the song grew out of roughly a thousand answers. You can hear that crowd in the verses. Each \"Everyone's\" line opens a new fear: of knowing, of rules that stopped making sense, of having children, of not having them, of coming out when coming out is going badly. Palmer doesn't rank them. She lists them, the way someone sorting a pile of letters might read each one aloud.\n\nWhat she offers back isn't a cure. It's company. The chorus hands you an exit, saying you can get off whenever you like, then reminds you that the alternative is nothing. The emotional center is a question, not a reassurance: \"isn't it nice when we're all afraid at the same time?\" The fear is real, and the relief is real too. Sharing the fear doesn't shrink it. It just means you aren't alone with it. Even the jokes work that way. Rhyming genocide with having \"a fuck ton of sides\" to choose from is gallows humor that has stopped pretending to be anything else.\n\nThe sound keeps everything close. A piano lays down sparse, sustained chords with the pedal held long enough for the low notes to bloom. A faint drone sits underneath. There are no drums, and the tempo floats free, following the phrasing rather than a beat. The voice is close-miked and conversational, breathy and unhurried, opening into held notes with a little vibrato. You can hear breath. It sounds like someone sitting beside you, which is exactly what the lyric asks you to imagine.\n\nThis is the dark, theatrical piano writing Palmer has carried since the Dresden Dolls in Boston, with the cabaret makeup scrubbed off. Reviewers have called it a dark carnival ballad. In the closing litany the carnival falls away. The sister you miss, the father you won't write to, the lover you left, the baby you lost: the ride runs straight through all of them, and the song ends by telling someone not yet born not to cry. Palmer closes her live shows with it.\n\nThe song never tells you your fear is wrong; it tells you everyone in line is scared too, and somehow that turns out to be enough to stay on.",
   "factCheck": [
     {
-      "claim": "Somewhere in the second half, Amanda Palmer slips a lullaby's cadence over the cruelest sentence on the album.",
-      "verdict": "corrected",
-      "note": "No listening notes support any claim about cadence or sound, so 'lullaby's cadence' was removed. 'On the album' was narrowed to 'in the song', since the line is judged only within this song."
-    },
-    {
-      "claim": "Everything is going to be just fine / \"Everyone you love is gonna die.\"",
+      "claim": "Opening quote: \"Everything is gonna be just fine / Everyone you love is gonna die.\"",
       "verdict": "supported",
-      "note": "The quote matches the lyrics exactly, and the two lines are consecutive in the lyrics."
+      "note": "Matches the lyrics exactly (two consecutive lines)."
     },
     {
-      "claim": "Palmer wrote it in the 36 hours after reading 1,183 fan comments on a post asking what they were afraid of.",
-      "verdict": "supported",
-      "note": "Matches amandapalmer.net."
-    },
-    {
-      "claim": "She said she put those fears in the seats on the ride, so that \"the community co-wrote that song with me.\"",
-      "verdict": "supported",
-      "note": "Matches the Line of Best Fit interview."
-    },
-    {
-      "claim": "You can hear the crowd in the verses.",
-      "verdict": "corrected",
-      "note": "Rewritten as a point about the lyrics, since nothing supports claims about how the voices sound."
-    },
-    {
-      "claim": "Every line starts with \"everyone\".",
-      "verdict": "corrected",
-      "note": "Not every line does. Changed to 'line after line'."
-    },
-    {
-      "claim": "Everyone's frightened, everyone's reaching for a seatbelt that isn't there.",
-      "verdict": "supported",
-      "note": "Fair paraphrase of 'Everyone's frightened' and 'Everyone's reaching to put on a seatbelt / But this kind of ride comes without them'."
-    },
-    {
-      "claim": "People are scared to have children and scared to let go of the ones they have.",
-      "verdict": "supported",
-      "note": "Matches 'Some are too scared to let go of their children, / And some are too scared now to have them'."
-    },
-    {
-      "claim": "Frog-in-a-pot joke; suicide, homicide, genocide tally; crack about how many sides there are to choose from.",
-      "verdict": "supported",
-      "note": "All in the lyrics."
-    },
-    {
-      "claim": "The metaphor came from Bill Hicks, whose \"It's Just a Ride\" monologue a commenter mentioned.",
-      "verdict": "supported",
-      "note": "Matches the Line of Best Fit interview."
-    },
-    {
-      "claim": "Hicks offered the line as a cosmic shrug.",
+      "claim": "\"Halfway through\" the song, Palmer sets the lines together",
       "verdict": "removed",
-      "note": "A characterization of Hicks's monologue that the packet doesn't support."
+      "note": "Positional claim about where this falls in the song; unsupported."
     },
     {
-      "claim": "Chorus keeps the escape hatch open: get off any time, the other choice is nothingness.",
+      "claim": "Over ten minutes",
+      "verdict": "supported",
+      "note": "Length is 10:13."
+    },
+    {
+      "claim": "The idea comes from Bill Hicks' monologue \"It's Just a Ride\"",
+      "verdict": "supported",
+      "note": "Per Line of Best Fit."
+    },
+    {
+      "claim": "She asked patrons what they were afraid of; the song grew out of roughly a thousand answers",
+      "verdict": "corrected",
+      "note": "Supported, but the sources say \"messages\", so the wording was changed."
+    },
+    {
+      "claim": "Each \"Everyone's\" line opens a new fear, including having children and not having them",
+      "verdict": "corrected",
+      "note": "The children lines begin \"Some are too scared...\", not \"Everyone's\". Reworded to \"line after line\"."
+    },
+    {
+      "claim": "Fears of knowing, rules of engagement, coming out going badly",
       "verdict": "supported",
       "note": "Matches the lyrics."
     },
     {
-      "claim": "\"isn't it nice when we're all afraid at the same time?\"",
+      "claim": "Chorus offers an exit and says the alternative is nothing",
       "verdict": "supported",
-      "note": "The quote is exact; the word 'But' was left out of the quoted portion."
+      "note": "Lyrics: \"you've got the choice to get off any time\" and \"The alternative's nothingness\"."
     },
     {
-      "claim": "Each pass swaps the verb, from afraid to scream to cry.",
+      "claim": "Quote: \"isn't it nice when we're all afraid at the same time?\"",
       "verdict": "supported",
-      "note": "The lyrics show afraid, then scream, then cry."
+      "note": "Matches the lyric (\"But isn't it nice when we're all afraid at the same time?\")."
     },
     {
-      "claim": "In the middle the narrator steps out of the crowd and admits wanting someone to hold her.",
+      "claim": "Rhyming genocide with \"a fuck ton of sides\"",
       "verdict": "corrected",
-      "note": "'In the middle' is a position claim and 'her' assumes gender. The lyric is 'I just want someone to hold me', so the narrator is now referred to neutrally and the position is left vague."
+      "note": "The lyric lists suicide, homicide and genocide and then says \"a fuck ton of sides\"; it isn't a rhyme. Reworded, quote kept."
     },
     {
-      "claim": "Closing litany: the sister you miss, the father you can't write to, the lover you left.",
-      "verdict": "corrected",
-      "note": "The lyric is 'the father you don't wanna write', not 'can't write to'. Fixed."
-    },
-    {
-      "claim": "\"From the baby you lost\" goes straight to the one still growing; Palmer coaxes that child to come out and not cry.",
-      "verdict": "corrected",
-      "note": "The quote is exact. The lyric addresses 'darling' without saying who, and the speaker isn't necessarily Palmer, so the line was made less specific."
-    },
-    {
-      "claim": "On an album she called \"exercises in survival,\" about miscarriage, grief and harder parts of parenthood.",
-      "verdict": "corrected",
-      "note": "Palmer called the album's songs 'exercises in survival'. The themes are supported."
-    },
-    {
-      "claim": "At ten minutes the song asks a lot. Musicomh thought it could use editing.",
+      "claim": "Sparse sustained piano chords with long pedal and blooming low notes; no drums; free tempo following the phrasing",
       "verdict": "supported",
-      "note": "The length is 10:13, and the Musicomh note is sourced."
+      "note": "All three passes agree."
     },
     {
-      "claim": "The third verse-and-chorus cycle does test your patience.",
-      "verdict": "corrected",
-      "note": "The specific cycle was unsupported. Changed to a general opinion about length."
-    },
-    {
-      "claim": "Palmer opens the record with it and closed her tour shows with it.",
+      "claim": "A faint drone sits underneath",
       "verdict": "supported",
-      "note": "Matches the album sources and the Link Newspaper tour review."
+      "note": "All three passes mention a low drone or pad."
+    },
+    {
+      "claim": "Close-miked, conversational, breathy voice with some vibrato on held notes; audible breath",
+      "verdict": "supported",
+      "note": "Agreed by at least two passes (all three for breath and close-mic; passes 2 and 3 for vibrato)."
+    },
+    {
+      "claim": "Dark, theatrical piano writing carried since the Dresden Dolls in Boston",
+      "verdict": "supported",
+      "note": "Lineage note."
+    },
+    {
+      "claim": "Reviewers have called it a dark carnival ballad",
+      "verdict": "supported",
+      "note": "Louder Than War."
+    },
+    {
+      "claim": "In the closing litany the carnival falls away",
+      "verdict": "corrected",
+      "note": "This implied a sound arc that the notes don't support. Reworded to a lyric-based reading."
+    },
+    {
+      "claim": "The sister you miss, the father you won't write to, the lover you left, the baby you lost",
+      "verdict": "corrected",
+      "note": "The lyric says the father \"you don't wanna write\"; wording fixed."
+    },
+    {
+      "claim": "The song ends by telling someone not yet born not to cry",
+      "verdict": "corrected",
+      "note": "The final lyric lines address \"the one that you're growing inside\" and say \"come on out darling / and don't you cry\"; reworded as a reading of the final lines, with no claim about how the track ends."
+    },
+    {
+      "claim": "Palmer closes her live shows with it",
+      "verdict": "supported",
+      "note": "Brighton Source."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2635,
+    "totalUsd": 0.2767,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00433575,
+        "detail": "886 in / 979 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0048795,
+        "detail": "886 in / 1124 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00468075,
+        "detail": "886 in / 1071 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.157456,
-        "detail": "54188 in / 1908 out / 3 searches"
+        "usd": 0.155926,
+        "detail": "53968 in / 1799 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.047416,
-        "detail": "3689 in / 1633 out"
+        "usd": 0.0548,
+        "detail": "4720 in / 1796 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.058632,
-        "detail": "4846 in / 4894 out"
+        "usd": 0.05203,
+        "detail": "5880 in / 4027 out"
       }
     ]
   }

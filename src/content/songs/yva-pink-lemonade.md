@@ -8,30 +8,31 @@ spotifyUrl: "https://open.spotify.com/track/0LzZODjShiUohVPd9fMltu"
 spotifyId: "0LzZODjShiUohVPd9fMltu"
 albumArt: "https://i.scdn.co/image/ab67616d0000b27389cf5ae04739d6eadc59a317"
 duration: 230000
-genres: ["singer-songwriter", "indie pop"]
+genres: ["acoustic pop", "singer-songwriter", "indie folk"]
 pubDate: "2026-12-04"
-tags: ["yva", "singer-songwriter", "indie-pop", "2019"]
+tags: ["yva", "acoustic-pop", "singer-songwriter", "indie-folk", "2019"]
 pipeline: "lately"
 sources:
-  - title: "Moths and Giraffes: ‘Why didn’t we smash our screens?’ - YVA"
-    url: "https://www.mothsandgiraffes.com/theactualcontent/nt4m1t581k6g1jm6itik3flm7w5awh"
   - title: "last.fm"
     url: "https://www.last.fm/music/Yva/Pink+Lemonade"
+  - title: "Wikipedia: Electric Light (album)"
+    url: "https://en.wikipedia.org/wiki/Electric_Light_(album)"
+  - title: "Wikipedia: Pink Lemonade (song)"
+    url: "https://en.wikipedia.org/wiki/Pink_Lemonade_(song)"
+  - title: "Moths and Giraffes: ‘Why didn’t we smash our screens?’ - YVA"
+    url: "https://www.mothsandgiraffes.com/theactualcontent/nt4m1t581k6g1jm6itik3flm7w5awh"
   - title: "REVAMP MAGAZINE: YVA"
     url: "https://www.revamp-magazine.co.uk/yva"
 aiGenerated: true
 ---
-The chorus of **Pink Lemonade** argues with itself in four lines. It asks twice whether you want to talk, then answers on the other person's behalf before they can open their mouth:
+The lie is right there in the chorus. **Pink Lemonade** keeps asking if you want to talk, then answers itself with "I don't have anything on my mind," and then, just to be sure, adds that it doesn't want to talk to you at all. Nobody with nothing on their mind repeats it that many times. YVA, the project of Newcastle artist Amy Holford, sings it softly enough that the contradiction sits there, unexplained, and that's what gets under your skin.
 
-> I don't have anything on my mind
-> I don't wanna talk to you
+The song belongs to James Bay. He wrote it with Jonathan Green for his 2018 album *Electric Light*, where Bay, Paul Epworth and Green produced it. YVA's version, produced by Jamie Macneal, is her own arrangement, and it was her first release under the YVA name after performing as Eva Stone. She strips it back to an acoustic guitar that's picked and strummed, with light percussive taps in the pattern. The tempo is a relaxed mid-tempo sway in four. The vocal is close and breathy, slipping up into head voice and bending a few notes with a little melisma, while stacked harmonies gather on certain phrases. Underneath it all, a deep low-end swell arrives beneath a lower vocal layer and gives the quiet arrangement some weight.
 
-That's the whole emotional problem of the song, repeated until it reads like a person trying to convince themselves. The verses are a list of prohibitions: don't fall into my arms, don't ask me to repeat it, don't suffocate my heart. Then comes the admission that gives the game away. The narrator doesn't know how they're feeling. They aren't cold. They're overwhelmed, and they've decided distance is the responsible thing to offer. Telling someone you'll only disappoint them and let them down is framed as a warning, but it reads more like a confession of fear.
+The verses are all warnings. Don't fall into my arms, I'll only disappoint you, don't go sounding the alarms when all I do is warn you. It's someone getting their excuse in early. Then comes the verse that gives away what all that warning is guarding: waking up heavy-headed in bed together, a favorite song on repeat until neither of you can take it, pink lemonade and movie trailers late into the night. It's the most ordinary wish you can have, and the narrator can only say it out loud while still pretending not to want to talk.
 
-Then the third verse breaks the pattern. Instead of instructions, the song hands us a wish list: waking up heavy-headed in bed together, someone's favorite song on repeat until neither can take it, pink lemonade and movie trailers late into the night. It's the most specific and tender writing here. Even inside the daydream, the plan is to remember the very words they think will break their hearts. Intimacy and the end of it get booked for the same evening.
+The lyrics end on a turn. The narrator finally admits to thinking of you, which is what the chorus denied, and then says "I'm protecting you" three times, as if the repetition might make it true, before the real reason slips out: "'Cause I don't wanna walk away." Self-justification and fear sit right next to each other there. Is the pushing away meant to spare the other person, or to spare the narrator the leaving? The song never decides. YVA's quiet reading keeps both answers live, and the bare arrangement leaves nowhere for either one to hide.
 
-The closing section strips the defenses down to one claim, protection, repeated three times. Then the last line undoes the whole act: "'Cause I don't wanna walk away." Self-protection and love sit side by side, and the song doesn't decide which one is telling the truth.
+She followed it with covers of The Beach Boys' "You Still Believe In Me" and Villagers' "A Trick Of The Light," and the single was later collected on the *Don't Miss It* EP. This one went on to millions of streams. It's easy to hear why it traveled.
 
-The song belongs to James Bay, who released it on his 2018 album *Electric Light*. YVA, the project of Newcastle artist Amy Holford (pronounced Eeh-vah, and formerly releasing as Eva Stone), put out her own arrangement in January 2019, produced by Jamie Macneal. She called it "the first song in a long, long, long journey." It started a covers-led run that ended up on the *Don't Miss It* EP next to versions of The Beach Boys' "You Still Believe In Me" and Villagers' "A Trick of the Light". It also built an audience: millions of streams before her original EP, *Hype Machine*, came out in 2021. Holford has toured supporting James Morrison, Paolo Nutini and George Ezra, and has played in Nitin Sawhney's band. Choosing a song this fresh as a new name's first statement was a bet on the lyric, a bet that someone else's words could carry what she wanted to say.
-
-The song sticks because it lets you hear someone push love away in the same breath they beg it to stay, and recognize that voice as your own.
+It's the sound of someone talking themselves out of love while describing exactly what they want, and you recognize the move because you've made it.

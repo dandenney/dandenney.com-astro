@@ -8,33 +8,29 @@ spotifyUrl: "https://open.spotify.com/track/188rKyWMsC4WsKKZ85lnUO"
 spotifyId: "188rKyWMsC4WsKKZ85lnUO"
 albumArt: "https://i.scdn.co/image/ab67616d0000b273a5603d487cfa2c30a05cdfaa"
 duration: 268733
-genres: ["art pop", "folk pop", "indie pop"]
+genres: ["electropop", "synth-pop", "bedroom pop"]
 pubDate: "2026-12-04"
-tags: ["lorde", "art-pop", "folk-pop", "indie-pop", "2021"]
+tags: ["lorde", "electropop", "synth-pop", "bedroom-pop", "2021"]
 pipeline: "lately"
 sources:
   - title: "billboard.com: Lorde Drops Bonus Tracks 'Helen of Troy' and 'Hold No Grudge'"
-    url: "https://www.billboard.com/articles/columns/pop/9655830/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy/"
+    url: "https://www.billboard.com/music/pop/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy-9655830/"
   - title: "Hotpress: LISTEN: Lorde shares two bonus track from deluxe edition of <em>Solar Power</em>"
     url: "https://www.hotpress.com/music/listen-lord-shares-two-bonus-track-from-deluxe-edition-of-solar-power-22879147"
-  - title: "Wikipedia: List of songs recorded by Lorde"
-    url: "https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Lorde"
-  - title: "readdork.com"
-    url: "https://readdork.com/lyrics/lorde-hold-no-grudge-bonus-track"
+  - title: "lorde.fandom.com"
+    url: "https://lorde.fandom.com/wiki/Hold_No_Grudge"
+  - title: "musicdaily.com"
+    url: "https://musicdaily.com/lorde-releases-bonus-track-hold-no-grudge/"
   - title: "Wikipedia: Solar Power (album)"
     url: "https://en.wikipedia.org/wiki/Solar_Power_(album)"
-  - title: "Wikipedia: Melodrama (Lorde album)"
-    url: "https://en.wikipedia.org/wiki/Melodrama_(Lorde_album)"
 aiGenerated: true
 ---
-The line that cuts deepest in **Hold No Grudge** is a small one. The narrator used to count down to this person's birthday, and now admits, "Now I'm not sure if it's June or July, isn't that sad?" It's phrased as a question, a small one, and that's how forgetting actually feels: not a wound so much as a blank spot where something used to live.
+The saddest line in **Hold No Grudge** is a shrug. Lorde used to count down to someone's birthday, and now she sings, "I'm not sure if it's June or July," then adds a small "isn't that sad?" as if she's asking a friend across the table. This is how a close bond fades. It isn't the fight you remember, it's the slow erasure of facts you once knew by heart.
 
-Lorde co-wrote the song with Malay, and the two of them produced it with Jack Antonoff, the same circle that shaped Solar Power. Lorde described it as a composite portrait of relationships turning sour, being trapped in the ice while remembering the warmth. That's the whole emotional engine. The memories are all warmth: singing in a bedroom before a mother got home, waking at dawn in an old Citroën, swimming with no one around and coming out of the cold water feeling born again. The best image comes early: "Our voices were lovers in the same bed." Two people who made a sound together, and now the narrator can't say what that sound would be.
+The song is built on that kind of memory. Lorde opens on two people singing in a bedroom before a mother gets home, and the image that follows is one of her best: "Our voices were lovers in the same bed." The bond here is musical before it's anything else, which makes the injury sharper when it arrives. There's a new girl on the old song, and Lorde admits, plainly, "I didn't know that I could be replaced." Then comes a message sent years ago with no reply, and the line about never hearing back gets sung twice, the way you repeat something that still stings.
 
-Then the ice. Someone new is singing on the old partner's song. A message was sent years ago and never answered, and the narrator says so twice, the repetition doing what a confession would. This is where the title starts to feel more like a vow than a fact. The chorus insists there's no list and no grudge, that both people probably did some growing up, that some things were said and done but the world is different now. It's generous. It also comes after the unanswered message, and the song lets the two sit side by side. The hurt is still there, and so is the choice not to feed it. Neither one wins.
+The title makes a claim the verses keep contradicting. Lorde insists she doesn't keep a list, that everyone has grown up, that the world is too different now to hate anyone. But she remembers the dawn in an old Citroën, the cold swim with their clothes off, the two of them as stoners on the run. Pride and hurt sit side by side and never settle. She calls it maturity, and the song lets you hear that it's also a door being closed carefully so it doesn't slam. Lorde has described it as a composite portrait of relationships gone sour, trapped in the ice while remembering the warmth, and that's exactly the temperature here.
 
-The turn just before that chorus is the strangest moment. The narrator goes to close the gates permanently and realizes "it isn't me." The song never says what "it" is. That gap is useful. It leaves room for relief, for grief, for a quiet refusal to take all the blame, and the song doesn't make you pick one.
+Lorde wrote it with Malay and produced it with him and Jack Antonoff, the team behind Solar Power and, before that, Melodrama. She called it one of the album's "black sheep," and it does sit apart from the record's sun-bleached folk leanings. It runs on a relaxed mid-tempo electronic groove: a soft kick, light rim clicks and shakers, a warm, rounded synth bass, and pads that hold the chords. The lead vocal is dry, breathy and close, close enough to sound like confiding. Stacked harmonies sit behind it, touched with reverb, and for a moment it sounds like a room full of voices again. That's the old bedroom duet coming back as a ghost.
 
-Lorde called this and its companion bonus track the "black sheep" of the album, fun explorations along the way, and the song reads like a side room rather than the main house. It moves through its memories without forcing a big statement. The closing lines earn that looseness, though. "Actin' my age, not my horoscope," the narrator says, calls it growing up, and sends love wherever the other person is now.
-
-The song holds out its hand to someone who never wrote back, and you feel how much it costs to keep that hand open.
+It ends with love sent to an unknown address, and you carry the ache of wishing someone well when you no longer know where they are.

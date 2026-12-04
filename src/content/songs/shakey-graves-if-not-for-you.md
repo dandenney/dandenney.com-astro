@@ -8,36 +8,43 @@ spotifyUrl: "https://open.spotify.com/track/3eE9wIgVghZruTDQzky0XG"
 spotifyId: "3eE9wIgVghZruTDQzky0XG"
 albumArt: "https://i.scdn.co/image/ab67616d0000b273bf1022027b0f1d13b94c5b04"
 duration: 310173
-genres: ["alt-country", "folk", "blues"]
+genres: ["indie rock", "americana", "garage rock"]
 pubDate: "2026-12-04"
-tags: ["shakey-graves", "alt-country", "folk", "blues", "2014"]
+tags: ["shakey-graves", "indie-rock", "americana", "garage-rock", "2014"]
 pipeline: "lately"
 sources:
   - title: "shakeygraves.bandcamp.com: Client Challenge"
     url: "https://shakeygraves.bandcamp.com/album/and-the-war-came"
-  - title: "Tower Records: Shakey Graves: & the War Came - COMPACT DISCS"
-    url: "https://towerrecords.com/products/shakey-graves-the-war-came-1"
+  - title: "Tower Records: Shakey Graves: & the War Came - VINYL LP"
+    url: "https://towerrecords.com/products/shakey-graves-the-war-came"
   - title: "discogs.com"
     url: "https://www.discogs.com/release/22682183-Shakey-Graves-And-The-War-Came"
+  - title: "sonichits.com"
+    url: "https://sonichits.com/video/Shakey_Graves/If_Not_for_You"
   - title: "Shakey Graves: And The War Came"
     url: "https://www.shakeygraves.com/music/and-the-war-came"
-  - title: "Thrasher Magazine: Shakey Graves Interview"
-    url: "https://www.thrashermagazine.com/articles/music-interviews/shakey-graves-interview/"
+  - title: "Shakey Graves: And The War Came (10 Year Anniversary Edition)"
+    url: "https://www.shakeygraves.com/music/and-the-war-came-10th-anniversary"
+  - title: "Eleven PDX: Shakey Graves"
+    url: "https://elevenpdx.com/features/cover-features/shakey-graves/"
   - title: "shakey-graves.bandcamp.com: Client Challenge"
     url: "https://shakey-graves.bandcamp.com/album/and-the-war-came"
+  - title: "Wikipedia: Shakey Graves"
+    url: "https://en.wikipedia.org/wiki/Shakey_Graves"
 recordedAt:
-  - city: "Austin"
+  - studio: "Music House (Rose-Garcia's converted living-room studio)"
+    city: "Austin"
     state: "Texas"
-    country: "USA"
-    source: "https://www.thrashermagazine.com/articles/music-interviews/shakey-graves-interview/"
+    country: "United States"
+    source: "https://www.shakeygraves.com/music/and-the-war-came-10th-anniversary"
 aiGenerated: true
 ---
-Six times in a row, the last lines of **If Not For You** say the same thing: "And not by you." By the third repetition the denial has stopped sounding like a statement and started sounding like a person talking themselves into it. By the sixth, you don't believe it, and you suspect the narrator doesn't either.
+The trick of **If Not For You** is in that title phrase. It usually means gratitude, the line you say to the person who saved you. Shakey Graves sets it up that way, then turns it inside out. Late in the lyric, the narrator imagines a world where the lights all say stop and the oceans drop, and still they'd feel on top of everything, if not for you. That's blame dressed up as a love song. A few lines later, time passes, the oceans rise, and the real confession arrives: "And i always felt so hypnotized and not by you." Then "and not by you" repeats over and over. It doesn't build to a resolution. It sounds like someone trying to make it true by saying it enough.
 
-Alejandro Rose-Garcia, the songwriter behind Shakey Graves, builds toward that ending with a song that keeps changing its mind. The early verses are loose and half-sketched: a sun that "comes around, after the moon goes down" just to have some fun before the day is done, a figure who shows up for the good part and leaves. Then the narrator turns host, open-armed and a little reckless: "If you come around i hope you stay the whole damn night." Bring friends, bring foes, tell some jokes. It's a party invitation, and almost in the same breath it takes itself back: "Mmm never seems like a good idea." Wanting someone close and knowing it'll go badly sit right next to each other, and neither wins.
+Alejandro Rose-Garcia, the Austin musician behind Shakey Graves, has called this song "the horrible horribleness of dealing with all your baggage." On *And The War Came*, a record he describes as becoming a pair, losing that, and reconciling with the loss and gain of love, it's the low point before "Call It Heaven" offers some happy-sad letting go. You can hear why it sits there. The verses ramble like late-night talk, half invitation and half dare: "If you come around i hope you stay the whole damn night," bring friends, bring foes, tell some jokes. It's generous and lonely at once. Then comes a flash of self-knowledge the narrator can't act on. If you're anything like me, it "never seems like a good idea."
 
-The last stretch is where the hurt shows. "If not for you," the narrator says, the lights would all say stop, the oceans would drop, and they'd always feel on top. It's a backhanded line, half tribute and half blame. You were the thing in the way, and also the thing holding the world up. Then time passes, the oceans rise instead, and the narrator admits to feeling "so hypnotized," which is when that stubborn refrain kicks in. Pride is doing the talking. Grief is what it's covering for.
+The arrangement acts out that push and pull. Heavily fuzzed electric guitars hit hard and loud, then cut away almost completely. What's left is a muted guitar, a bass line, a kick drum, and a single voice. The voice is dry and raspy and close-mic'd, conversational, with almost no reverb around it. Then the distorted band crashes back in. That bare stretch with the pulsing kick recalls where Shakey Graves started, the Austin one-man act of guitar and a suitcase kick drum. Here it's blown up into a full band. Rose-Garcia and co-producer Chris Boosahda cut the album in a living room they turned into a studio and nicknamed "MUSIC HOUSE." That homemade closeness fits a song where the quiet parts feel like they happen across a kitchen table.
 
-The song comes from *And The War Came*, the record where Shakey Graves stepped past the one-man-band setup of his self-released debut, *Roll the Bones*, which was built on guitar and a kick drum made from an old suitcase. Rose-Garcia made the new album mostly at his house with Chris Boosahda, a sound engineer he met when Boosahda ran sound at one of his South by Southwest sets. Boosahda brought his gear in and turned the house into a large open studio. The album was first planned as a double album, and its songs went through several very different arrangements. Rose-Garcia called it "a doorframe album, as we're going into a new building." The guest players credited elsewhere on the record aren't credited on this track. That fits a song about one person alone with their own argument, rooted in Austin's folk, blues and alt-country tradition and its knack for heartbreak that won't admit to being heartbreak.
+The song doesn't decide who's at fault. The pride and the hurt stay tangled, and the louder the guitars get, the less convincing the denial sounds.
 
-The song sticks because it lets you hear someone lie to themselves out loud, and every "not by you" makes the truth plainer.
+It sticks because you recognize the move, insisting it was never about them, and you can hear in every repetition how much it still is.

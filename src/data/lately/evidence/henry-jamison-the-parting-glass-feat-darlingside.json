@@ -1,181 +1,186 @@
 {
   "spotifyId": "5AylUadxwKFO7wY5jPJg4K",
-  "reviewedAt": "2026-12-04T00:57:16.296Z",
+  "reviewedAt": "2026-12-04T01:50:18.264Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/32971968"
   },
-  "listening": null,
+  "listening": "Pass 1:\n- **Instruments:** A very subtle, warm, low-frequency sustained drone (likely a synth pad or bowed low string) hums beneath the track. No percussion, drums, or other melodic instruments are present.\n- **Tempo & Groove:** Free time / rubato. Slow, fluid pacing dictated entirely by breath and vocal phrasing without an audible pulse or rhythmic groove.\n- **Vocals:** Multi-part close harmony sung in a homophonic, choral folk style. Clear, focused timbres with minimal vibrato, clean articulation, and precise blend across low, mid, and higher vocal registers. Delivery is sustained and legato.\n- **Production:** Highly polished and spacious. Generous, smooth hall reverb wraps around the voices, creating a deep, resonant room space. The stereo field is wide with voices panned to create an expansive, cohesive ensemble image. \n- **Arrangement:** Entirely vocal-led block-chord arrangement over a continuous, static bass drone. Dynamic contours rise and swell naturally with the phrase endings and breath pauses, maintaining a consistent texture throughout the excerpt.\n\nPass 2:\n**Instruments:** Predominantly or entirely a cappella. No rhythm section or standard melodic instrumentation is present, though a very faint, sustained low-frequency pedal tone is audible beneath the voices (unsure if a subtle synth drone or a low vocal tone).\n\n**Tempo and Groove:** Very slow, rubato ballad pacing with no percussion or steady meter. Phrasing breathes freely with pauses between lines.\n\n**Vocals:** Multi-part close vocal harmonies performed in a tight, homophonic choral style. The vocal tone is warm, clean, and resonant, delivered in a smooth legato with synchronized consonants. A lead vocal line carrying the melody is tightly integrated with middle and lower harmony parts.\n\n**Production:** Polished and spacious. The vocal mix features a warm, hall-like reverb with a smooth decay, while retaining enough clarity to hear soft consonant articulation. The voices are spread across the stereo field.\n\n**Arrangement:** The arrangement remains static and uniform throughout the excerpt, consisting of consistent three- to four-part vocal harmony holding sustained chords across lyrical pauses. No instruments enter or drop out.\n\nPass 3:\n- **Instrumentation:** A sustained low-frequency drone (synthesizer pad or bowed low strings) underlies the track. Extremely faint, sparse acoustic string plucks (unsure of specific instrument) are intermittently audible. No drums or percussion.\n- **Tempo and groove feel:** Very slow with a loose, rubato feel dictated entirely by vocal breath and phrasing rather than a strict rhythmic grid.\n- **Vocals:** Multi-part vocal harmony featuring at least three voices singing in tight homophonic, rhythmic unison. Delivery is soft, legato, and controlled. Registers span from a low bass line to mid and high harmony parts. The blend is smooth and uniform with synchronized vibrato on sustained notes.\n- **Production:** Clean and polished. The vocal arrangement is spread widely across the stereo field with prominent, smooth reverb creating an open, ambient space. Low frequencies are resonant and centered.\n- **Arrangement:** Minimalist and static throughout the excerpt. The texture consists entirely of the vocal ensemble over the continuous bass drone, marked only by subtle dynamic swells on held cadences.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"The Parting Glass (feat. Darlingside)\" by Henry Jamison and Darlingside is a one-track single, 2:51 long, released 30 December 2020 on Ultra Records.",
+        "claim": "Deezer's credits list \"The Parting Glass (feat. Darlingside)\" as a Traditional composition, so Henry Jamison did not write it. It is a single released 30 December 2020 on Ultra Records.",
         "source": "https://www.deezer.com/us/album/499564241"
       },
       {
-        "claim": "The writing credit on the recording is \"Traditional\", so it is an arrangement of the old folk song and not an original composition.",
-        "source": "https://www.deezer.com/us/album/499564241"
+        "claim": "The track runs 2:51. Beatport lists it at 72 BPM in G major, under the label Ultra.",
+        "source": "https://www.beatport.com/track/the-parting-glass-feat-darlingside/14672272"
       },
       {
-        "claim": "The recording is copyrighted as ℗ 2020 Color Study / Ultra Records, LLC.",
+        "claim": "The YouTube release credits the master as ℗ 2020 Color Study / Ultra Records, LLC.",
         "source": "https://www.youtube.com/watch?v=snaOFpRQ65s"
       },
       {
-        "claim": "The traditional song \"The Parting Glass\" is a Scottish song, often sung at the end of a gathering of friends. It was the most popular parting song in Scotland before Robert Burns wrote \"Auld Lang Syne\".",
+        "claim": "The song is a traditional Scottish song, often sung at the end of a gathering of friends. It was the most popular parting song in Scotland before Robert Burns wrote \"Auld Lang Syne\".",
         "source": "https://en.wikipedia.org/wiki/The_Parting_Glass"
       },
       {
-        "claim": "Iowa Source describes the collaboration between Jamison and the four members of the Boston-based indie-folk band Darlingside as having subtle mixing of vocal harmonies. It also describes the track as having a cappella three-part harmonies with Irish flavors.",
+        "claim": "Iowa Source describes the collaboration with the four members of the Boston-based indie-folk band Darlingside as having instrumental arrangements and subtly mixed vocal harmonies. It also notes a cappella three-part harmonies with Irish flavors.",
         "source": "https://www.iowasource.com/2022/02/14/henry-jamison/"
       },
       {
-        "claim": "Darlingside also appeared on Jamison's 2020 EP Tourism, on the track \"I Forget Myself\". The EP's other guests included Joseph and Fenne Lily.",
-        "source": "https://www.allmusic.com/artist/henry-jamison-mn0003071984/biography"
+        "claim": "Darlingside also appears on Jamison's \"I Forget Myself\", from the same period as the single.",
+        "source": "https://music.amazon.com/artists/B01IWPMU5W/henry-jamison"
       },
       {
-        "claim": "Jamison spent much of 2018 touring with Boston's Darlingside, a group he has long had a personal connection to.",
-        "source": "https://www.sevendaysvt.com/music/on-new-album-gloria-duplex-henry-jamison-considers-toxic-masculinity-25338606/"
-      },
-      {
-        "claim": "Jamison was born in Burlington, Vermont. AllMusic describes him as coming from an ancestry of writers and composers. His albums include The Wilds (2017) and Gloria Duplex (2019).",
-        "source": "https://www.allmusic.com/artist/henry-jamison-mn0003071984/biography"
-      },
-      {
-        "claim": "Jamison is the son of a classical composer and a literature professor. His ancestors include the Civil War-era songwriter George Frederick Root and the 14th-century poet John Gower.",
+        "claim": "Jamison is a Vermont songwriter. His father is a classical composer and his mother is a literature professor. He began recording songs on homemade cassettes in grade school.",
         "source": "https://www.iowasource.com/2022/02/14/henry-jamison/"
       },
       {
-        "claim": "Jamison's song \"Real Peach\" became a surprise 2017 Spotify hit that established him on the national folk scene.",
-        "source": "https://www.sevendaysvt.com/music/on-new-album-gloria-duplex-henry-jamison-considers-toxic-masculinity-25338606/"
+        "claim": "The single sits between the Tourism EP (2020) and later Color Study / Ultra releases such as The Years (2022).",
+        "source": "https://www.deezer.com/us/artist/10747724"
       }
     ],
-    "lineage": "The track is a Darlingside-assisted, harmony-driven take on a traditional Scottish/Irish parting song, and it fits within the New England indie-folk scene that AllMusic places Jamison in.",
+    "lineage": "It is a traditional Scottish/Irish-associated parting song, which Jamison sings with the Boston indie-folk band Darlingside in a close-harmony folk style.",
     "genres": [
       "indie folk",
       "folk"
     ],
     "recordedAt": []
   },
-  "draft": "\"Alas, 'twas done to none but me.\" That's the line where **The Parting Glass** shows its hand. The narrator is settling accounts on the way out the door. The money went to good company, the damage stayed home, and anything foolish has slipped conveniently out of memory. It's a generous goodbye, and a slightly self-serving one. Whoever is singing wants to leave the room clean, with nobody owing anything and nobody blamed. You can hear pride in that and some guilt too, and the song never makes you choose between them.\n\nThe song is old. It's a Scottish leave-taking, sung at the close of a gathering, and it was Scotland's favorite parting song until Robert Burns wrote \"Auld Lang Syne.\" Henry Jamison and the four members of the Boston indie-folk band Darlingside take it as a traditional, credited to no one. They sing it a cappella in three-part harmony with an Irish lilt. That fits the song. A goodbye that has been passed hand to hand for centuries should be carried by more than one voice.\n\nThe pairing makes sense. Jamison spent much of 2018 on the road with Darlingside, a band he's long been close to, and they turned up again on \"I Forget Myself\" from his 2020 EP *Tourism*. He grew up in Burlington, Vermont, the son of a classical composer and a literature professor. His family tree includes the Civil War songwriter George Frederick Root and the medieval poet John Gower. So a folk standard with no author lands in the hands of someone descended from people whose names stayed on their work.\n\nThe second verse is where the feeling sharpens. \"That I should rise and you should not\" can mean getting up from the table, or it can mean something much more final. The song lets both readings stand. Then the narrator promises to \"gently rise\" and \"softly call,\" and the tenderness points outward. The one leaving is comforting the ones who stay. The third verse loosens into a run of maybes: you can drink without getting drunk, fight without being killed, court someone and be welcomed back. It's a gambler's catalogue of narrow escapes, and it ends with an acceptance that this time the luck has run out.\n\nIt came out on December 30, 2020, the second-to-last day of a year that held plenty of goodbyes nobody got to say properly. Here was a song built for saying them well, sung by friends.\n\nThe song sticks because it teaches you how to leave: take the blame quietly, raise the glass, and spend your last breath wishing joy on everyone you're leaving behind.",
+  "draft": "\"Alas, 'twas done to none but me.\" That's the line in **The Parting Glass** where the narrator's accounting gets slippery. It comes four lines into a song that is, on its face, a gracious goodbye. The speaker has spent the money in good company, and any harm stayed home. It's a tidy ledger, and the tidiness is the tell. Anyone who has to insist the damage fell only on themselves is asking to be forgiven without having to ask. Then comes the shrug that follows: \"And all I've done for want of wit / To memory now I can't recall.\" Pride and regret share the same breath, and the song never makes them settle up.\n\nHenry Jamison, the Vermont songwriter, didn't write this one. Nobody did, exactly. It's a traditional Scottish song, often sung as a gathering of friends breaks up, and it was the country's favorite parting song before Robert Burns gave everyone \"Auld Lang Syne.\" Releasing it on December 30 puts it right in the slot it used to own, the last song before the year turns.\n\nJamison sings it with the four members of the Boston indie-folk band Darlingside, and the arrangement is almost all voices. They move together in tight block chords, low parts holding the floor while the higher ones fill in, every consonant landing at once. There's no beat. The tempo is set by breathing, and the phrases stretch and pause as long as the singers need. Under it all sits a low, steady drone, more felt than heard. Generous reverb opens the room up, and the voices spread wide across the stereo field, so the sound is less a band than a table full of people. The held chords swell at the ends of lines and then let go.\n\nThat choral spread matters, because the song's real ache is in the second verse: \"That I should rise and you should not.\" Rise from the table, or rise from the world. The lyric leaves it open, and sung by a group, the line turns strange. The one leaving and the ones staying are singing the same words. The third verse leans on old proverbs about drinking without being drunk and fighting without being slain, a man listing all the ways he got away with it. Then it turns: \"A time to rise and a time to fall.\" That's resignation dressed as wisdom, and it's very human.\n\nNothing here is rushed or decorated. The singers trust the old tune and stay out of its way, and the blend is clean enough that the grief feels earned rather than performed.\n\nIt's a goodbye from someone still making excuses on the way out, and hearing a room of voices sing it back lets you love them for it anyway.",
   "factCheck": [
     {
-      "claim": "Quote: \"Alas, 'twas done to none but me.\"",
+      "claim": "\"Alas, 'twas done to none but me.\" is a line in the song",
       "verdict": "supported",
       "note": "Matches the lyrics exactly."
     },
     {
-      "claim": "Quote: \"That I should rise and you should not\"",
+      "claim": "The line comes four lines into the song",
+      "verdict": "corrected",
+      "note": "It is the fourth line of the lyrics. Reworded to say so."
+    },
+    {
+      "claim": "Quoted two lines: \"And all I've done for want of wit / To memory now I can't recall.\"",
+      "verdict": "corrected",
+      "note": "The quote is accurate, but it pushed the review past the three-line quote limit. Replaced with a paraphrase."
+    },
+    {
+      "claim": "Henry Jamison is a Vermont songwriter and did not write the song",
+      "verdict": "supported",
+      "note": "Deezer credits it as Traditional, and Iowa Source calls Jamison a Vermont songwriter."
+    },
+    {
+      "claim": "It is a traditional Scottish song, often sung as a gathering of friends breaks up, and was the country's favorite parting song before Burns wrote \"Auld Lang Syne\"",
+      "verdict": "supported",
+      "note": "Matches the Wikipedia summary."
+    },
+    {
+      "claim": "Releasing it on December 30 puts it in the slot it used to own, the last song before the year turns",
+      "verdict": "corrected",
+      "note": "The release date (2020-12-30) is supported. The claim that the song traditionally owned a year-end slot is not. Recast as the critic's reading of the timing."
+    },
+    {
+      "claim": "Jamison sings it with the four members of the Boston indie-folk band Darlingside",
+      "verdict": "supported",
+      "note": "Iowa Source and the lineage note."
+    },
+    {
+      "claim": "The arrangement is almost all voices in tight block chords, low parts and higher parts",
+      "verdict": "supported",
+      "note": "All three passes describe a vocal-led homophonic arrangement spanning low to high registers."
+    },
+    {
+      "claim": "Every consonant landing at once",
+      "verdict": "corrected",
+      "note": "Only one pass mentions synchronized consonants. Softened to clean articulation, which two passes support."
+    },
+    {
+      "claim": "No beat; tempo set by breathing; phrases stretch and pause",
+      "verdict": "supported",
+      "note": "All three passes."
+    },
+    {
+      "claim": "A low, steady drone sits under everything, more felt than heard",
+      "verdict": "supported",
+      "note": "Passes 1 and 3 describe a sustained drone, and pass 2 a faint pedal tone."
+    },
+    {
+      "claim": "Generous reverb and voices spread wide across the stereo field",
+      "verdict": "supported",
+      "note": "All three passes."
+    },
+    {
+      "claim": "Held chords swell at the ends of lines and then let go",
+      "verdict": "supported",
+      "note": "Passes 1 and 3 describe swells at phrase endings and cadences."
+    },
+    {
+      "claim": "\"That I should rise and you should not.\"",
+      "verdict": "supported",
+      "note": "Matches the second verse exactly. The 'rise from the table or the world' reading is interpretation."
+    },
+    {
+      "claim": "The third verse leans on old proverbs about drinking without being drunk and fighting without being slain",
+      "verdict": "corrected",
+      "note": "The lyrics are supported. 'Old proverbs' is an unsupported claim about origin, so it is now 'sayings'."
+    },
+    {
+      "claim": "\"A time to rise and a time to fall.\"",
       "verdict": "supported",
       "note": "Matches the lyrics exactly."
     },
     {
-      "claim": "Quotes \"gently rise\" and \"softly call\" as separate fragments",
-      "verdict": "corrected",
-      "note": "Both words come from the lyrics, but the fragments pushed the quote count past three. Replaced with the single line \"I'll gently rise and I'll softly call.\""
-    },
-    {
-      "claim": "The song is a Scottish leave-taking sung at the close of a gathering",
+      "claim": "Nothing here is rushed or decorated; the blend is clean",
       "verdict": "supported",
-      "note": "Wikipedia fact: a Scottish song, often sung at the end of a gathering of friends."
-    },
-    {
-      "claim": "It was Scotland's favorite parting song until Robert Burns wrote \"Auld Lang Syne\"",
-      "verdict": "supported",
-      "note": "The packet says it was the most popular parting song in Scotland before Burns wrote it."
-    },
-    {
-      "claim": "Jamison and the four members of Boston indie-folk band Darlingside",
-      "verdict": "supported",
-      "note": "Iowa Source fact."
-    },
-    {
-      "claim": "Credited as traditional, to no one",
-      "verdict": "supported",
-      "note": "Writing credit is \"Traditional\"."
-    },
-    {
-      "claim": "They sing it a cappella in three-part harmony with an Irish lilt",
-      "verdict": "corrected",
-      "note": "The packet gives a cappella three-part harmonies with Irish flavors. \"Lilt\" changed to \"flavors\"."
-    },
-    {
-      "claim": "A goodbye that has been passed hand to hand for centuries",
-      "verdict": "corrected",
-      "note": "\"Centuries\" is not stated in the packet. Reworded to \"a goodbye this old\"."
-    },
-    {
-      "claim": "Jamison spent much of 2018 on the road with Darlingside, a band he's long been close to",
-      "verdict": "supported",
-      "note": "Seven Days fact."
-    },
-    {
-      "claim": "Darlingside appeared on \"I Forget Myself\" from his 2020 EP Tourism",
-      "verdict": "supported",
-      "note": "AllMusic fact."
-    },
-    {
-      "claim": "Grew up in Burlington, Vermont",
-      "verdict": "corrected",
-      "note": "The packet says he was born in Burlington, not that he grew up there. Changed to \"born.\""
-    },
-    {
-      "claim": "Son of a classical composer and a literature professor; ancestors include Civil War songwriter George Frederick Root and medieval poet John Gower",
-      "verdict": "supported",
-      "note": "Iowa Source fact. Gower is a 14th-century poet, so \"medieval\" is fair."
-    },
-    {
-      "claim": "The second verse sharpens the feeling; \"rise\" can mean leaving the table or something final",
-      "verdict": "supported",
-      "note": "Interpretation resting on the lyrics and their verse order."
-    },
-    {
-      "claim": "The third verse is a run of maybes about drinking, fighting and courting",
-      "verdict": "supported",
-      "note": "Matches the lyrics."
-    },
-    {
-      "claim": "It ends with an acceptance that this time the luck has run out",
-      "verdict": "supported",
-      "note": "Interpretive reading of \"a time to rise and a time to fall.\" Softened so it isn't stated as fact."
-    },
-    {
-      "claim": "Released December 30, 2020, the second-to-last day of a year full of goodbyes nobody got to say properly",
-      "verdict": "removed",
-      "note": "The date is supported, but the claim about 2020's goodbyes is outside the packet and the release date is padding. Paragraph removed."
-    },
-    {
-      "claim": "Banned words and mentions of evidence",
-      "verdict": "supported",
-      "note": "None found."
+      "note": "Passes describe a minimalist, static, clean arrangement."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2374,
+    "totalUsd": 0.2296,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00454275,
+        "detail": "892 in / 1033 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005049,
+        "detail": "892 in / 1168 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00641025,
+        "detail": "892 in / 1531 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.144986,
-        "detail": "45383 in / 1422 out / 4 searches"
+        "usd": 0.119554,
+        "detail": "38047 in / 1346 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.046848,
-        "detail": "2747 in / 1793 out"
+        "usd": 0.044892,
+        "detail": "3683 in / 1508 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.045568,
-        "detail": "3864 in / 3784 out"
+        "usd": 0.049108,
+        "detail": "4799 in / 3951 out"
       }
     ]
   }

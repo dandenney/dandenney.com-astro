@@ -1,16 +1,16 @@
 {
   "spotifyId": "2PXumYrwMjU2lF5yxFVYhs",
-  "reviewedAt": "2026-12-04T00:51:58.043Z",
+  "reviewedAt": "2026-12-04T01:33:26.493Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/3623696"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Instruments:** Drum kit plays a steady 4/4 pattern with a prominent snare backbeat on beats two and four. Bass guitar plays supportive root notes. Strummed acoustic guitar maintains the rhythmic core. Electric guitars provide clean-to-lightly overdriven melodic fills and slides, swelling into heavier, distorted chord strums as the dynamic rises. A low organ pad is subtly present.\n\n**Tempo and Groove:** Mid-tempo (approx. 75–80 BPM), straight 4/4 time with a laid-back, driving rock groove.\n\n**Vocals:** Raspy, gravelly lead vocal with a spoken-sung, conversational cadence that tightens into a strained rasp on sustained higher notes. Multi-part vocal harmonies enter to double and harmonize the repeated hook phrases, expanding into higher registers at the end.\n\n**Production:** Warm, organic roots-rock mix. Natural room sound on the drums, subtle reverb and slapback on the lead vocal, and warm analog-style guitar distortion without heavy polish.\n\n**Arrangement:** Starts relatively sparse with bass, drums, acoustic strumming, lead vocal, and occasional electric guitar fills. Builds dynamically into the refrain as distorted electric rhythm guitars, cymbal crashes, and layered backing vocals enter.\n\nPass 2:\n- **Tempo and Groove:** Mid-tempo 4/4 roots-rock groove anchored by a steady, punchy kick drum, backbeat snare, and sustained eighth-note cymbals.\n- **Instruments:** Electric and acoustic guitars providing steady mid-register rhythm chord strumming; electric bass tracking root notes; subtle organ or keyboard pads filling out the sustain. A bright brass section (trumpets/horns) enters abruptly toward the end, doubling a high melodic riff.\n- **Vocals:** Single lead vocal with a raspy, grainy, and dry vocal character. Delivery is conversational and rhythmic with clear regional articulation. Faint, higher-register harmony tracks the lead line on the chorus phrase (\"losing side of twenty-five\").\n- **Production:** Warm, organic, and relatively dry mix typical of modern Americana. Snare has a tight room slap; vocals sit forward with minimal, transparent plate or room reverb. Clean instrumental separation without heavily polished digital gloss.\n- **Arrangement:** Starts in a verse with a steady, restrained band groove. Expands dynamically into the chorus with wider open cymbals, culminating in the loud entrance of the horn section as the vocal phrase ends.\n\nPass 3:\n**Tempo and Groove:** Mid-tempo, straight 4/4 roots-rock groove driven by a relaxed, steady backbeat.\n\n**Instruments:** Acoustic rhythm guitar strums chords steadily throughout. Electric bass plays simple, foundational root notes. Drum kit plays a standard kick-and-snare pattern on beats two and four with closed hi-hat, transitioning via a tom fill into open ride/crash cymbals. Electric guitar enters with sustained, bending slide notes. Faint sustained organ or keyboard pad is audible in the mid-frequency background (unsure of exact model).\n\n**Vocals:** Lead vocal features a raspy, gravelly timbre with a forward, nasal resonance and conversational, rhythmic delivery. A higher-pitched backing vocal enters on the chorus hook to provide close harmony, followed by a secondary layered vocal shout on the final measure.\n\n**Production:** Warm, organic, roots-rock mix with moderate room ambiance. The lead vocal sits dry, clear, and up-front. Bass and kick provide a tight, defined low end without excessive compression. \n\n**Arrangement:** The excerpt transitions from a restrained verse texture into an expanded chorus section marked by a drum fill, broader cymbal resonance, sustained electric guitar counter-melodies, and vocal harmonies.",
   "research": {
     "identity": "confirmed",
     "facts": [
@@ -19,187 +19,189 @@
         "source": "https://americanaquarium.bandcamp.com/album/wolves"
       },
       {
-        "claim": "BJ Barham is credited as writer and composer of the song.",
-        "source": "https://www.deezer.com/en/track/137546471"
+        "claim": "Every song on Wolves was written by BJ Barham, except \"Old North State\". This includes \"Losing Side of Twenty-Five\".",
+        "source": "https://www.losingsiderecords.com/store/p/wolves-2015"
       },
       {
-        "claim": "Wolves was recorded at Echo Mountain Studios in Asheville, NC in summer 2014. It was produced by Brad Cook, Jon Ashley and American Aquarium, and engineered by Jon Ashley. Additional tracking was done at Post Pro Studios, Overdub Lane and Silkworm Studios, and it was mastered by Howie Weinberg.",
+        "claim": "Wolves was produced by Brad Cook, Jon Ashley, and American Aquarium. Jon Ashley engineered it, and Evan Bradford did additional engineering.",
         "source": "https://americanaquarium.bandcamp.com/album/wolves"
       },
       {
-        "claim": "The Wolves-era lineup was Barham, guitarists Ryan Johnson and Colin Dimeo, bassist Bill Corbin, drummer Kevin McClain, and Whit Wright on keyboards and pedal steel.",
-        "source": "https://www.pastemagazine.com/music/american-aquarium/american-aquarium-wolves-review"
+        "claim": "Wolves was recorded at Echo Mountain Studios in Asheville, NC, in the summer of 2014. Additional tracking took place at Post Pro Studios (Raleigh), Overdub Lane (Durham), and Silkworm Studios (Raleigh).",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
       },
       {
-        "claim": "Wolves was recorded over a 20-day stay at Echo Mountain and funded entirely by the band's fans. Wikipedia reports a $24,000 Kickstarter campaign, while Pollstar says the funds came from a PledgeMusic campaign.",
-        "source": "https://www.fox47news.com/positivelymi/jso-affinity-series-welcomes-american-aquarium-back-to-jackson-on-march-5th-at-the-wax"
+        "claim": "The album was mixed at Mixtown, USA in Asheville and mastered by Howie Weinberg in Los Angeles.",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
       },
       {
-        "claim": "Paste called the song the album's standout track and described it as being about friends' priorities diverging as they hit their mid-20s. It also says the final verse presents stubborn resilience as its own path to happiness.",
-        "source": "https://www.pastemagazine.com/music/american-aquarium/american-aquarium-wolves-review"
+        "claim": "The Wolves sessions at Echo Mountain lasted 20 days. The album was produced by Brad Cook of Megafaun, and BJ Barham called it 'the sound of a band firing on all cylinders'.",
+        "source": "https://shorefire.com/releases/entry/american-aquarium-firing-on-all-cylinders-on-wolves-out-feb.-3"
       },
       {
-        "claim": "Introducing the song, Barham said 25 was the age goal he gave himself to make it as a professional musician, and that 25 came and passed, as did 26, 27 and 28. He said he told his mother he would quit and go back to school if he wasn't huge by 25.",
+        "claim": "Fans raised about $24,000 through a Kickstarter campaign to help fund Wolves.",
+        "source": "https://en.m.wikipedia.org/wiki/American_Aquarium"
+      },
+      {
+        "claim": "Introducing the song live, Barham said 25 was the age goal he gave himself to become a professional musician. He had told his mom he would quit and go back to school if he wasn't huge by 25, but 25 passed, then 26, 27 and 28.",
         "source": "https://www.cmt.com/news/sr0zbp/bj-barham-on-the-american-dream-and-solo-debut-rockingham"
       },
       {
-        "claim": "Barham told Pollstar that Wolves leans more toward rock than the band's earlier releases, and he called it a fully blown indie rock record.",
-        "source": "https://news.pollstar.com/2015/02/06/qa-with-american-aquariums-bj-barham/"
+        "claim": "Barham said that in the studio for Wolves the band had only nine songs and he wrote another one there. After that they felt the album was complete.",
+        "source": "https://www.abqjournal.com/702527/running-with.html"
       },
       {
-        "claim": "Barham says American Aquarium records are a chronological snapshot of his life, and that Wolves is a coming-of-age record.",
-        "source": "https://www.fox47news.com/positivelymi/jso-affinity-series-welcomes-american-aquarium-back-to-jackson-on-march-5th-at-the-wax"
+        "claim": "Wolves followed the Jason Isbell-produced Burn.Flicker.Die. (2012), which was originally meant to be the band's swan song. Barham said that recording Wolves 'really sparked something in us'.",
+        "source": "https://www.allmusic.com/artist/mn0002328323"
       },
       {
-        "claim": "American Aquarium formed in Raleigh, NC in 2006 under frontman BJ Barham, a Reidsville native who studied at NC State. The band took its name from the Wilco song \"I Am Trying to Break Your Heart\".",
-        "source": "https://www.last.fm/music/American+Aquarium/+wiki"
+        "claim": "American Aquarium formed in Raleigh, NC, in 2006. The band took its name from a Wilco song and is led by founder BJ Barham. Barham grew up in Reidsville, NC, and moved to Raleigh in 2002 to attend N.C. State.",
+        "source": "https://indyweek.com/music/raleigh-s-bj-barham-gamed-system-make-american-aquarium-success-even-hometown-still-quite-get"
       }
     ],
-    "lineage": "The song sits in the alt-country/Americana tradition of Southern, autobiographical songwriting from Raleigh, North Carolina, with Wolves adding a rockier, two-electric-guitar sound to the band's pedal-steel twang.",
+    "lineage": "The song sits in the alt-country/Americana tradition of blue-collar, Springsteen-style songwriting from Raleigh, NC, and Wolves moves the band toward a more alt-rock sound with pedal steel and two electric guitars.",
     "genres": [
       "alt-country",
-      "country rock",
-      "americana"
+      "americana",
+      "alternative rock"
     ],
     "recordedAt": [
       {
         "studio": "Echo Mountain Studios",
         "city": "Asheville",
-        "state": "North Carolina",
-        "country": "United States",
+        "state": "NC",
+        "country": "USA",
         "source": "https://americanaquarium.bandcamp.com/album/wolves"
       }
     ]
   },
-  "draft": "The cruelest line in **Losing Side of Twenty Five** isn't sung by the narrator. It comes from the parents, in the second chorus, after they've told their son to get a job that pays: \"we love you and we know that you tried.\" That last word is past tense. They aren't asking him to try harder. They're letting him off the hook, and that kindness is exactly what makes him hang his head and close his eyes.\n\nBJ Barham wrote the song about a deadline he set for himself. Introducing it on stage, he's said 25 was the age he gave himself to make it as a professional musician, and that he'd promised his mother he would quit and go back to school if he wasn't huge by then. Then 25 passed. So did 26, 27 and 28. The song lives in that gap between a promise and a life that kept going anyway.\n\nThe writing is plain and precise about where the hurt lands. Friends are \"changing pretty girls' last names\" and picking out paint for nurseries, while he's still on the highway \"playing a much younger man's game.\" The food-line verse, where other parents trade news of degrees and big-city jobs, carries a quiet shame. He's not just behind his friends. His parents have nothing to brag about, and he knows it. Paste called it the standout of *Wolves*, a song about priorities splitting apart in your mid-twenties.\n\nThe last verses turn toward defiance: no mansion, maybe no house, but songs, friends and a girl to call his own. Paste read that turn as stubborn resilience offered as its own road to happiness, and it is. But listen to the hedge in \"I took a different path I guess.\" That \"I guess\" keeps the pride from closing over the doubt. He says he came out fine, and the chorus still ends on \"the losing side.\" Both are true at once, and the song never makes him pick one.\n\nIt fits the record around it. Barham has described American Aquarium albums as chronological snapshots of his life, and *Wolves* as a coming-of-age record. It's a fitting label for a band that formed in Raleigh in 2006 and took its name from a Wilco lyric. Its makers lived the song's bet in real time. *Wolves* was cut over 20 days at Echo Mountain in Asheville, produced by Brad Cook, Jon Ashley and the band, and paid for entirely by fans. Barham called it a full-blown indie rock record. For a song about wondering whether anyone's listening, that funding says plenty.\n\nIt sticks because it lets you sit in the moment someone who loves you gently gives up on your dream, and still lets you smile when the next person asks how you're doing.",
+  "draft": "The cruelest line in **Losing Side of Twenty Five** is a kind one. The narrator's parents tell him to quit throwing his life away and find a job that pays, then soften it: \"we love you and we know that you tried.\" That last word is in the past tense. They aren't cheering him on. They're gently closing the file, and the song lets that land without comment.\n\nBJ Barham wrote it out of his own deadline. Introducing the song live, he has said he told his mom he'd quit and go back to school if he wasn't huge by 25. Then 25 passed, and 26, 27, 28. The song lives in that gap between the promise and the calendar, and it's honest about how it feels to stand there. His friends are marrying and painting nursery walls. Other parents brag about degrees and city jobs. When his own parents ask how he's doing, he answers with \"I hang my head and close my eyes.\" With everyone else he just smiles. That split, cheerful in public and ashamed at the kitchen table, is the song's real subject.\n\nThe last verses turn toward defiance. He may never own a house, but he has a couple of songs, his friends, and someone to love. Then comes the hook's final form: \"Came out on the other side just fine.\" The song never cleans that up, because the refrain still drops him back on the losing side. Pride and regret share the same chorus, and neither one wins.\n\nThe band plays it like it means both. The verses are restrained: strummed acoustic guitar, bass sitting on root notes, a steady backbeat at an easy mid-tempo, and a faint organ underneath. Electric guitar slides in with bending, sustained lines. The voice is raspy and gravelly, up front in a warm, unfussy mix, and the delivery is conversational, closer to someone explaining himself over a beer than singing at you. The arrangement opens into the chorus with wide cymbals, and a higher harmony climbs onto the title phrase, so the admission becomes a shout among friends.\n\nThat fits where it comes from. American Aquarium came out of Raleigh in the blue-collar, Springsteen-minded corner of alt-country, and *Wolves* was cut over 20 days at Echo Mountain in Asheville with Megafaun's Brad Cook producing. It followed an album the band had meant as its swan song. Fans had chipped in to pay for this one. A band that nearly quit, singing about not quitting, makes the song's stubbornness easy to believe.\n\nIt sticks because it lets you be disappointed in yourself and proud of yourself in the same breath, and it doesn't ask you to pick.",
   "factCheck": [
     {
-      "claim": "Lyric quote: \"we love you and we know that you tried\" comes from the parents' lines in the second chorus",
+      "claim": "The narrator's parents tell him not to throw his life away and to get a job that pays, then say \"we love you and we know that you tried.\"",
       "verdict": "supported",
-      "note": "Matches the lyrics exactly. The lyric structure puts it after the parents' verse."
+      "note": "The lyric quote matches exactly. The paraphrase of the surrounding lines matches the lyrics."
     },
     {
-      "claim": "Parents tell him to get a job that pays; he hangs his head and closes his eyes",
+      "claim": "\"Tried\" is in the past tense, so the parents are gently closing the file.",
       "verdict": "supported",
-      "note": "Matches the lyrics."
+      "note": "This is interpretation resting on the quoted lyric."
     },
     {
-      "claim": "Lyric quote: \"changing pretty girls' last names\"",
-      "verdict": "removed",
-      "note": "The quote did not match the lyrics exactly (no apostrophe in the original). It was also over the three-quote limit, so it is paraphrased as friends marrying."
+      "claim": "BJ Barham wrote the song.",
+      "verdict": "supported",
+      "note": "Researched facts credit Barham with every Wolves song except \"Old North State.\""
     },
     {
-      "claim": "Lyric quote: \"playing a much younger man's game\"",
+      "claim": "Introducing the song live, Barham said he told his mom he'd quit and go back to school if he wasn't huge by 25, and that 25 passed, then 26, 27 and 28.",
+      "verdict": "supported",
+      "note": "Matches the CMT source in the researched facts."
+    },
+    {
+      "claim": "His friends are marrying and painting nursery walls; other parents brag about degrees and city jobs; \"I hang my head and close my eyes\"; with everyone else he just smiles.",
+      "verdict": "supported",
+      "note": "All of this is in the lyrics. The quote is exact."
+    },
+    {
+      "claim": "The split is \"cheerful in public and ashamed at the kitchen table.\"",
       "verdict": "corrected",
-      "note": "Changed to match the lyric as written: \"Playing a much younger mans game\"."
+      "note": "The kitchen table is an invented setting. Changed to a general phrase about his parents."
     },
     {
-      "claim": "Friends picking out nursery paint; he's still on the highway",
-      "verdict": "supported",
-      "note": "Matches the lyrics."
-    },
-    {
-      "claim": "Food-line verse: other parents trade news of degrees and big-city jobs",
-      "verdict": "supported",
-      "note": "Matches the lyrics. The reading about shame is interpretation."
-    },
-    {
-      "claim": "Lyric quote: \"I took a different path I guess\"",
-      "verdict": "supported",
-      "note": "Matches the lyrics exactly."
-    },
-    {
-      "claim": "Lyric quote: \"the losing side\" ending the chorus",
-      "verdict": "removed",
-      "note": "Dropped the quotation to stay within three quoted lines. The point is kept as a reference to the title line."
-    },
-    {
-      "claim": "No mansion, maybe no house, but songs, friends and a girl to call his own",
-      "verdict": "supported",
-      "note": "Matches the lyrics."
-    },
-    {
-      "claim": "BJ Barham wrote the song",
-      "verdict": "supported",
-      "note": "Credited as writer and composer."
-    },
-    {
-      "claim": "Introducing it on stage, Barham said 25 was his self-set age goal to make it as a professional musician",
+      "claim": "The last verses turn toward defiance. He may never own a house but has songs, friends and someone to love. \"Came out on the other side just fine.\"",
       "verdict": "corrected",
-      "note": "The source says he introduced the song, not that it was on stage. \"On stage\" removed."
+      "note": "The quote matches the verse wording. Called the line the \"hook's final form,\" but the hook is the \"losing side of 25\" refrain. Reworded. 'Someone to love' loosened to match 'a pretty girl that I can call my own.'"
     },
     {
-      "claim": "He promised his mother he would quit and go back to school if not huge by 25; 25 passed, as did 26, 27 and 28",
+      "claim": "Verses are restrained, with strummed acoustic guitar, bass on root notes, steady backbeat at an easy mid-tempo, and faint organ.",
       "verdict": "supported",
-      "note": "Matches Barham's comments. Wording adjusted to \"told his mother\"."
+      "note": "All three passes agree on these elements. Passes 1, 2 and 3 describe a restrained or sparse start."
     },
     {
-      "claim": "Paste called it the standout of Wolves, about priorities splitting in the mid-twenties",
-      "verdict": "supported",
-      "note": "Matches the Paste review."
-    },
-    {
-      "claim": "Paste read the final turn as stubborn resilience offered as its own road to happiness",
-      "verdict": "supported",
-      "note": "Matches the Paste review."
-    },
-    {
-      "claim": "Barham describes American Aquarium albums as chronological snapshots of his life and Wolves as a coming-of-age record",
-      "verdict": "supported",
-      "note": "Matches the Fox47 piece."
-    },
-    {
-      "claim": "Band formed in Raleigh in 2006",
-      "verdict": "supported",
-      "note": "Matches the Last.fm wiki."
-    },
-    {
-      "claim": "Band took its name from a Wilco lyric",
+      "claim": "Electric guitar slides in with bending, sustained lines.",
       "verdict": "corrected",
-      "note": "The name comes from the Wilco song \"I Am Trying to Break Your Heart\", not a lyric."
+      "note": "Only pass 3 describes bending sustained slides. Passes 1 and 3 agree on fills and slides, so the description is reduced to that."
     },
     {
-      "claim": "Wolves was cut over 20 days at Echo Mountain in Asheville, produced by Brad Cook, Jon Ashley and the band",
+      "claim": "The voice is raspy and gravelly, up front in a warm, unfussy mix, with a conversational delivery.",
       "verdict": "supported",
-      "note": "Matches the packet."
+      "note": "All three passes agree on the raspy, conversational voice and the warm, organic mix. Passes 2 and 3 agree the vocal sits forward."
     },
     {
-      "claim": "Paid for entirely by fans",
-      "verdict": "supported",
-      "note": "Matches the packet. The sources disagree on Kickstarter vs PledgeMusic, so the platform is not named."
-    },
-    {
-      "claim": "Barham called it a full-blown indie rock record",
-      "verdict": "supported",
-      "note": "Matches the Pollstar quote, paraphrased."
-    },
-    {
-      "claim": "\"A song about wondering whether anyone's listening\"",
+      "claim": "\"Someone explaining himself over a beer.\"",
       "verdict": "corrected",
-      "note": "Not what the lyrics say. Reframed as a song about betting on yourself."
+      "note": "Interpretation is allowed, but the singer's gender isn't established. Changed to neutral wording."
+    },
+    {
+      "claim": "The arrangement opens into the chorus with wide cymbals, and a higher harmony climbs onto the title phrase.",
+      "verdict": "supported",
+      "note": "Passes 1, 2 and 3 agree on the cymbal expansion and the higher chorus harmony."
+    },
+    {
+      "claim": "American Aquarium came out of Raleigh in the blue-collar, Springsteen-minded corner of alt-country.",
+      "verdict": "supported",
+      "note": "Matches the lineage note and the formation in Raleigh."
+    },
+    {
+      "claim": "Wolves was cut over 20 days at Echo Mountain in Asheville with Megafaun's Brad Cook producing.",
+      "verdict": "corrected",
+      "note": "Sessions at Echo Mountain did last 20 days, but production was shared by Cook, Jon Ashley and the band, and there was additional tracking at other studios. Changed to 'co-producing' and 'sessions'."
+    },
+    {
+      "claim": "It followed an album the band had meant as its swan song.",
+      "verdict": "supported",
+      "note": "Burn.Flicker.Die. was originally meant to be the band's swan song."
+    },
+    {
+      "claim": "Fans had chipped in to pay for this one.",
+      "verdict": "supported",
+      "note": "Kickstarter raised about $24,000."
+    },
+    {
+      "claim": "\"A band that nearly quit.\"",
+      "verdict": "corrected",
+      "note": "'Nearly quit' overstates the facts. The record was originally meant as a farewell. Reworded."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.311,
+    "totalUsd": 0.2653,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00459375,
+        "detail": "890 in / 1047 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.006105,
+        "detail": "890 in / 1450 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00510375,
+        "detail": "890 in / 1183 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.22478800000000002,
-        "detail": "83364 in / 1806 out / 4 searches"
+        "usd": 0.142276,
+        "detail": "47998 in / 1628 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.04258,
-        "detail": "3130 in / 1503 out"
+        "usd": 0.052808,
+        "detail": "4472 in / 1746 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.043648,
-        "detail": "4269 in / 3511 out"
+        "usd": 0.054424,
+        "detail": "5612 in / 4320 out"
       }
     ]
   }

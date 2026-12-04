@@ -8,14 +8,14 @@ spotifyUrl: "https://open.spotify.com/track/0glLzCndjir1JUV46QXmJI"
 spotifyId: "0glLzCndjir1JUV46QXmJI"
 albumArt: "https://i.scdn.co/image/ab67616d0000b2739b05304cb717b56b04d7f352"
 duration: 189506
-genres: ["southern rock", "blues rock", "psychedelic rock"]
+genres: ["southern rock", "blues rock", "texas rock"]
 pubDate: "2026-12-04"
-tags: ["quaker-city-night-hawks", "southern-rock", "blues-rock", "psychedelic-rock", "2016"]
+tags: ["quaker-city-night-hawks", "southern-rock", "blues-rock", "texas-rock", "2016"]
 pipeline: "lately"
 sources:
   - title: "discogs.com"
     url: "https://www.discogs.com/release/8555815-Quaker-City-Night-Hawks-El-Astronauta"
-  - title: "fwweekly.com"
+  - title: "Fort Worth Weekly: Quaker City Night Hawks: Just Weird Enough"
     url: "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
   - title: "Lone Star Music Magazine: Quaker City Night Hawks: “El Astronauta”"
     url: "https://lonestarmusicmagazine.com/quaker-city-night-hawks-el-astronauta/"
@@ -27,14 +27,14 @@ recordedAt:
     source: "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
 aiGenerated: true
 ---
-The question shows up five times and never gets an answer: "Why can't I be the lover that you came here for?" It isn't really a question. **Something to Burn** opens on a narrator who has already done the math. Someone walked in looking for a particular kind of person, found this one instead, and both of them can tell. What's left is the asking, over and over, and that repetition does the emotional work.
+The question comes three times in the first four lines, and it never gets an answer: "Why can't I be the lover that you came here for?" In **Something to Burn**, Sam Anderson's song for Quaker City Night Hawks, the narrator isn't accusing anyone. They're measuring themselves against someone who isn't in the room, the person the other one hoped to find, and coming up short. The next line drops whatever dignity was left. "If you leave me now, you leave me laying 'cross the floor" is a picture of a body, not a mood, and it's stated as plain fact.
 
-Sam Anderson wrote it, and the opening verse leans on repetition: state the line, state it again, then land the consequence. Here the consequence is "If you leave me now, you leave me laying 'cross the floor." It's a frank image, a little theatrical, and it puts the narrator's whole weight on the other person. There's pride buried in there too. This narrator would rather describe being flattened than admit to plain fear of being alone, and the song lets both sit side by side.
+Then the song turns. The middle verse is counsel, close to a shrug: don't fear a few wrong turns, the old saying about smoke and fire, and then the line that names the song, "we all got something to burn." It's generous and self-serving at once. The narrator who was just begging is now handing out permission, maybe offering themselves as the wrong turn worth taking. Need and swagger sit side by side, and the song doesn't pick one. When the refrain returns it stops on the floor line, the plea cut short and left lying there.
 
-Then the middle stanza changes tone. The narrator stops pleading and starts offering permission: "Don't be afraid to make a couple wrong turns." Is that advice for the lover, or a pitch? Probably both. If you're going to make a mistake tonight, make it here. The old proverb that follows, where there's smoke there's fire, gets turned toward appetite: "And we all got something to burn." The line shrinks the narrator's desperation into something everyone shares, which is generous and self-serving at the same time. It's the most honest moment in the song because it doesn't pick one.
+The band plays it as a loose strut. It's a mid-tempo blues-rock groove, the bass melodic and syncopated and locked to the kick drum, a crisp snare on the backbeat, guitars chopping lightly overdriven chords with bluesy fills around them. The lead vocal is raspy and half-spoken, more conversation than croon, and stacked wordless harmonies hang over the rhythm section. On the refrains, backing voices double the lead, so the pleading line gets sung by a small crowd. That makes it sound less like one person's weakness and more like a chant everybody knows the words to. Room reverb on the drums and vocals keeps the whole thing warm and close.
 
-The last verse holds something back. It runs the question twice, then the floor line, one repeat short of the first verse. That leaves the weight on the picture of being left rather than on the hope of being chosen.
+Quaker City Night Hawks started in Fort Worth in 2009, when Anderson and David Matsler decided to form a rock band, and they come out of greasy '70s Texas boogie and blues, with ZZ Top and the Band in the bloodline. The band shades that with psychedelia, and El Astronauta was tracked song by song with producer Beau Bedford at Modern Electric Sound Recorders in Dallas. Lone Star Music Magazine heard the Pink Floyd influence in the hot wind blowing through this track. Here the bend is subtle: the groove stays in the dirt while the harmonies drift above it.
 
-The track sits fourth on *El Astronauta*, the Fort Worth band's first record for Nashville's Lightning Rod Records. It's a concept album about a shady figure named Queso Blanco who lives in Mexico and works in space. That's a strange setting for a lyric this bare, and the contrast helps. The album was tracked song by song with Beau Bedford at Modern Electric Sound Recorders in Dallas, and Jordan Richardson mixed it. Quaker City Night Hawks come out of Texas Southern rock, with ZZ Top and the Band among their influences. Lone Star Music Magazine heard Pink Floyd's influence in the hot wind blowing through this one, which fits a band that works space-rock touches into its Southern rock.
+It lets you beg and absolve yourself in the same breath, and the refrain sticks because you've been on that floor too.
 
-What sticks is the plea's lopsided math: you can hear someone who knows they aren't the answer keep asking anyway, and for three minutes you want them to be.
+<genres>southern rock, blues rock, texas rock</genres>

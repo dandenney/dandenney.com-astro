@@ -1,187 +1,195 @@
 {
   "spotifyId": "2nvo8yolT9aQW9c8Uilw3m",
-  "reviewedAt": "2026-12-04T01:07:53.443Z",
+  "reviewedAt": "2026-12-04T01:36:05.388Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/698315"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Instruments and playing style**: Acoustic grand piano playing sparse, resonant chords with long sustain. Bowed acoustic string section (violins, cellos) playing sustained, legato accompaniment with slow volume swells. No percussion or drums.\n\n**Tempo and groove**: Very slow, free-time/rubato tempo. Lacks a defined meter, pulse, or percussive groove.\n\n**Vocals**: Solo lead vocal delivered in a high register. Timbre is clear and breath-supported, transitioning into head voice/falsetto on higher sustained notes, with slow vibrato emerging at phrase endings. Phrasing is sustained and legato, ending with a drawn-out melisma. Faint, high-register vocal doubling or harmony layer blends into the final sustained vowel.\n\n**Production**: Polished, hi-fi studio presentation. Spacious, long-decay hall reverb applied to both the voice and piano. The stereo field is wide for the strings and piano resonance, with the vocal placed dryly and centrally in the foreground.\n\n**Arrangement**: Starts sparsely with only lead vocal and isolated piano chords. Orchestral strings enter underneath, swelling dynamically and expanding the harmonic texture as the vocal ascends and holds its final phrase.\n\nPass 2:\n**Instruments and playing style:**  \nAcoustic grand piano plays sparse, sustained chords and slow arpeggiated figures with prominent pedal resonance. Orchestral strings play quiet, legato sustained lines underneath, swelling gently in volume. No drums, percussion, or bass instruments are present.\n\n**Tempo and groove feel:**  \nVery slow tempo with a free, rubato pulse. Lacks a defined rhythmic groove or percussion beat.\n\n**Vocals:**  \nA single lead voice singing in a high register. Delivery is fluid, legato, and controlled, shifting from straight tone into pronounced, slow vibrato on extended notes. Diction is clear and articulate with wide pitch intervals. No backing vocal harmonies are audible.\n\n**Production:**  \nPristine, highly polished studio production. Deep, expansive hall-style reverb creates a large, cavernous acoustic space around the voice and piano. Balanced frequency profile featuring clear, airy highs and warm lower frequencies on the piano and low strings.\n\n**Arrangement:**  \nMinimalist structure. Begins with solo vocal accompanied only by isolated piano chords. Orchestral strings enter gradually as a continuous background pad, subtly thickening the harmonic texture toward the end of the excerpt.\n\nPass 3:\n**Instruments & Performance:**  \nAcoustic piano plays sparse, sustained chords in the mid-to-low register with deliberate pedaling. A faint, low-frequency sustained string or synthesizer pad hums softly underneath. No percussion, bassline, or drums are present.\n\n**Tempo & Groove:**  \nVery slow tempo with a flexible, unmetered rubato feel; there is no steady beat or percussive pulse.\n\n**Vocals:**  \nA single lead vocal performs in a high register with a clear, resonant tone and controlled, widening vibrato on sustained notes. Delivery is legato and measured. A higher harmony/layered vocal doubles the melody softly on the final phrase (\"last goodbye\").\n\n**Production:**  \nClean, pristine, and highly polished. Both the vocal and piano are treated with long, cavernous reverb decays, creating an expansive, hall-like spatial depth with considerable dynamic headroom.\n\n**Arrangement:**  \nConsistently minimal and spacious. The track maintains a static foundation of piano chords and ambient low drone beneath the solo voice, with subtle vocal harmony tracking entering near the conclusion of the excerpt.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"Memorial\" is a Susanne Sundfør song on her album Ten Love Songs, released 13 February 2015 by WM Norway; it runs 10:06.",
-        "source": "https://www.shazam.com/song/932429247/memorial"
+        "claim": "\"Memorial\" is track 6 on Ten Love Songs and runs 10:06. Deezer lists Susanne Sundfør as its writer and composer.",
+        "source": "https://www.deezer.com/en/album/9602250"
       },
       {
-        "claim": "Susanne Sundfør wrote \"Memorial\". Credits list Anthony Gonzalez (M83) and Sundfør as producers.",
-        "source": "https://readdork.com/lyrics/susanne-sundfr-memorial"
+        "claim": "Discogs credits Sundfør with writing, arranging and producing \"Memorial\", and with recording it at Lady Lazarus Studio.",
+        "source": "https://www.discogs.com/release/6820527-Susanne-Sundf%C3%B8r-Ten-Love-Songs"
       },
       {
-        "claim": "Of the album's three collaborations, \"Memorial\" is the one with Anthony Gonzalez of M83. The others are \"Accelerate\" with Jonathan Bates and \"Silencer\" with Lars Horntveth.",
-        "source": "https://www.releasemagazine.net/reviews/susanne-sundfor-ten-love-songs/"
+        "claim": "Discogs credits Sundfør with these instruments on \"Memorial\": vocals, synthesizer, acoustic guitar, autoharp, harmonium, celesta, drum programming, grand piano, Rhodes organ, percussion and cembalo.",
+        "source": "https://www.discogs.com/release/6820527-Susanne-Sundf%C3%B8r-Ten-Love-Songs"
       },
       {
-        "claim": "Sundfør says Gonzalez asked her to sing on a soundtrack he made, and they stayed in touch afterwards. This was the M83 title track for the film Oblivion. She had also supported M83 at a London gig at Somerset House.",
-        "source": "https://www.musicomh.com/features/interviews/susanne-sundfor"
+        "claim": "Anthony Gonzalez of M83 is the collaborator credited on \"Memorial\". The other collaborators on the album are Röyksopp (\"Slowly\"), Jon Bates of Big Black Delta (\"Accelerate\") and Lars Horntveth (\"Silencer\"). The Trondheim Soloists chamber ensemble also appears on the album.",
+        "source": "https://www.qobuz.com/us-en/album/ten-love-songs-susanne-sundfor/0825646153046"
       },
       {
-        "claim": "MusicOMH describes \"Memorial\" as the 10-minute centrepiece of Ten Love Songs, a chamber orchestra fantasia that sweeps aside pop convention.",
-        "source": "https://www.musicomh.com/features/interviews/susanne-sundfor"
-      },
-      {
-        "claim": "Treble describes \"Memorial\" as built on almost orchestral layers of synth, with an actual orchestra in its second half. Reviewer Jeff Terich says this turns a pop song into a symphonic piece.",
-        "source": "https://www.treblezine.com/22089-susanne-sundfor-ten-love-songs-review/"
-      },
-      {
-        "claim": "Music Feeds says \"Memorial\" opens as a conventional power ballad, then turns into a Bond-theme-like passage and then light classical.",
-        "source": "https://musicfeeds.com.au/album/review-susanne-sundfor-ten-love-songs/"
-      },
-      {
-        "claim": "A review credits the album with a string arrangement on \"Memorial\". The Ten Love Songs musician credits include the Trondheimsolistene Chamber Ensemble, Anthony Gonzalez, Röyksopp's Svein Berge and Torbjørn Brundtland, and Lars Horntveth.",
+        "claim": "The Progressive Aspect's musician credit for the album lists Anthony Gonzalez, Svein Berge, Torbjørn Brundtland, Lars Horntveth and the Trondheimsolistene Chamber Ensemble alongside Sundfør. The review calls the 10-minute \"Memorial\" a standout and says it has string arrangements.",
         "source": "https://theprogressiveaspect.net/blog/2016/01/13/susanne-sundfor-ten-love-songs/"
       },
       {
-        "claim": "Sundfør began writing Ten Love Songs in 2012 intending it to be about violence. Themes of love and relationships took over the songs, so she titled it Ten Love Songs.",
+        "claim": "Release Magazine calls \"Memorial\" the epic centrepiece of the album. Its reviewer reads the song as a story of vulnerability and of not wanting to be alone despite being hurt in a relationship.",
+        "source": "https://www.releasemagazine.net/reviews/susanne-sundfor-ten-love-songs/"
+      },
+      {
+        "claim": "Sundfør began writing Ten Love Songs in 2012 intending it to be about violence. She titled it Ten Love Songs after noticing that love and relationships were becoming the theme of her songs.",
         "source": "https://en.wikipedia.org/wiki/Ten_Love_Songs"
       },
       {
-        "claim": "Sundfør's teenage opera studies colour her career. Her debut album came in 2007 and was folk-inspired. Ten Love Songs was a synth-pop turn, and 2017's Music for People in Trouble returned to a folk singer-songwriter style.",
+        "claim": "Ten Love Songs was the first album on which Sundfør was heavily involved in every stage of production: writing, recording, mixing, orchestration and audio editing. Jørgen Træen mixed it at Duper Studio in Bergen.",
+        "source": "https://en.m.wikipedia.org/wiki/Ten_Love_Songs"
+      },
+      {
+        "claim": "For Ten Love Songs, Sundfør won three 2015 Norwegian Grammy Awards (Spellemannprisen): Best Album of the Year, Best Pop Artist and Best Music Producer.",
+        "source": "https://en.m.wikipedia.org/wiki/Ten_Love_Songs"
+      },
+      {
+        "claim": "Sundfør's 2017 album Music for People in Trouble moved away from the synth-pop of Ten Love Songs and back toward her folk singer-songwriter roots. Her self-titled 2007 debut was a folk-pop album.",
         "source": "https://en.wikipedia.org/wiki/Music_for_People_in_Trouble"
       }
     ],
-    "lineage": "Norwegian art-pop and synth-pop with 1980s influences and orchestral, progressive-leaning structures, shaped by collaborations with M83, Röyksopp and Jaga Jazzist's Lars Horntveth.",
+    "lineage": "Sundfør's Nordic art-pop and synth-pop, with orchestral arrangements and collaborators from M83 and Röyksopp, sits between her folk-pop beginnings and her later folk return.",
     "genres": [
-      "synth-pop",
       "art pop",
-      "orchestral pop"
+      "synth-pop",
+      "electronic"
     ],
     "recordedAt": []
   },
-  "draft": "The most devastating image in **Memorial** has nothing cosmic about it. Around it, stars explode, planets collide and gods come down from the sky, but the line that cuts is a domestic one: \"'Cause you took off my dress / And you never put it on again.\" The narrator was undressed and then left that way. The intimacy was taken and nothing was given back, no tenderness, no covering. Susanne Sundfør sets that small, specific wound against an apocalypse, and the scale gap is the whole song.\n\nGrief often works like this. The world can be ending in the sky, \"but all I could hear was your last goodbye.\" The narrator knows the lover is heartless and says so twice, yet still hopes for a return. The phrasing shifts slightly between verses, from \"even though I know\" to \"even now I know.\" The knowledge stays the same, and so does the hope, and neither gives way. In between comes a brittle little shrug, \"It's overrated, it doesn't do it for me.\" It reads like someone trying out indifference and not believing it. Then the plainest line on the record lands: \"But all I ever wanted was for you to want me.\" There's no metaphor in it and nowhere to hide.\n\nThe last verse closes the door on hope, \"You won't come back again.\" Then it makes a vow anyway, promising that no one else will be let in even if the world should end. That's where the title earns itself. A memorial is something you build for what is already gone, and you keep tending it. The narrator chooses loyalty to an absence and seems almost proud of it. Pride and self-erasure sit in the same breath.\n\nSundfør wrote it and co-produced it with Anthony Gonzalez of M83. The two had stayed in touch since she sang on his title track for the film *Oblivion*. It's the longest piece on *Ten Love Songs*, running past ten minutes, and MusicOMH called it the album's centrepiece, a chamber-orchestra fantasia that sweeps pop convention aside. Critics trace its shape from a conventional power ballad into something like a Bond theme and then into light classical. Treble's Jeff Terich heard almost orchestral layers of synth giving way to an actual orchestra in the second half, with the Trondheimsolistene Chamber Ensemble among the album's credits. That fits an artist whose teenage opera studies run through her whole career. Sundfør has said the album began as a record about violence before love took it over, and you can still hear that origin here, a heartbreak staged as a war in the sky.\n\nThe song makes the end of the world feel smaller than one person not coming back, and you believe it.",
+  "draft": "\"Stars exploding,\" \"a cosmic war, raging in the sky,\" and still the only sound that reaches the narrator of **Memorial** is one person leaving. That is the song's whole emotional scale in its first lines. The apocalypse is background noise. The goodbye is the event.\n\nSusanne Sundfør wrote, arranged and produced it herself, recording at Lady Lazarus Studio, with M83's Anthony Gonzalez as the credited collaborator. It is track six on *Ten Love Songs*, a record she started in 2012 meaning to write about violence, then retitled when she noticed love had taken over the songs. You can hear both intentions in \"Memorial.\" Planets collide and gods descend, but the wound is small, domestic and exact: \"you took off my dress / And you never put it on again.\" It is a frank, almost wry image of intimacy that never folded back into ordinary life. Someone was undressed once and left that way.\n\nThe feelings here sit on top of each other without settling. There's a shrug, \"It's overrated, it doesn't do it for me,\" that sounds like self-protection more than belief. There's the plain admission that undercuts all the cosmic staging: \"But all I ever wanted was for you to want me.\" And there's the turn in the last verse. Earlier the narrator hopes the lover will return. Now that hope becomes certainty that they won't, \"even if the world should end.\" The vow that follows, to never let anybody else in, is loyalty and self-punishment at once. The song doesn't choose between them.\n\nIn its piano-and-strings passages, Sundfør gives that devotion room to echo. A grand piano drops sparse chords and lets the pedal carry them, and bowed strings sustain underneath, swelling slowly. There are no drums and no steady pulse. The tempo moves at the speed of breathing, rubato and unhurried. Sundfør's voice sits high and clear, legato, with a vibrato that widens as she holds the long notes. A soft higher layer doubles her at the end of a phrase. Long hall reverb wraps voice and piano, so every chord seems to happen in a large empty room. That suits a song about someone who is no longer there.\n\nRelease Magazine called it the album's epic centrepiece, and at ten minutes it earns the word. It also points back toward the folk singer-songwriter Sundfør started as, and would return to after this synth-pop record.\n\n\"Memorial\" sticks because it makes the end of the world sound smaller than one person not wanting you back, and lets you believe it.",
   "factCheck": [
     {
-      "claim": "\"'Cause you took off my dress / And you never put it on again\" is a quoted lyric.",
-      "verdict": "supported",
-      "note": "Matches the lyrics exactly; two consecutive lines."
-    },
-    {
-      "claim": "Stars explode, planets collide and gods come down from the sky.",
+      "claim": "Lyric fragments \"Stars exploding\" and \"a cosmic war, raging in the sky\"; only sound that reaches the narrator is the goodbye",
       "verdict": "corrected",
-      "note": "The lyrics say the narrator 'dreamt the gods descended', so it is a dream. Reworded."
+      "note": "The lyrics match and the reading is fair. Paraphrased instead of quoted to keep lyric quotes to three lines or fewer."
     },
     {
-      "claim": "\"but all I could hear was your last goodbye\" is quoted.",
-      "verdict": "removed",
-      "note": "The quote matched, but it pushed the review past the three-line quote limit. Paraphrased instead."
-    },
-    {
-      "claim": "The narrator calls the lover heartless twice and still hopes for a return.",
-      "verdict": "supported",
-      "note": "Both verses have 'Hope you'll come back again' followed by 'you are heartless'."
-    },
-    {
-      "claim": "The phrasing shifts from 'even though I know' to 'even now I know'.",
-      "verdict": "supported",
-      "note": "Matches the first and second verses. Reduced to a short paraphrase for quote economy."
-    },
-    {
-      "claim": "\"It's overrated, it doesn't do it for me\" is quoted.",
-      "verdict": "removed",
-      "note": "The quote matched, but it exceeded the quote limit. Paraphrased. The reading of indifference stays as interpretation."
-    },
-    {
-      "claim": "\"But all I ever wanted was for you to want me\" is quoted, and called the plainest line on the record.",
+      "claim": "Sundfør wrote, arranged and produced it herself, recording at Lady Lazarus Studio",
       "verdict": "corrected",
-      "note": "The quote is exact. 'On the record' changed to 'in the song', since the claim is about this song."
+      "note": "Discogs supports writing, arranging, producing and Lady Lazarus Studio. Dropped \"herself\" because Gonzalez is a credited collaborator."
     },
     {
-      "claim": "The last verse says \"You won't come back again\" and vows no one else will come in even if the world ends.",
+      "claim": "M83's Anthony Gonzalez is the credited collaborator",
       "verdict": "supported",
-      "note": "Matches the final stanza. The direct quote was turned into a paraphrase."
+      "note": "Qobuz."
     },
     {
-      "claim": "Sundfør wrote it and co-produced it with Anthony Gonzalez of M83.",
+      "claim": "Track six on Ten Love Songs",
       "verdict": "supported",
-      "note": "Writing and producer credits are in the packet."
+      "note": "Deezer."
     },
     {
-      "claim": "The two stayed in touch since she sang on his title track for the film Oblivion.",
-      "verdict": "supported",
-      "note": "From the MusicOMH interview facts."
-    },
-    {
-      "claim": "It's the longest piece on Ten Love Songs, running past ten minutes.",
+      "claim": "She started the record in 2012 meaning to write about violence, then retitled it when she noticed love had taken over",
       "verdict": "corrected",
-      "note": "It runs 10:06 and is called a 10-minute centrepiece, but nothing says it is the longest track. Removed 'longest'."
+      "note": "Sources say she began in 2012 intending violence and titled it Ten Love Songs after noticing the love theme. They say nothing about a retitle."
     },
     {
-      "claim": "MusicOMH called it the album's centrepiece, a chamber-orchestra fantasia that sweeps pop convention aside.",
-      "verdict": "supported",
-      "note": "Matches the MusicOMH description."
-    },
-    {
-      "claim": "Critics trace its shape from a conventional power ballad into something like a Bond theme and then light classical.",
-      "verdict": "supported",
-      "note": "Music Feeds."
-    },
-    {
-      "claim": "Treble's Jeff Terich heard almost orchestral synth layers giving way to an actual orchestra in the second half.",
-      "verdict": "supported",
-      "note": "Treble review."
-    },
-    {
-      "claim": "The Trondheimsolistene Chamber Ensemble is among the album's credits.",
-      "verdict": "supported",
-      "note": "Listed in the Ten Love Songs musician credits."
-    },
-    {
-      "claim": "Her teenage opera studies run through her whole career.",
-      "verdict": "supported",
-      "note": "Packet says they 'colour her career'. Wording adjusted slightly."
-    },
-    {
-      "claim": "Sundfør has said the album began as a record about violence before love took it over.",
+      "claim": "Planets collide and gods descend",
       "verdict": "corrected",
-      "note": "The packet says she began writing in 2012 intending it to be about violence, and love took over. It does not say she said this in an interview. Reworded as plain fact."
+      "note": "The lyrics have \"Planets colliding\" and \"I dreamt the gods descended.\" Reworded so the gods are a dream."
     },
     {
-      "claim": "You can still hear that origin as a heartbreak staged as a war in the sky.",
+      "claim": "Quote: \"you took off my dress / And you never put it on again\"",
       "verdict": "supported",
-      "note": "Interpretation resting on the 'cosmic war' lyric and the album background."
+      "note": "Matches the lyrics, two consecutive lines."
     },
     {
-      "claim": "No listening notes are available, and the review makes no sound claims beyond the researched facts.",
+      "claim": "Quote: \"It's overrated, it doesn't do it for me\"",
+      "verdict": "corrected",
+      "note": "The quote is accurate. Paraphrased to stay within the three-line quote limit."
+    },
+    {
+      "claim": "Quote: \"But all I ever wanted was for you to want me\"",
       "verdict": "supported",
-      "note": "All sound descriptions are attributed to critics."
+      "note": "Exact match."
+    },
+    {
+      "claim": "Hope of return becomes certainty they won't, \"even if the world should end\"; vow never to let anyone else in",
+      "verdict": "supported",
+      "note": "Matches the lyrics (\"Hope you'll come back again\" / \"You won't come back again\"). The quote was turned into a paraphrase to limit quotes."
+    },
+    {
+      "claim": "Grand piano with sparse chords and pedal resonance; bowed strings sustaining and swelling; no drums; no steady pulse; rubato",
+      "verdict": "supported",
+      "note": "At least two passes agree on each."
+    },
+    {
+      "claim": "Voice high and clear, legato, vibrato on long notes",
+      "verdict": "supported",
+      "note": "All passes agree on high register and legato. At least two agree on slow or widening vibrato on sustained notes."
+    },
+    {
+      "claim": "Vibrato widens as she holds the long notes",
+      "verdict": "corrected",
+      "note": "Removed the gendered pronoun. Softened the vibrato description to what the passes agree on."
+    },
+    {
+      "claim": "A soft higher layer doubles the voice at the end of a phrase",
+      "verdict": "corrected",
+      "note": "Passes 1 and 3 agree on a faint higher layer, but pass 2 hears none. Dropped the positional claim and kept it light."
+    },
+    {
+      "claim": "Long hall reverb wraps voice and piano",
+      "verdict": "supported",
+      "note": "All three passes."
+    },
+    {
+      "claim": "Release Magazine called it the album's epic centrepiece; at ten minutes",
+      "verdict": "supported",
+      "note": "Release Magazine; length is 10:06."
+    },
+    {
+      "claim": "Points back toward the folk singer-songwriter Sundfør started as and would return to after this synth-pop record",
+      "verdict": "corrected",
+      "note": "Her 2007 debut was folk-pop and Music for People in Trouble (2017) returned to folk roots after the synth-pop Ten Love Songs. Changed \"folk singer-songwriter\" to \"folk-pop\" for the debut; the connection to this track is opinion."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2705,
+    "totalUsd": 0.2817,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0044565,
+        "detail": "887 in / 1011 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0046665,
+        "detail": "887 in / 1067 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005154,
+        "detail": "887 in / 1197 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.181034,
-        "detail": "60587 in / 1986 out / 4 searches"
+        "usd": 0.160348,
+        "detail": "54559 in / 2123 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.04528,
-        "detail": "2810 in / 1702 out"
+        "usd": 0.055576,
+        "detail": "4219 in / 1935 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.044196,
-        "detail": "3948 in / 3630 out"
+        "usd": 0.051464,
+        "detail": "5342 in / 4078 out"
       }
     ]
   }

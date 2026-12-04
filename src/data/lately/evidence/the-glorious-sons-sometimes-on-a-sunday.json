@@ -1,21 +1,21 @@
 {
   "spotifyId": "3jyAT4XPbs3QsANHfOuNnm",
-  "reviewedAt": "2026-12-04T00:50:58.402Z",
+  "reviewedAt": "2026-12-04T01:43:19.479Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/11339762"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Tempo and Groove:**  \nMid-tempo 4/4 rock groove with a steady, relaxed backbeat.\n\n**Instruments:**  \nDrums play a straightforward pattern featuring a punchy kick, crisp snare on beats two and four, and closed hi-hat. An electric bass delivers warm, rounded, melodic eighth-note lines. Keys (piano or electric piano) and clean guitar provide rhythmic, staccato comping. An overdriven electric guitar and crash cymbal strike abruptly on the final accent.\n\n**Vocals:**  \nGritty, raspy lead vocal with dry, forward positioning, alternating between conversational phrasing and projected, strained delivery. Stacked vocal harmonies join to reinforce the repeating refrain lines. The excerpt concludes with an abrasive, high-pitched vocal cry. (Singer’s gender: unsure).\n\n**Production:**  \nClean, polished modern rock production. Instruments have distinct separation with warm low-end and tight room ambience on the drums. Vocals feature mild saturation and subtle reverb.\n\n**Arrangement:**  \nThe arrangement holds a steady rhythm-section foundation under the vocals, layers backing vocals across the refrain, and abruptly punches into a dynamic accent and cutoff on the final beat.\n\nPass 2:\n**Tempo and Groove:**  \nMid-tempo, steady 4/4 rock groove with a laid-back, stomping backbeat driven by kick and crisp snare.\n\n**Instruments:**  \n- **Drums:** Punchy kick, distinct snare hits on 2 and 4, closed hi-hats; finishes on a heavy accent with a resonant cymbal crash.  \n- **Bass:** Round, forward-in-the-mix electric bass playing an active, melodic, walking line.  \n- **Guitars:** Lightly overdriven electric rhythm guitar strumming behind the bassline. Sudden transition into a heavily distorted electric guitar strike on the final hit.  \n- Additional keyboard or organ pad (unsure).\n\n**Vocals:**  \n- **Lead Vocal:** Raspy, gravelly, and strained blues-rock timbre; delivered rhythmically in a medium-high register.  \n- **Backing Vocals:** High-register, smooth multi-tracked vocal harmonies entering to support the repeated lyrical refrains.\n\n**Arrangement & Production:**  \n- **Arrangement:** Maintains a steady groove with lead vocal and call-and-response backing vocals before cutting abruptly into a sudden, explosive rock accent with distorted guitar and crash cymbal.  \n- **Production:** Clean, punchy modern rock production; warm low-end, well-defined transients, and subtle room reverb on the snare and vocal layers.\n\nPass 3:\n**Instruments & Technique**\n* **Drums:** Acoustic kit playing a steady, mid-tempo groove with deep kick, dry snare on the backbeat, and closed hi-hat. \n* **Bass:** Warm, rounded electric bass playing sustained root notes locking with the kick.\n* **Keys/Guitars:** Subtle electric piano or clean guitar comping quietly in the mid-range. At the very end, heavily distorted electric guitars and an open crash cymbal strike abruptly.\n\n**Tempo & Groove Feel**\n* Mid-tempo (approx. 75–80 BPM) with a deliberate, laid-back half-time swagger.\n\n**Vocals**\n* **Lead:** Raspy, gritty timbre delivered in a full-throated, blues-inflected belt with rhythmic phrasing.\n* **Harmonies/Backing:** High-register, smooth backing vocals singing response harmonies behind the lead repetitions.\n\n**Arrangement**\n* Repeated call-and-response vocal motif over a sparse, loop-like rhythm section. \n* Sudden dynamic shift at the excerpt's conclusion as the stripped-back groove explodes into full-band distorted rock instrumentation.\n\n**Production**\n* Polished modern rock production. \n* Warm, tight low-end with controlled room resonance on the drums.\n* Vocal sits forward with light saturation before dropping into a wide, heavily saturated stereo mix on the final hit.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "The Glorious Sons released \"Sometimes on a Sunday\" digitally on October 30, 2015, as a self-produced stand-alone single.",
+        "claim": "The Glorious Sons released \"Sometimes on a Sunday\" in October 2015 as a self-produced stand-alone single.",
         "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
       },
       {
@@ -23,39 +23,39 @@
         "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
       },
       {
-        "claim": "Songwriting credits go to Adam Paquette, Brayden McLean, Brett Emmons, Charles Silvestri, Chris Huot, Chris Koster and Jay Emmons.",
-        "source": "https://lyricsondemand.com/glorious_sons/sometimes_on_a_sunday"
+        "claim": "It was released digitally on October 30, 2015. Its first physical release was as a track on the limited-edition 7\" \"Kill the Lights/Sometimes on a Sunday\" in November 2017.",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
       },
       {
         "claim": "The song peaked at #2 on the Canadian rock radio charts.",
         "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
       },
       {
-        "claim": "The track first came out digitally only. It got a physical release in November 2017 on a limited-edition 7-inch paired with \"Kill the Lights\".",
-        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
+        "claim": "Lyric and credit sites list the songwriters as Brett Emmons, Jay Emmons, Chris Koster, Chris Huot, Adam Paquette, Charles Silvestri and Brayden McLean.",
+        "source": "https://lyricsondemand.com/glorious_sons/sometimes_on_a_sunday"
       },
       {
-        "claim": "An official video for the song was released from the re-issue of the album The Union.",
-        "source": "https://www.youtube.com/watch?v=UQXgHZ-Jz8Y"
+        "claim": "Brett Emmons told an interviewer in November 2015 that the single is a precursor of what's next for the band, with more mature writing and playing.",
+        "source": "https://musicaddict.ca/2015/11/the-glorious-sons-brett-emmons-on-growth-success-and-songwriting/"
       },
       {
-        "claim": "The Glorious Sons are a rock band from Kingston, Ontario. They formed in 2011 and signed with Black Box in 2013.",
+        "claim": "Emmons said he likes releasing a song when it's done instead of waiting two years for the next album. He also said the band already had quite a few songs for the next record.",
+        "source": "https://musicaddict.ca/2015/11/the-glorious-sons-brett-emmons-on-growth-success-and-songwriting/"
+      },
+      {
+        "claim": "Emmons said at the time that he likes to write about humanity and life in the Western world, from his perspective as a 23-year-old.",
+        "source": "https://musicaddict.ca/2015/11/the-glorious-sons-brett-emmons-on-growth-success-and-songwriting/"
+      },
+      {
+        "claim": "The band's lineup was Brett Emmons (vocals, guitar, harmonica, keys), Jay Emmons (guitar, vocals), Chris Koster (guitar, vocals), Adam Paquette (drums, vocals) and Chris Huot (bass).",
         "source": "https://top40-charts.com/artist.php?aid=20111"
       },
       {
-        "claim": "Their debut album The Union (2014) was recorded at Catherine North Studios in Hamilton, Ontario. John-Angus MacDonald of The Trews produced most of it, and Gavin Brown produced \"Heavy\" and \"Lightning\".",
-        "source": "https://theglorioussons.bandcamp.com/"
-      },
-      {
-        "claim": "The Union was nominated for a Juno Award for Rock Album of the Year.",
-        "source": "https://kingstonlive.ca/the_glorious_sons"
-      },
-      {
-        "claim": "Keyboardist, guitarist and vocalist Chris Koster, a co-writer on the song, left the band in August 2023.",
-        "source": "https://en.wikipedia.org/wiki/Chris_Koster_(musician)"
+        "claim": "The Glorious Sons formed in Kingston, Ontario, in 2011 as a five-piece. They released their first EP, Shapeless Art, independently in 2013.",
+        "source": "https://en.wikipedia.org/wiki/The_Glorious_Sons"
       }
     ],
-    "lineage": "The Glorious Sons are a blue-collar Canadian rock and roll band from Kingston, Ontario, and the song sits in that radio-friendly, no-frills rock tradition.",
+    "lineage": "The Glorious Sons are a blue-collar, grimy Canadian rock and roll band from Kingston, Ontario, whose debut album The Union was nominated for a Juno for Rock Album of the Year.",
     "genres": [
       "rock",
       "alternative rock",
@@ -71,110 +71,133 @@
       }
     ]
   },
-  "draft": "The trick of **Sometimes On A Sunday** is that it never once talks about the person singing it. Every confession gets handed to God. He loves cars and sex and liquor and cigarettes, he's \"a fool for the rush just like the rest of us,\" and the reason the song gives is the most human one there is: \"God is scared of his own death.\" It starts out sounding like a dare, the kind of line you'd say to get a rise out of a church crowd. By the chorus it has turned into something gentler. The Glorious Sons aren't mocking God. They're keeping Him company.\n\nThe key word is \"bet.\" \"I bet it gets lonely in heaven,\" \"I bet that God gets lost too.\" That is how you talk about someone you can't see but feel sure about, the way you'd guess at a friend who's gone quiet. Nothing here claims to know. The narrator is guessing, and the guesses all point toward loneliness. When God sneaks His vices in on a Sunday, it happens \"when the choir stops singing, and the kids ain't watchin',\" which is exactly when people do it too. The irreverence and the tenderness sit side by side, and the song never picks one.\n\nThe second verse sharpens the picture. God loves Audrey Hepburn and Marilyn Monroe for scenes \"no one really knows,\" a fan alone with his private favorites. Then He's on the top floor of a hotel, flirting with His own reflection, which is vanity and isolation in a single image. The verse lands on the line the whole song is built around: \"sometimes the Devil's all he's got.\" It isn't a fall from grace. It's what happens when you need a friend and the only one who picks up is bad news.\n\nThen the pronoun moves. Late in the song the refrain changes from \"he's got\" to \"the Devil's all you got,\" and it repeats over and over until God's problem has become the listener's. Everything the narrator pinned on heaven was really about the narrator all along.\n\nThe song came out of Kingston, Ontario. The band produced it themselves at North of Princess Studio, and the writing credit is shared across seven names, Brett and Jay Emmons, Chris Koster and Adam Paquette among them. It belongs to the blue-collar, radio-ready Canadian rock tradition the band comes from, and that plainness helps it. No metaphor needs decoding, only bar-stool theology said straight. Canadian rock radio took it to number two, and two years later it got a limited 7-inch, paired with \"Kill the Lights.\"\n\nIt lets you feel sorry for God, and by the time you notice who you're really feeling sorry for, the refrain has already said it for you.",
+  "draft": "The first thing **Sometimes On A Sunday** does is hand God a pack of cigarettes. Cars, sex, liquor, smokes: the opening list reads like a weekend anywhere, and The Glorious Sons pin every item of it on the Almighty. Then comes the line that turns the joke into something else: \"God is scared of his own death.\" It's the hinge of the whole song. Once God is afraid, the vices stop being blasphemy and start being coping.\n\nThat's the feeling here, and it's a tender one tucked under bar-band swagger. The narrator never claims to know anything. Every chorus line is a wager, a guess made from the inside by someone who knows the rush and the comedown well enough to picture them in heaven. \"Well I bet that God sings the blues\" is less a punchline than an act of company. The second verse gets stranger and sadder: God loving Audrey Hepburn and Marilyn Monroe for scenes nobody else remembers, admiring himself in a mirror on the top floor of a Marriott, needing a friend and finding only one taker. \"Sometimes the Devil's all he's got\" is where sympathy tips into confession. As the refrain repeats, the pronoun slides from God to you, over and over, until it's plainly about the singer and anyone listening. Making God a fellow sinner is half self-justification and half loneliness, and the song never chooses between them.\n\nThe band plays it with a restraint that makes the payoff land. The groove is mid-tempo and laid back: punchy kick, crisp snare on two and four, closed hi-hat, a warm, rounded bass, and keys and guitar filling in quietly in the middle. The lead vocal is raspy and blues-inflected, pushed until it strains, and smooth high harmonies answer the refrain lines like a choir that stayed after the service let out. Then the whole band slams down at once, distorted guitar and crash cymbal hitting together, the polish giving way to grit.\n\nThat grit is home turf for this blue-collar rock and roll band from Kingston, Ontario. They produced the song themselves at North of Princess Studio in Kingston and put it out in October 2015 as a stand-alone single, and it climbed to #2 on Canadian rock radio. The writing credit is split seven ways: the five-piece plus Charles Silvestri and Brayden McLean. Brett Emmons called it a precursor to more mature writing and playing, and described the aim as writing about humanity and life in the Western world from the vantage of a 23-year-old. You can hear that age in it. It's old enough to know what the weekend costs and young enough to still laugh about it.\n\nIt sticks because it gets you feeling sorry for God, and by the last chorus you realize the pity was meant for you all along.",
   "factCheck": [
     {
-      "claim": "Lyric quote: \"a fool for the rush just like the rest of us\"",
+      "claim": "Opening list of cars, sex, liquor, cigarettes attributed to God",
       "verdict": "supported",
-      "note": "Matches the lyrics. Turned into a paraphrase to stay within the three-quote limit."
+      "note": "Matches the opening lyrics."
     },
     {
-      "claim": "Lyric quote: \"God is scared of his own death\"",
+      "claim": "\"God is scared of his own death\" quote",
       "verdict": "supported",
-      "note": "Matches the lyrics. Kept."
+      "note": "Exact substring of the lyric."
     },
     {
-      "claim": "Lyric quotes: \"I bet it gets lonely in heaven\" and \"I bet that God gets lost too\"",
+      "claim": "\"Well I bet that God sings the blues\" quote",
       "verdict": "supported",
-      "note": "Both match the lyrics. Kept only the first to stay within the quote limit."
+      "note": "Exact match."
     },
     {
-      "claim": "Lyric quote: \"when the choir stops singing, and the kids ain't watchin'\"",
-      "verdict": "supported",
-      "note": "Matches the lyrics. Turned into a paraphrase to stay within the quote limit."
-    },
-    {
-      "claim": "Lyric quote: \"no one really knows\"",
-      "verdict": "supported",
-      "note": "Matches the lyrics. Turned into a paraphrase to stay within the quote limit."
-    },
-    {
-      "claim": "Lyric quote: \"sometimes the Devil's all he's got\"",
-      "verdict": "supported",
-      "note": "Matches the lyrics. Now paraphrased in the body."
-    },
-    {
-      "claim": "The refrain changes from \"he's got\" to \"the Devil's all you got\" and repeats",
+      "claim": "\"Sometimes the Devil's all he's got\" quote",
       "verdict": "corrected",
-      "note": "\"He's got\" appears in a verse line, not the refrain. Reworded as a line that changes pronoun. The \"you got\" repetition is supported."
+      "note": "The lyric reads \"And sometimes the Devil's all he's got\" with lowercase s. The quote now uses lowercase."
     },
     {
-      "claim": "God is in a hotel on the top floor flirting with his reflection",
+      "claim": "God loves Audrey Hepburn and Marilyn Monroe for scenes nobody else remembers; admiring himself in a mirror on the top floor of a Marriott",
       "verdict": "corrected",
-      "note": "The lyric has him seducing himself in the mirror on the top floor of the Marriott. Reworded closer to the lyric."
+      "note": "The lyric says the scenes are ones \"no one really knows\" and that he \"seduces himself\" in the mirror. The wording is now closer to the lyric."
     },
     {
-      "claim": "Second verse with Audrey Hepburn and Marilyn Monroe",
+      "claim": "Refrain pronoun shifts from God to you",
       "verdict": "supported",
-      "note": "Lyrics structure supports this."
+      "note": "The refrain moves from \"he's got\" to \"all you got\"."
     },
     {
-      "claim": "Produced by the band themselves at North of Princess Studio in Kingston, Ontario",
+      "claim": "Mid-tempo, laid-back groove; punchy kick, crisp snare on two and four, closed hi-hat; warm rounded bass",
       "verdict": "supported",
-      "note": "Self-produced and recorded at North of Princess Studio in Kingston."
+      "note": "All three passes agree."
     },
     {
-      "claim": "Seven writers, including Brett and Jay Emmons, Chris Koster and Adam Paquette",
-      "verdict": "supported",
-      "note": "Matches the credits."
-    },
-    {
-      "claim": "Blue-collar, radio-ready Canadian rock tradition",
-      "verdict": "supported",
-      "note": "Matches the lineage note."
-    },
-    {
-      "claim": "Peaked at number two on Canadian rock radio",
-      "verdict": "supported",
-      "note": "Supported by the researched facts."
-    },
-    {
-      "claim": "Two years later a limited 7-inch paired with \"Kill the Lights\"",
-      "verdict": "supported",
-      "note": "The release was in November 2017, about two years after October 2015."
-    },
-    {
-      "claim": "\"No metaphor needs decoding\"",
+      "claim": "Keys and guitar filling in quietly",
       "verdict": "corrected",
-      "note": "This is an interpretation, but the song's God-as-a-person conceit is itself a figure. Reworded to say the plain phrasing helps."
+      "note": "The passes agree on quiet mid-range comping but disagree on whether it is keys or clean guitar. Changed to \"keys or clean guitar\"."
     },
     {
-      "claim": "Interpretive readings (bet as guessing, loneliness, pronoun shift, gentler turn)",
+      "claim": "Raspy, blues-inflected, strained lead vocal; smooth high harmonies answering the refrain",
       "verdict": "supported",
-      "note": "Opinion resting on the lyrics. Kept."
+      "note": "Backed by at least two passes."
+    },
+    {
+      "claim": "Restraint that makes the payoff land; then the whole band slams down, polish giving way to grit",
+      "verdict": "corrected",
+      "note": "This claims a sequence and a position in the song, which the excerpt can't establish. Distorted guitar and crash cymbal are supported, so the sentence now states only that."
+    },
+    {
+      "claim": "Blue-collar rock and roll band from Kingston, Ontario",
+      "verdict": "supported",
+      "note": "Matches the lineage note and the formation facts."
+    },
+    {
+      "claim": "Self-produced at North of Princess Studio in Kingston, released October 2015 as a stand-alone single",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "Peaked at #2 on Canadian rock radio",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "Seven songwriters: the five-piece plus Charles Silvestri and Brayden McLean",
+      "verdict": "supported",
+      "note": "Matches the credits and lineup."
+    },
+    {
+      "claim": "Brett Emmons called it a precursor to more mature writing and playing",
+      "verdict": "supported",
+      "note": "Matches the November 2015 interview."
+    },
+    {
+      "claim": "Emmons described the aim as writing about humanity and life in the Western world from a 23-year-old's vantage",
+      "verdict": "corrected",
+      "note": "He said this about his writing in general, not about this song. Rephrased accordingly."
+    },
+    {
+      "claim": "By the last chorus you realize the pity was meant for you",
+      "verdict": "corrected",
+      "note": "\"Last chorus\" is a claim about structure that the lyrics don't establish. Reworded as interpretation without it."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.1627,
+    "totalUsd": 0.301,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0049275,
+        "detail": "890 in / 1136 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0051,
+        "detail": "890 in / 1182 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00614625,
+        "detail": "890 in / 1461 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.0791,
-        "detail": "22830 in / 1344 out / 2 searches"
+        "usd": 0.13896999999999998,
+        "detail": "46160 in / 1665 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.041476,
-        "detail": "2854 in / 1503 out"
+        "usd": 0.089024,
+        "detail": "4466 in / 3558 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.042166,
-        "detail": "4003 in / 3416 out"
+        "usd": 0.056814,
+        "detail": "5667 in / 4548 out"
       }
     ]
   }

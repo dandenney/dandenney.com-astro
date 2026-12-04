@@ -1,178 +1,181 @@
 {
   "spotifyId": "7t5N1mr2mX2VY7gHEUJLn7",
-  "reviewedAt": "2026-12-04T01:12:54.697Z",
+  "reviewedAt": "2026-12-04T01:55:38.795Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/12035151"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Tempo and Groove:** \nMid-tempo, half-time pop/hip-hop groove with a bouncy, syncopated bounce driven by rapid subdivision.\n\n**Instrumentation:** \nElectronic drum kit with crisp, ticking hi-hats (including fast rolls), sharp electronic claps/snares, sliding 808 sub-bass, and sparse, percussive synth blips. Subtle horn or synth-brass stabs enter in the later section.\n\n**Vocals:** \nUpfront lead voice delivered in a rapid, rhythmic, conversational rap-singing cadence. The tone is dry and bright with clear pitch-correction processing. Accompanied by pitched-down octave doubles, high-register vocal chops, and clipped call-and-response ad-libs. \n\n**Arrangement:** \nBegins with an abrupt vocal riser that drops suddenly into a stripped-back verse section driven mainly by sub-bass, drums, and lead vocal. The texture thickens toward the end with additional layered counter-melodies, vocal harmonies, and brief instrumental stabs.\n\n**Production:** \nPolished, contemporary digital production. Close-mic’d vocal staging with minimal ambient reverb, high clarity, and wide stereo-placed ad-libs. Percussive transients are sharp, clean, and punchy against a deep, controlled low-end.\n\nPass 2:\n**Instruments:** Programmed trap drums featuring rapid closed hi-hat rolls, a punchy kick, and a tight snare/clap. Rounded 808 sub-bass, sparse plucked guitar or synth notes, and an opening distorted bass/synth riser.\n\n**Tempo & Groove:** Mid-tempo half-time trap groove (approximately 135/68 BPM), bouncy and heavily syncopated.\n\n**Vocals:** Bright, dry, close-mic'd lead with a fast, rhythmic, semi-spoken cadence. Accented by tight stereo doubling, pitch-shifted backing layers, and spoken ad-libs. \n\n**Production:** Highly polished modern digital production. Extremely clean frequency separation, prominent sub-bass, and crisp high frequencies. Lead elements are kept dry and forward in the mix with subtle delays and stereo imaging.\n\n**Arrangement:** Begins with a brief distorted swell and vocal phrase that drops abruptly into a sparse, bass-and-drum driven verse. The beat briefly cuts out for an isolated vocal call before the rhythm drops back in with added vocal harmonies and higher-register melodic accents.\n\nPass 3:\n**Tempo and Groove:** \nMid-tempo electronic pop groove (around 85–90 BPM) driven by a tight, syncopated rhythm.\n\n**Instruments:**\n- Electronic drums: punchy kick, crisp claps, and tight hi-hats.\n- Bass: deep, sustained sub-bass / 808 with subtle saturation.\n- Electric guitar: brief distorted slide and accent chords at the start.\n- Synths: pitched sweep effects, risers, and sparse rhythmic plucks.\n\n**Vocals:**\n- Lead vocal: bright, clear timbre with a dry, conversational, speech-like cadence; prominent modern pitch correction.\n- Backing layers: unison doubles, telephone-filtered ad-libs, spoken-word interjections, and occasional layered harmonies reinforcing key words.\n\n**Production:**\n- Polished, contemporary digital production. \n- Lead vocal is dry, upfront, and centered; stereo field is utilized for ad-libs, delays, and transitional sweeps. \n- Low-end sub-bass is clean and tightly controlled.\n\n**Arrangement:**\n- Begins with a distorted guitar slide and a vocal exhale.\n- Drops abruptly to a sparse verse dynamic featuring only sub-bass, kick, and lead vocal.\n- Progressively builds density as claps, hi-hats, backing vocal layers, and ambient synth textures enter.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"friends like these\" was released October 22, 2021 as a single, with a 2021 Lost Dreamers copyright.",
+        "claim": "\"friends like these\" by Brassie was released as a one-song single on October 22, 2021, with a 2021 Lost Dreamers copyright.",
         "source": "https://music.apple.com/us/album/friends-like-these-single/1587335135"
       },
       {
-        "claim": "The song was written by Rachel Brassfield, who records as Brassie.",
+        "claim": "The song runs 3:29 and is credited to Rachel Brassfield as writer and composer.",
         "source": "https://www.deezer.com/en/album/261153772"
       },
       {
-        "claim": "Bandcamp credits list Elijah Cruise as producer, Asher Coker on drums and Tyler Stooksbury on guitar.",
-        "source": "https://brassie.bandcamp.com/"
+        "claim": "Brassie is the project of singer-songwriter Rachel Brassfield, whose given name is Rachel Brassfield and whose artist name is BRASSIE.",
+        "source": "https://shoutoutla.com/meet-rachel-brassfield-given-name-brassie-artist-name-preferred-singer-songwriter/"
       },
       {
-        "claim": "Brent Kolatalo mixed the track, and Will Borza and Cary Wu mastered it.",
-        "source": "https://brassie.bandcamp.com/"
-      },
-      {
-        "claim": "The lyrics are about social media and online surveillance. They say a phone and Facebook know the narrator better than any person does, and the narrator would rather be lonely than keep friends like these.",
-        "source": "https://brassie.bandcamp.com/"
-      },
-      {
-        "claim": "A demo of the song was released on Bandcamp on May 6, 2021, ahead of the produced single. It is tagged alternative, folk, garage pop and singer-songwriter.",
+        "claim": "A demo of \"friends like these\" was released on Bandcamp on May 6, 2021, ahead of the single. It is tagged alternative, folk, garage pop and singer-songwriter.",
         "source": "https://brassie.bandcamp.com/track/friends-like-these-demo"
       },
       {
-        "claim": "Brassie's earlier The Airstream EP (Nov 2019) was co-produced by Erik Deutsch and Spencer Zahn. Phil Weinrobe tracked and mixed it, and Rachel Brassfield sang and played acoustic guitar.",
+        "claim": "The lyrics of the song are about social media. They describe scrolling through pictures and likes, and they say the speaker would rather be lonely than have friends like these.",
+        "source": "https://brassie.bandcamp.com/track/friends-like-these-demo"
+      },
+      {
+        "claim": "In an interview, Brassie named a line from \"friends like these\" as one of her favorite stand-alone lines she has written.",
+        "source": "https://shoutoutla.com/meet-rachel-brassfield-given-name-brassie-artist-name-preferred-singer-songwriter/"
+      },
+      {
+        "claim": "Brassie's Bandcamp lists her as a Washington, D.C. singer/songwriter. Her Bandcamp music page lists \"friends like these\", the demo, and a Rench remix of \"Tomb\".",
+        "source": "https://brassie.bandcamp.com/music"
+      },
+      {
+        "claim": "Her earlier release, The Airstream EP (Nov 14, 2019), was co-produced by Erik Deutsch and Spencer Zahn, and Phil Weinrobe tracked and mixed it. Her Bandcamp credits list it as having 'Vocals, acoustic guitar, music & lyrics' by Rachel Brassfield.",
         "source": "https://brassie.bandcamp.com/album/the-airstream-ep"
       },
       {
-        "claim": "Brassie is a Washington, D.C.-based singer-songwriter who performs solo acoustic with folk and pop influences. She has played Sofar Sounds shows in Washington D.C., NYC and Philadelphia.",
-        "source": "https://www.sofarsounds.com/artists/brassie"
-      },
-      {
-        "claim": "A DC Music Rocks podcast episode describes her as a solo pop artist known as Brassie, whose sound mixes Adele- and Lana Del Rey-style vocal boldness and lyrical darkness with Virginia charm. In it she says she has never written a happy song.",
-        "source": "https://www.iheart.com/podcast/269-capitol-groove-collective-78081947/"
+        "claim": "Later Brassie-credited releases include the Quiet in the Backseat EP (2024, as Vanic with Brassie) and the Morning Horror EP (2025).",
+        "source": "https://music.apple.com/us/artist/brassie/1483099303"
       }
     ],
-    "lineage": "Brassie's music sits in the Washington, D.C. singer-songwriter scene, blending folk and pop with dark, confessional lyrics, and this single moved from a folk/garage-pop demo to a produced alternative release.",
+    "lineage": "Brassie's Bandcamp tags place her in alternative singer-songwriter territory, with folk, folk-pop and garage-pop leanings.",
     "genres": [
       "alternative",
-      "folk pop",
-      "singer-songwriter"
+      "singer-songwriter",
+      "folk pop"
     ],
     "recordedAt": []
   },
-  "draft": "The most chilling line in **friends like these** arrives disguised as reassurance. Brassie has just imagined dying \"by my own hand,\" and how her friends would be shocked while Google and Instagram would not. Then she promises she'd never really do it, and undercuts the promise in the next breath: \"Incognito Mode knows I've already thought through it.\" The private browser window, the one place meant to leave no trace, turns out to be the only witness to the thought she hasn't told a single person. That is the song's whole wound in one line. The machines know her. The people don't.\n\nRachel Brassfield, who records as Brassie, wrote it, and she once said on a DC Music Rocks podcast that she has never written a happy song. This one bears her out. What makes it more than a complaint about phones is that she refuses to stand outside the problem. She admits she wants to make it big and calls the feed a necessary evil, and then, mid-rant, catches herself thinking about TikTok: \"It makes me sick, it makes me viral.\" Disgust and hunger share one breath. Later she asks the listener outright to like the song and leave a comment, the protest song begging for the very approval it protests. She doesn't resolve that, and she's right not to. The honesty is in leaving the hypocrisy in plain view.\n\nWatch the chorus shift too. It starts with preferring loneliness to friends like these, then gives up the pretense and admits she's lonely already. The kiss-off that closes each pass is crude and funny and a little desperate, the sound of someone who knows anger is easier to say than hurt. In the last verse the anger drops away: every step upstairs takes her down another flight, and she concedes \"the solution's hard to see.\" It's the least defiant moment in the song and the most open.\n\nThe song began as a demo on Bandcamp in May 2021, tagged folk and garage pop, before Brassie brought it to producer Elijah Cruise with Asher Coker on drums and Tyler Stooksbury on guitar, and Brent Kolatalo mixing. That path fits an artist from the Washington, D.C. singer-songwriter scene, someone who has played solo acoustic sets at Sofar shows, pushing a confessional folk lyric toward a fuller alternative record. The comparisons to Adele and Lana Del Rey that follow her make sense here for their darkness, not their gloss.\n\nIt sticks because it says out loud what scrolling at 2 a.m. feels like: being watched closely by everything and seen by no one, and still reaching for the phone.",
+  "draft": "The darkest joke in **friends like these** sits in its first verse. Brassie imagines dying by suicide, notes that everyone would be shocked except Google and Instagram, then hurries to promise she'd never really do it. The next line undercuts the promise: \"Incognito Mode knows I've already thought through it.\" The confession goes to the search history, not to a person, and that is the song's whole argument in one breath. The machine knows her better than her friends do, and it is the only thing she has let close enough to know.\n\nRachel Brassfield, the Washington, D.C. singer-songwriter who records as Brassie, wrote and composed it alone. Her earlier Airstream EP was built on her voice and acoustic guitar. This single moves to a clean, half-time trap-pop frame: crisp programmed hi-hats that skitter into rolls, sharp claps, a punchy kick, and a round 808 sub-bass doing most of the harmonic work. The verses stay sparse, mostly low end, drums, and voice, with a few plucked synth notes. Her lead is bright, dry, and close-mic'd, with audible pitch correction. The delivery is quick and half-spoken, as if she's talking herself through it. Doubles, pitch-shifted backing layers, and spoken ad-libs crowd in around her. The sheen is the point. She's singing against the attention economy in the polished sound built to win it.\n\nShe knows that too, and the song never lets her off for it. Right after sounding like she's plotting a revolt, she admits she wants to make it big and that she has TikTok on her mind while she writes. The phrase \"it makes me sick, it makes me viral\" trips into a wistful aside about Vine, a laugh that gives away how long she's been living online. Then the bargain gets spelled out: \"We can say we hate our friends / But we owe 'em everything.\" Contempt and dependence sit in the same couplet, and she doesn't pretend either one cancels the other. The chorus says she'd rather be lonely, then admits she already is. The choice she claims to be making has already been made for her.\n\nThe bridge drops the sneer. She thought getting older would make living easier, and every step up has carried her down a flight. She can't see the way out and says so. The last chorus stalls twice on its kiss-off line before she finally spits it out.\n\nThe song hooks you because the profanity is the brave face, and you can hear how lonely the person wearing it is.",
   "factCheck": [
     {
-      "claim": "Brassie imagines dying \"by my own hand\"",
+      "claim": "Brassie imagines dying by suicide, says everyone would be shocked except Google and Instagram, then promises she'd never really do it",
       "verdict": "supported",
-      "note": "Matches the lyric \"tragically by my own hand\"."
+      "note": "Matches the lyrics: 'by my own hand', 'Everybody would be shocked / But not Google or the Gram', 'I would never really do it'. 'The Gram' read as Instagram is a fair gloss. 'She' is supported by the interview fact."
     },
     {
-      "claim": "Her friends would be shocked while Google and Instagram would not",
-      "verdict": "corrected",
-      "note": "The lyric says \"Everybody would be shocked / But not Google or the Gram.\" It doesn't say friends specifically, so the wording now follows the lyric."
-    },
-    {
-      "claim": "\"Incognito Mode knows I've already thought through it.\"",
+      "claim": "Quote: \"Incognito Mode knows I've already thought through it.\"",
       "verdict": "supported",
       "note": "Exact lyric."
     },
     {
-      "claim": "Incognito is the only witness to a thought she hasn't told anyone",
-      "verdict": "supported",
-      "note": "Interpretation of the lyric, kept but softened."
-    },
-    {
-      "claim": "Rachel Brassfield, who records as Brassie, wrote it",
-      "verdict": "supported",
-      "note": "Deezer credit in the facts."
-    },
-    {
-      "claim": "She said on a DC Music Rocks podcast that she has never written a happy song",
-      "verdict": "supported",
-      "note": "Stated in the podcast fact."
-    },
-    {
-      "claim": "She calls the feed a necessary evil",
+      "claim": "Rachel Brassfield, a Washington, D.C. singer-songwriter who records as Brassie, wrote and composed it alone",
       "verdict": "corrected",
-      "note": "The lyric is \"I wanna make it big, I'm bound to necessary evil.\" The feed isn't named, so the line now says she's bound to necessary evil."
+      "note": "Writer and composer credit to Rachel Brassfield, D.C. location and artist name are supported. 'Alone' goes beyond a writer credit, so it now says she is credited as writer and composer."
     },
     {
-      "claim": "\"It makes me sick, it makes me viral.\" after the TikTok line",
+      "claim": "Her earlier Airstream EP was built on her voice and acoustic guitar",
+      "verdict": "corrected",
+      "note": "Bandcamp credits her with 'Vocals, acoustic guitar, music & lyrics', but the EP was also co-produced by others. Reworded to the credit."
+    },
+    {
+      "claim": "Clean, half-time trap-pop frame",
+      "verdict": "corrected",
+      "note": "All passes agree on a mid-tempo half-time groove, but only one calls it trap. Reworded to half-time pop/hip-hop."
+    },
+    {
+      "claim": "Crisp programmed hi-hats that skitter into rolls, sharp claps, punchy kick, round 808 sub-bass",
       "verdict": "supported",
-      "note": "Exact lyric, and the TikTok line precedes it."
+      "note": "At least two passes agree on each element."
     },
     {
-      "claim": "She asks the listener to like the song and leave a comment",
+      "claim": "808 sub-bass doing most of the harmonic work",
+      "verdict": "removed",
+      "note": "No pass says this."
+    },
+    {
+      "claim": "Verses sparse, mostly low end, drums and voice, with a few plucked synth notes",
       "verdict": "supported",
-      "note": "\"So like my shit, leave a comment / Validate me while I sing.\""
+      "note": "All passes describe a sparse bass-and-drum verse, and two or more mention sparse plucks or blips."
     },
     {
-      "claim": "The chorus moves from preferring loneliness to admitting she's already lonely",
+      "claim": "Lead bright, dry, close-mic'd, with audible pitch correction; quick, half-spoken delivery",
       "verdict": "supported",
-      "note": "Matches the chorus lyrics."
+      "note": "Agreed across passes."
     },
     {
-      "claim": "The kiss-off closes each pass",
-      "verdict": "corrected",
-      "note": "Reworded to \"each chorus\", which is what the lyrics show."
-    },
-    {
-      "claim": "In the last verse she says every step upstairs takes her down another flight and \"the solution's hard to see\"",
-      "verdict": "corrected",
-      "note": "The quote is accurate, but another verse follows this one, so \"last verse\" was wrong. Replaced with a description of the verse's content."
-    },
-    {
-      "claim": "The song began as a Bandcamp demo in May 2021, tagged folk and garage pop",
+      "claim": "Doubles, pitch-shifted backing layers, spoken ad-libs around the lead",
       "verdict": "supported",
-      "note": "Demo released May 6, 2021, tagged alternative, folk, garage pop and singer-songwriter."
+      "note": "At least two passes agree on each."
     },
     {
-      "claim": "Brassie brought it to producer Elijah Cruise",
+      "claim": "Mentions TikTok and Vine; 'it makes me sick, it makes me viral'",
       "verdict": "corrected",
-      "note": "Cruise is credited as producer, but \"brought it to\" is not in the facts. Reworded to a plain credit."
+      "note": "Content is supported, but the quote's capitalization now matches the lyric ('It makes me sick, it makes me viral')."
     },
     {
-      "claim": "Asher Coker on drums, Tyler Stooksbury on guitar, Brent Kolatalo mixing",
+      "claim": "Quote: \"We can say we hate our friends / But we owe 'em everything.\"",
       "verdict": "supported",
-      "note": "Bandcamp credits."
+      "note": "Exact, two consecutive lines."
     },
     {
-      "claim": "An artist from the Washington, D.C. singer-songwriter scene who has played solo acoustic sets at Sofar shows",
-      "verdict": "corrected",
-      "note": "The facts say she performs solo acoustic and has played Sofar Sounds shows, but don't say her Sofar sets were solo acoustic. The two claims are now separate."
+      "claim": "She wants to make it big and has TikTok on her mind while she writes",
+      "verdict": "supported",
+      "note": "'But I wanna make it big' and 'Even as I write this I got TikTok on my mind'."
     },
     {
-      "claim": "Pushing a confessional folk lyric toward a fuller alternative record",
+      "claim": "The bridge drops the sneer; getting older, stairs imagery, can't see the way out",
       "verdict": "corrected",
-      "note": "\"Fuller\" implies a sound claim with no support. Changed to a produced alternative release, which the lineage note backs."
+      "note": "The lyric content is supported, but the lyrics don't show that this section is a bridge. It is now called a later verse."
     },
     {
-      "claim": "Comparisons to Adele and Lana Del Rey follow her, and make sense here for darkness, not gloss",
-      "verdict": "corrected",
-      "note": "A podcast description pairs her with Adele and Lana Del Rey for vocal boldness and lyrical darkness. \"Follow her\" overstated that, and \"gloss\" was an unsupported sound claim. Both are removed."
+      "claim": "The last chorus stalls twice on its kiss-off line before she spits it out",
+      "verdict": "supported",
+      "note": "The lyrics repeat 'If using me's a breeze then' twice before 'They can fucking blow me'."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2424,
+    "totalUsd": 0.3159,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00518025,
+        "detail": "887 in / 1204 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0055365,
+        "detail": "887 in / 1299 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00551025,
+        "detail": "887 in / 1292 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.149032,
-        "detail": "47931 in / 1317 out / 4 searches"
+        "usd": 0.192532,
+        "detail": "68881 in / 1477 out / 4 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.045736,
-        "detail": "2984 in / 1690 out"
+        "usd": 0.056488,
+        "detail": "4407 in / 1943 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.047636,
-        "detail": "4108 in / 3942 out"
+        "usd": 0.050678,
+        "detail": "5499 in / 3968 out"
       }
     ]
   }

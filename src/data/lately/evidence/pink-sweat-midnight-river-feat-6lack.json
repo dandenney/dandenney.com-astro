@@ -1,166 +1,178 @@
 {
   "spotifyId": "5HphhcOuLFWBj9IghbrKJB",
-  "reviewedAt": "2026-12-04T00:54:10.013Z",
+  "reviewedAt": "2026-12-04T01:51:43.388Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/31130526"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Tempo and Groove**\n* Slow tempo, approximately 65–70 BPM.\n* Laid-back, half-time modern R&B swing.\n\n**Instrumentation**\n* Clean, warm acoustic guitar playing fingerpicked arpeggios and chords throughout.\n* Low-end 808/synth sub-bass supporting the first half.\n* Electronic drum kit: deep kick drum, crisp finger-snap/rim snare on the backbeat, and sparse hi-hats.\n* Subtle ambient synth or guitar pad textures in the background.\n\n**Vocals**\n* First section features a smooth, close-miked lead vocal delivered in a relaxed, rhythmic conversational and melodic cadence, doubled with subtle lower and parallel vocal layers.\n* Second section introduces a different vocal timbre singing in an airy, soft head voice/falsetto.\n* Wet, reverb-coated vocal ad-libs and runs flutter in the stereo field.\n\n**Production and Arrangement**\n* Highly polished modern R&B production with intimate, dry lead vocals contrasted against spacious, reverbed backing layers.\n* Arrangement starts with a full section (acoustic guitar, bass, electronic percussion, mid-register lead vocal).\n* Drums and bass suddenly cut out mid-excerpt, stripping the instrumentation down to solo fingerpicked acoustic guitar accompanied by the airy, higher-register vocal.\n\nPass 2:\n- **Tempo & Groove:** Slow-tempo, laid-back contemporary R&B groove with a relaxed backbeat in the first half, switching to an unhurried, free-flowing acoustic feel in the second half.\n- **Instruments:** \n  - First half: Deep electronic sub-bass, programmed drum pattern with a sharp rimshot/snare and tight kick, accompanied by muted electric guitar/keys providing harmonic pads.\n  - Second half: Beat and bass drop out entirely, leaving a clean, nylon/steel-string acoustic guitar playing fingerpicked chords.\n- **Vocals:**\n  - First half: Melodic vocal delivered in a smooth mid-to-high register with subtle grit, supported by lower harmony doubles and layered backing vocal harmonies with pitch correction.\n  - Second half: A different vocal timbre enters, singing softly and breathy in a clean, understated head voice/falsetto over solo guitar.\n- **Production:** Highly polished modern production. The first section has wide stereo spread on vocal stacks, deep low-end presence, and short ambient reverbs. The second section becomes dry, intimate, and close-mic’d.\n- **Arrangement:** Begins with full beat and vocal layers; drums, bass, and pads abruptly cut out midway, stripping down to solitary acoustic guitar and solo lead vocal.\n\nPass 3:\n**Tempo and Groove:** Slow tempo (approximately 70 BPM) with a laid-back, swinging contemporary R&B groove. \n\n**Instruments:** \n- Fingerpicked acoustic guitar providing the harmonic framework with clean, resonant plucks.\n- Deep, rounded sub-bass delivering low-end support.\n- Electronic drum kit consisting of a soft kick, crisp rimshot snare, and subtle hi-hats.\n\n**Vocals:** \n- Smooth, breathy lead delivery alternating between mid-register chest voice and falsetto runs.\n- Stacked close-interval vocal harmonies and sustained background pads supporting select vocal phrases.\n- Melismatic vocal ornamentation at the ends of phrases.\n\n**Arrangement:** \n- The excerpt begins with a full ensemble texture: lead vocal, acoustic guitar, bass, and drums.\n- The percussion and bass drop out abruptly in the latter half, stripping the arrangement back to solo lead vocal accompanied only by the fingerpicked acoustic guitar.\n\n**Production:** \n- Polished modern R&B production.\n- Vocals are dry and upfront in the mix, accented with stereo reverb and subtle delay tails on phrase endings.\n- Acoustic guitar features sharp transient definition with a warm low-mid body.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"Midnight River (feat. 6LACK)\" was released on December 10, 2021 by Atlantic Records as a single running 3:04.",
+        "claim": "\"Midnight River (feat. 6LACK)\" was released 10 December 2021 by Atlantic Records as a single running 3:04.",
         "source": "https://www.qobuz.com/us-en/album/midnight-river-feat-6lack-pink-sweat/rrrqypootqzhc"
       },
       {
-        "claim": "The song was produced by Jayson DeZuzio and Kenneth Wright, with additional production credited to Geoffro. Pink Sweat$ is credited as executive producer.",
+        "claim": "The credited writers are Jayson DeZuzio, Geoff Earley, Kenneth Wright, Aleksei Savchenko, David Bowden (Pink Sweat$' legal name) and Ricardo Valdez Valentine Jr.",
         "source": "https://www.shazam.com/song/1606714237/midnight-river-feat-6lack"
       },
       {
-        "claim": "The writing credits are Jayson DeZuzio, Geoff Earley, Kenneth Wright, Aleksei Savchenko, David Bowden (Pink Sweat$' legal name) and Ricardo Valdez Valentine Jr.",
-        "source": "https://www.deezer.com/en/track/1576497042?autoplay=true"
+        "claim": "Jayson DeZuzio and Kenneth Wright produced the track. Geoffro is credited with additional production, and Pink Sweat$ is credited as executive producer.",
+        "source": "https://www.qobuz.com/ca-en/album/midnight-river-feat-6lack-pink-sweat/rrrqypootqzhc"
       },
       {
-        "claim": "Manny Marroquin mixed the track and Chris Gehringer mastered it. Zach Pereyra and Anthony Vilchis assisted on the mix, and Aleksei Savchenko is credited as engineer.",
+        "claim": "Aleksei Savchenko is credited as engineer. Manny Marroquin mixed the track, with Zach Pereyra and Anthony Vilchis assisting. Chris Gehringer mastered it.",
         "source": "https://www.shazam.com/song/1606714237/midnight-river-feat-6lack"
       },
       {
-        "claim": "Pink Sweat$ wrote on Instagram that the creativity between him and 6LACK was special.",
-        "source": "https://ratedrnb.com/2021/12/pink-sweats-taps-6lack-for-new-song-midnight-river/"
+        "claim": "Soulbounce describes the song as built on strings and acoustic guitar, with 6LACK bringing in drums on his rapped verse before Pink Sweat$ returns for the bridge and chorus.",
+        "source": "https://soulbounce.com/2021/12/pink-sweats-6lack-midnight-river/"
       },
       {
-        "claim": "Rated R&B describes the track as built on guitar strums, with 6LACK singing harmonies under Pink Sweat$' vocal before delivering a verse. Soulbounce describes strings and acoustic guitar setting the mood.",
-        "source": "https://ratedrnb.com/2021/12/pink-sweats-taps-6lack-for-new-song-midnight-river/"
+        "claim": "The song is a subtle, intimate ballad. 6LACK adds a hip-hop element through his rap in the middle section. It was the first collaboration between the two artists.",
+        "source": "https://creativedisc.com/2021/12/bersama-6lack-pink-sweat-rilis-single-barunya-midnight-river/"
       },
       {
-        "claim": "At the time of release, the song was reported as the second offering from Pink Sweat$' upcoming Pink Moon EP, expected in early 2022 via Atlantic Records. It followed the single \"Nothing Feels Better\".",
-        "source": "https://ratedrnb.com/2021/12/pink-sweats-taps-6lack-for-new-song-midnight-river/"
+        "claim": "The single followed \"Nothing Feels Better\" and was released as a lead-up to Pink Sweat$' EP Pink Moon.",
+        "source": "https://www.revolt.tv/article/2021-12-13/144048/pink-sweats-midnight-river-song"
       },
       {
-        "claim": "Pink Sweat$' debut album Pink Planet came out in February 2021. He was touring in support of it when \"Midnight River\" was released.",
-        "source": "https://en.wikipedia.org/wiki/Pink_Sweats"
+        "claim": "Pink Moon is an eight-track EP released 28 January 2022 on Atlantic. \"Midnight River\" is track 2, and the EP also features Blxst, KIRBY, Tori Kelly and Sabrina Claudio.",
+        "source": "https://www.hotnewhiphop.com/371542-pink-sweats-takes-us-to-pink-moon-featuring-6lack-blxst-tori-kelly-and-more-new-mixtape"
       },
       {
-        "claim": "Pink Sweat$ is an artist, songwriter and producer from Philadelphia. He spent about 7 years working behind the scenes before launching as a solo artist in July 2018, and his music is rooted in R&B and soul.",
+        "claim": "Pink Sweat$ said he made Pink Moon to approach love from a different perspective than his earlier projects, citing 'Honesty' (love with uncertainty) and 'At My Worst' (happy vulnerability) as earlier approaches. This is his statement about the EP, not about this song specifically.",
+        "source": "https://outnowmagazine.com/pink-sweat-pink-moon-album/"
+      },
+      {
+        "claim": "Pink Sweat$ (David Bowden, born 1992) is a Philadelphia singer, songwriter and producer. He launched as a solo artist in July 2018 after 7 years working behind the scenes.",
         "source": "https://www.bandsintown.com/a/15382668"
       },
       {
-        "claim": "Pink Sweat$ is known for sparse R&B ballads that are often little more than voice and guitar. He debuted in July 2018 with \"Honesty\" and \"No Replacing You\", which appeared on his first EP, Volume 1.",
+        "claim": "Pink Sweat$ is nicknamed for the attire he wore in recording studios. He favors sparse R&B ballads built on voice and guitar, and his debut singles 'Honesty' and 'No Replacing You' came out in July 2018.",
         "source": "https://www.amazon.com/Midnight-River-feat-6LACK-Sweat/dp/B09N16SJCR"
       }
     ],
-    "lineage": "The song sits in contemporary, stripped-back R&B and soul ballads built on guitar and voice, with a hip-hop-inflected guest verse from Atlanta R&B artist 6LACK.",
+    "lineage": "The song sits in contemporary R&B and soul, in Pink Sweat$' stripped-back, guitar-led love-ballad style, with a hip-hop-inflected guest verse from Atlanta R&B artist 6LACK.",
     "genres": [
       "r&b",
       "soul"
     ],
     "recordedAt": []
   },
-  "draft": "The question at the center of **Midnight River** is asked twice before anyone gets to float anywhere: \"Tell me it's love / You're not just craving my touch.\" It's a plea, and an exposed one. Pink Sweat$ has spent the first verse admitting that this person makes a wrong feel like a right, which is a sweet line until you notice the confession folded inside it. Something here is a wrong. The narrator knows it, wants the nights anyway, and can't quite trust that the other person wants more than the nights.\n\nWhat makes the song stick is how that doubt sits right next to devotion without either one winning. In the same breath as the plea comes a promise to stay while the other person faces their fears, and an offhand admission that there are \"some things to clean up.\" The chorus is pure escape, a river at midnight and a flight through the moonlit sky for the rest of their lives. It reads like a fantasy built to drown out the question that came just before it.\n\nThe sound suits that kind of private bargaining. Pink Sweat$, a Philadelphia songwriter and producer who spent about seven years behind the scenes before debuting in 2018 with \"Honesty,\" built his name on R&B ballads that are often little more than voice and guitar. This one starts from guitar strums and adds strings, a slightly wider room than his barest work. Jayson DeZuzio and Kenneth Wright produced, Geoffro added production, and Manny Marroquin mixed.\n\n6LACK is more than a guest stop. The Atlanta R&B artist first sings harmonies under Pink Sweat$' lead, then takes a verse with a hip-hop lilt, all internal rhymes and momentum, where the chorus floats. That verse argues with the song's anxiety, telling the listener to let go of insecurities because they don't matter. Then it lands right back in hope rather than certainty: \"It's love and I just hope you get the message.\" Even the confident voice is still waiting for an answer. Pink Sweat$ wrote that the creativity between the two of them was special, and you can hear it in that handoff, two people circling the same uncertain feeling from different angles.\n\nThe structure gives the last word away. The final pass of the chorus stops at the river and never reaches \"the rest of our lives.\"\n\nThe song leaves you suspended in that drift, close enough to someone to promise everything and not sure enough to stop asking whether it's real.",
+  "draft": "\"Tell me it's love / You're not just craving my touch.\" That's the question at the center of **Midnight River**, and Pink Sweat$ asks it twice before the song is over, never quite getting an answer. It's a request that admits more than it means to. The narrator wants to be wanted, but wants the wanting to mean something. The night-time intimacy isn't enough on its own. There's a fear underneath it that the other person might only be here for the body.\n\nThe opening verse gives that fear away early. The line \"'Cause you make a wrong feel like a right\" is a strange thing to say to someone you love. It's half compliment, half confession, an admission that this relationship might not hold up in daylight. The narrator then says outright that the ending is unknown and stays anyway. The pre-chorus piles feelings on top of each other without sorting them: there are things to clean up, we'll be fine, I'll be here while you face your fears, call anytime. It's a caretaker's promise from someone who has just asked to be reassured. The song lets the steadiness and the need sit side by side.\n\nThen comes the chorus, which skips argument for escape: floating on a midnight river, flying through a moonlit sky, for the rest of our lives. It's a fantasy big enough to quiet the question for a moment.\n\nThe sound keeps the same kind of hush. The tempo is slow and laid back, with fingerpicked acoustic guitar doing most of the work, a deep sub-bass under it, and programmed drums that keep a crisp rimshot on the backbeat. The vocals are stacked in close harmonies, and the backing layers sit in reverb around a dry, upfront lead. At one point the beat and the bass drop out, and what's left is guitar and a soft falsetto. That moment says more about closeness than any of the lyrics. This is Pink Sweat$' home turf, the sparse voice-and-guitar love ballad he has built a career on since \"Honesty.\" Jayson DeZuzio and Kenneth Wright produced the song, and Manny Marroquin mixed it.\n\n6LACK, on his first collaboration with Pink Sweat$, brings the drums in with a rapped verse. It's full of chained rhymes, with batter turning into swing and shatter, and it's looser and cockier on the surface. It ends in the same place, though, with a hope that the message gets through. Both voices are sure of what they feel. Neither is sure it's being heard.\n\nThe song works because it sets a dream of forever next to a plain, unanswered \"tell me,\" and you end up floating along with someone who still isn't sure the river will hold them.",
   "factCheck": [
     {
-      "claim": "The question 'Tell me it's love / You're not just craving my touch' is asked twice before anyone gets to float anywhere",
+      "claim": "Lyric quote: \"Tell me it's love / You're not just craving my touch.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly, and it is two consecutive lines."
+    },
+    {
+      "claim": "Pink Sweat$ asks the question twice before the song is over.",
       "verdict": "corrected",
-      "note": "The lyrics repeat the line three times in total, once before the first chorus. Reworded to say it keeps coming back."
+      "note": "The lyrics repeat the 'Tell me it's love' passage three times. Changed to three."
     },
     {
-      "claim": "Lyric quotes: 'Tell me it's love / You're not just craving my touch', 'some things to clean up', 'It's love and I just hope you get the message', 'the rest of our lives'",
+      "claim": "\"'Cause you make a wrong feel like a right\" is in the opening verse.",
       "verdict": "supported",
-      "note": "All match the lyrics. No quote runs longer than two lines."
+      "note": "Exact lyric, and it appears in the first section."
     },
     {
-      "claim": "The lyric 'make a wrong feel like a right' appears in the first verse",
+      "claim": "The narrator says the ending is unknown and stays anyway.",
       "verdict": "supported",
-      "note": "It is in the opening verse of the lyrics."
+      "note": "Rests on \"I don't know what the end is like / But I wanna be there with you.\""
     },
     {
-      "claim": "Reading that the narrator knows something is wrong and doubts the other person wants more than the nights",
+      "claim": "Pre-chorus paraphrase (things to clean up, we'll be fine, I'll be here, call anytime) and chorus paraphrase (midnight river, moonlit sky, rest of our lives).",
       "verdict": "supported",
-      "note": "Interpretation resting on the lyrics."
+      "note": "Accurate paraphrase of the lyrics. The readings of them are interpretation."
     },
     {
-      "claim": "Pink Sweat$ is a Philadelphia songwriter and producer who spent about seven years behind the scenes before debuting in 2018 with 'Honesty'",
+      "claim": "Slow, laid-back tempo; fingerpicked acoustic guitar; deep sub-bass; programmed drums with a crisp rimshot on the backbeat.",
       "verdict": "supported",
-      "note": "Bandsintown and Amazon: about 7 years behind the scenes, debut July 2018 with 'Honesty' and 'No Replacing You'."
+      "note": "All three listening passes agree."
     },
     {
-      "claim": "He built his name on R&B ballads often little more than voice and guitar",
+      "claim": "Vocals are stacked in close harmonies, with reverbed backing layers around a dry, upfront lead.",
       "verdict": "supported",
-      "note": "Amazon bio."
+      "note": "Backed by the stacked or doubled harmonies and the dry lead versus reverbed backing layers described across the passes."
     },
     {
-      "claim": "The song starts from guitar strums and adds strings",
+      "claim": "At one point the beat and bass drop out, leaving guitar and a soft falsetto.",
+      "verdict": "supported",
+      "note": "All three passes agree on the drop-out and the falsetto over solo guitar."
+    },
+    {
+      "claim": "Pink Sweat$' home turf is the sparse voice-and-guitar love ballad he has built a career on since \"Honesty.\"",
       "verdict": "corrected",
-      "note": "Guitar strums and strings with acoustic guitar are sourced. 'Starts from' is a placement claim, so it now says the song is built on guitar strums with strings."
+      "note": "He favors sparse voice-and-guitar R&B ballads, and \"Honesty\" was a debut single in July 2018. \"Built a career on\" overstated this, so it was softened."
     },
     {
-      "claim": "A slightly wider room than his barest work",
-      "verdict": "corrected",
-      "note": "Kept only as a comparison based on the sourced strings. Reworded so it is not a direct sound claim."
-    },
-    {
-      "claim": "Jayson DeZuzio and Kenneth Wright produced, Geoffro added production, Manny Marroquin mixed",
+      "claim": "Jayson DeZuzio and Kenneth Wright produced the song; Manny Marroquin mixed it.",
       "verdict": "supported",
-      "note": "Shazam credits."
+      "note": "Matches the credits."
     },
     {
-      "claim": "6LACK is an Atlanta R&B artist who sings harmonies under Pink Sweat$' lead, then takes a verse",
+      "claim": "6LACK, on his first collaboration with Pink Sweat$, brings the drums in with a rapped verse.",
       "verdict": "supported",
-      "note": "Rated R&B and the lineage note."
+      "note": "Supported by Soulbounce and the Creative Disc piece."
     },
     {
-      "claim": "The verse has a hip-hop lilt, with internal rhymes and momentum",
+      "claim": "The verse has chained rhymes, with batter turning into swing and shatter, and ends hoping the message gets through.",
       "verdict": "supported",
-      "note": "Hip-hop-inflected per the lineage note. Internal rhymes are visible in the lyrics."
+      "note": "Matches \"a mix, a batter / Had to play a batter, 'bout to swing and shatter\" and \"I just hope you get the message.\""
     },
     {
-      "claim": "The verse tells the listener to let go of insecurities because they don't matter",
+      "claim": "Interpretive readings (fear the other person is only there for the body, confession, caretaker's promise, 'looser and cockier,' neither voice sure it's heard).",
       "verdict": "supported",
-      "note": "Lyric: 'Let go of insecurities, they don't matter'."
-    },
-    {
-      "claim": "Pink Sweat$ wrote that the creativity between the two of them was special",
-      "verdict": "supported",
-      "note": "Instagram post cited by Rated R&B."
-    },
-    {
-      "claim": "'You can hear it in that handoff'",
-      "verdict": "corrected",
-      "note": "There are no listening notes to back a claim about hearing the chemistry. Recast as interpretation of the lyrics."
-    },
-    {
-      "claim": "The final chorus stops at the river and never reaches 'the rest of our lives'",
-      "verdict": "supported",
-      "note": "The lyrics end on 'And we can float on a midnight river'."
+      "note": "Critic's interpretation resting on the quoted lyrics."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.1734,
+    "totalUsd": 0.2614,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00331725,
+        "detail": "898 in / 705 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.003291,
+        "detail": "898 in / 698 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0049935,
+        "detail": "898 in / 1152 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.077518,
-        "detail": "21084 in / 1535 out / 2 searches"
+        "usd": 0.14224199999999998,
+        "detail": "47816 in / 1661 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.052352,
-        "detail": "3148 in / 1988 out"
+        "usd": 0.056608,
+        "detail": "4777 in / 1875 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.043548,
-        "detail": "4219 in / 3511 out"
+        "usd": 0.050942,
+        "detail": "5921 in / 3910 out"
       }
     ]
   }

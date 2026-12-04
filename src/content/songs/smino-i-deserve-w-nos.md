@@ -8,37 +8,29 @@ spotifyUrl: "https://open.spotify.com/track/4SqPtAd2irUOyLoLcOFtkl"
 spotifyId: "4SqPtAd2irUOyLoLcOFtkl"
 albumArt: "https://i.scdn.co/image/ab67616d0000b273aa9344be89f46bc45f105727"
 duration: 162858
-genres: ["hip-hop", "neo-soul", "alternative r&b"]
+genres: ["hip-hop", "neo-soul", "trap"]
 pubDate: "2026-12-04"
-tags: ["smino", "hip-hop", "neo-soul", "alternative-r-and-b", "2021"]
+tags: ["smino", "hip-hop", "neo-soul", "trap", "2021"]
 pipeline: "lately"
 sources:
+  - title: "Qobuz: I Deserve, Smino"
+    url: "https://www.qobuz.com/no-en/album/i-deserve-smino-nos/iyk9bs8t1ikhc"
   - title: "whosampled.com"
     url: "https://www.whosampled.com/Smino/I-Deserve/"
-  - title: "Our Generation Music: Smino slides on new single, visual for ‘I Deserve’ ahead of third album"
-    url: "https://ourgenerationmusic.com/new-music-spotlight/smino-scintillates-on-new-single-i-deserve-ahead-of-third-studio-album/"
-  - title: "allmusic.com"
-    url: "https://www.allmusic.com/album/i-deserve-mw0003660032"
-  - title: "The FADER: Smino smokes through his emotions on “I Deserve”"
-    url: "https://www.thefader.com/2021/11/11/smino-smokes-through-emotions-on-i-deserve-it"
-  - title: "Qobuz: I Deserve, Smino"
-    url: "https://www.qobuz.com/dk-en/album/i-deserve-smino-nos/iyk9bs8t1ikhc"
-  - title: "REVOLT: Smino and NOS. connect for new “I Deserve” single"
-    url: "https://www.revolt.tv/new-music/2021/11/15/22783569/smino-nos-i-deserve-song"
   - title: "Consequence: Smino shares new single \"I Deserve\": Stream"
     url: "https://consequence.net/2021/11/smino-i-deserve-stream/"
+  - title: "REVOLT: Smino and NOS. connect for new “I Deserve” single"
+    url: "https://www.revolt.tv/new-music/2021/11/15/22783569/smino-nos-i-deserve-song"
   - title: "Wikipedia: Luv 4 Rent"
     url: "https://en.wikipedia.org/wiki/Luv_4_Rent"
-  - title: "Universal Music Canada: SMINO REVEALS NEW ALBUM TITLE LUV 4 RENT"
-    url: "https://www.universalmusic.ca/press-releases/smino-reveals-new-album-title-luv-4-rent/"
 aiGenerated: true
 ---
-The kitchen is borrowed, and the grief is not. **I Deserve** is built on a sample of Gucci Mane's "My Kitchen," and the refrain, "Pounds in the trash, can Gucci do the dishes?", plays like a swaggering boast. Smino takes that swagger and lets it slide into something much less sure of itself. By the first verse the stove is lighting a blunt, the last of the money has gone to recording, and the heart is an ice box. The bragging and the drowning live in the same rooms of the song.
+The hook is a borrowed boast. **I Deserve (w/ NOS.)** samples Gucci Mane's "My Kitchen," and the song opens on a chant about pounds in the trash, Gucci on dish duty, and nobody messing with the kitchen. It sounds like swagger. Then the verse begins, and the stove is lighting a blunt first thing in the morning, the last of the money went to recording, and the heart is an ice box. The kitchen boast is the front door. Behind it is a house in mourning.
 
-The turn comes fast and without warning. Between rolling up and a Jamie Foxx reference, Smino mentions losing a friend in August, then asks, "am I 'posed to feel normal about it?" It isn't a rhetorical flourish. It reads like someone honestly unsure what grief is supposed to look like, and the next lines warn about wearing a facade so long "ya soul'll be gone." The verse closes on balloons sent to the sky. Smino said he wrote the bridge thinking about friends who are no longer physically with him, and he called the song both heavy and celebratory. That doubleness explains why the chorus feels the way it does.
+Smino builds the song on that gap. Under the jokes and the quick-hit references to Omarion, Jamie Foxx and *Friday*, there's a plain admission: a loss in August, and the question "am I 'posed to feel normal about it?" It isn't really asked of anyone, and it doesn't get answered. A few lines later comes a warning that a facade held too long costs you your soul. The writing knows what the coping is doing even while it keeps coping.
 
-"I deserve it" works as a toast, an excuse, and a plea all at once. The chorus lists the rewards: burning through a whole zip, running the check up, cups out, sex. Each one is framed as earned. Set next to the verses, it reads like a person handing themselves permission to numb out, and half-knowing that's what's happening. The second verse admits it more plainly. Choking the bottle, Casamigos making him "so honest, I'm sorry," and the need to feel something "like my teeth ache." The pride and the self-medication never untangle, and the song doesn't try to make them.
+That's what the chorus holds. Deserving works as a reward and an excuse at once: burn through the zip, run up the check, bring out the cups, swerve. The repetition sounds like celebration, but the setup, "Sometimes when I get like this," admits it's a mood with a trigger. The second verse says it more nakedly, with the bottle choked hardest and Casamigos making the narrator "so honest, I'm sorry," the apology spilling out mid-brag. Smino called it a heavy joint that is also celebratory, and the song refuses to let either side win. The bridge belongs to NOS., Smino's DJ, and Smino said he wrote it thinking about friends who are no longer physically with him. It cycles through pouring it, drinking about it, getting high, thinking about it. The verbs that sound like partying turn out to be ways of grieving.
 
-NOS., Smino's longtime DJ, performs the bridge. Denita Turner and Ebonee Davis add background vocals. Kal Banx and Wu10 produced, with FATBOI also credited, and Consequence heard it as piano-heavy and emotional. It sits in the St. Louis neo-soul-inflected rap Smino works in, where singing and rapping blur and a joke can sit next to a wound. Released ahead of Luv 4 Rent, the album whose title Smino announced while performing this song, it feels like a mood stated plainly before a longer story. The repeated "Sometimes I pour it / Sometimes I drink about it" section is a loop of coping that goes nowhere and admits it.
+Kal Banx, a J. Cole protégé, produced it with Wu10, and the beat moves at an unhurried half-time. Tight kick, a sharp clap, hi-hats that skitter and roll, and a deep, round 808 underneath. A chopped, pitched loop keeps circling. The vocals sit dry and close. A high, agile melodic line gets stacked in octaves, and lower voices answer underneath in call-and-response, with Denita Turner and Ebonee Davis credited on background vocals. The layering does emotional work. The lead can float up into that light register while the responses keep it tethered.
 
-The song lets you celebrate and mourn in the same breath, and it never pretends the celebration is fixing anything.
+It's St. Louis soul-rap at its most slippery: playful enough to dance to, honest enough to sting. The song lets you hear someone grant themselves permission to feel good, and then hear exactly what that permission is covering.

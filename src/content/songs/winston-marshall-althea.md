@@ -8,29 +8,31 @@ spotifyUrl: "https://open.spotify.com/track/6I9Vtgzze0V2jlVNvfWy0q"
 spotifyId: "6I9Vtgzze0V2jlVNvfWy0q"
 albumArt: "https://i.scdn.co/image/ab67616d0000b273ef04f443fef136473a141b9b"
 duration: 302562
-genres: ["indietronica", "alternative r&b", "indie pop"]
+genres: ["indietronica", "downtempo", "alternative r&b"]
 pubDate: "2026-12-04"
-tags: ["winston-marshall", "indietronica", "alternative-r-and-b", "indie-pop", "2016"]
+tags: ["winston-marshall", "indietronica", "downtempo", "alternative-r-and-b", "2016"]
 pipeline: "lately"
 sources:
-  - title: "secondhandsongs.com"
-    url: "https://secondhandsongs.com/performance/615015/all"
-  - title: "Northern Transmissions: The National Announce 'Day of The Dead' Compilation - A Grateful Dead Tribute Through 4AD"
-    url: "https://northerntransmissions.com/national-announce-day-dead-compilation-grateful-dead-tribute-4ad/"
-  - title: "rateyourmusic.com"
-    url: "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
-  - title: "Tomorrow's Verse: Day Of The Dead, Ranked"
-    url: "https://tomorrowsverse.com/story/-436-34822.html"
+  - title: "Wikipedia: Althea (song)"
+    url: "https://en.wikipedia.org/wiki/Althea_(song)"
   - title: "Wikipedia: Day of the Dead (2016 album)"
     url: "https://en.wikipedia.org/wiki/Day_of_the_Dead_(2016_album)"
+  - title: "Glide Magazine: Day of The Dead (Grateful Dead Tribute/Dessner Curated) Full Track List Revealed -Wilco, War on Drugs, Courtney Barnett, Kurt Vile & More"
+    url: "https://glidemagazine.com/157687/day-dead-grateful-dead-tributedessner-curated-full-track-list-revealed-wilco-war-drugs-courtney-barnett-kurt-vile/"
+  - title: "Jambands: Aaron and Bryce Dessner Officially Announce Grateful Dead Tribute Album 'Day of the Dead' with Over 60 Special Guests"
+    url: "https://www.jambands.com/news/2016/03/17/aaron-and-bryce-dessner-officially-announce-grateful-dead-tribute-album-day-of-the-dead-with-over-60-special-guests/"
+  - title: "Tomorrow's Verse: Day Of The Dead, Ranked"
+    url: "https://tomorrowsverse.com/story/-436-34822.html"
 aiGenerated: true
 ---
-The joke at the center of **Althea** comes in its last story verse. The narrator announces he's a born bachelor, a free spirit, and Althea doesn't argue. She just says fine. Then: "So now I'm out trying to catch her." It's the oldest reversal in the book, wanting someone the moment they stop needing you, and Robert Hunter tucks it in so lightly you almost miss how much it gives away.
+**Althea** is a song about a man who goes looking for comfort and gets the truth instead. He tells her he's lost and that treachery is tearing him apart, and she hands his complaint back to him: "Ain't nobody messin with you but you." In Winston Marshall, Kodiak Blue and Shura's version, that verdict lands softly, which only makes it harder to dodge.
 
-Hunter wrote the words and Jerry Garcia the music, and the Grateful Dead first released the song in 1980. It's a song about a man who comes looking for sympathy and gets a diagnosis. He tells Althea he's lost, that treachery is tearing him apart, and she tells him to cool down. Then she reads him: maybe a clown in the burying ground, maybe the fate of Ophelia, honest to a reckless degree, self-centered to the extreme. The line that lands hardest is the plainest: "Ain't nobody messin with you but you." He came in blaming the world, and she hands the blame back without any cruelty. She even leaves him a soft landing. When the smoke clears, she says, he'll want a bed and a little sympathy. She isn't refusing him care. She's saying he hasn't earned it yet.
+The setting is slow and close. A programmed half-time beat carries a soft kick and a crisp snare on the backbeat. Under it, a warm synth bass holds long notes, and pads and electric piano spread out a smooth bed of chords. The lead voice is low, warm and dry, recorded so near that it sounds like someone thinking aloud. Then higher voices arrive on the ends of phrases, wet with reverb and spread wide across the stereo field. They swell and fall back. The arrangement mirrors the song: one voice talking about itself, and others answering from just outside its head.
 
-What keeps the song from being a lecture is the final turn. "Can't talk to you without talking to me," it goes, and suddenly the accuser is in the dock too. They're both guilty of talking a lot about less and less, and of forgetting the love they bring. Pride, self-pity, and a real wish to be understood all sit there together, and nobody gets to win.
+Tomorrow's Verse called it a laid-back, almost R&B take with an indietronica feel, the kind of thing that could pass for a James Blake b-side, and noted that the added female vocalist gives it an extra layer. That fits. The track trades whatever loose jam the Dead might have suggested for a late-night hush. Jerry Garcia wrote the music, and Robert Hunter the words, for the song that first appeared on the Dead's 1980 album Go to Heaven. Here it lands on Day of the Dead, the tribute that Aaron and Bryce Dessner of The National curated for the HIV/AIDS charity Red Hot, which took four years to record. Aaron Dessner plays keyboards and is credited as a producer alongside Harrison Cargill and Jonathan Low. Marshall, the former Mumford & Sons banjoist, is out front on vocals.
 
-This version comes from *Day of the Dead*, the 59-track Red Hot Organization benefit that Aaron and Bryce Dessner of The National curated, and that took four years to record. Winston Marshall of Mumford & Sons sings and plays electric guitar, and Shura sings alongside him. That pairing suits a song built as a conversation. Aaron Dessner produced and plays Rhodes, and Harrison Cargill adds drum programming, synths, and keyboards. Tomorrow's Verse ranked it 43rd of the 59, a middling spot in a crowded field. But programmed drums and electric piano are a reasonable bet for a lyric this intimate. It's a song about two people in a room, and a small, close arrangement fits that.
+What the quiet setting draws out is how much the narrator wants to be let off the hook. Althea calls him honest to the point of recklessness and self-centered to the extreme, and that isn't flattery. He tries one more pose, claiming he was born to be a bachelor, and Althea just shrugs. The next line is the turn of the whole song: "So now I'm out trying to catch her." His pride and his loneliness sit right next to each other, and neither one wins.
 
-You come for the guy who thinks he's the wronged party, and you stay because Althea sees right through him and still offers him a bed.
+The last verse widens the blame. "Can't talk to you without talking to me" admits that the failing was always mutual, that two people were both talking a lot about less and less.
+
+It sounds like a confession you'd make at 2 a.m. and half regret by morning, and it sticks because you recognize the moment the person you went to for sympathy just told you the truth, and you went after them anyway.

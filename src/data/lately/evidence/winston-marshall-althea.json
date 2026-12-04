@@ -1,171 +1,177 @@
 {
   "spotifyId": "6I9Vtgzze0V2jlVNvfWy0q",
-  "reviewedAt": "2026-12-04T01:10:55.682Z",
+  "reviewedAt": "2026-12-04T01:52:58.543Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/1556307"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Tempo & Groove:**  \nMid-tempo downtempo groove (around 75–80 BPM) with a relaxed, half-time feel driven by a punchy kick, crisp snare/rim, and steady, slightly swung hi-hat patterns.\n\n**Instruments:**  \n- Electronic drum kit: tight, dry kick and snare with rolling closed hi-hats.  \n- Bass: Deep, warm sub-bass synth holding sustained low-end notes.  \n- Keys/Synths: Washed, ambient synthesizer pads providing sustained harmonic backing in the mid-to-high register.\n\n**Vocals:**  \n- Lead vocal is low-register, warm, close-mic’d, and conversational with a relaxed, slightly husky delivery.  \n- Backing vocals: High-register, airy harmonies and falsetto-like unison/parallel layers enter on accented words and phrase endings.\n\n**Production:**  \n- Polished, modern electronic/R&B aesthetic.  \n- The lead vocal sits dry, intimate, and upfront in the center.  \n- Space is created via wide stereo panning on background pads, subtle reverb tails, and airy spatial processing on backing vocal layers.\n\n**Arrangement:**  \n- The groove and bass remain steady throughout.  \n- Higher vocal harmonies and swelling atmospheric synth layers phase in to accent specific vocal phrases before receding.\n\nPass 2:\n**Tempo & Groove:** Mid-tempo downtempo/R&B groove with a relaxed, steady backbeat and subtle swing.\n\n**Instrumentation:** \n- Electronic drums (soft thudding kick, tight rim/snare on 2 and 4, closed hi-hats).\n- Deep, rounded bassline (electric or synth bass) holding the low end with spaced, sustained notes.\n- Atmospheric, warm synth pads providing ambient harmonic beds.\n- Subtle electric piano or keyboard comping softly beneath the mix.\n\n**Vocals:** \n- Lead vocal is low-register, warm, resonant, and close-mic'd with smooth, steady delivery.\n- Layered high backing vocals provide airy, ethereal harmonies and call-and-response phrase endings (\"treachery,\" \"limb from limb\").\n\n**Production:** \n- Highly polished, modern electronic production.\n- Wide stereo image with spacious reverbs on backing vocals and pads, contrasted by a dry, intimate lead vocal in the center.\n\n**Arrangement:** \n- The excerpt sustains a consistent drum-and-bass pattern throughout.\n- Texture thickens as ambient synth swells and multi-tracked backing vocal harmonies enter and expand around the lead vocal lines.\n\nPass 3:\n- **Tempo & Groove**: Steady downtempo pace (around 70–75 BPM) with a relaxed, half-time electronic beat.\n- **Instruments**: Programmed drum kit with a soft, round kick, crisp snare/clap on the backbeat, and sparse hi-hat/percussion ticks. Warm, sustained synth bass playing low-end root notes. Atmospheric synth pads and electric piano/keyboard chords creating a smooth harmonic wash, with faint clean guitar or synth swells in the background.\n- **Vocals**: Lead vocal is low-register, smooth, close-mic'd, and dry, delivered in a laid-back, measured phrasing. A higher-register vocal enters in harmony and octaves on select phrases, layered with wide stereo panning and pronounced reverb.\n- **Production**: Modern, highly polished production. Lead vocal sits dry and intimate in the center, contrasting with heavily reverberant, spacious backing vocals and synth layers across the stereo field.\n- **Arrangement**: Maintains a consistent beat and chord foundation throughout the clip, with dynamic variation created through the entrance of upper vocal harmonies and ambient synth swells between vocal lines.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "'Althea' by Winston Marshall, Kodiak Blue and Shura was released on May 20, 2016 by 4AD as part of the compilation Day of the Dead.",
+        "claim": "\"Althea\" was written by Jerry Garcia (music) and Robert Hunter (lyrics). It originally appeared on the Grateful Dead's 1980 album Go to Heaven.",
+        "source": "https://en.wikipedia.org/wiki/Althea_(song)"
+      },
+      {
+        "claim": "Winston Marshall, Kodiak Blue and Shura's version appears on Day of the Dead, the Grateful Dead tribute compilation released May 20, 2016 on 4AD. It runs about 5:02 and sits in the 'Sunshine' (Vol. 3) section.",
+        "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead_(2016_album)"
+      },
+      {
+        "claim": "Shazam's credits for the track list Winston Marshall on vocals, Aaron Dessner on keyboards and Aleksandra Denton on vocals. Producers are listed as Aaron Dessner, Harrison Cargill and Jonathan Low.",
         "source": "https://www.shazam.com/song/1545434692/althea-feat-kodiak-blue-and-shura"
       },
       {
-        "claim": "'Althea' is a cover of a Grateful Dead song written by Jerry Garcia (music) and Robert Hunter (lyrics). The Dead first released it in 1980.",
-        "source": "https://secondhandsongs.com/performance/615015/all"
+        "claim": "Day of the Dead was produced by Aaron Dessner and co-produced by Bryce Dessner and Josh Kaufman. Many tracks feature a house band that includes members of The National.",
+        "source": "https://glidemagazine.com/157687/day-dead-grateful-dead-tributedessner-curated-full-track-list-revealed-wilco-war-drugs-courtney-barnett-kurt-vile/"
       },
       {
-        "claim": "Day of the Dead was created and curated by Aaron and Bryce Dessner of The National. It contains 59 tracks by more than 60 artists, took four years to record, and benefits the Red Hot Organization.",
-        "source": "https://northerntransmissions.com/national-announce-day-dead-compilation-grateful-dead-tribute-4ad/"
+        "claim": "The compilation took four years to record. It benefits the HIV/AIDS charity Red Hot, and Aaron and Bryce Dessner of The National curated it.",
+        "source": "https://www.jambands.com/news/2016/03/17/aaron-and-bryce-dessner-officially-announce-grateful-dead-tribute-album-day-of-the-dead-with-over-60-special-guests/"
       },
       {
-        "claim": "Aaron Dessner is credited as producer on this track and plays Rhodes. Jonathan Low is credited as recording engineer and mixer.",
-        "source": "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
-      },
-      {
-        "claim": "Winston Marshall sings and plays electric guitar on the track. Aleksandra Denton (Shura) sings. Harrison Cargill is credited with drum programming, synthesizer and keyboards, and as producer, recording engineer and mixer.",
-        "source": "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
-      },
-      {
-        "claim": "Shazam's credits list Winston Marshall on vocals, Kodiak Blue and Shura as performers, and Aaron Dessner on keyboards.",
-        "source": "https://www.shazam.com/song/1545434692/althea-feat-kodiak-blue-and-shura"
-      },
-      {
-        "claim": "A Tomorrow's Verse ranking placed the track 43rd of the 59. It described the cover as a laid-back, almost R&B version with an indietronica feel that adds a female vocalist, and noted Marshall is Mumford & Sons' banjoist.",
-        "source": "https://tomorrowsverse.com/story/-436-34822.html"
-      },
-      {
-        "claim": "Winston Marshall is an English musician and a member of Mumford & Sons. On Apple Music the track appears alongside his 2017 album Silk.",
+        "claim": "Winston Marshall is an English musician and a former member of Mumford & Sons. He released the album Silk in 2017.",
         "source": "https://snapshot.apple.com/us/person/6621261529"
       },
       {
-        "claim": "Winston Marshall also plays electric guitar and sings on Mumford & Sons' 'Friend of the Devil' on the same compilation.",
-        "source": "https://rateyourmusic.com/release/album/various-artists/day-of-the-dead/"
+        "claim": "Tomorrow's Verse described this version as a laid-back, almost R&B take with an indietronica feel. It said the track could pass for a James Blake b-side, and that the added female vocalist gives it an extra layer.",
+        "source": "https://tomorrowsverse.com/story/-436-34822.html"
       },
       {
-        "claim": "The track runs 5:02 and is track 7 on the digital sequence of Day of the Dead.",
-        "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead_(2016_album)"
+        "claim": "Marshall is credited as Mumford & Sons' banjoist. The same compilation also includes a separate Mumford & Sons cover, 'Friend of the Devil'.",
+        "source": "https://tomorrowsverse.com/story/-436-34822.html"
       }
     ],
-    "lineage": "The track is an indie, electronic-leaning reinterpretation of a Grateful Dead song, made for a Red Hot Organization benefit compilation of indie-rock Dead covers curated by The National's Dessner brothers.",
+    "lineage": "It is an indie-rock and electronic reinterpretation of a Grateful Dead song, made for a Dessner-curated indie tribute compilation to the Dead that benefits the Red Hot charity.",
     "genres": [
+      "indie rock",
       "indietronica",
       "alternative rock"
     ],
     "recordedAt": []
   },
-  "draft": "The joke at the center of **Althea** comes in its last story verse. The narrator announces he's a born bachelor, a free spirit, and Althea doesn't argue. She just says fine. Then: \"So now I'm out trying to catch her.\" It's the oldest reversal in the book, wanting someone the moment they stop needing you, and Robert Hunter tucks it in so lightly you almost miss how much it gives away.\n\nHunter wrote the words and Jerry Garcia the music, and the Grateful Dead first released the song in 1980. It's a song about a man who comes looking for sympathy and gets a diagnosis. He tells Althea he's lost, that treachery is tearing him \"limb from limb,\" and she tells him to cool down. Then she reads him: maybe a clown in the burying ground, maybe Ophelia drifting toward Hamlet's sleep and dream, \"honest to the point of recklessness,\" self-centered to the extreme. The line that lands hardest is the plainest: \"Ain't nobody messin with you but you.\" He came in blaming the world, and she hands the blame back without any cruelty. She even leaves him a soft landing. When the smoke clears, she says, he'll want a bed and a little sympathy. She isn't refusing him care. She's saying he hasn't earned it yet.\n\nWhat keeps the song from being a lecture is the final turn. \"Can't talk to you without talking to me,\" it goes, and suddenly the accuser is in the dock too. They're both guilty of \"talking a lot about less and less,\" and of forgetting the love they bring. Pride, self-pity, and a real wish to be understood all sit there together, and nobody gets to win.\n\nThis version comes from *Day of the Dead*, the 59-track Red Hot Organization benefit that Aaron and Bryce Dessner of The National spent four years assembling. Winston Marshall of Mumford & Sons sings and plays electric guitar, and Shura sings alongside him. That pairing suits a song built as a conversation. Aaron Dessner produced and plays Rhodes, and Harrison Cargill adds drum programming, synths, and keyboards. Tomorrow's Verse heard it as laid-back and almost R&B, with an indietronica feel, and ranked it 43rd of the 59. That's a middling spot in a crowded field. But moving the Dead's loose, conversational sway toward programmed drums and electric piano is a reasonable bet for a lyric this intimate. It's a song about two people in a room, and it doesn't need a jam band's sprawl.\n\nYou come for the guy who thinks he's the wronged party, and you stay because Althea sees right through him and still offers him a bed.",
+  "draft": "**Althea** is a song about a man who goes looking for comfort and gets the truth instead. He tells her he's lost and that treachery is tearing him apart, and she hands his complaint back to him with the line Robert Hunter built the whole lyric around: \"Ain't nobody messin with you but you.\" In Winston Marshall, Kodiak Blue and Shura's version, that verdict lands softly, which only makes it harder to dodge.\n\nThe setting is slow and close. A programmed half-time beat sits low, with a round kick and a crisp snare on the backbeat. Under it, a warm synth bass holds long notes, and pads and electric piano spread out a smooth bed of chords. The lead voice is low, warm and dry, recorded so near that it sounds like someone thinking aloud. Then higher voices arrive on the ends of phrases, wet with reverb and spread wide across the stereo field. They swell and fall back. The arrangement mirrors the song: one voice talking about itself, and others answering from just outside its head.\n\nTomorrow's Verse called it a laid-back, almost R&B take with an indietronica feel, the kind of thing that could pass for a James Blake b-side, and noted that the added female vocalist gives it an extra layer. That fits. The track trades whatever loose jam the Dead might have suggested for a late-night hush. Jerry Garcia wrote the music for the Dead's 1980 album Go to Heaven. Here it lands on Day of the Dead, the tribute that Aaron and Bryce Dessner of The National curated for the HIV/AIDS charity Red Hot, which took four years to make. Aaron Dessner plays keyboards and co-produced with Harrison Cargill and Jonathan Low. Marshall, the banjoist from Mumford & Sons, sets the banjo aside entirely.\n\nWhat the quiet setting draws out is how much the narrator wants to be let off the hook. \"Honest to the point of recklessness / Self centered to the extreme\" isn't flattery, and he knows it. He tries one last pose, claiming he was born to be a bachelor, and Althea just shrugs. The next line is the turn of the whole song: \"So now I'm out trying to catch her.\" His pride and his loneliness sit right next to each other, and neither one wins.\n\nThe last verse widens the blame. \"Can't talk to you without talking to me\" admits that the advice was always mutual, that two people were both talking a lot about less and less.\n\nIt sounds like a confession you'd make at 2 a.m. and half regret by morning, and it sticks because you recognize the moment the person you went to for sympathy just told you the truth, and you went after them anyway.",
   "factCheck": [
     {
-      "claim": "The narrator announces he's a born bachelor and Althea says fine; the final reversal is \"So now I'm out trying to catch her.\"",
+      "claim": "The narrator tells Althea he's lost and that treachery is tearing him apart",
       "verdict": "supported",
-      "note": "Matches the lyrics exactly. The reading of the reversal is interpretation."
+      "note": "Matches the lyrics ('feeling lost'; 'treachery was tearin me limb from limb')."
     },
     {
-      "claim": "Robert Hunter wrote the words and Jerry Garcia the music; the Grateful Dead first released the song in 1980.",
+      "claim": "'Ain't nobody messin with you but you' (quote)",
       "verdict": "supported",
-      "note": "Matches the SecondHandSongs fact."
+      "note": "Exact match to the lyrics."
     },
     {
-      "claim": "Quote \"limb from limb\"",
-      "verdict": "removed",
-      "note": "The lyric matches, but the review had more than three quoted lines. Paraphrased to stay within the limit."
-    },
-    {
-      "claim": "Quote \"honest to the point of recklessness\"",
-      "verdict": "removed",
-      "note": "The lyric matches, but it was cut as a quote to stay within the three-line limit. Paraphrased."
-    },
-    {
-      "claim": "Ophelia \"drifting toward Hamlet's sleep and dream\"",
+      "claim": "Robert Hunter built the whole lyric around that line",
       "verdict": "corrected",
-      "note": "The lyric only says \"the fate of Ophelia / Sleeping and perchance to dream.\" Reworded to stay with the lyric's own image."
+      "note": "Hunter is credited with the lyrics, but nothing supports the claim that he built the lyric around this line. Reworded to say only that he wrote it."
     },
     {
-      "claim": "Quote \"Ain't nobody messin with you but you.\"",
-      "verdict": "supported",
-      "note": "Exact match."
-    },
-    {
-      "claim": "When the smoke clears she says he'll want a bed and a little sympathy.",
-      "verdict": "supported",
-      "note": "Accurate paraphrase of the lyric."
-    },
-    {
-      "claim": "Quote \"Can't talk to you without talking to me\"",
-      "verdict": "supported",
-      "note": "Exact match."
-    },
-    {
-      "claim": "Quote \"talking a lot about less and less\"",
-      "verdict": "removed",
-      "note": "The lyric matches, but it was cut as a quote to stay within the three-line limit. Paraphrased."
-    },
-    {
-      "claim": "Day of the Dead is a 59-track Red Hot Organization benefit that the Dessners spent four years assembling.",
+      "claim": "Programmed half-time beat, crisp snare on the backbeat, round kick",
       "verdict": "corrected",
-      "note": "The Dessners created and curated it, and it took four years to record. Reworded to match."
+      "note": "Passes agree on the half-time electronic beat and crisp snare. Only two passes call the kick soft or round, and a third calls it punchy, so the kick is now just 'soft'. 'Sits low' removed as unsupported."
     },
     {
-      "claim": "Winston Marshall of Mumford & Sons sings and plays electric guitar; Shura sings.",
+      "claim": "Warm synth bass holding long notes; pads and electric piano forming a smooth bed of chords",
       "verdict": "supported",
-      "note": "Matches the RateYourMusic and other credits."
+      "note": "Bass and pads appear in all passes. Electric piano appears in passes 2 and 3."
     },
     {
-      "claim": "Aaron Dessner produced and plays Rhodes; Harrison Cargill adds drum programming, synths and keyboards.",
+      "claim": "Lead voice is low, warm, dry and close-mic'd",
       "verdict": "supported",
-      "note": "Matches the credits."
+      "note": "All three passes agree."
     },
     {
-      "claim": "Tomorrow's Verse called it laid-back, almost R&B, with an indietronica feel.",
+      "claim": "Higher voices arrive on phrase endings, reverb-heavy, spread wide, swelling and receding",
+      "verdict": "supported",
+      "note": "Passes agree on higher backing vocals, reverb and wide stereo. Pass 1 puts them on phrase endings and pass 2 describes call-and-response phrase endings. The swell and recede description is consistent across the passes."
+    },
+    {
+      "claim": "Tomorrow's Verse called it laid-back, almost R&B, indietronica, could pass for a James Blake b-side, added female vocalist adds a layer",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "Jerry Garcia wrote the music for the Dead's 1980 album Go to Heaven",
+      "verdict": "corrected",
+      "note": "Garcia wrote the music, and the song first appeared on Go to Heaven (1980). Reworded to say that."
+    },
+    {
+      "claim": "Day of the Dead tribute curated by Aaron and Bryce Dessner for Red Hot (HIV/AIDS charity), took four years",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "Aaron Dessner plays keyboards and co-produced with Harrison Cargill and Jonathan Low",
+      "verdict": "corrected",
+      "note": "Shazam lists these three as producers. 'Produced alongside' is used instead of 'co-produced'."
+    },
+    {
+      "claim": "Marshall, the banjoist from Mumford & Sons, sets the banjo aside entirely",
       "verdict": "removed",
-      "note": "This is a sound description, and no listening passes back it up. Dropped."
+      "note": "The banjoist credit is supported (he is a former member). The claim that no banjo is on the track is not backed by the listening passes."
     },
     {
-      "claim": "Tomorrow's Verse ranked it 43rd of the 59.",
+      "claim": "'Honest to the point of recklessness / Self centered to the extreme' and 'he knows it'",
+      "verdict": "corrected",
+      "note": "The quote is accurate, but the draft exceeded the three-line quote limit, so it is now paraphrased. 'He knows it' is not shown by the lyrics and was removed."
+    },
+    {
+      "claim": "He claims he was born to be a bachelor, Althea says it's fine, then 'So now I'm out trying to catch her'",
       "verdict": "supported",
-      "note": "Matches the ranking fact."
+      "note": "Matches the lyrics. The quote is exact."
     },
     {
-      "claim": "The Dead's \"loose, conversational sway\" and a \"jam band's sprawl\"",
-      "verdict": "removed",
-      "note": "These are unsupported claims about the original's sound and the band's genre. Replaced with a point grounded in the credits."
-    },
-    {
-      "claim": "Programmed drums and electric piano on this version",
+      "claim": "'Can't talk to you without talking to me' and the closing stanza about talking a lot about less and less",
       "verdict": "supported",
-      "note": "Follows from the drum programming and Rhodes credits."
+      "note": "Matches the final stanza."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2608,
+    "totalUsd": 0.2961,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00239925,
+        "detail": "894 in / 461 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.003378,
+        "detail": "894 in / 722 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.004548,
+        "detail": "894 in / 1034 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.168014,
-        "detail": "54872 in / 1827 out / 4 searches"
+        "usd": 0.17525200000000002,
+        "detail": "59051 in / 1715 out / 4 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.04202,
-        "detail": "2895 in / 1522 out"
+        "usd": 0.054284,
+        "detail": "4166 in / 1881 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.050742,
-        "detail": "4076 in / 4259 out"
+        "usd": 0.05621,
+        "detail": "5345 in / 4552 out"
       }
     ]
   }

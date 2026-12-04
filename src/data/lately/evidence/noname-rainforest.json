@@ -1,16 +1,16 @@
 {
   "spotifyId": "7thhWP37F1tHFcrnwLNaao",
-  "reviewedAt": "2026-12-04T00:56:16.365Z",
+  "reviewedAt": "2026-12-04T01:56:54.907Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/2657160"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Tempo and Groove:** Mid-tempo, syncopated hip-hop groove featuring a swung, Afro-Latin/bossa-influenced percussion feel anchored by crisp handclaps on the backbeat.\n\n**Instrumentation:** Layered handclaps, auxiliary hand percussion (congas/shakers), a warm, rounded electric bass playing a bouncy, melodic walking line, and subtle, sparse electric piano chord accents.\n\n**Vocals:** A single lead voice begins with an intimate, conversational, rhythmic rap delivery. Toward the end of the excerpt, the delivery shifts into a pitched, melodic phrase supported by soft, layered backing harmonies. The vocal timbre is dry, forward, and close-mic’d.\n\n**Production:** Clean, warm, and dry sonic texture with minimal audible reverb. Percussion transients are sharp and close-up, balanced by a smooth, rounded low-end bass tone.\n\n**Arrangement:** The clip opens with isolated handclaps and auxiliary percussion. The bass, sparse keys, and lead rap vocal enter simultaneously. The instrumental groove remains steady beneath, while the arrangement builds vocal density at the end as the rap transitions into harmonized singing.\n\nPass 2:\n**Instruments & Performance:**\nStarts with syncopated handclaps. An acoustic-leaning rhythm section enters featuring Latin percussion (shakers, hand drums/congas), a soft kick, warm electric bass playing a melodic, syncopated line, and muted electric piano (Rhodes) or nylon-string guitar comping jazz-inflected chords.\n\n**Tempo & Groove:**\nMid-tempo (around 90 BPM) with a syncopated, bossa-nova-influenced hip-hop groove and a relaxed swing feel.\n\n**Vocals:**\nDry, close-mic'd, mid-register lead vocal. Delivery starts as a rapid, conversational, rhythmic rap cadence with precise articulation, sitting slightly behind the beat. It shifts near the end into a softer, melodic singing delivery doubled with subtle vocal harmonies.\n\n**Production:**\nClean, warm, and polished. Low-end is rounded and full. Reverb is minimal, keeping the percussion, bass, and upfront vocal intimate and dry in the stereo field. \n\n**Arrangement:**\nOpens with isolated clapping, followed by the simultaneous drop of bass, keys, and percussion. The lead rap vocal enters shortly after. The groove remains steady throughout as the vocal delivery transitions from spoken cadence to a sung, layered refrain.\n\nPass 3:\n- **Instruments & Groove:** Mid-tempo, syncopated groove with bossa-nova rhythmic inflections. Begins with syncopated handclaps, woodblock-like clicks, and light aux percussion. A warm, melodic electric bassline enters with a soft kick drum, subtle shakers, and sparse electric piano chords.\n- **Vocals:** Lead voice enters with a fluid, conversational, and rhythmic spoken/rap delivery. The tone is dry, clear, and close-mic'd. Transitions near the end into a melodic, sung line supported by soft vocal layering.\n- **Production:** Warm, dry, and intimate. Vocals and hand percussion sit upfront in the mix with minimal room ambience or artificial reverb. Low-end bass is rounded, soft, and balanced against the crisp mid-range percussion.\n- **Arrangement:** Starts as an isolated syncopated percussion and clap loop. The bass, kick, and keyboard bed drop in simultaneously. The spoken vocal enters over the full groove, transitioning into a sung phrase as the excerpt closes.",
   "research": {
     "identity": "confirmed",
     "facts": [
@@ -19,158 +19,202 @@
         "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
       },
       {
-        "claim": "Noname released \"Rainforest\" on February 26, 2021. It was her first new material of 2021, and the Chicago rapper was expected to follow it with the album Factory Baby.",
+        "claim": "The SoundCloud credits list the song as produced by The Kount, with additional vocals by Adam Ness, and mixed and mastered by Elton \"L10MixedIt\" Chueng.",
+        "source": "https://soundcloud.com/noname/rainforest"
+      },
+      {
+        "claim": "It was Noname's first new song of 2021 and her first release since the Madlib-produced \"Song 33\" in 2020.",
         "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
       },
       {
-        "claim": "Noname's previous release was the Madlib-produced \"Song 33\" in 2020, a response track to J. Cole's \"Snow on tha Bluff\".",
-        "source": "https://stereogum.com/2117490/noname-rainforest/music"
+        "claim": "It was released as a self-released single and was billed as the lead single from the then-forthcoming album Factory Baby, which had no release date.",
+        "source": "https://omny.fm/shows/kexp-song-of-the-day/noname-rainforest"
       },
       {
-        "claim": "Noname tweeted on February 1, 2021 that her song Rainforest would drop in a few weeks.",
-        "source": "https://hustlefranklins.com/uncategorized/noname-lets-her-thoughts-fly-with-the-wind-on-her-introspective-rainforest-single/"
+        "claim": "Lyrically the song criticizes capitalism, with lines about billionaires and about dying on stolen land for a dollar.",
+        "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
       },
       {
-        "claim": "Noname asked fans to stream and share the single to help fund the album. She said streaming income is her main source of income as an independent artist who couldn't tour during the pandemic.",
+        "claim": "Noname tweeted that anyone who listened to the song should read and share an article about mass rainforest destruction.",
+        "source": "https://omny.fm/shows/kexp-song-of-the-day/noname-rainforest"
+      },
+      {
+        "claim": "Noname asked fans to stream and share the single to help fund the album. She said streaming was her main income as an independent artist without touring during the pandemic.",
         "source": "https://vocalo.org/noname-rainforest"
       },
       {
-        "claim": "Lyrically the song is anti-capitalist. It includes the lines 'How you make excuses for billionaires, you broke on the bus?' and 'Dyin' on stolen land for a dollar like that ain't fucked up'.",
-        "source": "https://www.thefader.com/2021/02/26/noname-rainforest-adam-ness"
+        "claim": "Noname told The TRiiBE that after the positive response to \"Rainforest\" she convinced herself she needed to make a whole album of \"leftist bops\" like it. That album became Sundial.",
+        "source": "https://thetriibe.com/2023/08/noname-is-accountable-to-her-community-not-the-internet/"
       },
       {
-        "claim": "The hook runs 'When rainforest cries, everybody dies a little' and is followed by 'And I just wanna dance tonight'. Nylon called the song perhaps her most direct and radical, and her most tightly written.",
-        "source": "https://www.nylon.com/entertainment/noname-shares-new-song-rainforest"
+        "claim": "Noname (Fatimah Nyeema Warner) is a Chicago rapper who grew up in the Bronzeville neighborhood. Her mother owned Chicago's Afrocentric Bookstore.",
+        "source": "https://www.wsws.org/en/articles/2023/11/01/rfbw-n01.html"
       },
       {
-        "claim": "Noname tweeted that anyone who listened to her new song Rainforest should read and share an accompanying piece about rainforest destruction.",
+        "claim": "Noname launched the Noname Book Club in 2019 to highlight progressive writers of color and LGBTQ writers, with books donated to incarcerated readers.",
         "source": "https://omny.fm/shows/kexp-song-of-the-day/noname-rainforest"
-      },
-      {
-        "claim": "Noname (Fatimah Nyeema Warner, born September 18, 1991) is a Chicago rapper. Since her 2018 debut album Room 25 she has focused on social justice and in 2019 launched the Noname Book Club.",
-        "source": "https://omny.fm/shows/kexp-song-of-the-day/noname-rainforest"
-      },
-      {
-        "claim": "Noname once performed as 'Noname Gypsy' and appeared on early Chance the Rapper and Mick Jenkins mixtapes before releasing Telefone.",
-        "source": "https://thepartae.com/noname-shares-new-song-rainforest-announces-new-album-factory-baby/"
       }
     ],
-    "lineage": "The song sits in Noname's jazz-inflected, politically conscious Chicago rap tradition, pairing acoustic, samba-flavored loops with anti-capitalist lyrics tied to her Noname Book Club activism.",
+    "lineage": "The song sits in Chicago's jazz-inflected, politically conscious hip-hop tradition, with a samba/bossa-influenced groove and anti-capitalist lyrics that carry on from Noname's Telefone and Room 25 era.",
     "genres": [
       "conscious hip hop",
+      "political hip hop",
       "jazz rap"
     ],
     "recordedAt": []
   },
-  "draft": "The chorus of **Rainforest** opens with three questions. How do you get closer to love? How do you let go of sadness while you're opening up? How do you make excuses for billionaires while you're broke on the bus? The first two are private and the third is political, and Noname asks them all in the same breath, as if they were one problem. Then the reason comes: \"When a rainforest cries / Everybody dies a little.\" Then the relief: \"I just wanna dance tonight.\"\n\nThat last line is where the song's feeling sits. It isn't escapism. It's what a tired person says after carrying the world's grief too long. Noname wants friends nearby, smoke in the air, a reason to move. The want is real, and so is the anger that keeps cutting it short.\n\nThe verses carry both. One minute she calls herself \"the emptiest hallelujah,\" a worship with nothing left in it, and asks a lover to empty out their love and then carve it in stone. The next minute the flesh is temporary and her shoulder blades are shattered wings that carry her home. The tenderness and the sense of mortality never cancel each other out. By the last verse the grief has turned to fury: dying on stolen land for a dollar, a flag planted on the moon, people as the only animal that ravages everything in its path. She promises to curse their money on every song until the revolution comes. The anger is plain, but it grows out of the same sadness the chorus asks how to get rid of.\n\nNylon called it perhaps her most direct and radical song, and her most tightly written, and the density bears that out. Frantz Fanon gets a name-check. A line about every blade of grass reframes ownership itself. The Kount produced the track, and Adam Ness adds vocals. The lyrics show the hook's lines echoed back, so the chorus becomes a call answered.\n\nThis is the Chicago rapper who came up on Chance the Rapper and Mick Jenkins tapes, made *Telefone*, and has turned toward social justice since *Room 25*, launching the Noname Book Club in 2019. \"Rainforest\" followed her Madlib-produced \"Song 33\" and was meant to lead into the album *Factory Baby*. She told listeners to read and share a piece on rainforest destruction. She also asked them to stream the single to help fund the album, because streaming was her main income as an independent artist who couldn't tour during the pandemic. That puts a hard edge on her line about making money for money's sake: the anti-capitalist anthem had to pay her rent too.\n\nThe song makes you feel grief and refusal in the same body, and lets you want to dance anyway without calling that a betrayal.",
+  "draft": "The chorus of **Rainforest** is made of questions, and Noname means them. \"How you make excuses for billionaires, you broke on the bus?\" sits right next to asking how you get closer to love, and how you let go of sadness once you open up. The song never ranks those questions. Personal hurt and political fury come out in the same breath, because for Noname they've always been the same subject.\n\nThe groove makes that bearable, even sweet. The Kount builds a mid-tempo, bossa-tinged pocket out of crisp handclaps, shakers and hand drums, a soft kick, and a warm electric bass that walks around the beat in round, melodic steps. Sparse electric piano chords drop in and get out of the way. Everything is dry and close. Noname's voice sits right up front, conversational and quick, then eases into a sung refrain wrapped in soft harmonies. Adam Ness adds vocals. It sounds like a backyard on a warm night, which is exactly the trap the song wants you in.\n\nThe verses get wilder. There are odd, private images: \"I'm the emptiest hallelujah, open my chest up,\" shoulder blades as broken wings that still carry Noname home, a name-check of Fanon. Then the anger sharpens. Noname sings about dying on stolen land for a dollar, about how a natural resource got turned into a bundle of cash, and promises to say \"fuck they money\" on every song until the revolution comes. The rage isn't cold. It comes from grief, from the picture of a rainforest crying until \"Everybody dies a little.\" The wish to just dance tonight isn't escape. It's what you need to keep going once you've seen all that.\n\nThis is Chicago's jazz-leaning, politically conscious rap, carried on from Telefone and Room 25 into something more pointed. The context made the stakes literal. It was Noname's first release since \"Song 33,\" self-released and billed as the lead single from an album called Factory Baby. Noname asked fans to stream it because streaming was the main income for an independent artist who couldn't tour during the pandemic. Noname also told listeners to read and share an article about rainforest destruction. The raised-on-books instinct is there too, from a kid whose mother ran Chicago's Afrocentric Bookstore to the founder of the Noname Book Club. Later Noname said the warm response convinced her to make a whole album of \"leftist bops,\" which became Sundial.\n\nYou end up nodding along to a groove this gentle while it asks how you can stand the world, and the asking stays with you after the dancing stops.",
   "factCheck": [
     {
-      "claim": "The song opens with three questions: getting closer to love, eliminating sadness when opening up, making excuses for billionaires while broke on the bus",
+      "claim": "The chorus is made of questions, including \"How you make excuses for billionaires, you broke on the bus?\"",
+      "verdict": "supported",
+      "note": "The quote matches the lyrics exactly. The questions open the song and repeat."
+    },
+    {
+      "claim": "Questions about getting closer to love and eliminating sadness when opening up",
+      "verdict": "supported",
+      "note": "A fair paraphrase of the lyrics."
+    },
+    {
+      "claim": "For Noname personal hurt and political fury have \"always\" been the same subject",
       "verdict": "corrected",
-      "note": "The lyrics support this. The paraphrase 'let go of sadness' was changed to 'get rid of' to stay close to 'eliminate'."
+      "note": "The \"always\" is a claim about her whole career that the packet doesn't back. Narrowed to this song."
     },
     {
-      "claim": "Quote: 'When a rainforest cries / Everybody dies a little' and 'I just wanna dance tonight'",
+      "claim": "The Kount builds the groove",
       "verdict": "supported",
-      "note": "Matches the lyrics. It is two consecutive lines, within the limit."
+      "note": "The Kount is credited as producer."
     },
     {
-      "claim": "Noname wants friends nearby, smoke in the air, a reason to move",
+      "claim": "Mid-tempo, bossa-tinged pocket with crisp handclaps, shakers, hand drums, soft kick",
       "verdict": "supported",
-      "note": "Based on 'I need niggas around me rollin' up and smokin' me up' and the dance line. This is interpretation."
+      "note": "All three passes agree on the mid-tempo groove and the bossa influence. At least two passes agree on handclaps, shakers, hand drums/congas and the soft kick."
     },
     {
-      "claim": "Quote 'the emptiest hallelujah'; asks a lover to empty out their love and chisel the stone",
+      "claim": "Warm electric bass that \"walks around the beat in round, melodic steps\"",
+      "verdict": "corrected",
+      "note": "Only one pass says \"walking.\" Changed to a round, melodic line, which all passes support."
+    },
+    {
+      "claim": "Sparse electric piano chords",
       "verdict": "supported",
-      "note": "Matches 'I'm the emptiest hallelujah' and 'empty out your love for me, then chisel the stone'. The addressee 'baby' is read as a lover, which is interpretation."
+      "note": "Passes 1 and 3 agree on this."
     },
     {
-      "claim": "Flesh is temporary; shoulder blades are shattered wings that carry her home",
+      "claim": "Everything is dry and close, with the voice up front",
+      "verdict": "supported",
+      "note": "All three passes agree on the dry, close-mic'd, forward sound."
+    },
+    {
+      "claim": "Voice is conversational and quick, then eases into a sung refrain with soft harmonies",
+      "verdict": "corrected",
+      "note": "The \"then\" sequence places the shift at a point in the song, which can't be known. Reworded to say the voice moves between rap and a sung line with soft harmonies."
+    },
+    {
+      "claim": "Adam Ness adds vocals",
+      "verdict": "supported",
+      "note": "Credited as additional vocals."
+    },
+    {
+      "claim": "\"I'm the emptiest hallelujah, open my chest up\"",
+      "verdict": "supported",
+      "note": "Exact lyric."
+    },
+    {
+      "claim": "Shoulder blades as broken wings that carry Noname home; a Fanon name-check",
+      "verdict": "supported",
+      "note": "Matches the lyrics (\"shattered wings that carry me home,\" \"baby Fanon\")."
+    },
+    {
+      "claim": "Dying on stolen land for a dollar; natural resource turned into a bundle of cash",
       "verdict": "supported",
       "note": "Matches the lyrics."
     },
     {
-      "claim": "Last verse: dying on stolen land for a dollar, a flag planted on the moon, the only animal that ravages everything in its path, curse their money every song until the revolution",
-      "verdict": "supported",
-      "note": "All appear in the lyrics. The 'stolen land' line is also in the researched facts."
-    },
-    {
-      "claim": "Nylon called it perhaps her most direct and radical song, and her most tightly written",
-      "verdict": "supported",
-      "note": "Stated in the Nylon fact."
-    },
-    {
-      "claim": "Frantz Fanon gets a name-check",
+      "claim": "Promises to say \"fuck they money\" every song until the revolution comes",
       "verdict": "corrected",
-      "note": "The lyric says only 'baby Fanon'. The first name 'Frantz' is not in the evidence, so it was removed."
+      "note": "The lyric is accurate, but a fourth direct quote would break the three-quote limit. Paraphrased instead."
     },
     {
-      "claim": "A line about every blade of grass reframes ownership",
-      "verdict": "supported",
-      "note": "Based on the lyric 'every blade of grass on earth, we don't actually own'. This is interpretation."
-    },
-    {
-      "claim": "The Kount produced the track and Adam Ness adds vocals",
-      "verdict": "supported",
-      "note": "Stated in the Fader fact."
-    },
-    {
-      "claim": "The hook's lines are echoed back, so the chorus becomes a call answered",
-      "verdict": "removed",
-      "note": "This is a claim about how the vocals sound, and there are no listening notes. It was replaced with lyric imagery (the rabbit in the hat, the angel all dressed up)."
-    },
-    {
-      "claim": "Noname came up on Chance the Rapper and Mick Jenkins tapes and made Telefone",
+      "claim": "A rainforest crying until \"Everybody dies a little\"",
       "verdict": "corrected",
-      "note": "She appeared on early Chance the Rapper and Mick Jenkins mixtapes before releasing Telefone. The wording was changed to match."
+      "note": "The lyric is \"when a rainforest cries / Everybody dies a little.\" Reworded to match the lyric's logic."
     },
     {
-      "claim": "Focused on social justice since Room 25; launched the Noname Book Club in 2019",
+      "claim": "The wish to dance tonight isn't escape but what you need to keep going",
       "verdict": "supported",
-      "note": "Stated in the KEXP fact."
+      "note": "Interpretation resting on the lyrics."
     },
     {
-      "claim": "Followed Madlib-produced 'Song 33'; expected to lead into Factory Baby",
+      "claim": "Chicago jazz-leaning, politically conscious rap, carried on from Telefone and Room 25",
       "verdict": "supported",
-      "note": "Stated in the Stereogum and Fader facts."
+      "note": "Matches the lineage note."
     },
     {
-      "claim": "She told listeners to read and share a piece on rainforest destruction",
+      "claim": "First release since \"Song 33\"; self-released; billed as lead single from Factory Baby",
       "verdict": "supported",
-      "note": "Stated in the fact from her tweet."
+      "note": "Stated in the researched facts."
     },
     {
-      "claim": "She asked listeners to stream the single to fund the album; streaming was her main income as an independent artist who couldn't tour during the pandemic",
+      "claim": "Asked fans to stream it because streaming was the main income for an independent artist who couldn't tour in the pandemic",
       "verdict": "supported",
-      "note": "Stated in the Vocalo fact."
+      "note": "Matches the Vocalo item."
     },
     {
-      "claim": "The anti-capitalist anthem had to pay her rent too",
+      "claim": "Told listeners to read and share an article about rainforest destruction",
+      "verdict": "supported",
+      "note": "She tweeted this."
+    },
+    {
+      "claim": "Mother \"ran\" Chicago's Afrocentric Bookstore; Noname founded the Noname Book Club",
       "verdict": "corrected",
-      "note": "'Rent' is not in the evidence. It was changed to funding the album, which is supported. The 'money's sake' line is quoted accurately."
+      "note": "The packet says her mother owned the store. Wording changed to \"owned.\" The book club was launched by Noname."
+    },
+    {
+      "claim": "Later said the warm response convinced her to make an album of \"leftist bops,\" which became Sundial",
+      "verdict": "corrected",
+      "note": "The quote matches. Tightened to the source's wording that she convinced herself she needed to make the album."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.1818,
+    "totalUsd": 0.2583,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005052,
+        "detail": "886 in / 1170 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00520575,
+        "detail": "886 in / 1211 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00617325,
+        "detail": "886 in / 1469 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.076338,
-        "detail": "20969 in / 1440 out / 2 searches"
+        "usd": 0.132152,
+        "detail": "44031 in / 1409 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.052604,
-        "detail": "3411 in / 1948 out"
+        "usd": 0.053512,
+        "detail": "4598 in / 1756 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.052856,
-        "detail": "4558 in / 4374 out"
+        "usd": 0.056196,
+        "detail": "5728 in / 4474 out"
       }
     ]
   }

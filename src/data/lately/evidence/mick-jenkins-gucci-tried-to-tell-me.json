@@ -1,69 +1,65 @@
 {
   "spotifyId": "0IAuU49bpY24saPlYBoMDG",
-  "reviewedAt": "2026-12-04T01:13:59.915Z",
+  "reviewedAt": "2026-12-04T01:25:16.862Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/9077075"
   },
-  "listening": null,
+  "listening": "Pass 1:\n**Instruments:** Electric piano (Rhodes style) playing warm, sustained jazz chords; deep, rounded sub-bass line; drum programming featuring a punchy kick, snappy snare/clap on the backbeats, and closed hi-hats.\n\n**Tempo & Groove:** Mid-tempo hip-hop groove (approximately 80–85 BPM) with a laid-back swing.\n\n**Vocals:** Begins with a slow, low-register spoken/half-sung phrase, then pivots into a continuous, fast-paced rap verse. The vocal timbre is deep, dry, and resonant. Delivery is rhythmically dense, highly articulate, and percussive. Centered, close-mic'd, with no audible multi-part harmonies.\n\n**Production:** Polished, clean modern mix with warm, smooth textures. Full, controlled low-end paired with crisp drum transients. Spatial treatment is dry and intimate, with minimal room reverb on the lead vocal.\n\n**Arrangement:** The foundational loop of keys, bass, and drums runs consistently throughout the excerpt. The shift occurs entirely in the vocal layer, moving from sparse introductory phrasing to a continuous, rapid-fire verse.\n\nPass 2:\n**Tempo & Groove:** Mid-tempo hip-hop groove featuring a relaxed, laid-back swing and steady head-nodding bounce.\n\n**Instrumentation:** \n- Drums: Acoustic-leaning drum kit with a snappy, crisp snare on the backbeat, closed hi-hats, and a rounded kick drum.\n- Bass: Deep, warm electric bassline locking with the kick.\n- Keys/Guitars: Muted, warm jazz-style chord progressions played on an electric piano or sampled guitar.\n\n**Vocals:** \n- Begins with a brief, low-register sung/spoken line.\n- Transitions into a deep, resonant lead rap vocal. \n- Delivery is rhythmic, fluid, and articulate with rapid internal rhymes.\n- Rap verse is centered and dry; backing vocals and harmonies are absent during the verse.\n\n**Production:** \n- Polished mix with a warm, dusty neo-soul texture.\n- Tight stereo image with instruments sitting slightly behind a close-mic’d, intimate lead vocal.\n- Subtle room ambience on chordal elements while low frequencies remain clean and controlled.\n\n**Arrangement:** \n- Starts with an introductory vocal phrase over keys and drums.\n- Locks into a steady verse structure where the drum-and-bass groove loops continuously beneath the uninterrupted vocal flow.\n\nPass 3:\n**Tempo & Groove:**  \nMid-tempo, laid-back hip-hop groove with a steady swing feel driven by unhurried drums.\n\n**Instrumentation:**  \n- Deep, rounded electric bassline playing melodic low-end phrases.  \n- Drum kit with a thumping kick, crisp snare/rim shot, and steady closed hi-hats.  \n- Muted, warm electric piano/Rhodes chords providing harmonic backing.  \n- Subtle atmospheric synth pads and background textures.\n\n**Vocals:**  \n- Begins with a lower, slightly raspy, half-sung melodic delivery.  \n- Transitions into a rhythmic, rapid rap delivery with precise enunciation and syncopated cadence.  \n- Solo lead voice, dry and positioned forward in the mix; occasional subtle backing layers or delays on phrase ends.\n\n**Production:**  \n- Clean, polished modern mix.  \n- Intimate, close-mic vocal treatment with short spatial reverbs.  \n- Balanced low end with distinct separation between kick and bass.\n\n**Arrangement:**  \nThe excerpt opens with a sparse, vocal-led introduction over bass and light percussion before dropping into a fuller drum beat that supports the start of the fast-paced rap verse.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"Gucci Tried to Tell Me\" is a Mick Jenkins track from his album Elephant In The Room, released October 29, 2021, and runs 3:09.",
+        "claim": "\"Gucci Tried to Tell Me\" is a Mick Jenkins track from the album Elephant In The Room, released October 29, 2021, and it runs 3:09.",
         "source": "https://themickjenkins.bandcamp.com/track/gucci-tried-to-tell-me"
       },
       {
-        "claim": "The song was released by Cinematic Music Group as part of Elephant in the Room, and Shazam credits the writing to Mick Jenkins.",
-        "source": "https://www.shazam.com/en-us/song/1627834559/gucci-tried-to-tell-me"
+        "claim": "The album is released under the Free Nation / Cinematic Music Group label credit.",
+        "source": "https://audiomack.com/mickjenkins/album/elephant-in-the-room"
       },
       {
-        "claim": "The producer of \"Gucci Tried to Tell Me\" is credited as lophiile.",
+        "claim": "Mick Jenkins is credited as the sole writer of the song.",
+        "source": "https://www.elyrics.net/read/m/mick-jenkins-lyrics/gucci-tried-to-tell-me-lyrics.html"
+      },
+      {
+        "claim": "The song is produced by lophiile.",
         "source": "https://en.wikipedia.org/wiki/Elephant_in_the_Room_(album)"
       },
       {
-        "claim": "The hook is a lovestruck callback to Gucci Mane's well-known 2013 Noisey Raps interview, in which he warned about getting lost in the sauce.",
+        "claim": "The song is a lovestruck track whose hook calls back to Gucci Mane's 2013 Noisey Raps interview and its \"lost in the sauce\" line.",
         "source": "https://www.hotnewhiphop.com/364238-mick-jenkins-is-lost-in-the-sauce-on-gucci-tried-to-tell-me-new-song"
       },
       {
-        "claim": "Jenkins describes being spellbound by a love interest on the song, according to Hot New HipHop's reading of it.",
-        "source": "https://www.hotnewhiphop.com/364238-mick-jenkins-is-lost-in-the-sauce-on-gucci-tried-to-tell-me-new-song"
-      },
-      {
-        "claim": "This Song Is Sick singles out \"Gucci Tried To Tell Me\" as a track where Jenkins shows off a gorgeous alto singing voice. It also says the album mixes his signature jazz sound with darker electronic elements.",
+        "claim": "A reviewer said Jenkins shows off a gorgeous alto singing voice on \"Gucci Tried To Tell Me\".",
         "source": "https://thissongissick.com/post/mick-jenkins-elephant-in-the-room/"
+      },
+      {
+        "claim": "Magnetic Mag places the song in the album's softer middle stretch, alongside \"Scottie Pippen\".",
+        "source": "https://magneticmag.com/2021/11/album-review-mick-jenkins-elephant-in-the-room/"
       },
       {
         "claim": "Elephant in the Room was executive produced by Mick Jenkins and Lon Renzell, mixed by Renzell, and mastered by Elton \"L10MixedIt\" Chueng.",
         "source": "https://www.brooklynvegan.com/mick-jenkins-announces-new-album-elephant-in-the-room-shares-contacts/"
       },
       {
-        "claim": "Jenkins said he recorded almost nothing for most of the pandemic, then felt the songs all come out of him in June. The album was largely put together in summer 2021.",
+        "claim": "Jenkins told Vocalo he didn't record for most of the pandemic, that the songs all came out of him in June 2021, and that he wanted to move away from his usual group of producers for this album.",
         "source": "https://vocalo.org/mick-jenkins-elephant"
       },
       {
-        "claim": "Jenkins said he had long used the same group of producers and wanted a different production focus for this album.",
-        "source": "https://vocalo.org/mick-jenkins-elephant"
+        "claim": "Jenkins described the album as an attempt to address unspoken personal truths, including his estranged relationship with his father.",
+        "source": "https://ourgenerationmusic.com/news/mick-jenkins-wants-to-talk-about-the-elephant-in-the-room-on-his-new-album/"
       },
       {
-        "claim": "Jenkins described the album as an attempt to address unspoken personal and general truths, including his estranged relationship with his father and friendships that no longer feel the same. He also pointed to the basic act of acknowledging that he needs help.",
-        "source": "https://parlemag.com/2021/10/listen-mick-jenkins-elephant-in-the-room-album/"
-      },
-      {
-        "claim": "Jenkins is Alabama-born and Chicago-raised.",
-        "source": "https://parlemag.com/2021/10/listen-mick-jenkins-elephant-in-the-room-album/"
-      },
-      {
-        "claim": "Elephant in the Room is Jenkins' third studio album. It follows The Circus EP (2020) and precedes The Patience (2023).",
-        "source": "https://en.wikipedia.org/wiki/The_Patience"
+        "claim": "Jenkins was born in Alabama and raised in Chicago. He began attending open-mic events at Young Chicago Authors at 17, and his early work drew attention from Saba of Pivot Gang.",
+        "source": "https://en.wikipedia.org/wiki/Mick_Jenkins"
       }
     ],
-    "lineage": "Jenkins sits in the Chicago lyrical, jazz-inflected hip-hop tradition, and Our Generation Music calls him a staple of lyrical hip-hop since the early 2010s.",
+    "lineage": "Chicago lyrical hip-hop with a jazz-inflected sound, rooted in the Young Chicago Authors poetry scene and the circle around Saba and Pivot Gang.",
     "genres": [
       "hip-hop",
       "alternative rap",
@@ -71,130 +67,148 @@
     ],
     "recordedAt": []
   },
-  "draft": "Gucci Mane meant it as a warning. In a 2013 Noisey Raps interview he talked about getting lost in the sauce, the slow slide where you lose track of yourself. Mick Jenkins takes that cautionary phrase and turns it into a confession of happy surrender on **Gucci Tried to Tell Me**: \"Lost in the sauce and that sauce is yours.\" He knew the risk, the title admits it, and he went back for more anyway. That's the whole emotional setup in one hook. The song is about being warned and choosing to fall regardless.\n\nJenkins, Alabama-born and Chicago-raised, has been a staple of lyrical, jazz-inflected hip-hop since the early 2010s, and the writing here is dense with the wordplay that tradition prizes. But the play keeps tipping into something softer. \"I'm no Randy Moss, but I'm catching feels one day\" is a joke built on a football image, and it's also an admission slipped in sideways, the way people confess things they aren't sure they should say out loud. Elsewhere he calls his heart a kamikaze and says she's taken his soul. He gets high without smoking anything. The bravado and the helplessness sit in the same bar, and neither cancels the other.\n\nWhat makes the infatuation believable is how ordinary its pictures are. Staying in, putting on Blu-rays, blending a smoothie, playing Ella Mai and imagining being boo'd up, all of it on \"just a Tuesday.\" There's a nod to Al B. Sure!, the New Jack Swing crooner, which places this song in the line of R&B devotion. Jenkins sings much of it, in an alto that one critic singled out as gorgeous, and for a rapper known for heavy concepts that choice is its own kind of exposure.\n\nContext matters. Jenkins described *Elephant in the Room*, his third studio album, as an attempt to say unspoken things: the estrangement from his father, friendships that changed, the simple act of admitting he needs help. Most of it came out of him in a rush in June after a pandemic stretch of barely recording, and he wanted fresh producers for it. lophiile produced this one. Next to those heavier admissions, this is the lighter one, though it's still an admission: someone has him, and he can't pretend otherwise.\n\nThen, near the end, he says, \"Flag on the play I'm moving on.\" He doesn't explain it. It might be a joke. It might be the warning finally landing. The song lets the swoon and the doubt stand together.\n\nIt sticks because you can hear someone who knows exactly how this could go wrong, and loves the feeling too much to stop.",
+  "draft": "The hook borrows a phrase from Gucci Mane's 2013 Noisey Raps interview, where \"lost in the sauce\" meant something like losing yourself in excess. Mick Jenkins takes it and points it at one person. On **Gucci Tried to Tell Me**, the sauce belongs to her, and he admits he double dipped. The title works as a shrug and a confession: someone warned him, and he went in anyway.\n\nWhat makes the song stick is how much worry is packed into a love song this relaxed. Jenkins says he has no facade and can't change course, then raises the stakes right away: \"A titanic lost, if we lose this vibe.\" That's a man calling a mood the whole ship. He calls his heart a kamikaze. He jokes that he's no Randy Moss but he's catching feels anyway, which plays the fall down while still admitting to it. The lines that land hardest are the humble ones. He'll be \"By her side or in her shadows,\" and he doesn't seem to mind which. Pride and surrender sit in the same couplet, and the song doesn't sort them out.\n\nThe domestic details make the feeling real. They stay in, watch Blu-rays, blend smoothies, and play Ella Mai. \"King, it's just a Tuesday.\" The romance lives in ordinary days. He insists he wasn't even smoking and still felt stoned, which is the whole thesis said plainly. Then the last lines turn: \"Flag on the play I'm moving on,\" before the hook comes back once more. Maybe it's a retreat, maybe a bluff. Either way, he ends up lost in the sauce again.\n\nlophiile's beat is soft as a couch cushion. Warm Rhodes-style chords sit over a deep, rounded bassline, with a crisp snare on the backbeat and closed hi-hats keeping a laid-back, mid-tempo swing. Jenkins moves from a low, half-sung line into a fast, tightly enunciated verse, his deep voice close and dry, with nothing stacked around it. The calm groove against the busy rhymes matches the lyric: the body is relaxed while the mind races.\n\nJenkins came up through the Young Chicago Authors open mics, and that poet's ear for internal rhyme is all over this verse. It's also why the jazz chords fit so well. He told Vocalo that these songs all came out of him in June 2021, after a pandemic stretch without recording, and that he wanted to work with producers outside his usual circle. On an album about unspoken truths, including his relationship with his father, this track belongs to the softer middle stretch, where the hard truth is simply that he's gone on somebody.\n\nIt sticks because it lets you hear a person bracing for heartbreak while still leaning all the way in.",
   "factCheck": [
     {
-      "claim": "Gucci Mane warned about getting lost in the sauce in a 2013 Noisey Raps interview.",
+      "claim": "The hook borrows a phrase from Gucci Mane's 2013 Noisey Raps interview",
       "verdict": "supported",
-      "note": "Hot New HipHop says the hook calls back to Gucci Mane's well-known 2013 Noisey Raps interview."
+      "note": "Matches the researched fact about the hook calling back to the interview's 'lost in the sauce' line."
     },
     {
-      "claim": "Getting lost in the sauce is 'the slow slide where you lose track of yourself.'",
+      "claim": "In that interview 'lost in the sauce' meant something like losing yourself in excess",
       "verdict": "removed",
-      "note": "This glosses Gucci Mane's meaning as if it were fact, and the packet doesn't say what he meant beyond the warning."
+      "note": "The packet gives no account of what the phrase meant in the interview."
     },
     {
-      "claim": "Quote: 'Lost in the sauce and that sauce is yours.'",
+      "claim": "The sauce belongs to her, and he admits he double dipped",
       "verdict": "supported",
-      "note": "Matches the lyrics exactly."
+      "note": "Lyrics: 'that sauce is yours / I double dipped'."
     },
     {
-      "claim": "Jenkins is Alabama-born and Chicago-raised.",
+      "claim": "Jenkins says he has no facade and can't change course; 'A titanic lost, if we lose this vibe'",
       "verdict": "supported",
-      "note": "Parle Mag."
+      "note": "Quote matches the lyrics exactly."
     },
     {
-      "claim": "Jenkins has been a staple of lyrical, jazz-inflected hip-hop since the early 2010s.",
+      "claim": "He calls his heart a kamikaze; he's no Randy Moss but catching feels",
       "verdict": "supported",
-      "note": "Matches the lineage note (Chicago lyrical, jazz-inflected tradition; Our Generation Music on his early-2010s standing)."
+      "note": "Both are in the lyrics."
     },
     {
-      "claim": "The wordplay is 'what that tradition prizes.'",
-      "verdict": "removed",
-      "note": "This is a claim about the tradition's values and has no support in the packet."
-    },
-    {
-      "claim": "Quote: 'I'm no Randy Moss, but I'm catching feels one day.'",
+      "claim": "'By her side or in her shadows'",
       "verdict": "supported",
-      "note": "Matches the lyrics. The football reading is interpretation."
+      "note": "Matches the lyrics."
     },
     {
-      "claim": "He calls his heart a kamikaze and says she stole his soul.",
+      "claim": "They stay in, watch Blu-rays, blend smoothies, and play Ella Mai",
       "verdict": "supported",
-      "note": "'My heart a kamikaze'; 'She stole my soul.'"
+      "note": "Lyrics: 'Don't leave the crib, we catching blu-rays', 'Blend it well we sipped a smoothie', 'Bump Ella Mai'."
     },
     {
-      "claim": "He gets high without smoking anything.",
+      "claim": "'King, it's just a Tuesday' quoted",
       "verdict": "corrected",
-      "note": "The lyrics say 'Wasn't even smoking stoned / Wasn't even smoking strong,' and elsewhere mention 'Smoking trees.' Reworded to match."
+      "note": "The quote is accurate, but the draft had four quoted lines and the limit is three. Turned it into a paraphrase."
     },
     {
-      "claim": "Blu-rays, a smoothie, Ella Mai, being boo'd up, and a Tuesday.",
-      "verdict": "supported",
-      "note": "All appear in the lyrics. The 'just a Tuesday' quote was turned into a paraphrase to stay within the three-quote limit."
-    },
-    {
-      "claim": "Al B. Sure! is a New Jack Swing crooner, and the nod places the song in a line of R&B devotion.",
-      "verdict": "removed",
-      "note": "Nothing in the packet gives the identity, genre, or lineage. The lyric only says 'sure as Al B.'"
-    },
-    {
-      "claim": "Jenkins sings much of the song.",
+      "claim": "He insists he wasn't even smoking and still felt stoned",
       "verdict": "corrected",
-      "note": "The packet only says This Song Is Sick singles the track out for his singing voice. The amount of singing is unsupported."
+      "note": "The lyrics are 'You got me gone / Wasn't even smoking stoned / Wasn't even smoking strong'. Reworded to match."
     },
     {
-      "claim": "One critic singled out his alto as gorgeous.",
+      "claim": "'Flag on the play I'm moving on' is among the last lines, followed by the hook again",
       "verdict": "supported",
-      "note": "This Song Is Sick."
+      "note": "The lyrics end 'Flag on the play I'm moving on / Lost in the sauce'. Quote is exact."
     },
     {
-      "claim": "Jenkins is 'a rapper known for heavy concepts.'",
-      "verdict": "removed",
-      "note": "Not in the packet."
-    },
-    {
-      "claim": "Elephant in the Room is his third studio album.",
+      "claim": "lophiile's beat",
       "verdict": "supported",
-      "note": "Wikipedia, The Patience."
+      "note": "Produced by lophiile."
     },
     {
-      "claim": "Jenkins described the album as addressing unspoken truths: his estranged relationship with his father, friendships that changed, and admitting he needs help.",
+      "claim": "Warm Rhodes-style chords, deep rounded bassline, crisp snare on the backbeat, closed hi-hats, laid-back mid-tempo swing",
       "verdict": "supported",
-      "note": "Parle Mag."
+      "note": "All three listening passes agree."
     },
     {
-      "claim": "Songs came out of him in June after a pandemic stretch of barely recording.",
-      "verdict": "supported",
-      "note": "Vocalo."
-    },
-    {
-      "claim": "He wanted fresh producers.",
+      "claim": "Jenkins moves from a low, half-sung line into a fast, tightly enunciated verse",
       "verdict": "corrected",
-      "note": "The packet says he had long used the same group of producers and wanted a different production focus. Reworded."
+      "note": "All passes describe both vocal modes, but the order implies song structure. Reworded as alternating modes."
     },
     {
-      "claim": "lophiile produced this song.",
-      "verdict": "supported",
-      "note": "Wikipedia."
+      "claim": "Deep voice, close and dry, with nothing stacked around it",
+      "verdict": "corrected",
+      "note": "Pass 3 mentions occasional subtle backing layers. Two passes agree there are no harmonies, so the claim is narrowed to that."
     },
     {
-      "claim": "Quote: 'Flag on the play I'm moving on,' near the end of the song.",
+      "claim": "Jenkins came up through the Young Chicago Authors open mics",
+      "verdict": "corrected",
+      "note": "The packet says he began attending open mics there at 17. Reworded closely to that."
+    },
+    {
+      "claim": "That poet's ear for internal rhyme is all over this verse",
       "verdict": "supported",
-      "note": "Matches the lyrics exactly, and the lyric structure places it among the final lines."
+      "note": "Interpretation resting on the Young Chicago Authors background and the rhythmic, rhyme-dense delivery described in the passes."
+    },
+    {
+      "claim": "It's also why the jazz chords fit so well",
+      "verdict": "removed",
+      "note": "Unsupported causal claim. Replaced with the sourced jazz-inflected Chicago lineage."
+    },
+    {
+      "claim": "He told Vocalo the songs came out of him in June 2021 after a pandemic stretch without recording, and he wanted to work outside his usual producers",
+      "verdict": "supported",
+      "note": "Matches the Vocalo fact."
+    },
+    {
+      "claim": "The album is about unspoken truths, including his relationship with his father",
+      "verdict": "supported",
+      "note": "Matches the Our Generation Music fact."
+    },
+    {
+      "claim": "The track sits in the album's softer middle stretch",
+      "verdict": "supported",
+      "note": "Matches the Magnetic Mag placement."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.2546,
+    "totalUsd": 0.2712,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00321,
+        "detail": "890 in / 678 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0056925,
+        "detail": "890 in / 1340 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005655,
+        "detail": "890 in / 1330 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.153648,
-        "detail": "51429 in / 2079 out / 3 searches"
+        "usd": 0.14518999999999999,
+        "detail": "50290 in / 1461 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.048168,
-        "detail": "3187 in / 1771 out"
+        "usd": 0.05162,
+        "detail": "4395 in / 1702 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.052778,
-        "detail": "4354 in / 4407 out"
+        "usd": 0.059836,
+        "detail": "5593 in / 4865 out"
       }
     ]
   }

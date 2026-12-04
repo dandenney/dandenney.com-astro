@@ -1,65 +1,65 @@
 {
   "spotifyId": "6c4i2FZ8Ul9O7BriSjkH2k",
-  "reviewedAt": "2026-12-04T00:59:08.806Z",
+  "reviewedAt": "2026-12-04T01:54:23.630Z",
   "models": {
     "writer": "claude-opus-5-5",
     "research": "claude-sonnet-5-5",
-    "listen": null
+    "listen": "google/gemini-3.8-flash"
   },
   "lyrics": {
     "status": "found",
     "source": "https://lrclib.net/api/get/30626261"
   },
-  "listening": null,
+  "listening": "Pass 1:\n- **Instruments:** Acoustic guitar playing steady, gentle rhythmic strumming and picking; upright acoustic bass plucking low root notes on downbeats; fiddle playing bowed, sustained melodic lines with double stops and subtle ornamentation.\n- **Tempo and groove:** Slow 4/4 folk ballad tempo with a loose, gentle, unhurried pulse.\n- **Vocals:** Solo voice entering midway through the excerpt. Raspy, dry, gravelly timbre with a pronounced twang and natural vocal tremor. Steady, measured delivery; no backing vocals or harmonies present.\n- **Production:** Warm, organic, and relatively raw acoustic capture. Natural room reverb audible on the fiddle and vocal, with minimal apparent modern processing or dynamic compression.\n- **Arrangement:** Begins with an instrumental intro featuring the fiddle carrying the lead melody over guitar and bass. The fiddle pulls back dynamically to play soft fills and counter-lines once the lead vocal enters.\n\nPass 2:\n**Instruments and performance:**  \n- **Acoustic guitar:** Strummed and lightly fingerpicked, maintaining a steady rhythmic pulse and harmonic framework.  \n- **Fiddle:** Plays a sustained, lyrical lead melody with wide vibrato, glissandos/slides, and double stops.  \n- **Upright bass:** Plucked (pizzicato), providing steady, warm acoustic low-end notes on the primary beats.\n\n**Tempo and groove feel:**  \n- Moderately slow tempo in 4/4 meter.  \n- Relaxed, swaying folk/country waltz-like ballad feel, driven gently by the guitar's strumming pattern.\n\n**Vocals:**  \n- None present; this excerpt is entirely instrumental.\n\n**Production:**  \n- Organic, warm, and natural acoustic capture.  \n- Open, intimate room sound with subtle, natural reverberation primarily noticeable on the fiddle decay.  \n- Minimal studio polishing or heavy dynamic processing, preserving an uncompressed, live-in-the-room texture.\n\n**Arrangement:**  \n- Consistent three-piece arrangement throughout the entire clip.  \n- The fiddle holds the melodic foreground, while guitar and upright bass provide continuous, unchanging rhythmic and harmonic backing.  \n- No new instruments enter, drop out, or significantly alter dynamics.\n\nPass 3:\n- **Instruments and how they're played:** Acoustic guitar playing steady, rhythmic fingerpicked/strummed accompaniment in triple meter. Upright acoustic bass plucked on downbeats providing a warm low-end anchor. Solo fiddle playing long, expressive bowed lead lines with vibrato, slides, and double stops.\n- **Tempo and groove feel:** Moderate-slow waltz tempo (3/4 time) with a gentle, swaying acoustic folk groove.\n- **Vocals:** None present; this excerpt is entirely instrumental.\n- **Production:** Warm, organic, acoustic production. Dry and unpolished aesthetic with natural room resonance, placing instruments in an intimate, cohesive physical space.\n- **Arrangement:** The arrangement remains constant throughout the excerpt, featuring fiddle on the main melody supported continuously by rhythm acoustic guitar and upright bass. No instruments enter or drop out.",
   "research": {
     "identity": "confirmed",
     "facts": [
       {
-        "claim": "\"War Inside Of Me\" is track 6 on Lost Dog Street Band's album Weight of a Trigger, released 29 March 2019. It runs 3:19.",
+        "claim": "\"War Inside Of Me\" is track 6 on Lost Dog Street Band's album Weight of a Trigger, released 29 March 2019, and runs 3:19.",
         "source": "https://www.deezer.com/us/album/535657242"
       },
       {
-        "claim": "Benjamin Tod Flippo is credited as songwriter and lead vocalist, and Ashley Mae as background vocalist.",
+        "claim": "Benjamin Tod Flippo is credited as songwriter and lead vocalist, and Ashley Mae sings background vocals.",
         "source": "https://www.shazam.com/en-gb/song/1726067162/war-inside-of-me"
       },
       {
-        "claim": "Weight of a Trigger is the band's fifth album and was released through Anti-Corporate Music. Ashley Mae plays fiddle and sings on \"War Inside of Me\".",
+        "claim": "Ashley Mae plays fiddle and sings on the track alongside Tod.",
         "source": "https://www.popmatters.com/lost-dog-street-band-warinside-2631503688.html"
       },
       {
-        "claim": "Tod said he wrote the song while getting into his recovery. He described the feeling as sitting on a fence with darkness behind him and what his life could be in front of him. He said truth leads to heaven and deceit leads to hell.",
+        "claim": "Discogs credits Brett Resnick on pedal steel on this track and Matt Skates on bass for tracks 1–9. It lists Dan Emery as mixer and mastering engineer for the album, and Ashley Mae as fiddle, viola and vocals.",
+        "source": "https://www.discogs.com/release/13567779-Lost-Dog-Street-Band-Weight-Of-A-Trigger"
+      },
+      {
+        "claim": "Tod said he wrote the song when he was getting into recovery. He described the feeling as sitting on top of a fence with darkness behind him and what his life could be in front of him. He said truth leads to heaven and deceit to hell.",
         "source": "https://www.popmatters.com/lost-dog-street-band-warinside-2631503688.html"
       },
       {
-        "claim": "The song is described as having elegiac violin passages, winsome pedal steel melodies and boldly vulnerable lyrics.",
-        "source": "https://www.earsplitcompound.com/lost-dog-street-band-popmatters-premieres-war-inside-of-me-video-by-dark-country-act-weight-of-a-trigger-lp-nears-release-via-anti-corporate-music/"
+        "claim": "PopMatters premiered the song and video and said it speaks to Tod's battles with addiction. Weight of a Trigger was released through Anti-Corporate Music.",
+        "source": "https://www.popmatters.com/lost-dog-street-band-warinside-2631503688.html"
       },
       {
-        "claim": "A God Is In The TV review says the album is sparse, with Tod on guitar and vocals and Ashley on fiddle and vocals. Friends add pedal steel, double bass and other parts on some tracks. The review says it was recorded, produced and mastered by the band themselves in Nashville.",
+        "claim": "A God Is In The TV review says the album was recorded, produced and mastered by the band themselves in Nashville. It says friends added pedal steel, double bass and other parts on some tracks.",
         "source": "https://www.godisinthetvzine.co.uk/2019/04/29/lost-dog-street-band-weight-of-a-trigger-self-released/"
       },
       {
-        "claim": "Tod said of the album: \"I wanted to dig under the darkest impulses of humanity for this album, and that is violence, selfishness, and destruction.\"",
+        "claim": "Tod said of the album: \"I wanted to dig under the darkest impulses of humanity for this album, and that is violence, selfishness, and destruction.\" The album reached #5 on Billboard's Bluegrass chart.",
         "source": "https://www.earsplitcompound.com/lost-dog-street-band-weight-of-a-trigger-lp-hits-5-on-billboard-bluegrass-chart-album-out-now-through-anti-corporate-music-us-tour-begins-today/"
       },
       {
-        "claim": "Weight of a Trigger reached #5 on the Billboard Bluegrass chart and stayed on it for more than a month.",
-        "source": "https://www.earsplitcompound.com/lost-dog-street-band-to-begin-winter-tour-supporting-acclaimed-weight-of-a-trigger-lp-fightin-like-hell-to-be-free-video-posted/"
+        "claim": "Weight of a Trigger is the band's fifth album. The ten songs span old-time music, Appalachian folk, redemptive country blues and balladry. Stated influences include Guy Clark, Townes Van Zandt and Doc Watson.",
+        "source": "https://shop.lostdogstreetband.com/products/lost-dog-street-band-weight-of-a-trigger-vinyl-lp-cd"
       },
       {
-        "claim": "Tod and Mae separated for about a year and a half. Tod released the solo album I Will Rise in 2017, and the couple reunited to record Weight of a Trigger.",
-        "source": "https://www.timesargus.com/features/vermont_arts/redemption-songs-lost-dog-street-band-bares-all-on-spare-yet-captivating-glory/article_547f3a84-6fd8-5a8b-bdc3-e915853c7289.html"
-      },
-      {
-        "claim": "Tod left home at 16 to play music on the streets. He and Ashley met in the Nashville punk scene, and they formed Lost Dog Street Band in the winter of 2010. Tod has described living under bridges, jail time, freight-train hopping and addiction.",
-        "source": "https://www.jeffersontheater.com/events/detail/lost-dog-street-band"
+        "claim": "Tod and Ashley Mae met in the Nashville punk scene and formed Lost Dog Street Band in winter 2010. Bassist Jeff Loops of Deep Chatham later joined them. The band is based in Muhlenberg County, Kentucky.",
+        "source": "https://www.bowerypresents.com/greater-philly/artist/lost-dog-street-band"
       }
     ],
-    "lineage": "The band calls its sound dark country and carries on the American troubadour tradition, with roots in Appalachian folk, old-time music, country blues and the Nashville punk scene.",
+    "lineage": "The song sits in the outlaw country, Appalachian folk and old-time tradition, played by a duo with roots in the Nashville punk scene and cited influences such as Townes Van Zandt, Guy Clark and Doc Watson.",
     "genres": [
       "dark country",
-      "americana",
-      "appalachian folk"
+      "appalachian folk",
+      "americana"
     ],
     "recordedAt": [
       {
@@ -71,105 +71,133 @@
       }
     ]
   },
-  "draft": "The most honest line in **War Inside of Me** is a hedge: \"And I don't believe but I like to pretend.\" Benjamin Tod Flippo wrote the song while he was getting into recovery, and that line is what early recovery sounds like when nobody is selling it. He isn't claiming victory. He's describing the hope that the fight going on inside him will kill off the man he used to be, and he admits he doesn't quite buy it. He keeps pretending anyway, because the pretending is part of the work.\n\nTod has described that period as sitting on a fence, with darkness behind him and the life he could have in front of him. The verses show both sides. Behind him is a near miss: he could have woken up in the grave, or choked on the smoke from his father's fire. A southern wind is already blowing the flames his way. In front of him is a strange trade. He offers to give up his pound of flesh for a miserable ghost, and he knows not much will change except how someone else sees him. That's the self-awareness of a person who understands that getting clean won't fix everything, and who also wants badly to be seen differently.\n\nThe second verse turns hard. The search for a cure blinded him, friends \"turned to snakes,\" and love curdled into spite. Then comes the line that keeps the song from being pure self-pity: \"And I held the blame / Cause you couldn't carry its size.\" It can be read two ways. He might be taking responsibility, or he might be pointing out a burden he carried for someone else. Pride and resentment sit tangled together in it, and the song leaves them that way.\n\nLost Dog Street Band call what they do dark country. The roots run through Appalachian folk, old-time music, and country blues, with an attitude picked up in the Nashville punk scene where Tod and Ashley Mae met. Tod left home at 16 to play on the streets and has talked openly about addiction, jail, and living under bridges. Weight of a Trigger was recorded and produced by the band in Nashville, after the two had spent a year and a half apart. Tod said he wanted the album to dig into \"violence, selfishness, and destruction.\" On this track, Mae plays fiddle and sings harmony, and her mournful fiddle passages and a light pedal steel melody keep the confession from sinking.\n\nThe chorus ends on its own repetition, with \"the war\" becoming \"this war,\" as if saying it twice might make it true. That small change is the hook: you hear someone choosing to believe in his own rescue before he actually feels it.",
+  "draft": "The most honest line in **War Inside of Me** is a hedge. The refrain pictures the old self already gone, the fight finished, and then confesses: \"I don't believe but I like to pretend.\" That isn't a recovery anthem's certainty. It's someone propping a door open with a promise they can't quite back yet.\n\nBenjamin Tod Flippo said he wrote the song as he was getting into recovery. He described the feeling as sitting on a fence, darkness behind him and what his life could be in front. PopMatters, which premiered the song, tied it to Tod's battles with addiction. The lyrics don't make that fence a comfortable seat. The first verse opens on near-death and on choking on the smoke of a father's flame, a habit that's also an inheritance. Then comes a bargain that's half dare: trade the flesh for a miserable ghost, and not much will change except the way someone else sees him. The wish to be seen differently sits right beside the wish to vanish, and the song never pulls them apart.\n\nThe second verse is where grief turns sour. Friends become snakes, love becomes spite, everything good was a lie. Then the turn: \"And I held the blame / Cause you couldn't carry its size.\" It's generous and self-serving at once, a martyr's line and a wounded one, and Tod lets both stand. Watch the small changes in the last refrain. \"And\" becomes \"Now,\" and \"the war\" becomes \"this war,\" as if the fight has moved from an idea into the room. The closing line repeats, the way you'd repeat something you need to hear yourself say.\n\nThe arrangement stays out of the words' way. Acoustic guitar keeps a gentle, swaying pulse. Upright bass plucks low notes on the downbeats. Ashley Mae's fiddle carries the melody in long bowed lines, with vibrato, slides and double stops that lean on the notes. The room is warm and unpolished, the players close together, nothing pressed into shine. Brett Resnick is credited on pedal steel and Matt Skates on bass. The band recorded and produced Weight of a Trigger themselves in Nashville, and it fits the record's old-time and Appalachian ballad forms. Tod and Ashley Mae met in the Nashville punk scene, and they cite Townes Van Zandt among their influences. You can hear that lineage in the choice to set this much darkness to such a plain, steady tune and let the plainness do the aching.\n\nIt sticks because it lets you hold a hope you don't fully trust, and suggests that pretending might be the first honest step toward getting better.",
   "factCheck": [
     {
-      "claim": "\"And I don't believe but I like to pretend\" (lyric quote)",
+      "claim": "The refrain quotes \"I don't believe but I like to pretend.\"",
       "verdict": "supported",
-      "note": "Matches the lyric exactly."
+      "note": "Matches the lyric (\"And I don't believe but I like to pretend\")."
     },
     {
-      "claim": "Benjamin Tod Flippo wrote the song while getting into recovery",
+      "claim": "The refrain pictures the old self already gone and the fight finished.",
       "verdict": "supported",
-      "note": "Flippo is credited as songwriter. Tod said he wrote the song while getting into his recovery."
+      "note": "Reading of \"I see it complete in my head\" and \"the war inside me will kill the man I have been.\" Wording tightened so it matches the lyric."
     },
     {
-      "claim": "Tod described the period as sitting on a fence, with darkness behind and the life he could have in front",
+      "claim": "Benjamin Tod Flippo said he wrote the song while getting into recovery, and described sitting on a fence with darkness behind him and what his life could be in front.",
       "verdict": "supported",
-      "note": "Matches Tod's own description."
+      "note": "Matches the PopMatters-sourced facts."
     },
     {
-      "claim": "Could have woken in the grave / choked on the smoke from his father's fire; southern wind blowing",
+      "claim": "PopMatters premiered the song and tied it to Tod's battles with addiction.",
       "verdict": "supported",
-      "note": "Paraphrases the lyrics (\"father's flame\", \"southern wind blowing this way\"). The \"flames his way\" phrasing was trimmed to stay close to the lyric."
+      "note": "Matches the PopMatters-sourced facts."
     },
     {
-      "claim": "Pound of flesh for a miserable ghost; not much will change except how someone else sees him",
+      "claim": "The first verse opens on near-death and choking on the smoke of a father's flame; the trade of flesh for a miserable ghost; not much changes except how he is seen.",
       "verdict": "supported",
-      "note": "Paraphrases the lyrics."
+      "note": "Matches the lyrics. \"A habit that's also an inheritance\" is interpretation."
     },
     {
-      "claim": "Search for a cure blinded him; friends \"turned to snakes\"; love turned to spite",
+      "claim": "Second verse: friends become snakes, love becomes spite, everything good was a lie.",
       "verdict": "supported",
-      "note": "Matches the lyrics. The quotation marks were removed from \"turned to snakes\" to keep to the three-line quote limit."
+      "note": "Matches the lyrics."
     },
     {
-      "claim": "\"And I held the blame / Cause you couldn't carry its size.\"",
+      "claim": "Quote: \"And I held the blame / Cause you couldn't carry its size.\"",
       "verdict": "supported",
-      "note": "Matches the lyric exactly."
+      "note": "Matches the lyrics exactly, two consecutive lines."
     },
     {
-      "claim": "Band call their music dark country; roots in Appalachian folk, old-time, country blues, Nashville punk scene",
+      "claim": "In the last refrain \"And\" becomes \"Now\" and \"the war\" becomes \"this war\"; the closing line repeats.",
       "verdict": "supported",
-      "note": "Matches the lineage note. \"Attitude picked up\" was reworded as the scene being where the two met."
+      "note": "Shown by the lyric structure."
     },
     {
-      "claim": "Tod and Ashley Mae met in the Nashville punk scene",
+      "claim": "Acoustic guitar keeps a gentle, swaying pulse; upright bass plucks low notes on the downbeats.",
       "verdict": "supported",
-      "note": "Supported."
+      "note": "All three passes agree."
     },
     {
-      "claim": "Tod left home at 16 to play on the streets; has talked about addiction, jail, living under bridges",
-      "verdict": "supported",
-      "note": "Supported."
-    },
-    {
-      "claim": "Weight of a Trigger was recorded and produced by the band in Nashville, after a year and a half apart",
-      "verdict": "supported",
-      "note": "Supported by the God Is In The TV review and the Times Argus piece."
-    },
-    {
-      "claim": "Tod said he wanted the album to dig into \"violence, selfishness, and destruction\"",
-      "verdict": "supported",
-      "note": "Matches Tod's quote."
-    },
-    {
-      "claim": "Mae plays fiddle and sings harmony",
+      "claim": "Ashley Mae's fiddle carries the melody in long bowed lines, with vibrato, slides and double stops.",
       "verdict": "corrected",
-      "note": "Mae plays fiddle and is credited as background vocalist. \"Harmony\" is not stated, so it was changed to backing vocals."
+      "note": "Ashley Mae on fiddle is supported. Long bowed lines, vibrato, slides and double stops are backed by at least two passes. \"Carries the melody\" conflicts with Pass 1, where the fiddle pulls back once the vocal enters, so it is reworded."
     },
     {
-      "claim": "Her mournful fiddle passages and a light pedal steel melody",
-      "verdict": "corrected",
-      "note": "No listening notes are available. The facts describe elegiac violin passages and winsome pedal steel melodies, so the wording was changed to match. \"Light\" was dropped."
+      "claim": "The arrangement stays out of the words' way.",
+      "verdict": "removed",
+      "note": "Rests on one pass only. Replaced with a plain description of the instruments."
     },
     {
-      "claim": "Final lines shift from \"the war\" to \"this war\"",
+      "claim": "The room is warm and unpolished, the players close together, nothing pressed into shine.",
       "verdict": "supported",
-      "note": "The lyrics show the repeated closing line with \"this war\". Reworded as the final refrain."
+      "note": "All passes describe a warm, organic, unpolished, intimate room sound."
+    },
+    {
+      "claim": "Brett Resnick is credited on pedal steel and Matt Skates on bass.",
+      "verdict": "supported",
+      "note": "Discogs credits."
+    },
+    {
+      "claim": "The band recorded and produced Weight of a Trigger themselves in Nashville.",
+      "verdict": "supported",
+      "note": "Matches the God Is In The TV review."
+    },
+    {
+      "claim": "The record has old-time and Appalachian ballad forms.",
+      "verdict": "supported",
+      "note": "Matches the album description."
+    },
+    {
+      "claim": "Tod and Ashley Mae met in the Nashville punk scene and cite Townes Van Zandt among their influences.",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "Closing line: pretending might be the first honest step toward getting better.",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lyric and Tod's recovery comments."
     }
   ],
   "lint": [],
   "cost": {
-    "totalUsd": 0.237,
+    "totalUsd": 0.2923,
     "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.002775,
+        "detail": "890 in / 562 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00436875,
+        "detail": "890 in / 987 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00512625,
+        "detail": "890 in / 1189 out"
+      },
       {
         "step": "research",
         "model": "claude-sonnet-5-5",
-        "usd": 0.14855000000000002,
-        "detail": "49760 in / 1903 out / 3 searches"
+        "usd": 0.14733000000000002,
+        "detail": "49530 in / 1827 out / 3 searches"
       },
       {
         "step": "write",
         "model": "claude-opus-5-5",
-        "usd": 0.041316,
-        "detail": "2979 in / 1470 out"
+        "usd": 0.0781,
+        "detail": "4100 in / 3085 out"
       },
       {
         "step": "fact-check",
         "model": "claude-sonnet-5-5",
-        "usd": 0.04716,
-        "detail": "4080 in / 3900 out"
+        "usd": 0.054588,
+        "detail": "5239 in / 4411 out"
       }
     ]
   }

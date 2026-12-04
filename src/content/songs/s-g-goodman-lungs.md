@@ -8,33 +8,37 @@ spotifyUrl: "https://open.spotify.com/track/59yvm9n65pPkykLU3e0Kf0"
 spotifyId: "59yvm9n65pPkykLU3e0Kf0"
 albumArt: "https://i.scdn.co/image/ab67616d0000b2736ff0a9c18c964f34723b0334"
 duration: 177359
-genres: ["americana", "garage rock", "southern gothic"]
+genres: ["roots rock", "garage rock", "americana"]
 pubDate: "2026-12-04"
-tags: ["s-g-goodman", "americana", "garage-rock", "southern-gothic", "2021"]
+tags: ["s-g-goodman", "roots-rock", "garage-rock", "americana", "2021"]
 pipeline: "lately"
 sources:
   - title: "secondhandsongs.com"
-    url: "https://secondhandsongs.com/performance/1593780"
+    url: "https://secondhandsongs.com/performance/1593780/versions"
   - title: "American Blues Scene: S.G. Goodman Releases Cover of Townes Van Zandt’s ‘Lungs’"
     url: "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
   - title: "FLOOD: S.G. Goodman on Aiming to Inspire Comfort and Community with “Teeth Marks”"
     url: "https://floodmagazine.com/111779/s-g-goodman-teeth-marks-feature/"
-  - title: "allmusic.com"
-    url: "https://www.allmusic.com/artist/sg-goodman-mn0003916108"
+  - title: "Wikipedia: S.G. Goodman"
+    url: "https://en.wikipedia.org/wiki/S.G._Goodman"
+  - title: "Country Music: S.G. Goodman"
+    url: "https://www.countrymusic.co.uk/performer/s-g-goodman/"
 recordedAt:
   - studio: "FAME Studios"
     city: "Muscle Shoals"
     state: "Alabama"
     country: "United States"
-    source: "https://floodmagazine.com/111779/s-g-goodman-teeth-marks-feature/"
+    source: "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
 aiGenerated: true
 ---
-**Lungs** opens with a favor nobody can grant: "Oh, won't you lend your lungs to me? Mine are collapsin'." It's the most physical plea a person can make, and the narrator seems to make it already knowing the answer. The rest of the song tries to get by without the breath it asked for. The narrator plants their feet and bitterly breathes up the time that's passing, praying the day isn't poison, standing among people stuck in lonely indecision. This is not dramatic despair. It's the grim work of staying upright.
+The request is so plain it almost passes for manners: "Oh, won't you lend your lungs to me? Mine are collapsin'." Townes Van Zandt wrote that line and first released it in 1969. On **Lungs**, S.G. Goodman sings it over a band that doesn't sound willing to wait for an answer. The kick lands on the downbeats, the snare cracks on two and four, and the bass sits on root notes locked to the kick. Overdriven guitars chug underneath. It's mid-tempo and straight, a driving rock pulse that leaves little room to catch a breath.
 
-Townes Van Zandt wrote "Lungs" and first released it on his 1969 self-titled album. S.G. Goodman has said she's not normally one for covers. She picked this one because of Van Zandt's odd connection to Murray, where she lives. A local man, Mr. Jimmy, was Van Zandt's friend and used to tell of his visits. Van Zandt also played a few times at a bar where Goodman cut her teeth as a performer. So this isn't a tribute from a distance. It's a song passed down through a barroom and a local man's memory. She cut it with her band and producer Matt Ross-Spang at Fame Studios in Muscle Shoals, a room she called "legendary," during the first year of the pandemic. A song that begs to borrow someone's breath, recorded in that year, carries extra weight whether anyone intended it or not.
+Goodman cut it with her band and producer Matt Ross-Spang at FAME Studios in Muscle Shoals, during the first year of the pandemic and before her second album, *Teeth Marks*. It started as an Amazon Original. She has said she doesn't usually do covers because they scare her. She chose this one because of a strange link to home: Van Zandt was friends with a local man in Murray, Kentucky, and played a few times at a bar where Goodman learned to perform. So the song came to her almost as something left behind in a room she knew.
 
-Van Zandt's lyric keeps turning on the narrator. The second verse is all self-mockery: "Gather up the gold you've found, you fool, it's only moonlight." Wanting something is treated as a fool's mistake, and the dream is something to leave alone before it turns to butter in your hands. Then the song widens into an apocalypse. Salvation crosses herself and calls the Devil "Partner," and wisdom burns on a shelf. The last verse pulls back to two people shutting the door: "And I, for one, and you, for two, ain't got the time for outside." Defiance and defeat sit in the same line. That couple refusing the world's pain is also a couple that will tell the world they tried, and the song never says whether they did. Then the plea comes back four times in a row, as if the arguments ran out and only need was left.
+Van Zandt's verses swing between one person's struggle and a world coming apart. In the second verse the narrator reaches for something shining and then mocks the reaching: "Gather up the gold you've found, you fool, it's only moonlight." The desire is named and shamed in the same breath. The third verse goes apocalyptic, with Salvation calling the Devil her partner and a river taken prisoner. Then the fourth verse turns hard: "And I, for one, and you, for two, ain't got the time for outside." The person begging for air is the same one shutting the door on strangers crying at the doorstep. A vow to tell the world that they tried follows, and it sounds half like an alibi. The song leaves fear, guilt, and self-protection sitting together without sorting them out.
 
-American Blues Scene heard Goodman's take as equal parts fired-up garage rock and Americana-gothic sweep, which suits a song that's half sermon and half gasp.
+Goodman's voice is what makes that hold. It's raspy and forward, declamatory, pushing hard on certain syllables. When a note is held, a fast vibrato shakes through it like air running short. The band leaves room for that: guitars ring out over a drum fill, then the beat drops back in under the next line. It works like a gasp built into the arrangement. Critics heard the track as both fired-up garage rock and Americana gothic, and the raw, live-in-the-room sound earns both labels.
 
-What sticks is the shame of the ask: the song makes you feel what it is to need something as basic as air from another person, and to keep asking after you've stopped expecting an answer.
+After four verses of argument, the plea comes back four times. Nobody answers it.
+
+You leave it hearing how easy it is to ask the world for breath while refusing to hear anyone else gasping.

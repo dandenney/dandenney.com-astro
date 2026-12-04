@@ -8,25 +8,23 @@ spotifyUrl: "https://open.spotify.com/track/7t5N1mr2mX2VY7gHEUJLn7"
 spotifyId: "7t5N1mr2mX2VY7gHEUJLn7"
 albumArt: "https://i.scdn.co/image/ab67616d0000b273fc255c9a9ca2b72b97ee297d"
 duration: 209211
-genres: ["alternative", "singer-songwriter", "folk-pop"]
+genres: ["alt-pop", "trap-pop", "bedroom pop"]
 pubDate: "2026-12-04"
-tags: ["brassie", "alternative", "singer-songwriter", "folk-pop", "2021"]
+tags: ["brassie", "alt-pop", "trap-pop", "bedroom-pop", "2021"]
 pipeline: "lately"
 sources:
+  - title: "SHOUTOUT LA: Meet BRASSIE | Singer/songwriter"
+    url: "https://shoutoutla.com/meet-rachel-brassfield-given-name-brassie-artist-name-preferred-singer-songwriter/"
   - title: "brassie.bandcamp.com: Client Challenge"
-    url: "https://brassie.bandcamp.com/"
-  - title: "Sofar Sounds: Live Music, Concerts & Music Events"
-    url: "https://www.sofarsounds.com/artists/brassie"
-  - title: "iheart.com"
-    url: "https://www.iheart.com/podcast/269-capitol-groove-collective-78081947/"
+    url: "https://brassie.bandcamp.com/track/friends-like-these-demo"
 aiGenerated: true
 ---
-The most chilling line in **friends like these** arrives disguised as reassurance. Brassie has just imagined dying "by my own hand," and how everybody would be shocked while Google and the Gram would not. Then she promises she'd never really do it, and undercuts the promise in the next breath: "Incognito Mode knows I've already thought through it." The private browser window, the one place meant to leave no trace, becomes the only witness to a thought she hasn't said to anyone. That is the song's whole wound in one line. The machines know her. The people don't.
+The darkest joke in **friends like these** sits in its first verse. Brassie imagines dying by suicide, notes that everyone would be shocked except Google and Instagram, then hurries to promise she'd never really do it. The next line undercuts the promise: "Incognito Mode knows I've already thought through it." The confession goes to the search history, not to a person, and that is the song's whole argument in one breath. The machine knows her better than her friends do, and it is the only thing she has let close enough to know.
 
-Rachel Brassfield, who records as Brassie, wrote it, and she once said on a DC Music Rocks podcast that she has never written a happy song. This one bears her out. What makes it more than a complaint about phones is that she refuses to stand outside the problem. She admits she wants to make it big and says she's bound to necessary evil, and then, mid-rant, catches herself thinking about TikTok: "It makes me sick, it makes me viral." Disgust and hunger share one breath. Later she asks the listener outright to like the song and leave a comment, the protest song begging for the very approval it protests. She doesn't resolve that, and she's right not to. The honesty is in leaving the hypocrisy in plain view.
+Rachel Brassfield, the Washington, D.C. singer-songwriter who records as Brassie, is credited as writer and composer. Her earlier Airstream EP credits her on vocals and acoustic guitar. This single moves to a clean, half-time pop and hip-hop frame: crisp programmed hi-hats that skitter into rolls, sharp claps, a punchy kick, and a round 808 sub-bass underneath. The verses stay sparse, mostly low end, drums, and voice, with a few plucked synth notes. Her lead is bright, dry, and close-mic'd, with audible pitch correction. The delivery is quick and half-spoken, as if she's talking herself through it. Doubles, pitch-shifted backing layers, and spoken ad-libs crowd in around her. The sheen is the point. She's singing against the attention economy in the polished sound built to win it.
 
-Watch the chorus shift too. It starts with preferring loneliness to friends like these, then gives up the pretense and admits she's lonely already. The kiss-off that closes each chorus is crude and funny and a little desperate, the sound of someone who knows anger is easier to say than hurt. In the verse about getting older, the anger drops away: every step upstairs takes her down another flight, and she concedes "the solution's hard to see." It's the least defiant moment in the song and the most open.
+She knows that too, and the song never lets her off for it. Right after sounding like she's plotting a revolt, she admits she wants to make it big and that she has TikTok on her mind while she writes. The phrase "It makes me sick, it makes me viral" trips into a wistful aside about Vine, a laugh that gives away how long she's been living online. Then the bargain gets spelled out: "We can say we hate our friends / But we owe 'em everything." Contempt and dependence sit in the same couplet, and she doesn't pretend either one cancels the other. The chorus says she'd rather be lonely, then admits she already is. The choice she claims to be making has already been made for her.
 
-The song began as a demo on Bandcamp in May 2021, tagged folk and garage pop, before it became a produced single. Elijah Cruise produced it, with Asher Coker on drums, Tyler Stooksbury on guitar, and Brent Kolatalo mixing. That path fits an artist from the Washington, D.C. singer-songwriter scene, someone who performs solo acoustic and has played Sofar Sounds shows, moving a confessional folk lyric into a produced alternative release. One podcast description pairs her with Adele and Lana Del Rey for vocal boldness and lyrical darkness. The darkness is the part that carries here.
+A later verse drops the sneer. She thought getting older would make living easier, and every step up has carried her down a flight. She can't see the way out and says so. The last chorus stalls twice on its kiss-off line before she finally spits it out.
 
-It sticks because it says out loud what scrolling at 2 a.m. feels like: being watched closely by everything and seen by no one, and still reaching for the phone.
+The song hooks you because the profanity is the brave face, and you can hear how lonely the person wearing it is.
