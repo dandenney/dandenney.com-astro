@@ -201,7 +201,7 @@ Describe only what you can actually hear, as plain notes for a music critic:
 - arrangement: what enters, drops out, or builds within the excerpt
 Write "unsure" rather than guessing. Don't guess the singer's gender. No timestamps. No adjectives about meaning or emotion beyond the sound itself. 180 words max.`;
   const passes = await Promise.all(
-    Array.from({ length: LISTEN_PASSES }, () => openRouterAudio({ prompt, audio: clip.audio, meter }).catch(() => null)),
+    Array.from({ length: LISTEN_PASSES }, () => openRouterAudio({ prompt, audio: clip.audio, meter }).catch((err) => (console.warn(`   listen failed: ${err.message}`), null))),
   );
   const heard = passes.filter((p): p is string => Boolean(p));
   if (heard.length < 2) return null;

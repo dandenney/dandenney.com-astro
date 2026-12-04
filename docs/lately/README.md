@@ -12,7 +12,7 @@ Reviewed songs that were removed from it move to "Out of rotation".
    - Spotify metadata (track, album, label)
    - lyrics from LRCLIB, matched on artist, title, and duration
    - listening notes: a 30-second preview (Deezer by ISRC, else Spotify's embed preview)
-     described three times by `google/gemini-2.5-flash` through OpenRouter. Only what
+     described three times by `google/gemini-3.8-flash` through OpenRouter. Only what
      two passes agree on counts.
    - web research (Claude + web search) that returns sourced facts and an identity
      check. Facts are dropped unless sources confirm the artist. Public source
