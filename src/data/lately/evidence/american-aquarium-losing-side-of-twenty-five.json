@@ -1,0 +1,208 @@
+{
+  "spotifyId": "2PXumYrwMjU2lF5yxFVYhs",
+  "reviewedAt": "2026-12-04T01:33:26.493Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/3623696"
+  },
+  "listening": "Pass 1:\n**Instruments:** Drum kit plays a steady 4/4 pattern with a prominent snare backbeat on beats two and four. Bass guitar plays supportive root notes. Strummed acoustic guitar maintains the rhythmic core. Electric guitars provide clean-to-lightly overdriven melodic fills and slides, swelling into heavier, distorted chord strums as the dynamic rises. A low organ pad is subtly present.\n\n**Tempo and Groove:** Mid-tempo (approx. 75–80 BPM), straight 4/4 time with a laid-back, driving rock groove.\n\n**Vocals:** Raspy, gravelly lead vocal with a spoken-sung, conversational cadence that tightens into a strained rasp on sustained higher notes. Multi-part vocal harmonies enter to double and harmonize the repeated hook phrases, expanding into higher registers at the end.\n\n**Production:** Warm, organic roots-rock mix. Natural room sound on the drums, subtle reverb and slapback on the lead vocal, and warm analog-style guitar distortion without heavy polish.\n\n**Arrangement:** Starts relatively sparse with bass, drums, acoustic strumming, lead vocal, and occasional electric guitar fills. Builds dynamically into the refrain as distorted electric rhythm guitars, cymbal crashes, and layered backing vocals enter.\n\nPass 2:\n- **Tempo and Groove:** Mid-tempo 4/4 roots-rock groove anchored by a steady, punchy kick drum, backbeat snare, and sustained eighth-note cymbals.\n- **Instruments:** Electric and acoustic guitars providing steady mid-register rhythm chord strumming; electric bass tracking root notes; subtle organ or keyboard pads filling out the sustain. A bright brass section (trumpets/horns) enters abruptly toward the end, doubling a high melodic riff.\n- **Vocals:** Single lead vocal with a raspy, grainy, and dry vocal character. Delivery is conversational and rhythmic with clear regional articulation. Faint, higher-register harmony tracks the lead line on the chorus phrase (\"losing side of twenty-five\").\n- **Production:** Warm, organic, and relatively dry mix typical of modern Americana. Snare has a tight room slap; vocals sit forward with minimal, transparent plate or room reverb. Clean instrumental separation without heavily polished digital gloss.\n- **Arrangement:** Starts in a verse with a steady, restrained band groove. Expands dynamically into the chorus with wider open cymbals, culminating in the loud entrance of the horn section as the vocal phrase ends.\n\nPass 3:\n**Tempo and Groove:** Mid-tempo, straight 4/4 roots-rock groove driven by a relaxed, steady backbeat.\n\n**Instruments:** Acoustic rhythm guitar strums chords steadily throughout. Electric bass plays simple, foundational root notes. Drum kit plays a standard kick-and-snare pattern on beats two and four with closed hi-hat, transitioning via a tom fill into open ride/crash cymbals. Electric guitar enters with sustained, bending slide notes. Faint sustained organ or keyboard pad is audible in the mid-frequency background (unsure of exact model).\n\n**Vocals:** Lead vocal features a raspy, gravelly timbre with a forward, nasal resonance and conversational, rhythmic delivery. A higher-pitched backing vocal enters on the chorus hook to provide close harmony, followed by a secondary layered vocal shout on the final measure.\n\n**Production:** Warm, organic, roots-rock mix with moderate room ambiance. The lead vocal sits dry, clear, and up-front. Bass and kick provide a tight, defined low end without excessive compression. \n\n**Arrangement:** The excerpt transitions from a restrained verse texture into an expanded chorus section marked by a drum fill, broader cymbal resonance, sustained electric guitar counter-melodies, and vocal harmonies.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Losing Side of Twenty-Five\" is track 7 on American Aquarium's album Wolves, released February 3, 2015, and runs 3:34.",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
+      },
+      {
+        "claim": "Every song on Wolves was written by BJ Barham, except \"Old North State\". This includes \"Losing Side of Twenty-Five\".",
+        "source": "https://www.losingsiderecords.com/store/p/wolves-2015"
+      },
+      {
+        "claim": "Wolves was produced by Brad Cook, Jon Ashley, and American Aquarium. Jon Ashley engineered it, and Evan Bradford did additional engineering.",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
+      },
+      {
+        "claim": "Wolves was recorded at Echo Mountain Studios in Asheville, NC, in the summer of 2014. Additional tracking took place at Post Pro Studios (Raleigh), Overdub Lane (Durham), and Silkworm Studios (Raleigh).",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
+      },
+      {
+        "claim": "The album was mixed at Mixtown, USA in Asheville and mastered by Howie Weinberg in Los Angeles.",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
+      },
+      {
+        "claim": "The Wolves sessions at Echo Mountain lasted 20 days. The album was produced by Brad Cook of Megafaun, and BJ Barham called it 'the sound of a band firing on all cylinders'.",
+        "source": "https://shorefire.com/releases/entry/american-aquarium-firing-on-all-cylinders-on-wolves-out-feb.-3"
+      },
+      {
+        "claim": "Fans raised about $24,000 through a Kickstarter campaign to help fund Wolves.",
+        "source": "https://en.m.wikipedia.org/wiki/American_Aquarium"
+      },
+      {
+        "claim": "Introducing the song live, Barham said 25 was the age goal he gave himself to become a professional musician. He had told his mom he would quit and go back to school if he wasn't huge by 25, but 25 passed, then 26, 27 and 28.",
+        "source": "https://www.cmt.com/news/sr0zbp/bj-barham-on-the-american-dream-and-solo-debut-rockingham"
+      },
+      {
+        "claim": "Barham said that in the studio for Wolves the band had only nine songs and he wrote another one there. After that they felt the album was complete.",
+        "source": "https://www.abqjournal.com/702527/running-with.html"
+      },
+      {
+        "claim": "Wolves followed the Jason Isbell-produced Burn.Flicker.Die. (2012), which was originally meant to be the band's swan song. Barham said that recording Wolves 'really sparked something in us'.",
+        "source": "https://www.allmusic.com/artist/mn0002328323"
+      },
+      {
+        "claim": "American Aquarium formed in Raleigh, NC, in 2006. The band took its name from a Wilco song and is led by founder BJ Barham. Barham grew up in Reidsville, NC, and moved to Raleigh in 2002 to attend N.C. State.",
+        "source": "https://indyweek.com/music/raleigh-s-bj-barham-gamed-system-make-american-aquarium-success-even-hometown-still-quite-get"
+      }
+    ],
+    "lineage": "The song sits in the alt-country/Americana tradition of blue-collar, Springsteen-style songwriting from Raleigh, NC, and Wolves moves the band toward a more alt-rock sound with pedal steel and two electric guitars.",
+    "genres": [
+      "alt-country",
+      "americana",
+      "alternative rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Echo Mountain Studios",
+        "city": "Asheville",
+        "state": "NC",
+        "country": "USA",
+        "source": "https://americanaquarium.bandcamp.com/album/wolves"
+      }
+    ]
+  },
+  "draft": "The cruelest line in **Losing Side of Twenty Five** is a kind one. The narrator's parents tell him to quit throwing his life away and find a job that pays, then soften it: \"we love you and we know that you tried.\" That last word is in the past tense. They aren't cheering him on. They're gently closing the file, and the song lets that land without comment.\n\nBJ Barham wrote it out of his own deadline. Introducing the song live, he has said he told his mom he'd quit and go back to school if he wasn't huge by 25. Then 25 passed, and 26, 27, 28. The song lives in that gap between the promise and the calendar, and it's honest about how it feels to stand there. His friends are marrying and painting nursery walls. Other parents brag about degrees and city jobs. When his own parents ask how he's doing, he answers with \"I hang my head and close my eyes.\" With everyone else he just smiles. That split, cheerful in public and ashamed at the kitchen table, is the song's real subject.\n\nThe last verses turn toward defiance. He may never own a house, but he has a couple of songs, his friends, and someone to love. Then comes the hook's final form: \"Came out on the other side just fine.\" The song never cleans that up, because the refrain still drops him back on the losing side. Pride and regret share the same chorus, and neither one wins.\n\nThe band plays it like it means both. The verses are restrained: strummed acoustic guitar, bass sitting on root notes, a steady backbeat at an easy mid-tempo, and a faint organ underneath. Electric guitar slides in with bending, sustained lines. The voice is raspy and gravelly, up front in a warm, unfussy mix, and the delivery is conversational, closer to someone explaining himself over a beer than singing at you. The arrangement opens into the chorus with wide cymbals, and a higher harmony climbs onto the title phrase, so the admission becomes a shout among friends.\n\nThat fits where it comes from. American Aquarium came out of Raleigh in the blue-collar, Springsteen-minded corner of alt-country, and *Wolves* was cut over 20 days at Echo Mountain in Asheville with Megafaun's Brad Cook producing. It followed an album the band had meant as its swan song. Fans had chipped in to pay for this one. A band that nearly quit, singing about not quitting, makes the song's stubbornness easy to believe.\n\nIt sticks because it lets you be disappointed in yourself and proud of yourself in the same breath, and it doesn't ask you to pick.",
+  "factCheck": [
+    {
+      "claim": "The narrator's parents tell him not to throw his life away and to get a job that pays, then say \"we love you and we know that you tried.\"",
+      "verdict": "supported",
+      "note": "The lyric quote matches exactly. The paraphrase of the surrounding lines matches the lyrics."
+    },
+    {
+      "claim": "\"Tried\" is in the past tense, so the parents are gently closing the file.",
+      "verdict": "supported",
+      "note": "This is interpretation resting on the quoted lyric."
+    },
+    {
+      "claim": "BJ Barham wrote the song.",
+      "verdict": "supported",
+      "note": "Researched facts credit Barham with every Wolves song except \"Old North State.\""
+    },
+    {
+      "claim": "Introducing the song live, Barham said he told his mom he'd quit and go back to school if he wasn't huge by 25, and that 25 passed, then 26, 27 and 28.",
+      "verdict": "supported",
+      "note": "Matches the CMT source in the researched facts."
+    },
+    {
+      "claim": "His friends are marrying and painting nursery walls; other parents brag about degrees and city jobs; \"I hang my head and close my eyes\"; with everyone else he just smiles.",
+      "verdict": "supported",
+      "note": "All of this is in the lyrics. The quote is exact."
+    },
+    {
+      "claim": "The split is \"cheerful in public and ashamed at the kitchen table.\"",
+      "verdict": "corrected",
+      "note": "The kitchen table is an invented setting. Changed to a general phrase about his parents."
+    },
+    {
+      "claim": "The last verses turn toward defiance. He may never own a house but has songs, friends and someone to love. \"Came out on the other side just fine.\"",
+      "verdict": "corrected",
+      "note": "The quote matches the verse wording. Called the line the \"hook's final form,\" but the hook is the \"losing side of 25\" refrain. Reworded. 'Someone to love' loosened to match 'a pretty girl that I can call my own.'"
+    },
+    {
+      "claim": "Verses are restrained, with strummed acoustic guitar, bass on root notes, steady backbeat at an easy mid-tempo, and faint organ.",
+      "verdict": "supported",
+      "note": "All three passes agree on these elements. Passes 1, 2 and 3 describe a restrained or sparse start."
+    },
+    {
+      "claim": "Electric guitar slides in with bending, sustained lines.",
+      "verdict": "corrected",
+      "note": "Only pass 3 describes bending sustained slides. Passes 1 and 3 agree on fills and slides, so the description is reduced to that."
+    },
+    {
+      "claim": "The voice is raspy and gravelly, up front in a warm, unfussy mix, with a conversational delivery.",
+      "verdict": "supported",
+      "note": "All three passes agree on the raspy, conversational voice and the warm, organic mix. Passes 2 and 3 agree the vocal sits forward."
+    },
+    {
+      "claim": "\"Someone explaining himself over a beer.\"",
+      "verdict": "corrected",
+      "note": "Interpretation is allowed, but the singer's gender isn't established. Changed to neutral wording."
+    },
+    {
+      "claim": "The arrangement opens into the chorus with wide cymbals, and a higher harmony climbs onto the title phrase.",
+      "verdict": "supported",
+      "note": "Passes 1, 2 and 3 agree on the cymbal expansion and the higher chorus harmony."
+    },
+    {
+      "claim": "American Aquarium came out of Raleigh in the blue-collar, Springsteen-minded corner of alt-country.",
+      "verdict": "supported",
+      "note": "Matches the lineage note and the formation in Raleigh."
+    },
+    {
+      "claim": "Wolves was cut over 20 days at Echo Mountain in Asheville with Megafaun's Brad Cook producing.",
+      "verdict": "corrected",
+      "note": "Sessions at Echo Mountain did last 20 days, but production was shared by Cook, Jon Ashley and the band, and there was additional tracking at other studios. Changed to 'co-producing' and 'sessions'."
+    },
+    {
+      "claim": "It followed an album the band had meant as its swan song.",
+      "verdict": "supported",
+      "note": "Burn.Flicker.Die. was originally meant to be the band's swan song."
+    },
+    {
+      "claim": "Fans had chipped in to pay for this one.",
+      "verdict": "supported",
+      "note": "Kickstarter raised about $24,000."
+    },
+    {
+      "claim": "\"A band that nearly quit.\"",
+      "verdict": "corrected",
+      "note": "'Nearly quit' overstates the facts. The record was originally meant as a farewell. Reworded."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2653,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00459375,
+        "detail": "890 in / 1047 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.006105,
+        "detail": "890 in / 1450 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00510375,
+        "detail": "890 in / 1183 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.142276,
+        "detail": "47998 in / 1628 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.052808,
+        "detail": "4472 in / 1746 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.054424,
+        "detail": "5612 in / 4320 out"
+      }
+    ]
+  }
+}

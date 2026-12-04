@@ -1,0 +1,224 @@
+{
+  "spotifyId": "3TQxkQsyJS03EUwl02Qaub",
+  "reviewedAt": "2026-12-04T01:40:18.394Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/3565988"
+  },
+  "listening": "Pass 1:\n**Instruments:** Acoustic guitar provides continuous, syncopated strumming with light percussive string muting. Electric bass enters playing sustained low-end roots. A drum kit enters mid-excerpt, playing a relaxed groove with kick drum, cross-stick/snare, and closed hi-hat. Faint organ or electric keyboard pads linger underneath.\n\n**Tempo & Groove:** Mid-tempo, swinging syncopated pocket with an acoustic soul/reggae feel.\n\n**Vocals:** Solo lead vocal. Timbre is raspy, husky, and textured with natural grit and vocal fry. Delivery shifts from conversational, rhythmic phrasing in the lower register to an assertive, pushed belt on ascending pitches. No prominent harmonies.\n\n**Production:** Warm, dry-to-medium acoustic room aesthetic. The vocal is mixed forward with subtle plate/room reverb. Organic and live-sounding texture with minimal obvious processing, balancing clean instrument separation with raw acoustic warmth.\n\n**Arrangement:** Begins sparsely with acoustic guitar accompanying the vocal. Halfway through, the rhythm section (drums, bass) and sustained background keys drop in simultaneously, expanding the dynamic range into a fuller band groove.\n\nPass 2:\n**Tempo & Groove:** Mid-tempo 4/4 with a relaxed, laid-back backbeat feel.\n\n**Instruments:** \n- Acoustic guitar strumming rhythmic chords.\n- Electric bass with a warm, round tone playing melodic low-end lines.\n- Acoustic drum kit playing a restrained, steady pattern with soft snare and light cymbals.\n- Clean electric guitar offering subtle ambient fills and swells.\n- Sustained background chords from an organ or pedal steel (unsure which).\n\n**Vocals:** \n- Lead vocal features a raspy, full-bodied, slightly gritty timbre, moving between conversational delivery and sustained, strained head/chest mix notes.\n- Multi-part vocal harmonies enter later in the excerpt to support sustained lines.\n\n**Production:** \n- Warm, organic, and open texture with natural room ambiance.\n- Balanced and polished stereo mix; lead vocal is dry and prominent in the center with moderate plate reverb on tails.\n\n**Arrangement:** \n- Starts moderately sparse with acoustic guitar, bass, light drums, and solo vocal.\n- Texture builds gradually as electric guitar accents, sustained background pads, and vocal harmonies enter.\n\nPass 3:\n**Instruments & Playing Style**\n* **Acoustic Guitar:** Steel-string, mid-tempo rhythmic strumming providing the primary harmonic and rhythmic foundation.\n* **Bass Guitar:** Electric bass playing warm, rounded low-end notes outlining the chord roots.\n* **Drums/Percussion:** Minimal accompaniment consisting of a soft kick drum pulse, light snare or rim clicks, and subtle tambourine/cymbal taps.\n\n**Tempo & Groove Feel**\n* Mid-tempo, roughly 75 BPM.\n* Relaxed, slightly swung acoustic groove with a laid-back, steady pocket.\n\n**Vocals**\n* **Character:** Raspy, gravelly timbre with distinct vocal fry and midrange projection.\n* **Delivery:** Dynamic and expressive, alternating between conversational phrasing and pitched, strained pushes; includes brief vocalized ad-libs (\"uh-huh\").\n* **Harmonies:** None; single lead vocal throughout.\n\n**Production**\n* Warm, organic, and clean without heavy processing.\n* Moderate room sound; vocals are close-mic'd with a light, natural room reverb. \n* Balanced frequency response, dynamic rather than heavily brickwall-compressed.\n\n**Arrangement**\n* Steady and continuous throughout the excerpt; acoustic guitar, bass, light percussion, and lead vocal perform simultaneously without distinct instrumental entrances, dropouts, or major builds.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Soulfight\" is track 5 on The Revivalists' self-titled EP, released August 7, 2008.",
+        "source": "https://www.therevivalists.com/the-revivalists-self-titled"
+      },
+      {
+        "claim": "Streaming metadata lists Concord Records as the label for the EP release of \"Soulfight\" (August 7, 2008).",
+        "source": "https://www.shazam.com/en-us/song/1440628518/soulfight"
+      },
+      {
+        "claim": "The EP's performers were Mike Brun (bass), Andrew Campanelli (drums), Zack Feinberg (guitar), Nick Offenberg (Hammond organ and Nord Electro 2) and David Shaw (vocals and guitar).",
+        "source": "https://therevivalists.bandcamp.com/album/the-revivalists-e-p"
+      },
+      {
+        "claim": "The band's official credits say all songs on the EP are Revivalists originals, recorded at Axi Studio in Metairie, Louisiana, in April–May 2008.",
+        "source": "https://www.therevivalists.com/the-revivalists-self-titled"
+      },
+      {
+        "claim": "The band's store lists the EP as recorded at Axistudio in New Orleans, Louisiana.",
+        "source": "https://store.therevivalists.com/products/the-revivalists-ep-black-vinyl"
+      },
+      {
+        "claim": "Wikipedia says the self-titled EP was produced by engineer Chris Finney. It dates the EP to May 15, 2008, and says it was named one of the best albums of 2008 by a local outlet.",
+        "source": "https://en.wikipedia.org/wiki/The_Revivalists"
+      },
+      {
+        "claim": "The Lyrics site Letras credits David Shaw as the writer of \"Soulfight\".",
+        "source": "https://www.letras.com/the-revivalists/soulfight/"
+      },
+      {
+        "claim": "At 6:32–6:33, \"Soulfight\" is the longest track on the five-song EP. A Bandcamp listener comment praises its piano intro and build-up.",
+        "source": "https://therevivalists.bandcamp.com/track/soulfight"
+      },
+      {
+        "claim": "A live version, \"Soulfight (Live At Harvest the Music)\", appeared on the 2014 Wind-up/Concord reissue of City of Sound, which added a disc of live tracks.",
+        "source": "https://www.shazam.com/en-us/song/1440652435/soulfight-live-at-harvest-the-music"
+      },
+      {
+        "claim": "The Revivalists are a New Orleans group whose members are David Shaw, Zack Feinberg, Ed Williams, George Gekas, Andrew Campanelli, Rob Ingraham and Michael Girardot. They are known for blending rock, R&B, soul, country and funk. They released the eponymous EP in 2008.",
+        "source": "https://www.amazon.com/Soulfight/dp/B01M3V8F6O"
+      }
+    ],
+    "lineage": "The song sits in the New Orleans alternative/indie jam-rock scene, and the band later blended rock, R&B, soul, country and funk.",
+    "genres": [
+      "alternative rock",
+      "jam rock",
+      "indie rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Axi Studio",
+        "city": "Metairie",
+        "state": "Louisiana",
+        "country": "USA",
+        "source": "https://www.therevivalists.com/the-revivalists-self-titled"
+      }
+    ]
+  },
+  "draft": "The scariest line in **Soulfight** arrives almost offhand: \"Wrecked my car then I totaled my life.\" It's tossed between a shrug and a vow to go find something else to do, and the song never stops to look at it. That's the whole emotional shape of the thing. Here is a narrator who has nearly died, who sees his people falling into the bottle, and who would rather stand by someone's fire on a cold night than say what he actually feels.\n\nDavid Shaw, credited as the writer, sings from a very particular age. \"I'm twenty-two and I still don't see\" is half complaint and half confession. He's old enough to be tired of watching everyone fail to get along, young enough to still be shocked by it. The real tell comes in the verses where he admits that if he ever said all the things this person wanted to hear, he'd have to leave. Love here is something you warm yourself near without stepping into it. The refrain, \"I don't ask questions and I don't tell no lies,\" sounds like integrity. It also works as a way of never getting asked anything hard.\n\nThen the floor drops. He begs Mother Mary to sing all night, feels a noose tightening, and says he would claw himself down to nothing. Right after that comes a flat denial about a woman he didn't want and didn't need. The fight in the title is between that denial and the need that keeps pulling him back to the fire, and the song lets both stand.\n\nThe sound is warm and unhurried, which makes the lyric land harder. Steel-string acoustic guitar strums a relaxed, slightly swung pocket. A round electric bass holds the roots, and the drums stay light and restrained, all soft snare and easy kick. Sustained keys hang in the background, fitting for a band with Nick Offenberg on Hammond organ, and the arrangement opens up from guitar and voice into a fuller band groove. Shaw's voice is raspy and grained with fry. It moves from talky, rhythmic phrasing into strained, pushed notes on the climbs, so the desperation shows up in the throat before the words admit it.\n\nThe band cut the song in spring 2008 at Axi Studio in Metairie, Louisiana, with Chris Finney producing. Mike Brun played bass, Andrew Campanelli drums, and Zack Feinberg guitar. At six and a half minutes it's the longest track on their five-song debut EP. That stretch suits the slow-burn, roots-soul side of the New Orleans group's mix of rock, R&B, soul, country and funk. The song lasted, too, and a live take later turned up on the 2014 reissue of City of Sound.\n\nIt sticks because it lets you hear someone too scared to say \"I need you\" say it anyway, over and over, as \"you're the reason why.\"",
+  "factCheck": [
+    {
+      "claim": "Lyric quote: \"Wrecked my car then I totaled my life.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Narrator has nearly died, sees people falling into the bottle, would stand by someone's fire on a cold night",
+      "verdict": "supported",
+      "note": "Based on \"I almost died last night,\" \"Your only crutch be the bottle of brew,\" and \"stand here by your fire / 'Cause it's a cold one tonight.\" The gendered pronoun for the narrator is neutralized because no fact gives the narrator's gender."
+    },
+    {
+      "claim": "Lyric quote: \"I'm twenty-two and I still don't see\"",
+      "verdict": "corrected",
+      "note": "The quote is accurate, but with the other quotes it put the review over the three-quote limit. It is now a paraphrase of the narrator's age."
+    },
+    {
+      "claim": "David Shaw is credited as the writer and sings",
+      "verdict": "supported",
+      "note": "Letras credits Shaw as writer. The EP credits list him on vocals and guitar."
+    },
+    {
+      "claim": "If the narrator said all the things this person wanted to hear, he'd have to leave",
+      "verdict": "corrected",
+      "note": "The lyric says \"I'd have to find something else to do,\" not leave. Reworded to match."
+    },
+    {
+      "claim": "Lyric quote: \"I don't ask questions and I don't tell no lies\"",
+      "verdict": "supported",
+      "note": "Exact match."
+    },
+    {
+      "claim": "Mother Mary, noose, scratch and bleed, and \"didn't want her / didn't need her\" passage",
+      "verdict": "supported",
+      "note": "All in the lyrics. \"A woman\" is changed to \"her\" because the lyric says only \"her.\""
+    },
+    {
+      "claim": "Steel-string acoustic guitar strumming",
+      "verdict": "corrected",
+      "note": "Only Pass 3 says steel-string. All passes agree on strummed acoustic guitar, so the \"steel-string\" detail is removed."
+    },
+    {
+      "claim": "Relaxed, slightly swung pocket",
+      "verdict": "supported",
+      "note": "Passes 1 and 3 say swung. Pass 2 says relaxed and laid-back."
+    },
+    {
+      "claim": "Round electric bass holding the roots",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Drums light and restrained, soft snare and easy kick",
+      "verdict": "supported",
+      "note": "Passes 2 and 3 say light and restrained, and all three describe a soft kick and light snare or cross-stick."
+    },
+    {
+      "claim": "Sustained keys hang in the background",
+      "verdict": "corrected",
+      "note": "Passes 1 and 2 agree on sustained background pads but are unsure whether the source is organ, keyboard or pedal steel. Changed to \"sustained pads.\""
+    },
+    {
+      "claim": "Nick Offenberg on Hammond organ",
+      "verdict": "supported",
+      "note": "EP performer credits list Offenberg on Hammond organ and Nord Electro 2."
+    },
+    {
+      "claim": "Arrangement opens up from guitar and voice into a fuller band groove",
+      "verdict": "removed",
+      "note": "Only Pass 1 says this. Pass 3 describes a steady texture with no builds. It is also a claim about where something happens in the song."
+    },
+    {
+      "claim": "Voice raspy, grained with fry, moving from conversational phrasing to strained, pushed notes",
+      "verdict": "supported",
+      "note": "All three passes agree on raspy and conversational to strained. Fry is noted in Passes 1 and 3, and Pass 2 says gritty."
+    },
+    {
+      "claim": "Recorded spring 2008 at Axi Studio in Metairie, Louisiana, produced by Chris Finney",
+      "verdict": "supported",
+      "note": "Band credits give April–May 2008 at Axi Studio in Metairie. Wikipedia credits Finney as producer."
+    },
+    {
+      "claim": "Mike Brun bass, Andrew Campanelli drums, Zack Feinberg guitar",
+      "verdict": "supported",
+      "note": "EP performer credits."
+    },
+    {
+      "claim": "Longest track on their five-song debut EP",
+      "verdict": "corrected",
+      "note": "Longest track on the five-song EP is supported. \"Debut\" is not in the evidence and is removed."
+    },
+    {
+      "claim": "New Orleans group's mix of rock, R&B, soul, country and funk",
+      "verdict": "supported",
+      "note": "Stated in the researched facts."
+    },
+    {
+      "claim": "Live take later appeared on the 2014 reissue of City of Sound",
+      "verdict": "supported",
+      "note": "The live version appeared on the 2014 Wind-up/Concord reissue."
+    },
+    {
+      "claim": "Closing line quoting \"I need you\"",
+      "verdict": "corrected",
+      "note": "\"I need you\" is not a lyric, so the quotation marks are removed and the line is reworded. The \"you're the reason why\" quote stays, and the \"twenty-two\" quote was dropped to keep within three."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2247,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0050715,
+        "detail": "887 in / 1175 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.004929,
+        "detail": "887 in / 1137 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.006009,
+        "detail": "887 in / 1425 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.074524,
+        "detail": "19877 in / 1477 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.059492,
+        "detail": "4593 in / 2056 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.074638,
+        "detail": "5784 in / 6307 out"
+      }
+    ]
+  }
+}

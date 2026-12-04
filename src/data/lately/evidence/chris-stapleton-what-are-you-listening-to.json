@@ -1,0 +1,196 @@
+{
+  "spotifyId": "3KZw9g7PNBBx66sHNqme6Z",
+  "reviewedAt": "2026-12-04T01:38:50.099Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/5176169"
+  },
+  "listening": "Pass 1:\n- **Instruments**: Acoustic guitar lightly strums rhythmic chords. Electric bass plays sustained low-end root notes. Drums provide a steady, unhurried pocket with cross-stick rim clicks, soft kick, and closed hi-hat, with a subtle snare backbeat. Electric guitar (or pedal steel, unsure) provides melodic fills and ambient volume swells with delay and reverb.\n- **Tempo and Groove**: Slow-to-mid-tempo in 4/4 meter; relaxed, laid-back country ballad groove.\n- **Vocals**: Lead voice is raspy, full-bodied, and resonant, delivered with bluesy inflections, sustained notes, and gentle vibrato. Layered backing vocal harmonies enter to support specific vocal lines in the middle section.\n- **Production**: Polished, warm, and clear modern production. Ample room and hall reverb applied to lead vocals and ambient guitar lines; dry, upfront rhythm section with clean instrument separation.\n- **Arrangement**: Features a steady verse/chorus continuity with consistent rhythm section. Electric guitar fills weave between vocal phrases. Harmony vocals enter midway and drop out toward the end of the excerpt, leaving the lead voice more exposed over the rhythm track.\n\nPass 2:\n**Tempo & Groove:** Mid-tempo 4/4 country-rock ballad feel with a relaxed, laid-back pocket anchored by a steady kick, rim-click/snare backbeat on beats two and four, and soft hi-hat.\n\n**Instrumentation:** \n- Acoustic guitar: steady eighth-note strumming throughout.\n- Bass guitar: warm, rounded tone playing sustained root notes.\n- Electric guitar: clean to slightly driven tone with reverb and delay, playing melodic counter-fills and sustained ambient swells.\n- Pedal steel guitar or volume-swelled electric guitar: subtle, sustained textural pads in the mid-high register.\n- Drum kit: low-key, unhurried timekeeping with soft cymbals.\n\n**Vocals:** Lead vocal has a raspy, full-bodied, resonant timbre with pronounced throat vibrato and blues-inflected dynamics. Subtle harmony vocals enter on select phrase endings. \n\n**Production:** Clean, polished modern studio production. The mix has a warm, deep low end, natural stereo width, and prominent hall/plate reverb on the lead vocal and ambient guitars.\n\n**Arrangement:** The excerpt opens with the full ensemble supporting melodic vocal phrases; instrumentation pulls back slightly toward the end of the clip to create space around the vocal hook.\n\nPass 3:\n- **Instruments:** Acoustic guitar steadily strumming chords; electric bass playing sustained root notes; drum kit keeping a slow 4/4 backbeat with soft rim/snare hits and light cymbals; clean/low-gain electric guitar adding occasional ambient swells, fills, and pedal steel-style sustained bends; subtle electric piano or organ pad bed in the background.\n- **Tempo & Groove:** Slow ballad tempo (around 65–70 BPM); straight, steady 4/4 country-soul groove with a relaxed, laid-back pocket.\n- **Vocals:** Solo lead vocal with a raspy, gravelly, resonant tone; bluesy phrasing with sustained notes and natural vibrato. Subtle, tight higher-register harmony vocals join briefly on select phrases.\n- **Production:** Polished, contemporary country production with warm low end and crisp high end. Open, natural acoustic space with medium stereo reverb on the snare, guitars, and vocals. \n- **Arrangement:** Begins with a steady mid-level arrangement of bass, drums, acoustic guitar, and vocal. Electric guitar fills weave between lines. Dynamics slightly swell during sustained vocal phrases, followed by a slight drop in intensity on the final line (\"What are you listening to?\").",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "The song was written by Chris Stapleton and Lee Thomas Miller.",
+        "source": "https://www.songfacts.com/facts/chris-stapleton/what-are-you-listening-to"
+      },
+      {
+        "claim": "Tony Brown produced the single; MusicRow described the planned Mercury Nashville debut album as produced by Tony Brown, Luke Wooten and Stapleton.",
+        "source": "https://musicrow.com/2013/06/musicrowpics-chris-stapleton-artist-visit/"
+      },
+      {
+        "claim": "Credited players are Russ Pahl and JT Corenflos on electric guitar, Willie Weeks on bass, Fred Eltringham on drums and percussion, and Charlie Judge on keyboards. Morgane Hayes sang background vocals.",
+        "source": "https://www.qobuz.com/ca-en/album/what-are-you-listening-to-chris-stapleton/iiopp64g7xgda"
+      },
+      {
+        "claim": "Steve Marcantonio was the recording engineer and Luke Wooten the mixer. Bob Ludwig mastered it, and Justin Francis and Rich Hanson assisted on recording.",
+        "source": "https://www.qobuz.com/ca-en/album/what-are-you-listening-to-chris-stapleton/iiopp64g7xgda"
+      },
+      {
+        "claim": "Stapleton said he and Lee Thomas Miller talked about the concept of how people listen to music and how it affects them differently. They landed on a breakup song about what someone else is listening to and how music reflects people's moods.",
+        "source": "https://www.songfacts.com/facts/chris-stapleton/what-are-you-listening-to"
+      },
+      {
+        "claim": "It is a country song with R&B and soul influences. Lyrically, a man who has broken up with his partner asks what music she is listening to.",
+        "source": "https://en.wikipedia.org/wiki/What_Are_You_Listening_To"
+      },
+      {
+        "claim": "The Boot reported it as Stapleton's first solo single for Mercury Nashville and the first taste of an album he planned to release later in 2013. Critic Robert Oermann called it 'sublimely soulful'.",
+        "source": "https://theboot.com/chris-stapleton-debut-solo-single/"
+      },
+      {
+        "claim": "Country Universe's single review said it blended blues and soul, with Tony Brown's subdued, crackling production, far from the bluegrass sound of Stapleton's former band The SteelDrivers.",
+        "source": "https://www.countryuniverse.net/2013/08/31/single-review-chris-stapleton-what-are-you-listening-to/"
+      },
+      {
+        "claim": "The single flopped and its accompanying album was scrapped. Stapleton then recorded a new album with co-producer Dave Cobb, which became Traveller (2015).",
+        "source": "https://www.amazon.com/What-Are-Listening-Chris-Stapleton/dp/B00DIHZ6HE"
+      },
+      {
+        "claim": "Before going solo, Stapleton led the bluegrass group The SteelDrivers and worked as a professional songwriter. He wrote hits including George Strait's 'Love's Gonna Make It Alright', Luke Bryan's 'Drink a Beer' and Darius Rucker's 'Come Back Song'.",
+        "source": "https://www.amazon.com/What-Are-Listening-Chris-Stapleton/dp/B00DIHZ6HE"
+      }
+    ],
+    "lineage": "A country song with blues, R&B and soul leanings, released through Nashville's major-label system by a veteran songwriter and former SteelDrivers frontman. It came before his later, more roots-oriented Dave Cobb-produced albums.",
+    "genres": [
+      "country",
+      "soul",
+      "blues"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The narrator of **What Are You Listening To?** gives himself away in the first lines. He has put that record on, she knows which song, and he lets it play again and again. Then he spends the rest of the track asking what she's playing, as if the question were about her. It's really about him. He already knows his own answer.\n\nChris Stapleton wrote it with Lee Thomas Miller after the two got talking about how the same music lands differently on different people. They turned that idea into a breakup song, and the chorus plays like a man flipping through possible versions of his ex. Maybe she's in a college-town bar with a cover band, all na-na-na's and air guitars, doing fine without him. Maybe a sad song on the radio is getting her through because she's still hanging on. Or maybe it's the possibility he can barely say: \"Or is it a love song about someone new.\" Each option is a mood, and each mood is a verdict on him.\n\nThe middle verse is the confession. \"I like to believe that you're just like me,\" he sings, and \"believe\" does the honest work. He knows it's a story he tells himself. He wants her to hurt the way he hurts, and he frames that as wanting company in the confusion of how a good thing goes bad. Hope, hurt and a little vanity sit together there without sorting themselves out. Later the song widens the map to headphones on a downtown train, a window seat on an outbound plane, sunny L.A. or blue Memphis. It comes back with nothing: \"I wish I knew, I wish I knew.\" Then it circles to the opening lines, the record still spinning.\n\nThe playing never hurries him. Acoustic guitar strums steadily, Willie Weeks holds long root notes on bass, and Fred Eltringham keeps a soft backbeat built on rim clicks rather than a hard snare. Russ Pahl and JT Corenflos slip electric guitar fills between the vocal lines and swell in on reverb and delay, close to the sigh of a pedal steel. Stapleton's voice carries the weight. It's raspy and full-bodied, with bluesy bends and a vibrato that lives in the throat. Morgane Hayes's harmony joins only on select phrases, so he mostly stands alone.\n\nThis is Nashville country leaning into soul and R&B. Robert Oermann called it \"sublimely soulful.\" Tony Brown's production is polished and warm, what Country Universe heard as subdued and crackling. It sits a long way from the bluegrass of the SteelDrivers, the band Stapleton fronted before going solo. It was his first solo single for Mercury Nashville, after years writing hits like Luke Bryan's \"Drink a Beer.\" The single flopped, the album behind it was scrapped, and he went on to make Traveller with Dave Cobb. The sheen rounds off some of the grit, but the voice was already all there.\n\nThe song catches the oldest habit of missing someone: playing your own sad record and hoping that somewhere they're playing one too.",
+  "factCheck": [
+    {
+      "claim": "Opening lines: he put the record on, she knows which song, and he lets it play again and again.",
+      "verdict": "supported",
+      "note": "Matches the opening lyrics."
+    },
+    {
+      "claim": "Stapleton wrote it with Lee Thomas Miller after they talked about how the same music affects different people differently, and turned that into a breakup song.",
+      "verdict": "supported",
+      "note": "Songfacts: Stapleton described the concept of how people listen to music and how it affects them differently."
+    },
+    {
+      "claim": "Lyric paraphrases: cover band in a college-town bar, na-na-na's and air guitars, a sad song on the radio, 'hanging on'.",
+      "verdict": "supported",
+      "note": "These match the chorus lyrics. 'Doing fine without him' is interpretation."
+    },
+    {
+      "claim": "Quote: \"Or is it a love song about someone new.\"",
+      "verdict": "supported",
+      "note": "Exact lyric."
+    },
+    {
+      "claim": "Quote: \"I like to believe that you're just like me\"",
+      "verdict": "supported",
+      "note": "Exact lyric. The reading of 'believe' is interpretation."
+    },
+    {
+      "claim": "Headphones on a downtown train, window seat on an outbound plane, sunny L.A. or blue Memphis; quote \"I wish I knew, I wish I knew.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. The song returning to its opening lines is shown by the lyric structure."
+    },
+    {
+      "claim": "Acoustic guitar strums steadily; Willie Weeks holds long root notes on bass.",
+      "verdict": "supported",
+      "note": "All three passes describe steady acoustic strumming and sustained bass roots. Weeks is credited on bass."
+    },
+    {
+      "claim": "Fred Eltringham keeps a soft backbeat built on rim clicks rather than a hard snare.",
+      "verdict": "supported",
+      "note": "All passes describe soft rim or cross-stick backbeat. Eltringham is credited on drums."
+    },
+    {
+      "claim": "Russ Pahl and JT Corenflos slip electric guitar fills between vocal lines and swell in on reverb and delay, close to the sigh of a pedal steel.",
+      "verdict": "supported",
+      "note": "Fills, swells and reverb/delay are agreed across passes. The pedal steel comparison is a simile. Both are credited on electric guitar."
+    },
+    {
+      "claim": "Voice is raspy and full-bodied, with bluesy bends and a vibrato that lives in the throat.",
+      "verdict": "corrected",
+      "note": "Raspy, full-bodied and bluesy are agreed. 'Throat vibrato' appears in only one pass, and 'bends' isn't supported. Changed to bluesy phrasing and natural vibrato."
+    },
+    {
+      "claim": "Morgane Hayes's harmony joins only on select phrases.",
+      "verdict": "supported",
+      "note": "Hayes is credited on background vocals. All passes describe harmonies on select phrases."
+    },
+    {
+      "claim": "Nashville country leaning into soul and R&B.",
+      "verdict": "supported",
+      "note": "Wikipedia and Country Universe."
+    },
+    {
+      "claim": "Robert Oermann called it \"sublimely soulful.\"",
+      "verdict": "supported",
+      "note": "The Boot."
+    },
+    {
+      "claim": "Tony Brown's production is polished and warm, what Country Universe heard as subdued and crackling.",
+      "verdict": "supported",
+      "note": "Brown produced it. Polished and warm come from the passes. Subdued and crackling come from Country Universe."
+    },
+    {
+      "claim": "A long way from the bluegrass of the SteelDrivers, the band Stapleton fronted before going solo.",
+      "verdict": "supported",
+      "note": "Country Universe and Amazon notes."
+    },
+    {
+      "claim": "His first solo single for Mercury Nashville, after years writing hits like Luke Bryan's \"Drink a Beer.\"",
+      "verdict": "supported",
+      "note": "The Boot and the Amazon bio."
+    },
+    {
+      "claim": "The single flopped, the album behind it was scrapped, and he went on to make Traveller with Dave Cobb.",
+      "verdict": "supported",
+      "note": "Amazon notes."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.3044,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0026775,
+        "detail": "890 in / 536 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00404625,
+        "detail": "890 in / 901 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00512625,
+        "detail": "890 in / 1189 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.1531,
+        "detail": "53445 in / 1621 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.086376,
+        "detail": "4559 in / 3407 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.053058,
+        "detail": "5824 in / 4141 out"
+      }
+    ]
+  }
+}

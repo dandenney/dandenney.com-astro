@@ -1,0 +1,201 @@
+{
+  "spotifyId": "188rKyWMsC4WsKKZ85lnUO",
+  "reviewedAt": "2026-12-04T01:32:10.406Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/3221199"
+  },
+  "listening": "Pass 1:\n- **Instruments & Groove**: Mid-tempo electronic pop beat driven by a soft, rounded four-on-the-floor kick, subtle rim-clicks/shakers, and warm, subby synth bass. Sparse, sustained ambient synthesizer chords provide harmonic backing.\n- **Vocals**: Intimate, close-mic’d lead vocals delivered in a conversational, breathy tone in a mid-range register. In the second half, multi-tracked high-register vocal harmonies and ethereal choir-like backing vocals enter, singing long, sustained intervals alongside the lead.\n- **Arrangement**: Begins with sparse accompaniment under the solo lead vocal and rhythm section. Transitions into a fuller section marked by the entrance of layered, high harmony pads and vocal counter-lines.\n- **Production**: High polish with dry, direct lead vocals placed upfront. Synthesizers and layered backing vocals are treated with moderate stereo reverb, creating spatial contrast between the dry rhythm section and ambient harmonic layers.\n\nPass 2:\n**Tempo & Groove:**  \nMid-tempo 4/4 groove with a steady, relaxed downtempo pop feel.\n\n**Instrumentation:**  \nElectronic rhythm section featuring a dry, soft kick, muted snare/clap, and subtle hi-hat/shaker patterns. A warm, rounded synth bass outlines the chord changes underneath smooth, sustained electric piano or warm synthesizer pads and quiet guitar plucks.\n\n**Vocals:**  \nThe lead vocal is close-mic'd, breathy, and delivered in a relaxed, conversational mid-register with clean articulation. Multi-tracked backing vocals and stacked harmonies in higher registers enter on sustained phrases, expanding into wider stereo vocal layers and falsetto countermelodies. No singer gender assumed.\n\n**Production:**  \nClean, polished modern mix. The lead vocal is positioned dry and upfront in the center, contrasted with subtly reverberant, spatially widened vocal harmonies. The low end is smooth and full, while the percussion remains crisp and controlled without excessive room ambience.\n\n**Arrangement:**  \nThe excerpt begins with the lead vocal over the established drum groove and keyboard pad. Layered vocal harmonies and doubling enter to increase texture and density across the phrases, while the underlying instrumental foundation stays consistent.\n\nPass 3:\n**Tempo and Groove:**\nMid-tempo (approximately 110 BPM) with a steady, relaxed pop groove driven by a syncopated synth bassline and light electronic percussion.\n\n**Instrumentation:**\n- Synth bass: Warm, rounded tone, playing a buoyant, melodic bassline with short, articulated notes.\n- Percussion: Crisp programmed drum kit featuring a soft electronic kick, tight hi-hat patterns, and subtle rim/clap accents.\n- Keyboards/Guitars: Muted electric guitar or electric piano comping sparsely in the mid-register, with ambient synth pads filling out the sustain.\n\n**Vocals:**\n- Lead vocal: Front-and-center, close-mic’d, intimate, with an airy, breathy timbre and conversational phrasing.\n- Harmonies: Multi-tracked vocal layers enter on select phrases, adding doubled unisons, lower harmonies, and subtle stereo-panned echoes.\n\n**Production:**\n- Polished, modern pop production with clear separation between elements.\n- Lead vocal is dry and upfront; backing vocals and ambient synths carry moderate plate or digital reverb for spatial depth.\n- Low end is rounded and controlled without overpowering the upper-mid vocal presence.\n\n**Arrangement:**\n- Groove and bass persist steadily throughout the excerpt.\n- Backing vocal layers and higher synth fills enter to emphasize specific lines.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Hold No Grudge\" is a bonus track on the deluxe edition of Lorde's third studio album, Solar Power. It was released to streaming on November 5, 2021.",
+        "source": "https://www.billboard.com/music/pop/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy-9655830/"
+      },
+      {
+        "claim": "Lorde co-wrote the song with Malay, and the pair produced it with Jack Antonoff.",
+        "source": "https://www.billboard.com/music/pop/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy-9655830/"
+      },
+      {
+        "claim": "In a fan newsletter, Lorde called \"Hold No Grudge\" and \"Helen of Troy\" the 'black sheep' of the album and 'fun explorations on the album journey'.",
+        "source": "https://www.billboard.com/music/pop/lorde-solar-power-bonus-tracks-hold-no-grudge-helen-of-troy-9655830/"
+      },
+      {
+        "claim": "Lorde described the song as a composite portrait of when relationships turn sour, being trapped in the ice but remembering the warmth.",
+        "source": "https://www.hotpress.com/music/listen-lord-shares-two-bonus-track-from-deluxe-edition-of-solar-power-22879147"
+      },
+      {
+        "claim": "The song was first available on the Solar Power Music Box edition, which was released on August 20, 2021. It reached streaming services with the deluxe edition on November 5, 2021.",
+        "source": "https://lorde.fandom.com/wiki/Hold_No_Grudge"
+      },
+      {
+        "claim": "Music Daily describes the song as a reflective track in which Lorde shows how far she has come since a relationship ended.",
+        "source": "https://musicdaily.com/lorde-releases-bonus-track-hold-no-grudge/"
+      },
+      {
+        "claim": "The recording is copyrighted ℗ 2021 Universal Music New Zealand Limited.",
+        "source": "https://www.youtube.com/watch?v=4hzvDigx-JM"
+      },
+      {
+        "claim": "Solar Power was produced by Lorde, Jack Antonoff and Malay. Malay said he and Lorde 'started from zero' on the album, unlike their Melodrama sessions. He flew frequently to New Zealand to work with her before the COVID-19 pandemic.",
+        "source": "https://en.wikipedia.org/wiki/Solar_Power_(album)"
+      },
+      {
+        "claim": "Lorde's birth name is Ella Marija Lani Yelich-O'Connor.",
+        "source": "https://www.hotpress.com/music/listen-lord-shares-two-bonus-track-from-deluxe-edition-of-solar-power-22879147"
+      },
+      {
+        "claim": "Solar Power reached number one in Australia and New Zealand. Lorde skipped manufacturing CDs for environmental reasons.",
+        "source": "https://en.wikipedia.org/wiki/Solar_Power_(album)"
+      }
+    ],
+    "lineage": "The song sits in Lorde's Solar Power era of sun-worship, folk-leaning, introspective pop made with Jack Antonoff and Malay. It follows their earlier collaboration on Melodrama.",
+    "genres": [
+      "pop",
+      "art pop",
+      "folk pop"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The saddest line in **Hold No Grudge** is a shrug. Lorde used to count down to someone's birthday, and now she sings, \"I'm not sure if it's June or July,\" then adds a small \"isn't that sad?\" as if she's asking a friend across the table. This is how a long friendship actually ends. There's no blowup, only the slow erasure of facts you once knew by heart.\n\nThe song is built on that kind of memory. Lorde opens on two people singing in a bedroom before a mother gets home, and the image that follows is one of her best: \"Our voices were lovers in the same bed.\" The bond here is musical before it's anything else, which makes the injury sharper when it arrives. There's a new girl on the old song, and Lorde admits, plainly, \"I didn't know that I could be replaced.\" Then comes a message sent years ago with no reply, and the line about never hearing back gets sung twice, the way you repeat something that still stings.\n\nThe title makes a claim the verses keep contradicting. Lorde insists she doesn't keep a list, that everyone has grown up, that the world is too different now to hate anyone. But she remembers the dawn in an old Citroën, the cold swim with clothes left on the shore, the two of them as stoners against the world. Pride and hurt sit side by side and never settle. She calls it maturity, and the song lets you hear that it's also a door being closed carefully so it doesn't slam. Lorde has described it as a composite portrait of relationships gone sour, frozen in ice while remembering the warmth, and that's exactly the temperature here.\n\nLorde wrote it with Malay and produced it with him and Jack Antonoff, the team behind Solar Power and, before that, Melodrama. She called it one of the album's \"black sheep,\" and it does sit apart from the record's sun-bleached folk leanings. It runs on a relaxed mid-tempo electronic groove: a soft kick, light rim clicks and shakers, a warm, rounded synth bass, and pads that hold the chords. The lead vocal is dry, breathy and close, close enough to sound like confiding. Then stacked harmonies bloom behind it, washed in reverb, and for a moment it sounds like a room full of voices again. That's the old bedroom duet coming back as a ghost.\n\nIt ends with love sent to an unknown address, and you carry the ache of wishing someone well when you no longer know where they are.",
+  "factCheck": [
+    {
+      "claim": "Lorde used to count down to someone's birthday, and now sings \"I'm not sure if it's June or July,\" then \"isn't that sad?\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics: 'I used to count down to your birthday / Now I'm not sure if it's June or July, isn't that sad?'"
+    },
+    {
+      "claim": "This is how a long friendship actually ends. There's no blowup, only the slow erasure of facts.",
+      "verdict": "corrected",
+      "note": "The lyrics don't say the bond was a long friendship (it may be romantic: 'voices were lovers'). They also mention 'some shit was said and done,' so 'no blowup' is contradicted. Reworded as an interpretation of fading memory."
+    },
+    {
+      "claim": "Opens on two people singing in a bedroom before a mother gets home",
+      "verdict": "supported",
+      "note": "Lyrics: 'Up in your room, before your mother got home.'"
+    },
+    {
+      "claim": "\"Our voices were lovers in the same bed.\"",
+      "verdict": "supported",
+      "note": "Exact lyric."
+    },
+    {
+      "claim": "There's a new girl on the old song; \"I didn't know that I could be replaced.\"",
+      "verdict": "supported",
+      "note": "Lyrics: 'There's a new girl on your song' and the quoted line is exact. The first is a paraphrase, not a quote."
+    },
+    {
+      "claim": "A message sent years ago with no reply; 'never heard back' sung twice",
+      "verdict": "supported",
+      "note": "Lyrics: 'Years ago, I tried to get a message to you / But I never heard back / I never heard back.'"
+    },
+    {
+      "claim": "She insists she doesn't keep a list, that everyone has grown up, that the world is too different to hate anyone",
+      "verdict": "supported",
+      "note": "Matches the chorus lyrics."
+    },
+    {
+      "claim": "The cold swim with clothes left on the shore",
+      "verdict": "corrected",
+      "note": "The lyrics mention taking off clothes and swimming in 'a clear cold,' but not a shore. Removed the shore detail."
+    },
+    {
+      "claim": "The two of them as stoners against the world",
+      "verdict": "corrected",
+      "note": "The lyrics say 'Stoners on the run, How the West Was Won.' 'Against the world' was dropped in favor of the lyric's wording."
+    },
+    {
+      "claim": "Lorde described it as a composite portrait of relationships gone sour, frozen in ice while remembering the warmth",
+      "verdict": "corrected",
+      "note": "The source says 'trapped in the ice but remembering the warmth.' Wording aligned."
+    },
+    {
+      "claim": "Lorde wrote it with Malay and produced it with him and Jack Antonoff",
+      "verdict": "supported",
+      "note": "Billboard: co-written with Malay, produced with Jack Antonoff."
+    },
+    {
+      "claim": "The team behind Solar Power and, before that, Melodrama",
+      "verdict": "supported",
+      "note": "Solar Power was produced by Lorde, Antonoff and Malay, and the lineage note cites their earlier Melodrama collaboration."
+    },
+    {
+      "claim": "She called it one of the album's \"black sheep\"",
+      "verdict": "supported",
+      "note": "Lorde's fan newsletter, via Billboard."
+    },
+    {
+      "claim": "It sits apart from the record's sun-bleached folk leanings",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lineage note (sun-worship, folk-leaning Solar Power era) and the 'black sheep' remark."
+    },
+    {
+      "claim": "Relaxed mid-tempo electronic groove: soft kick, light rim clicks and shakers, warm rounded synth bass, pads holding chords",
+      "verdict": "supported",
+      "note": "At least two passes agree on each element."
+    },
+    {
+      "claim": "Lead vocal dry, breathy and close",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Then stacked harmonies bloom behind it, washed in reverb",
+      "verdict": "corrected",
+      "note": "'Then' implies a position or arc in the song, which can't be known. 'Washed in reverb' overstates the 'moderate' reverb the passes describe. Reworded."
+    },
+    {
+      "claim": "It ends with love sent to an unknown address",
+      "verdict": "supported",
+      "note": "The final lyric lines are 'Now I'm sending you love / And wishing you well / Wherever you are.'"
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2688,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0021345,
+        "detail": "891 in / 391 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0038445,
+        "detail": "891 in / 847 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00483075,
+        "detail": "891 in / 1110 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.15029199999999998,
+        "detail": "52066 in / 1616 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.054664,
+        "detail": "4436 in / 1846 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.053028,
+        "detail": "5524 in / 4198 out"
+      }
+    ]
+  }
+}

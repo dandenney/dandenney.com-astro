@@ -1,0 +1,215 @@
+{
+  "spotifyId": "4Q8JkGO6EnyAz0GHugMigw",
+  "reviewedAt": "2026-12-04T01:44:46.227Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/1411763"
+  },
+  "listening": "Pass 1:\n- **Tempo and groove feel:** Mid-tempo 4/4 rock/soul ballad tempo with a laid-back, behind-the-beat pocket.\n- **Instruments and how they're played:** Drum kit plays a steady backbeat with standard snare hits on beats two and four alongside hi-hat work. Electric bass plays rounded, melodic low-end counter-lines. Electric guitar uses a clean-to-mildly driven tone, providing rhythmic arpeggiation, sustained chord shapes, and brief melodic fills. A warm, sustained electric organ provides a continuous harmonic pad in the background.\n- **Vocals:** Solo lead vocal with a raspy, husky, resonant timbre. Delivery is full-throated with prominent vibrato and extended, blues-influenced note bending. No backing harmonies are present.\n- **Production:** Warm, organic studio aesthetic. Distinct plate or room reverb coats the lead vocal and drum snare. Clear spatial separation across instruments, balancing polished mixing with a live-ensemble feel.\n- **Arrangement:** Transitions from a verse/pre-chorus passage into the central title hook. Instrumentation remains constant throughout the excerpt, with guitar and organ swells lightly filling the spaces between vocal phrases.\n\nPass 2:\n**Tempo and Groove Feel**  \nSlow-to-midtempo 4/4 soul-rock ballad groove (approximately 72 BPM). Laid-back, pocketed feel driven by a relaxed, steady backbeat.\n\n**Instruments**  \n- **Drums:** Acoustic kit playing a standard pattern; kick drum, dry snare landing on beats two and four, and eighth-note closed hi-hat.  \n- **Bass:** Electric bass with a warm, rounded tone, playing melodic root and passing notes.  \n- **Electric Guitar:** Clean to edge-of-breakup tone with subtle modulation; plays arpeggiated chord voicings and sustained fills.  \n- **Organ:** Hammond-style organ holding sustained chordal pads in the background.\n\n**Vocals**  \nSolo lead vocal with no audible harmonies. Timbre is raspy, heavy, and gritty with audible vocal fry. Delivery features sustained pitches, blues-inflected slides, and controlled dynamic push on higher notes.\n\n**Production**  \nPolished yet natural, warm studio mix. Discrete instrument separation across the stereo field. Moderate ambient room sound on the drums, while the lead vocal is positioned dry and forward with light plate reverb and slapback delay.\n\n**Arrangement**  \nFull band remains present throughout. No sudden dropouts or entries; the arrangement maintains a steady dynamic level with minor organ and guitar swells underscoring the vocal lines.\n\nPass 3:\n**Tempo and Groove:** Slow 4/4 tempo (around 68–70 BPM) with a relaxed, steady blues-rock groove, anchored by a deep kick drum and a defined backbeat on beats two and four.\n\n**Instruments:**\n- **Electric guitars:** Clean to slightly driven rhythm guitar playing arpeggiated chord figures with chorus/modulation; a secondary electric guitar adds sustained melodic fills and subtle slide accents treated with reverb.\n- **Bass:** Warm, rounded electric bass playing low, melodic root-oriented notes that lock with the kick drum.\n- **Drums:** Sparse kit playing a standard slow beat with crisp snare, steady closed/semi-open hi-hat, and light cymbal decay.\n- **Keyboards:** Subtle Hammond-style organ pad providing sustained chordal bed with rotary modulation.\n\n**Vocals:** Lead voice has a gritty, raspy, full-throated character with vocal fry and sustained vibrato on held notes. Brief backing harmony enters in parallel thirds on the refrain line.\n\n**Production:** Warm, polished studio mix. Vocals sit forward with light plate reverb and subtle delay; stereo spread places guitars on the flanks with bass, drums, and lead vocal centered. \n\n**Arrangement:** Verse section transitions into a hook/chorus, marked by the arrival of vocal harmonies, organ presence, and sustained guitar lines.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Beautifully Broken\" was written by Warren Haynes and Danny Louis.",
+        "source": "https://www.allmusic.com/song/beautifully-broken-mt0008362603"
+      },
+      {
+        "claim": "It is track 11 on The Deep End, Vol. 1, released October 23, 2001, and runs about 6:01.",
+        "source": "https://en.wikipedia.org/wiki/The_Deep_End,_Volume_1"
+      },
+      {
+        "claim": "Stefan Lessard played bass on the track. Danny Louis played organ and Wurlitzer electric piano.",
+        "source": "https://musicbrainz.org/release/58a1c1aa-645c-44ae-a5aa-52de0754e549"
+      },
+      {
+        "claim": "Warren Haynes sang and played guitar, and Matt Abts played drums and percussion on the album. Haynes is credited with production and mixing.",
+        "source": "https://discogs.com/Govt-Mule-The-Deep-End-Volume-1/release/2262143"
+      },
+      {
+        "claim": "Haynes first played the song with Phil Lesh & Friends on June 30, 2001, before the album came out.",
+        "source": "https://www.whitegum.com/songfile/BEAUTBRO.HTM"
+      },
+      {
+        "claim": "Haynes has said Louis wrote the song's first riff while playing guitar, and Haynes then modified Louis' initial lick slightly into the version heard today.",
+        "source": "https://jambands.com/news/2020/11/05/watch-warren-haynes-shares-360-vr-video-of-beautifully-broken-feat-danny-louis/"
+      },
+      {
+        "claim": "Haynes told Ultimate Classic Rock he knew the song was complete once the lyric for its second bridge came to him.",
+        "source": "https://ultimateclassicrock.com/top-10-warren-haynes-songs/"
+      },
+      {
+        "claim": "Haynes said he first performed the song impromptu at a solo acoustic gig. It went over well, so he kept working on it and playing it.",
+        "source": "https://ultimateclassicrock.com/top-10-warren-haynes-songs/"
+      },
+      {
+        "claim": "The song has been a staple of both Gov't Mule and Warren Haynes setlists since its release.",
+        "source": "https://www.jambase.com/article/warren-haynes-danny-louis-beautifully-broken-video"
+      },
+      {
+        "claim": "The Deep End project was a tribute to bassist Allen Woody, who died in 2000. After his death Haynes and Matt Abts recorded with bass players Woody had admired.",
+        "source": "https://en.wikipedia.org/wiki/The_Deepest_End,_Live_in_Concert"
+      },
+      {
+        "claim": "Gov't Mule was formed in 1994 by Haynes and Allen Woody as a side project to the Allman Brothers Band. Matt Abts, Danny Louis and Jorgen Carlsson joined later.",
+        "source": "https://guitarsexchange.com/en/psych-out/968/warren-haynes-best-songs/"
+      }
+    ],
+    "lineage": "Gov't Mule's sound blends bluesy hard-rock riffing and songwriting with virtuosic improvisation, and the band has long been tied to the jam band scene and the Allman Brothers/Southern rock lineage.",
+    "genres": [
+      "southern rock",
+      "blues rock",
+      "hard rock"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The confession arrives quietly, buried mid-chorus where you might miss it: \"Especially from a distance / Which is always how I fall.\" That's the whole problem in two lines. **Beautifully Broken** isn't really about the woman it describes. It's about a man who keeps choosing to love her from far enough away that the cracks look like character.\n\nWarren Haynes sings it in a raspy, gritty voice, full-throated, sliding into notes the way a blues singer leans on a bent string. The vibrato on held lines sounds like effort and not ornament, and the voice sits forward and close, with only a little plate reverb around it. Behind him the band keeps a slow, laid-back 4/4. The backbeat lands on two and four, a warm, rounded bass walks melodic lines underneath, and a Hammond-style organ holds a long, steady chord bed. The guitar plays clean-to-slightly-driven arpeggios with a shimmer of modulation, then swells into sustained fills in the gaps between vocal phrases, as if finishing his thoughts. The dynamics barely shift. It simmers, the way a familiar mistake does.\n\nHaynes wrote it with keyboardist Danny Louis, who played organ and Wurlitzer here. Haynes has said the song started from a riff Louis came up with on guitar, which Haynes then reshaped slightly. It sits on *The Deep End, Vol. 1*, the project Haynes and drummer Matt Abts built to honor bassist Allen Woody after his death in 2000, recording with bass players Woody admired. Stefan Lessard plays bass on this one. The song had already been road-tested before the record came out. Haynes tried it impromptu at a solo acoustic gig, and it went over well enough that he kept at it. He also played it with Phil Lesh & Friends that summer.\n\nWhat lifts the lyric above a standard femme-fatale portrait is the bridge, which Haynes has said was the piece that told him the song was done. The narrator admits he likes to \"Pretend that I can break her,\" and then catches himself: she's already broken, shaped by forces that have nothing to do with him. His fantasy of taming her falls apart right there. What's left is a quieter humiliation. He isn't drawn to danger so much as to the idea of being the one who could fix it. There's a playful note early on, too, where he flips the old martini order to say she's shaken but never stirred. But the chorus closes on a shrug of resignation, and he sounds almost glad to be giving in again.\n\nNone of it resolves. Self-knowledge and longing sit side by side, and neither wins.\n\nThe song sticks because it lets you watch someone see his own pattern clearly, name it out loud, and walk straight back into it anyway.",
+  "factCheck": [
+    {
+      "claim": "Quote \"Especially from a distance / Which is always how I fall\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The line is buried 'mid-chorus'",
+      "verdict": "removed",
+      "note": "The lyrics don't show where in the song's structure the line falls, so the placement was cut."
+    },
+    {
+      "claim": "Quote \"Pretend that I can break her\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics. The phrasing 'admits he likes to' was reworded to follow the lyric's actual 'Why do I lie to myself' framing."
+    },
+    {
+      "claim": "Warren Haynes sings the song",
+      "verdict": "supported",
+      "note": "Haynes is credited with vocals and guitar on the album."
+    },
+    {
+      "claim": "Raspy, gritty, full-throated voice; blues-style slides/bends; vibrato on held notes",
+      "verdict": "supported",
+      "note": "Passes agree on raspy/gritty/full-throated. Passes 1 and 2 agree on bends/slides. Passes 1 and 3 agree on vibrato."
+    },
+    {
+      "claim": "Voice forward with a little plate reverb",
+      "verdict": "supported",
+      "note": "Passes 2 and 3 agree on a forward vocal with light plate reverb."
+    },
+    {
+      "claim": "Slow, laid-back 4/4 with backbeat on two and four",
+      "verdict": "supported",
+      "note": "All passes agree."
+    },
+    {
+      "claim": "Warm, rounded bass 'walks' melodic lines",
+      "verdict": "corrected",
+      "note": "The passes agree on warm, rounded, melodic bass but not on a walking line, so 'walks' became 'plays'."
+    },
+    {
+      "claim": "Hammond-style organ holding a steady chord bed",
+      "verdict": "supported",
+      "note": "All passes describe a sustained organ pad; passes 2 and 3 say Hammond-style."
+    },
+    {
+      "claim": "Clean-to-slightly-driven arpeggiated guitar with modulation; swells and sustained fills between vocal phrases",
+      "verdict": "supported",
+      "note": "Supported across the passes."
+    },
+    {
+      "claim": "The dynamics barely shift",
+      "verdict": "removed",
+      "note": "This is a claim about the song's overall arc, which the short excerpt can't support."
+    },
+    {
+      "claim": "Haynes wrote it with keyboardist Danny Louis, who played organ and Wurlitzer",
+      "verdict": "corrected",
+      "note": "Written by Haynes and Louis, and Louis played organ and Wurlitzer, both supported. The 'keyboardist' label was dropped."
+    },
+    {
+      "claim": "Song started from a riff Louis came up with on guitar, which Haynes reshaped slightly",
+      "verdict": "supported",
+      "note": "Per Haynes via Jambands."
+    },
+    {
+      "claim": "The Deep End, Vol. 1 was a tribute to Allen Woody (died 2000), recorded with bass players Woody admired; Stefan Lessard plays bass here",
+      "verdict": "supported",
+      "note": "Supported by the researched facts."
+    },
+    {
+      "claim": "Haynes tried it impromptu at a solo acoustic gig and it went over well",
+      "verdict": "supported",
+      "note": "Per the Ultimate Classic Rock interview."
+    },
+    {
+      "claim": "He played it with Phil Lesh & Friends 'that summer'",
+      "verdict": "corrected",
+      "note": "The date given is June 30, 2001, so the text now states that date and says it was before the album came out."
+    },
+    {
+      "claim": "The bridge was the piece that told Haynes the song was done; the 'Pretend that I can break her' lines sit in that bridge",
+      "verdict": "corrected",
+      "note": "Haynes said the lyric for the second bridge told him the song was complete. The packet doesn't say which lines are the bridge, so the link to the quoted line was removed."
+    },
+    {
+      "claim": "The narrator is a man",
+      "verdict": "corrected",
+      "note": "The narrator's gender isn't established, so the text uses neutral wording."
+    },
+    {
+      "claim": "'Visibly shaken, but never stirred' as a martini/Bond play",
+      "verdict": "corrected",
+      "note": "The lyric is correct. The line is now presented as an interpretive echo of the familiar 'shaken, not stirred' phrase, not a literal flip of 'martini order'."
+    },
+    {
+      "claim": "The chorus closes on a shrug of resignation and he sounds almost glad to give in",
+      "verdict": "corrected",
+      "note": "'Almost glad' is a delivery claim with no support and was cut. The reading now rests on the repeated closing lyric 'Here I go again'."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2839,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00383175,
+        "detail": "889 in / 844 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005268,
+        "detail": "889 in / 1227 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0059505,
+        "detail": "889 in / 1409 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.148506,
+        "detail": "51043 in / 1642 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.057416,
+        "detail": "4264 in / 2018 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.06295,
+        "detail": "5465 in / 5202 out"
+      }
+    ]
+  }
+}

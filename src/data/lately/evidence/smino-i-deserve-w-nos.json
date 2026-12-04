@@ -1,0 +1,211 @@
+{
+  "spotifyId": "4SqPtAd2irUOyLoLcOFtkl",
+  "reviewedAt": "2026-12-04T01:47:26.862Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/13184371"
+  },
+  "listening": "Pass 1:\n- **Instruments:** Programmed trap percussion (crisp rolling hi-hats, tight kick, sharp clap/snare), deep rounded 808 sub-bass, high-pitched vocal chop loop acting as the main melodic sample, and faint synth bell accents.\n- **Tempo and Groove:** Mid-tempo half-time hip-hop/trap groove with a relaxed, swung rhythmic bounce.\n- **Vocals:** Begins with a brief, low-register rhythmic phrase. Transitions into a high-pitched, agile, melodic delivery characterized by vocal fry, rhythmic inflections, and sudden register shifts. Accompanied by stacked unisons, octave harmonies, and lower-register spoken/rapped ad-libs repeating responsive phrases.\n- **Production:** Highly polished contemporary R&B/hip-hop mix. Dry, upfront lead vocal placement; stereo-panned backing ad-libs and hi-hats; deep, clean low-end presence with controlled room tone.\n- **Arrangement:** Sparse vocal intro quickly drops into the full rhythm section (808, kick, clap, hi-hats) alongside the continuous vocal loop. Vocal density increases as layered call-and-response ad-libs join the primary melodic hook.\n\nPass 2:\n- **Tempo & Groove:** Mid-tempo (around 78–80 BPM) with a swinging, half-time hip-hop groove driven by a syncopated rhythm.\n- **Instruments:** Deep, sustained 808 sub-bass slides, punchy kick drum, skittering closed hi-hats with occasional rolls, and a sharp rimshot/clap. A chopped, pitch-shifted melodic sample (keys or pitched vocal) loops subtly in the mid-range.\n- **Vocals:** Begins with a dry, conversational rap vocal. Transitions into a prominent, high-register melodic hook (falsetto or pitched) layered with octave doubles. A second vocal delivers dry, rhythmic call-and-response rap phrases in the mid-register beneath the hook.\n- **Production:** Highly polished contemporary R&B/trap mix. Upfront, crisp vocals with minimal room reverb. Low end is saturated and deep, while percussion is bright and stereo-spread.\n- **Arrangement:** Brief vocal intro leads directly into a drop where the 808 bass, complete drum kit, and pitched vocal hook enter simultaneously. The loop sustains steadily as a counter-vocal enters for call-and-response phrasing.\n\nPass 3:\n- **Instruments**: Clean, warm guitar playing relaxed chordal accompaniment; deep, rounded sub-bass/808; electronic drum kit featuring a tight kick, snappy rimshot/snare, and syncopated hi-hat patterns.\n- **Tempo & Groove**: Mid-tempo, laid-back trap/R&B groove with a syncopated, swung pocket.\n- **Vocals**: Begins with rapid, rhythmic melodic rap in a mid-range register. Shifts to a high-register, melodic lead vocal singing fluid, extended lines. Layered with tight vocal harmonies and lower-register, spoken/rapped call-and-response ad-libs.\n- **Production**: Polished and modern. Vocals are upfront, dry, and clear in the center, with backing vocals and ad-libs spread wider in the stereo field. Low end is deep and controlled, balanced by crisp percussion transients.\n- **Arrangement**: Opens sparsely with guitar and vocal before the full drum kit and sub-bass drop in together. The arrangement shifts focus to the high melodic vocal hook, gradually thickening with layered vocal counter-phrases and responses.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "Smino released \"I Deserve\" featuring NOS. as a single on November 11, 2021, through EQT Recordings/Motown.",
+        "source": "https://www.qobuz.com/no-en/album/i-deserve-smino-nos/iyk9bs8t1ikhc"
+      },
+      {
+        "claim": "The track was produced by Kal Banx and Wu10.",
+        "source": "https://www.whosampled.com/Smino/I-Deserve/"
+      },
+      {
+        "claim": "Consequence described the song as piano-heavy. It said guest vocals come from Smino's official DJ, Nostidam., and that Kal Banx is a J. Cole protégé.",
+        "source": "https://consequence.net/2021/11/smino-i-deserve-stream/"
+      },
+      {
+        "claim": "Credited composers/lyricists include Christopher Smith Jr. (Smino), Kalon Berry (Kal Banx), Kelvin Wooten, La'Damon Douglas, Radric Davis (Gucci Mane) and Taylor Madison.",
+        "source": "https://www.qobuz.com/no-en/album/i-deserve-smino-nos/iyk9bs8t1ikhc"
+      },
+      {
+        "claim": "The song contains a sample of Gucci Mane's \"My Kitchen\".",
+        "source": "https://www.whosampled.com/Smino/I-Deserve/"
+      },
+      {
+        "claim": "NOS. (Nosidam.) provides the bridge. Denita Turner and Ebonee Davis sing background vocals.",
+        "source": "https://www.qobuz.com/no-en/album/i-deserve-smino-nos/iyk9bs8t1ikhc"
+      },
+      {
+        "claim": "Smino and Don 'Hulio' Outten are credited as recording engineers. Elton Chueng mixed and mastered the track.",
+        "source": "https://www.qobuz.com/no-en/album/i-deserve-smino-nos/iyk9bs8t1ikhc"
+      },
+      {
+        "claim": "Smino said he wrote the bridge thinking about friends who are no longer physically with him. He called it a heavy joint that is also celebratory.",
+        "source": "https://www.revolt.tv/new-music/2021/11/15/22783569/smino-nos-i-deserve-song"
+      },
+      {
+        "claim": "Consequence called the lyrics surprisingly emotional, alluding to Smino's experiences with loss and financial instability.",
+        "source": "https://consequence.net/2021/11/smino-i-deserve-stream/"
+      },
+      {
+        "claim": "The single followed \"Rice & Gravy\" and \"MLK Dr\" as Smino's 2021 releases. It came before his third studio album, Luv 4 Rent (October 28, 2022). He performed \"I Deserve\" on YouTube's What Say What?! when he announced that album title.",
+        "source": "https://en.wikipedia.org/wiki/Luv_4_Rent"
+      }
+    ],
+    "lineage": "A St. Louis rapper-singer's soulful, melodic hip-hop with neo-soul leanings, produced by a J. Cole-associated producer.",
+    "genres": [
+      "hip-hop",
+      "rap",
+      "neo-soul"
+    ],
+    "recordedAt": []
+  },
+  "draft": "The hook is a borrowed boast. \"Can Gucci do the dishes?\" comes out of Gucci Mane's \"My Kitchen,\" the song **I Deserve (w/ NOS.)** samples, and it arrives chopped and flipped into a chant about pounds in the trash and nobody touching the stove. It sounds like swagger. Then the verse begins, and the stove is lighting a blunt first thing in the morning, the last of the money went to recording, and the heart is an ice box. The kitchen boast is the front door. Behind it is a house in mourning.\n\nSmino builds the song on that gap. Under the jokes and the quick-hit references to Omarion, Jamie Foxx and *Friday*, there's a plain admission: a loss in August, and the question \"am I 'posed to feel normal about it?\" It isn't really asked of anyone, and it doesn't get answered. A few lines later comes a warning about wearing a facade too long, how \"ya soul'll be gone.\" The writing knows what the coping is doing even while it keeps coping.\n\nThat's what the chorus holds. \"I deserve it\" works as a reward and an excuse at once: burn through the zip, run up the check, bring out the cups, swerve. The repetition sounds like celebration, but the setup, \"Sometimes when I get like this,\" admits it's a mood with a trigger. The second verse says it more nakedly, with the bottle choked hardest and Casamigos making the narrator \"so honest, I'm sorry,\" the apology spilling out mid-brag. Smino called it a heavy joint that is also celebratory, and the song refuses to let either side win. The bridge belongs to NOS., Smino's DJ, and Smino said he wrote it thinking about friends who are no longer physically with him. It loops through pouring, drinking, getting high and getting in his head. The verbs that sound like partying turn out to be ways of grieving.\n\nKal Banx, a J. Cole protégé, produced it with Wu10, and the beat moves at an unhurried half-time. Tight kick, a sharp clap, hi-hats that skitter and roll, and a deep, round 808 that lands with the full kit after a sparser stretch. A pitched, chopped loop keeps circling in the middle of the mix. The vocals sit dry and close. A high, agile melodic line gets stacked in octaves, and lower voices answer underneath in call-and-response, with Denita Turner and Ebonee Davis credited on background vocals. The layering does emotional work. The lead can float up into that light register while the responses keep it tethered.\n\nIt's St. Louis soul-rap at its most slippery: playful enough to dance to, honest enough to sting. The song lets you hear someone grant themselves permission to feel good, and then hear exactly what that permission is covering.",
+  "factCheck": [
+    {
+      "claim": "The song samples Gucci Mane's \"My Kitchen\"",
+      "verdict": "supported",
+      "note": "Sample credit confirmed."
+    },
+    {
+      "claim": "The line about Gucci doing the dishes comes out of \"My Kitchen\" and arrives \"chopped and flipped\"",
+      "verdict": "corrected",
+      "note": "Only the presence of the sample is supported. Which lines come from it, and any chopping or flipping of them, is not. Reworded to say the song samples \"My Kitchen\" and the hook is a chant."
+    },
+    {
+      "claim": "The hook is about pounds in the trash and nobody touching the stove",
+      "verdict": "corrected",
+      "note": "The lyric says nobody can mess with \"my kitchen,\" not the stove. Corrected."
+    },
+    {
+      "claim": "The stove lights a blunt in the morning; the last of the money went to recording; the heart is an ice box",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "References to Omarion, Jamie Foxx and Friday",
+      "verdict": "supported",
+      "note": "\"Roll a whole Omarion,\" \"Jamie Foxx and that cartoon role,\" \"Like Friday, Craig.\""
+    },
+    {
+      "claim": "A loss in August; quote \"am I 'posed to feel normal about it?\"",
+      "verdict": "supported",
+      "note": "Exact lyric match."
+    },
+    {
+      "claim": "Warning about a facade, \"ya soul'll be gone\"",
+      "verdict": "supported",
+      "note": "Lyric is accurate. Turned into a paraphrase to stay within the three-quote limit."
+    },
+    {
+      "claim": "Chorus: burn through the zip, run up the check, bring out the cups, swerve; \"Sometimes when I get like this\"",
+      "verdict": "supported",
+      "note": "Paraphrases and the quote match the lyrics."
+    },
+    {
+      "claim": "Second verse: choking the bottle hardest; Casamigos making the narrator \"so honest, I'm sorry\"",
+      "verdict": "supported",
+      "note": "Matches the lyric, including its parenthetical delivery."
+    },
+    {
+      "claim": "Smino called it a heavy joint that is also celebratory",
+      "verdict": "supported",
+      "note": "Revolt quote."
+    },
+    {
+      "claim": "The bridge belongs to NOS., Smino's DJ; Smino wrote it thinking about friends no longer physically with him",
+      "verdict": "supported",
+      "note": "Qobuz credit, Consequence, and Revolt."
+    },
+    {
+      "claim": "The bridge cycles through pouring, drinking, getting high and getting in \"his\" head",
+      "verdict": "corrected",
+      "note": "The lyric says \"my head,\" and the bridge is NOS.'s, so \"his\" is ambiguous. Reworded without the pronoun."
+    },
+    {
+      "claim": "Kal Banx, a J. Cole protégé, produced it with Wu10",
+      "verdict": "supported",
+      "note": "WhoSampled and Consequence."
+    },
+    {
+      "claim": "Unhurried half-time beat, tight kick, sharp clap, skittering and rolling hi-hats, deep round 808",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "The 808 lands with the full kit after a sparser stretch",
+      "verdict": "removed",
+      "note": "Describes where things happen in the song; the excerpt's position is unknown."
+    },
+    {
+      "claim": "A pitched, chopped loop circles in the middle of the mix",
+      "verdict": "corrected",
+      "note": "Two passes agree on a chopped, pitched loop. Only one places it mid-range, so the placement was dropped."
+    },
+    {
+      "claim": "Vocals dry and close; high agile melodic line stacked in octaves; lower voices answering in call-and-response",
+      "verdict": "supported",
+      "note": "All passes agree."
+    },
+    {
+      "claim": "Denita Turner and Ebonee Davis credited on background vocals",
+      "verdict": "supported",
+      "note": "Qobuz."
+    },
+    {
+      "claim": "St. Louis soul-rap",
+      "verdict": "supported",
+      "note": "Matches the lineage note."
+    },
+    {
+      "claim": "Reading of the loss, coping, reward-and-excuse, and the gap between swagger and grief",
+      "verdict": "supported",
+      "note": "Interpretation resting on the quoted lyrics and on Smino's and Consequence's comments."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2837,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00565425,
+        "detail": "894 in / 1329 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00526425,
+        "detail": "894 in / 1225 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0062055,
+        "detail": "894 in / 1476 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.140186,
+        "detail": "48413 in / 1336 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.067356,
+        "detail": "4599 in / 2448 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.059046,
+        "detail": "5818 in / 4741 out"
+      }
+    ]
+  }
+}

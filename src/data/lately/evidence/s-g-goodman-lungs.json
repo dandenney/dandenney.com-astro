@@ -1,0 +1,189 @@
+{
+  "spotifyId": "59yvm9n65pPkykLU3e0Kf0",
+  "reviewedAt": "2026-12-04T01:48:53.740Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/13559236"
+  },
+  "listening": "Pass 1:\n**Instruments & Performance:**\n* **Drums:** Steady 4/4 rock beat with a thumping kick on downbeats, crisp snare on the backbeats (2 and 4), and continuous hi-hat/cymbal timekeeping.\n* **Bass:** Electric bass playing a consistent, driving low-end pulse locked closely with the kick drum.\n* **Guitars:** Overdriven electric guitar playing steady, chugging rhythmic chords and accented strums.\n\n**Tempo & Groove:**\n* Mid-tempo, straight 4/4 meter.\n* Driving, continuous, garage-rock pulse.\n\n**Vocals:**\n* Solo lead vocal; no discernible backing harmonies.\n* Delivery is rhythmic, clipped, and speech-like, opening into sustained notes with a pronounced, rapid vibrato/tremolo effect.\n* Timbre has a raspy, cutting upper-midrange edge.\n\n**Production:**\n* Raw, live-band aesthetic with analog saturation on instruments and vocal.\n* Vocal sits forward in the mix with short slapback delay and room reverb.\n* Overall texture is gritty, punchy, and unpolished.\n\n**Arrangement:**\n* Starts with verse structure featuring full rhythm section, distorted rhythm guitar, and lead vocal.\n* A brief drum-and-guitar turnaround breaks up the vocal lines before the next vocal entrance.\n\nPass 2:\n**Tempo and Groove:** Moderate tempo in a straight 4/4 meter with a steady, driving rock pulse.\n\n**Instrumentation:** \n- Drum kit playing a persistent groove with a solid kick on the downbeats, backbeat snare, open hi-hat/ride patterns, and punctuated cymbal crashes.\n- Electric bass performing straight, sustained root-note low-end accompaniment.\n- Overdriven electric guitars providing gritty, sustained rhythm chords and cyclical riffs.\n\n**Vocals:** \n- Single solo vocal with no audible backing harmonies. \n- Characterized by a forward, mid-focused, slightly nasal timbre and a pronounced terminal vibrato. \n- Delivery is rhythmic, declamatory, and push-accented on certain syllables.\n\n**Arrangement:** \n- Consistent full-band ensemble throughout. \n- Brief rhythmic pauses and drum fills mark vocal line endings.\n- Instruments ring out on sustained accents before the dynamic level increases slightly with heavier cymbal wash behind the vocal's next phrase.\n\n**Production:** \n- Slightly raw, live-in-the-room roots-rock aesthetic with harmonic saturation.\n- Drums sound open with natural room resonance.\n- The vocal is treated with a short plate or slapback-style reverb that places it slightly forward in the stereo field.\n\nPass 3:\n**Tempo and Groove:** Mid-tempo 4/4 driving rock groove with a straight eighth-note pulse, propelled by a steady kick and backbeat snare.\n\n**Instrumentation:**\n- **Electric guitar:** Overdriven rhythm tone playing muted rhythmic chugs and sustained power chords.\n- **Bass:** Electric bass playing root notes locked tightly with the kick drum.\n- **Drums:** Acoustic kit featuring punchy kick, dry snare on beats two and four, and steady cymbal timekeeping.\n\n**Vocals:**\n- Single lead vocal; no audible harmonies.\n- Raspy, gritty vocal texture with pronounced tremolo/vibrato on sustained phrase ends.\n- Rhythmic, belted delivery positioned forward in the mix.\n\n**Arrangement:**\n- Full-band accompaniment throughout the initial vocal phrases.\n- A brief break occurs where guitars ring out over a transitional drum fill, after which the driving beat drops back in under the next vocal line.\n\n**Production:**\n- Raw roots-rock aesthetic with minimal polish.\n- Moderate room reverb and slight slapback delay on the vocal track.\n- Organic drum room sound and saturated, distorted guitar tone.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "S.G. Goodman's \"Lungs\" is a cover of a song written by Townes Van Zandt, who first recorded and released it in 1969.",
+        "source": "https://secondhandsongs.com/performance/1593780/versions"
+      },
+      {
+        "claim": "Goodman's version came out as a digital single on Verve Forecast on July 16, 2021.",
+        "source": "https://secondhandsongs.com/label/2313/all"
+      },
+      {
+        "claim": "The cover was produced by Matt Ross-Spang. Critics described it as equal parts fired-up garage rock and haunted Americana-gothic sweep.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "Goodman recorded the song with her band and Matt Ross-Spang at FAME Studios, in Muscle Shoals, Alabama.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "The track began as part of Amazon Music's Amazon Original series. Goodman said she doesn't normally do covers because they scare her.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "Goodman picked the song because of Townes Van Zandt's odd connection to where she lives. He was a friend of a local man in Murray, Kentucky, and played a few times at a bar where she cut her teeth as a performer.",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      },
+      {
+        "claim": "She recorded the cover at FAME during the first year of the coronavirus pandemic, before she made her second album, Teeth Marks.",
+        "source": "https://floodmagazine.com/111779/s-g-goodman-teeth-marks-feature/"
+      },
+      {
+        "claim": "Her debut album Old Time Feeling (2020, Verve Forecast) was co-produced by Jim James of My Morning Jacket. Her second album, Teeth Marks, followed in 2022.",
+        "source": "https://en.wikipedia.org/wiki/S.G._Goodman"
+      },
+      {
+        "claim": "Goodman was born in Hickman, Kentucky. She moved to Murray in 2007 to attend Murray State University, where she studied philosophy.",
+        "source": "https://en.wikipedia.org/wiki/S.G._Goodman"
+      },
+      {
+        "claim": "Before her solo career she fronted the band The Savage Radley, which released the album Kudzu in 2017.",
+        "source": "https://www.countrymusic.co.uk/performer/s-g-goodman/"
+      }
+    ],
+    "lineage": "A Kentucky Americana and roots-rock singer-songwriter whose music mixes bluesy roots rock with brittle Americana, here applied to a Townes Van Zandt cover cut at Muscle Shoals' historic FAME Studios.",
+    "genres": [
+      "americana",
+      "roots rock",
+      "garage rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "FAME Studios",
+        "city": "Muscle Shoals",
+        "state": "Alabama",
+        "country": "United States",
+        "source": "https://www.americanbluesscene.com/2020/10/s-g-goodman-releases-cover-of-townes-van-zandts-lungs/"
+      }
+    ]
+  },
+  "draft": "The request is so plain it almost passes for manners: \"Oh, won't you lend your lungs to me? Mine are collapsin'.\" Townes Van Zandt wrote that line and first released it in 1969. On **Lungs**, S.G. Goodman sings it over a band that doesn't sound willing to wait for an answer. The kick lands on the downbeats, the snare cracks on two and four, and the bass sits on root notes locked to the kick. Overdriven guitars chug underneath. It's mid-tempo and straight, a garage-rock pulse that never lets up enough for anyone to catch a breath.\n\nGoodman cut it with her band and producer Matt Ross-Spang at FAME Studios in Muscle Shoals, during the first year of the pandemic and before her second album, *Teeth Marks*. It started as an Amazon Original. She has said she doesn't usually do covers because they scare her. She chose this one because of a strange link to home: Van Zandt was friends with a local man in Murray, Kentucky, and played a few times at a bar where Goodman learned to perform. So the song came to her almost as something left behind in a room she knew.\n\nVan Zandt's verses swing between one person's struggle and a world coming apart. In the second verse the narrator reaches for something shining and then mocks the reaching: \"Gather up the gold you've found, you fool, it's only moonlight.\" The desire is named and shamed in the same breath. The third verse goes apocalyptic, with Salvation calling the Devil her partner and a river taken prisoner. Then the fourth verse turns hard: \"And I, for one, and you, for two, ain't got the time for outside.\" The person begging for air is the same one shutting the door on strangers crying at the doorstep. A vow to tell the world that they tried follows, and it sounds half like an alibi. The song leaves fear, guilt, and self-protection sitting together without sorting them out.\n\nGoodman's voice is what makes that hold. It's raspy and forward, declamatory, pushing hard on certain syllables. When a note is held, a fast vibrato shakes through it like air running short. The band leaves room for that: guitars ring out over a drum fill, then the beat drops back in under the next line. It works like a gasp built into the arrangement. Critics heard the track as both fired-up garage rock and Americana gothic, and the raw, live-in-the-room sound earns both labels.\n\nAfter four verses of argument, the song ends on the plea alone, repeated four times. Nobody answers it.\n\nYou leave it hearing how easy it is to ask the world for breath while refusing to hear anyone else gasping.",
+  "factCheck": [
+    {
+      "claim": "Lyric quote: \"Oh, won't you lend your lungs to me? Mine are collapsin'.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Townes Van Zandt wrote the song and first released it in 1969.",
+      "verdict": "supported",
+      "note": "Matches the SecondHandSongs fact."
+    },
+    {
+      "claim": "Kick on the downbeats, snare on two and four, bass on root notes locked to the kick, overdriven chugging guitars.",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Mid-tempo, straight, 'garage-rock pulse'.",
+      "verdict": "corrected",
+      "note": "Mid-tempo and straight 4/4 are agreed by all passes. Only one pass says 'garage-rock'. Changed to 'driving rock pulse'. The garage-rock label stays only as the critics' description. 'Never lets up' also conflicted with the brief breaks, so it was softened."
+    },
+    {
+      "claim": "Goodman cut it with her band and producer Matt Ross-Spang at FAME Studios in Muscle Shoals, in the pandemic's first year, before Teeth Marks.",
+      "verdict": "supported",
+      "note": "Supported by the American Blues Scene and Flood Magazine facts."
+    },
+    {
+      "claim": "It started as an Amazon Original; she has said she doesn't usually do covers because they scare her.",
+      "verdict": "supported",
+      "note": "Supported by the American Blues Scene fact."
+    },
+    {
+      "claim": "She chose it because Van Zandt was friends with a local man in Murray, Kentucky, and played a few times at a bar where she learned to perform.",
+      "verdict": "supported",
+      "note": "Packet says 'cut her teeth as a performer'. 'Learned to perform' is a fair paraphrase."
+    },
+    {
+      "claim": "Second-verse quote: \"Gather up the gold you've found, you fool, it's only moonlight.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Third verse: Salvation calls the Devil her partner; a river taken prisoner.",
+      "verdict": "supported",
+      "note": "Fair paraphrase of the lyrics. The 'apocalyptic' reading is interpretation."
+    },
+    {
+      "claim": "Fourth-verse quote: \"And I, for one, and you, for two, ain't got the time for outside.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly. The strangers at the doorstep and 'tell the world that we tried' paraphrases are accurate."
+    },
+    {
+      "claim": "Raspy, forward, declamatory voice pushing on syllables, with fast vibrato on held notes.",
+      "verdict": "supported",
+      "note": "At least two passes agree on each element."
+    },
+    {
+      "claim": "Guitars ring out over a drum fill, then the beat drops back in under the next line.",
+      "verdict": "supported",
+      "note": "Passes 1, 2 and 3 describe a brief break or drum fill between vocal lines. Pass 3 gives the detail."
+    },
+    {
+      "claim": "Critics heard it as both fired-up garage rock and Americana gothic; the sound is raw and live-in-the-room.",
+      "verdict": "supported",
+      "note": "Supported by the critics' description and by all three passes on the raw, live sound."
+    },
+    {
+      "claim": "The song ends on the plea alone, repeated four times.",
+      "verdict": "corrected",
+      "note": "The lyrics show the plea repeated four times after four verses. 'Ends' and 'alone' implied arrangement and ending details that aren't supported, so the wording now sticks to the lyric structure."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.3481,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00533175,
+        "detail": "889 in / 1244 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.006003,
+        "detail": "889 in / 1423 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00615675,
+        "detail": "889 in / 1464 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.213508,
+        "detail": "78049 in / 1741 out / 4 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.069736,
+        "detail": "4234 in / 2640 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.047414,
+        "detail": "5397 in / 3662 out"
+      }
+    ]
+  }
+}

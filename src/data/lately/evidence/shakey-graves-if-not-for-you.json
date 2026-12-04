@@ -1,0 +1,204 @@
+{
+  "spotifyId": "3eE9wIgVghZruTDQzky0XG",
+  "reviewedAt": "2026-12-04T01:41:43.169Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/5875133"
+  },
+  "listening": "Pass 1:\n**Tempo and Groove:**  \nMid-tempo with a syncopated, steady backbeat and a light shuffle feel.\n\n**Arrangement:**  \nOpens on a loud, sustained rock hit before abruptly cutting to a sparse, minimalist verse arrangement featuring only bass, drums, muted rhythm guitar, and a solo vocal entrance.\n\n**Instruments:**  \n- **Electric Guitars:** Heavily distorted, sustained chord at the start; shifts to lightly driven, rhythmic, percussive chops and short chords.  \n- **Drums:** Opening crash cymbal with long decay; drops to a tight, dry pattern focused on kick, snare, and closed hi-hat.  \n- **Bass Guitar:** Electric, playing a steady, low-end walking and pulsing line beneath the verse.\n\n**Vocals:**  \n- Single lead vocal without harmonies.  \n- Tone is slightly raspy, dry, and centered in the mid-range.  \n- Delivery is conversational, rhythmic, and close-mic'd.\n\n**Production:**  \n- Strong contrast in space: begins with a saturated, reverberant room wash, then immediately cuts to an intimate, dry, upfront mix.  \n- Overall texture is raw and focused on direct, unpolished instrument separation.\n\nPass 2:\n- **Tempo and Groove:** Mid-tempo 4/4 rock groove. Moves from a driving, saturated full-band beat to a sparse, pulsing minimalist groove, then crescendos back into a heavy strike.\n- **Instruments:** Heavily overdriven/fuzz electric guitars playing sustained, gritty power chords; drum kit utilizing open cymbals, direct kick, and snare backbeat; electric bass; subtle percussion/shaker; a brief high-register melodic swell (synthesizer or processed guitar).\n- **Vocals:** Single lead voice with no audible harmonies. Tone is dry, close-mic’d, and conversational, featuring a relaxed melodic delivery with noticeable vocal fry and slight rasp.\n- **Arrangement:** Opens with a loud, full-band rock introduction. Guitars and heavy drums cut abruptly, dropping to an isolated vocal accompanied only by a kick drum pulse and muted bass notes. Cymbals and a rising tonal swell rebuild momentum until the distorted band impacts again at the end.\n- **Production:** Dynamic, raw indie-rock aesthetic. Strong contrast between fuzzy, compressed intro guitars and an intimate, relatively dry vocal space with minimal artificial reverb.\n\nPass 3:\n**Instruments:** Heavily overdriven/fuzz electric guitar playing driving chords, acoustic drum kit (punchy kick, snare on the backbeat, crash cymbals), electric bass. Muted, clean-toned plucked guitar during the quiet section.\n\n**Tempo & Groove:** Steady mid-tempo 4/4 rock beat with a driving, straight feel.\n\n**Vocals:** Solo voice enters in a low-to-mid register with a raspy, dry timbre and rhythmic, conversational phrasing. Transitions to an abrasive, shouted/belted delivery as the dynamics rise. Unsure if backing vocals or doubling are present on the final phrase.\n\n**Production:** Sharp dynamic contrast. The loud sections feature saturated, distorted indie/garage-rock textures, while the breakdown is dry, tightly controlled, and close-mic’d with minimal audible reverberation.\n\n**Arrangement:** The excerpt opens with a full-band distorted riff, abruptly drops all heavy instruments to leave only sparse plucked guitar and a muted kick pulse behind the vocal. Bass and drums gradually filter back in before the full distorted instrumentation explodes back in at the end.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"If Not For You\" is track 10 on Shakey Graves' album And The War Came, running 5:10.",
+        "source": "https://shakeygraves.bandcamp.com/album/and-the-war-came"
+      },
+      {
+        "claim": "Dualtone Music Group released And The War Came on October 7, 2014. Sources give that date, not July 10.",
+        "source": "https://www.shazam.com/song/950359495/if-not-for-you"
+      },
+      {
+        "claim": "And The War Came was produced by Chris Boosahda and Alejandro Rose-Garcia (Shakey Graves).",
+        "source": "https://towerrecords.com/products/shakey-graves-the-war-came"
+      },
+      {
+        "claim": "Discogs credits Alejandro Rose-Garcia as writer, performer and producer of the album. It credits Chris Boosahda as producer, mixer and engineer.",
+        "source": "https://www.discogs.com/release/22682183-Shakey-Graves-And-The-War-Came"
+      },
+      {
+        "claim": "Lyric databases credit the writing of \"If Not For You\" to Alejandro Rose Garcia.",
+        "source": "https://sonichits.com/video/Shakey_Graves/If_Not_for_You"
+      },
+      {
+        "claim": "Co-producer Chris Boosahda brought his gear to Rose-Garcia's house and turned the space into a big, open studio to record the album.",
+        "source": "https://www.shakeygraves.com/music/and-the-war-came"
+      },
+      {
+        "claim": "Rose-Garcia says he and Boosahda turned his living room into a recording studio, which they nicknamed \"MUSIC HOUSE\". Boosahda later moved to Austin.",
+        "source": "https://www.shakeygraves.com/music/and-the-war-came-10th-anniversary"
+      },
+      {
+        "claim": "Rose-Garcia describes the album's sequence this way: \"If Not For You\" is the horrible horribleness of dealing with all your baggage. It is followed by \"Call It Heaven\", the happy-sad letting go.",
+        "source": "https://elevenpdx.com/features/cover-features/shakey-graves/"
+      },
+      {
+        "claim": "Rose-Garcia describes the album as the story of becoming domesticated, becoming a pair, losing that, and reconciling with the loss and gain of love.",
+        "source": "https://shakey-graves.bandcamp.com/album/and-the-war-came"
+      },
+      {
+        "claim": "Shakey Graves is the stage name of Alejandro Rose-Garcia, an Austin, Texas musician and actor. His 2011 self-released debut Roll the Bones was built around guitar and a kick drum made from an old suitcase.",
+        "source": "https://en.wikipedia.org/wiki/Shakey_Graves"
+      }
+    ],
+    "lineage": "The song sits in Austin's folk, Americana and alt-country scene. It grew out of a one-man-band blues and folk sound (guitar plus suitcase kick drum) and was expanded into a fuller band-and-studio record.",
+    "genres": [
+      "folk",
+      "alt-country",
+      "indie rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Music House (Rose-Garcia's converted living-room studio)",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "United States",
+        "source": "https://www.shakeygraves.com/music/and-the-war-came-10th-anniversary"
+      }
+    ]
+  },
+  "draft": "The trick of **If Not For You** is in that title phrase. It usually means gratitude, the line you say to the person who saved you. Shakey Graves sets it up that way, then turns it inside out. In the chorus, the narrator imagines a world where the lights all say stop and the oceans drop, and still they'd \"always feel so on top,\" if not for you. That's blame dressed up as a love song. A few lines later, time passes, the oceans rise, and the real confession arrives: \"And i always felt so hypnotized and not by you.\" Then the last three words repeat over and over. They don't build to a resolution. They sound like someone trying to make it true by saying it enough.\n\nRose-Garcia has called this song \"the horrible horribleness of dealing with all your baggage.\" On *And The War Came*, a record he describes as becoming a pair, losing that, and reconciling with the loss and gain of love, it's the low point before \"Call It Heaven\" offers some happy-sad letting go. You can hear why it sits there. The verses ramble like late-night talk, half invitation and half dare: \"If you come around i hope you stay the whole damn night,\" bring friends, bring foes, tell some jokes. It's generous and lonely at once. Then comes a flash of self-knowledge the narrator can't act on. If you're anything like me, it \"never seems like a good idea.\"\n\nThe arrangement acts out that push and pull. Heavily fuzzed electric guitars hit hard and loud, then cut away almost completely. What's left is a muted guitar, a pulsing bass, a kick drum, and a single voice. The voice is dry and raspy and close-mic'd, conversational, with almost no reverb around it. Then the distorted band crashes back in. That bare stretch with the thumping kick recalls where Shakey Graves started, the Austin one-man act of guitar and a suitcase kick drum. Here it's blown up into a full band. Rose-Garcia and co-producer Chris Boosahda cut the album in a living room they turned into a studio and nicknamed \"MUSIC HOUSE.\" That homemade closeness fits a song where the quiet parts feel like they happen across a kitchen table.\n\nThe song doesn't decide who's at fault. The pride and the hurt stay tangled, and the louder the guitars get, the less convincing the denial sounds.\n\nIt sticks because you recognize the move, insisting it was never about them, and you can hear in every repetition how much it still is.",
+  "factCheck": [
+    {
+      "claim": "Lyric quote: \"always feel so on top\"",
+      "verdict": "removed",
+      "note": "Text matches the lyric (\"I'd always feel so on top\"), but the review had four lyric quotes against a limit of three. Turned into a paraphrase."
+    },
+    {
+      "claim": "Lyric quote: \"And i always felt so hypnotized and not by you\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Lyric quote: \"If you come around i hope you stay the whole damn night\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Lyric quote: \"never seems like a good idea\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics."
+    },
+    {
+      "claim": "The lights-say-stop and oceans-drop image comes in \"the chorus\"",
+      "verdict": "corrected",
+      "note": "The lyrics don't label a chorus. Reworded to a neutral placement."
+    },
+    {
+      "claim": "The last three words repeat over and over",
+      "verdict": "corrected",
+      "note": "The repeated phrase is \"And not by you\" (four words, repeated six times). Reworded."
+    },
+    {
+      "claim": "Rose-Garcia called the song \"the horrible horribleness of dealing with all your baggage\"; it is followed by \"Call It Heaven\", the happy-sad letting go",
+      "verdict": "supported",
+      "note": "Matches the researched interview facts. \"Low point\" is the critic's interpretation."
+    },
+    {
+      "claim": "Rose-Garcia describes the album as becoming a pair, losing that, and reconciling with the loss and gain of love",
+      "verdict": "supported",
+      "note": "Matches the Bandcamp description."
+    },
+    {
+      "claim": "Heavily fuzzed electric guitars hit loud, then cut away almost completely",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "What's left is a muted guitar, a pulsing bass, a kick drum, and a single voice",
+      "verdict": "corrected",
+      "note": "Muted guitar (passes 1 and 3), kick pulse (passes 2 and 3), bass (all three) and a single voice are supported. \"Pulsing\" bass isn't clearly shared, so it was softened."
+    },
+    {
+      "claim": "Voice is dry, raspy, close-mic'd, conversational, with almost no reverb",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Then the distorted band crashes back in",
+      "verdict": "supported",
+      "note": "All three passes describe a dynamic return of the distorted full band. Kept without any position in the song."
+    },
+    {
+      "claim": "Bare stretch with the thumping kick recalls Shakey Graves' start as an Austin one-man act of guitar and suitcase kick drum",
+      "verdict": "supported",
+      "note": "Matches the Wikipedia and lineage facts. \"Thumping\" changed to \"pulsing\"."
+    },
+    {
+      "claim": "Here it's blown up into a full band",
+      "verdict": "supported",
+      "note": "Matches the lineage note about expansion into a band-and-studio record."
+    },
+    {
+      "claim": "Rose-Garcia and co-producer Chris Boosahda cut the album in a living room turned studio nicknamed \"MUSIC HOUSE\"",
+      "verdict": "supported",
+      "note": "Matches the 10th anniversary page."
+    },
+    {
+      "claim": "Rose-Garcia named without introduction",
+      "verdict": "corrected",
+      "note": "Tied explicitly to Shakey Graves on first mention."
+    },
+    {
+      "claim": "Interpretive readings: title phrase usually means gratitude; blame dressed as a love song; denial grows less convincing; kitchen-table intimacy",
+      "verdict": "supported",
+      "note": "Interpretation resting on the lyrics and supported sound facts."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.3554,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005463,
+        "detail": "889 in / 1279 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00527925,
+        "detail": "889 in / 1230 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00545175,
+        "detail": "889 in / 1276 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.230832,
+        "detail": "86036 in / 1876 out / 4 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.056324,
+        "detail": "3931 in / 2030 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.052094,
+        "detail": "5032 in / 4203 out"
+      }
+    ]
+  }
+}

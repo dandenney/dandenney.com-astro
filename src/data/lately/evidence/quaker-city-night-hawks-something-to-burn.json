@@ -1,0 +1,209 @@
+{
+  "spotifyId": "0glLzCndjir1JUV46QXmJI",
+  "reviewedAt": "2026-12-04T01:28:03.164Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/26818210"
+  },
+  "listening": "Pass 1:\n**Instruments & Groove:**\n- Mid-tempo, syncopated blues-rock groove (approx. 95–100 BPM).\n- Electric bass plays a prominent, melodic, syncopated riff with slides, locked tightly to the kick drum.\n- Drum kit provides a steady backbeat with a crisp snare, closed hi-hat, and light crash accents.\n- Electric guitars deliver clean-to-mildly overdriven rhythmic chops and occasional bluesy fill licks.\n\n**Vocals:**\n- Opens with sustained, stacked wordless vocal harmonies (\"Oh\").\n- Lead vocal is raspy, slightly gritty, and delivered in a rhythmic, spoken-sung style in the mid-register.\n- Refrain lines feature tight, parallel multitrack vocal harmonies doubling the main phrase.\n- Final phrase drops down to solo lead vocal with minimal harmony before an instrumental hit.\n\n**Production & Arrangement:**\n- Warm, polished modern retro-rock production. Clean stereo separation with a punchy, upfront bass response and controlled room reverb on drums and vocals.\n- Begins mid-groove with wordless vocal pads over bass and drums, transitions into the lyrical refrain featuring full vocal harmonies, then moves into a lead vocal line over continuing rhythm section drive.\n\nPass 2:\n**Tempo and Groove:**  \nMid-tempo, steady blues-rock groove driven by a syncopated, pocketed rhythm section.\n\n**Instrumentation:**  \n- **Drums:** Punchy snare on the backbeat, round kick drum locked with bass, and steady, slightly open hi-hat patterns.  \n- **Bass:** Deep, resonant electric bass playing a melodically active, walking groove.  \n- **Electric Guitars:** Overdriven rhythm guitar providing steady chordal comping; auxiliary electric guitar providing bluesy fills and accents.  \n- **Keys:** Low-profile sustained organ or synthesizer pads filling out the midrange.\n\n**Vocals:**  \n- **Character/Delivery:** Lead vocal has a raspy, gravelly, dry timbre with a rhythmically accented, talk-singing delivery.  \n- **Harmonies:** Begins with wordless mid-register group chanting; backing vocals later provide unison doubling and low-register harmony support on lyrical refrains.\n\n**Production:**  \nWarm, vintage-leaning production with moderate saturation. Instruments occupy distinct frequency bands with modest room reverb on drums and vocals, yielding a cohesive, mid-heavy texture.\n\n**Arrangement:**  \nOpens with the wordless vocal hook over full rhythm section; transitions into a verse/chorus section where the lead vocal enters with call-and-response or layered backing vocals over an uninterrupted groove.\n\nPass 3:\n**Instruments & Groove**  \n- Drum kit playing a steady, unhurried mid-tempo backbeat with tight snare on beats two and four, closed hi-hat, and grounding kick drum.  \n- Electric bass guitar locked tightly to the kick, providing a repetitive, rooted rhythmic pulse.  \n- Clean to slightly overdriven electric guitar chugging syncopated rhythm chords in a blues-rock pocket.  \n\n**Vocals**  \n- Intro features multi-tracked high-register, wordless backing vocal refrains (\"ooh\").  \n- Lead vocal enters with a raspy, full-chested, bluesy timbre delivered in a direct, conversational yet gritty manner.  \n- Backing vocals provide close-harmony reinforcement and doubling on lyrical refrains (\"Don't be afraid to make a couple wrong turns\").  \n\n**Production & Texture**  \n- Warm, earthy, and organic mix with vintage analog characteristics.  \n- Moderate room ambience on drums and lead vocal; dry, up-front rhythm section.  \n- Balanced, uncompressed dynamic feel with raw, live-band presence.  \n\n**Arrangement**  \n- Opens with established bass-drum groove and high vocal hums.  \n- Lead vocal enters alongside harmonized vocal doubles over the ongoing rhythmic vamp, concluding with a sustained held vocal note as the groove continues unchanged.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Something to Burn\" is track 4 on El Astronauta, released May 20, 2016 on Lightning Rod Records, and runs 3:09.",
+        "source": "https://www.shazam.com/en-us/song/1093993884/something-to-burn"
+      },
+      {
+        "claim": "Sam Anderson is credited as the songwriter of \"Something to Burn\". YouTube's label-supplied metadata lists Thick Side as the music publisher.",
+        "source": "https://m.youtube.com/watch?v=puGfD3Wsf30"
+      },
+      {
+        "claim": "Beau Bedford is credited on El Astronauta as producer, engineer and recording engineer, and also played organ and piano. Pete Lyman mastered it at Infrasonic Sound.",
+        "source": "https://www.discogs.com/release/8555815-Quaker-City-Night-Hawks-El-Astronauta"
+      },
+      {
+        "claim": "Discogs lists the El Astronauta credits as David Matsler (lead guitar, vocals), Sam Anderson (vocals, rhythm guitar), Patrick Adams (bass, backing vocals), Andrew Skates (organ, piano) and Matt Mabe (drums), with Taylor Lumby on backing vocals. Fort Worth Weekly names Aaron Haynes as the band's drummer, so the drummer credit is inconsistent between sources.",
+        "source": "https://www.discogs.com/release/8555815-Quaker-City-Night-Hawks-El-Astronauta"
+      },
+      {
+        "claim": "About half of El Astronauta consists of rerecorded songs from the band's earlier Anahuac sessions. The album was tracked song-by-song with Beau Bedford at Modern Electric Sound Recorders in Dallas and mixed by Jordan Richardson at Electric Barryland.",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      },
+      {
+        "claim": "In Fort Worth Weekly, bassist Pat Adams said the band had been more into the experience of recording in Anahuac than into how the songs were turning out.",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      },
+      {
+        "claim": "Lone Star Music Magazine's review says the Pink Floyd influence can be heard in the hot wind blowing through \"Something to Burn\".",
+        "source": "https://lonestarmusicmagazine.com/quaker-city-night-hawks-el-astronauta/"
+      },
+      {
+        "claim": "El Astronauta is a loose concept album about a shady character named Queso Blanco who lives in Mexico but works in space.",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      },
+      {
+        "claim": "Quaker City Night Hawks formed in Fort Worth, Texas, in 2009, when singer-songwriters Sam Anderson and David Matsler decided to start a rock band. The band took its name partly from Mark Twain's 1867 travel book The Innocents Abroad.",
+        "source": "https://music.apple.com/ca/artist/quaker-city-night-hawks/536022674"
+      },
+      {
+        "claim": "The band released its debut album, Torquila Torquila!, in 2012. Songs from it were used on season five of Sons of Anarchy. El Astronauta was their first release on Nashville's Lightning Rod Records.",
+        "source": "https://music.apple.com/ca/artist/quaker-city-night-hawks/536022674"
+      }
+    ],
+    "lineage": "The band plays old-school Texas Southern rock, rooted in greasy 1970s boogie and Texas blues (ZZ Top, Led Zeppelin, the Band) and shaded with Pink Floyd-style psychedelia.",
+    "genres": [
+      "southern rock",
+      "blues rock",
+      "psychedelic rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Modern Electric Sound Recorders",
+        "city": "Dallas",
+        "state": "Texas",
+        "country": "United States",
+        "source": "https://www.fwweekly.com/2016/04/06/just-weird-enough/"
+      }
+    ]
+  },
+  "draft": "The question comes three times in the first four lines, and it never gets an answer: \"Why can't I be the lover that you came here for?\" In **Something to Burn**, Sam Anderson's song for Quaker City Night Hawks, the narrator isn't accusing anyone. They're measuring themselves against someone who isn't in the room, the person the other one hoped to find, and coming up short. The next line drops whatever dignity was left. \"If you leave me now, you leave me laying 'cross the floor\" is a picture of a body, not a mood, and it's stated as plain fact.\n\nThen the song turns. The middle verse is counsel, close to a shrug: don't fear a few wrong turns, the old saying about smoke and fire, and then the line that names the song, \"we all got something to burn.\" It's generous and self-serving at once. The narrator who was just begging is now handing out permission, maybe offering themselves as the wrong turn worth taking. Need and swagger sit side by side, and the song doesn't pick one. When the refrain returns it stops on the floor line, the plea cut short and left lying there.\n\nThe band plays it as a loose strut. It's a mid-tempo blues-rock groove, the bass melodic and syncopated and locked to the kick drum, a crisp snare on the backbeat, guitars chopping lightly overdriven chords with bluesy licks dropped into the gaps. The lead vocal is raspy and half-spoken, more conversation than croon, and stacked wordless harmonies hang over the rhythm section. On the refrains, backing voices double the lead, so the pleading line gets sung by a small crowd. That makes it sound less like one person's weakness and more like a chant everybody knows the words to. Room reverb on the drums and vocals keeps the whole thing warm and close.\n\nQuaker City Night Hawks started in Fort Worth in 2009, when Anderson and David Matsler decided to form a rock band, and they come out of greasy '70s Texas boogie and blues, with ZZ Top and the Band in the bloodline. El Astronauta, tracked song by song with producer Beau Bedford at Modern Electric Sound Recorders in Dallas, shades that with psychedelia. Lone Star Music Magazine heard Pink Floyd's hot wind blowing through this track. Here the bend is subtle: the groove stays in the dirt while the harmonies drift above it.\n\nIt lets you beg and absolve yourself in the same breath, and the refrain sticks because you've been on that floor too.\n\n<genres>southern rock, blues rock, texas rock</genres>",
+  "factCheck": [
+    {
+      "claim": "The refrain question comes three times in the first four lines",
+      "verdict": "supported",
+      "note": "Lines 1, 2 and 4 of the first stanza are the question, and line 3 is the floor line."
+    },
+    {
+      "claim": "Quote: \"Why can't I be the lover that you came here for?\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Sam Anderson wrote the song",
+      "verdict": "supported",
+      "note": "Anderson is credited as songwriter."
+    },
+    {
+      "claim": "Quote: \"If you leave me now, you leave me laying 'cross the floor\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "Quote: \"we all got something to burn\"",
+      "verdict": "supported",
+      "note": "Matches a fragment of the lyric line. The reading of the verse as counsel, a shrug and self-serving permission is interpretation."
+    },
+    {
+      "claim": "When the refrain returns it stops on the floor line, the plea cut short",
+      "verdict": "supported",
+      "note": "The final stanza in the lyrics ends on the floor line and omits the fourth question line."
+    },
+    {
+      "claim": "Mid-tempo blues-rock groove; bass melodic, syncopated and locked to the kick; crisp snare on the backbeat",
+      "verdict": "supported",
+      "note": "Agreed across the passes."
+    },
+    {
+      "claim": "Guitars chop lightly overdriven chords with bluesy licks dropped into the gaps",
+      "verdict": "supported",
+      "note": "Passes agree on clean-to-mildly overdriven rhythm guitar with bluesy fills. The wording 'into the gaps' was loosened to 'fills'."
+    },
+    {
+      "claim": "Lead vocal is raspy and half-spoken, conversational",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Stacked wordless harmonies over the rhythm section",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "On the refrains backing voices double the lead",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Room reverb on drums and vocals, warm",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Quaker City Night Hawks started in Fort Worth in 2009 when Anderson and David Matsler decided to form a rock band",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "Greasy '70s Texas boogie and blues, with ZZ Top and the Band in the bloodline",
+      "verdict": "supported",
+      "note": "Matches the lineage note."
+    },
+    {
+      "claim": "El Astronauta was tracked song by song with producer Beau Bedford at Modern Electric Sound Recorders in Dallas",
+      "verdict": "supported",
+      "note": "Matches Fort Worth Weekly and the Discogs credits."
+    },
+    {
+      "claim": "El Astronauta shades the band's roots with psychedelia",
+      "verdict": "corrected",
+      "note": "The psychedelic shading is attributed to the band's sound, not specifically to the album. Reworded."
+    },
+    {
+      "claim": "Lone Star Music Magazine heard Pink Floyd's hot wind blowing through this track",
+      "verdict": "corrected",
+      "note": "The review says the Pink Floyd influence can be heard in the hot wind blowing through the song. Reworded to match."
+    },
+    {
+      "claim": "The groove stays in the dirt while the harmonies drift above it",
+      "verdict": "supported",
+      "note": "Interpretation resting on supported sound details."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2194,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00259425,
+        "detail": "889 in / 514 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00323925,
+        "detail": "889 in / 686 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005418,
+        "detail": "889 in / 1267 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.08014,
+        "detail": "20320 in / 1950 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.076472,
+        "detail": "4258 in / 2972 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.051566,
+        "detail": "5408 in / 4075 out"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "spotifyId": "4RYTi6AJnzLu6qYtkjZGvZ",
+  "reviewedAt": "2026-12-04T01:46:02.608Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/742"
+  },
+  "listening": "Pass 1:\n- **Tempo and Groove**: Slow ballad tempo (around 65 BPM) in 4/4 time; loose, unhurried pulse with no drums or percussion.\n- **Instruments**: Steel-string acoustic guitar playing a continuous pattern of fingerpicking and light strumming. Low-frequency bass notes (bass guitar or synth pedal tone) sustain beneath chord changes. Faint ambient electric guitar swells appear subtly in the stereo background.\n- **Vocals**: Single lead voice with no backing harmonies. Starts on a sustained, belted high note, then drops down to a quiet, close-mic'd delivery marked by vocal fry and a raspy edge, increasing slightly in pitch and volume toward the end.\n- **Production**: Upfront, clear mix with clean separation. The acoustic guitar sounds natural and close. The vocal has noticeable hall/plate reverb on sustained notes, but remains dry and direct in lower-register passages.\n- **Arrangement**: Excerpt begins at a dynamic high point with a sustained vocal phrase, drops down to sparse acoustic guitar and quiet vocal, then slightly builds in vocal intensity without adding extra instrumentation.\n\nPass 2:\n- **Instrumentation:** Predominantly acoustic guitar, played with a repetitive fingerpicked arpeggio pattern and gentle rhythmic strums. A faint, low-level sustained pad or warm ambient reverb tail hums softly underneath. No bass or drums.\n- **Tempo & Groove:** Slow ballad tempo with an unhurried, gentle compound/triple-meter pulse (unsure if slow 4/4 or 6/8). The groove is completely open, pushed and pulled organically by the acoustic guitar without percussion.\n- **Vocals:** A single lead vocal with no audible backing harmonies. Voice character features a resonant mid-range with slight rasp, prominent vocal fry at phrase beginnings, twang, and steady vibrato on held notes. Delivery shifts between melismatic sustains and steady, talk-sung phrasing.\n- **Production:** Warm, sparse, and organic. The acoustic guitar sits close, clear, and relatively dry in the center-stereo space, while the vocal carries a noticeable hall reverb that creates room depth.\n- **Arrangement:** Begins with the resolution of an extended, melismatic vocal note, dropping immediately to solo acoustic guitar. The voice re-enters for a verse; the arrangement remains static and stripped-down throughout.\n\nPass 3:\n**Instruments & Groove**\n* Acoustic guitar: Steel-string, fingerpicked and lightly strummed, providing the sole steady harmonic pulse.\n* Pedal steel guitar: Delivers sustained, sliding background swells and high pitch bends.\n* Keys: Subtle, low-mix sustained warm pad (unsure whether organ or synth).\n* Drums, percussion, and bass guitar are absent throughout.\n* Tempo is slow, establishing a sparse, unhurried ballad feel dictated solely by the acoustic guitar.\n\n**Vocals**\n* Single lead vocal without harmonies. \n* Timbre has a pronounced regional twang, throat rasp on accented syllables, and vibrato on extended notes.\n* Begins with a sustained, high-register held note, then drops into a lower, conversational, rhythmic delivery.\n\n**Production & Arrangement**\n* Production is polished, warm, and intimate. \n* The lead vocal is close-mic’d and dry up front, layered with a medium-decay plate or hall reverb. \n* Pedal steel sits wider in the stereo field with heavy reverberation.\n* Arrangement starts on an extended vocal peak over guitar and steel, strips down immediately to just acoustic guitar and voice, and gradually reintroduces pedal steel swells as the phrase continues.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "\"Hell of a Year\" was written by Parker McCollum.",
+        "source": "https://www.shazam.com/song/1658546956/hell-of-a-year?tab=lyrics"
+      },
+      {
+        "claim": "McCollum wrote the song in a Whataburger parking lot at 3 a.m. It was the last song he wrote for the album, at the end of a six-week writing stretch he described as emotionally the lowest point of that period.",
+        "source": "https://www.beaumontenterprise.com/news/article/Conroe-native-keeps-music-real-honest-13906342.php"
+      },
+      {
+        "claim": "The line \"I had a hell of a year\" was originally the first line of \"I Can't Breathe\", so McCollum changed that line.",
+        "source": "https://www.beaumontenterprise.com/news/article/Conroe-native-keeps-music-real-honest-13906342.php"
+      },
+      {
+        "claim": "The Probably Wrong songs centered on the breakup of a two-year relationship that McCollum blamed on himself for choosing music and the road over her.",
+        "source": "https://www.beaumontenterprise.com/news/article/Conroe-native-keeps-music-real-honest-13906342.php"
+      },
+      {
+        "claim": "A key line from \"Hell of a Year\" gives the album Probably Wrong its title.",
+        "source": "https://starsscholarship.org/artistbio/"
+      },
+      {
+        "claim": "Probably Wrong was produced by Grammy-winning Texas musician Lloyd Maines, who co-produced with McCollum. Maines played steel guitar, dobro, mandolin, baritone guitar and acoustic guitar on the album.",
+        "source": "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+      },
+      {
+        "claim": "The Probably Wrong sessions were recorded at Cedar Creek Studio in Austin, Texas. Discogs credits John Silva as recording engineer.",
+        "source": "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+      },
+      {
+        "claim": "McCollum said he went into Cedar Creek Studio on Valentine's Day (February 2017) with his gear, a stack of songs and Lloyd Maines at the helm.",
+        "source": "https://randysrecords.com/UPC/859723317335"
+      },
+      {
+        "claim": "The full album added two previously unreleased tracks, \"Hell of a Year\" and \"Learn to Fly\", to the songs from the Session One and Session Two EPs. \"Hell of a Year\" is the closing track.",
+        "source": "https://randysrecords.com/UPC/859723317335"
+      },
+      {
+        "claim": "\"Hell of a Year\" was released as a single on December 1, 2017, and later earned an RIAA Gold certification.",
+        "source": "https://en.wikipedia.org/wiki/Parker_McCollum_discography"
+      },
+      {
+        "claim": "McCollum was born in Conroe, Texas, and is based in Austin. His earlier albums were released independently, and his major-label debut, Gold Chain Cowboy, followed in 2021.",
+        "source": "https://en.wikipedia.org/wiki/Parker_McCollum"
+      }
+    ],
+    "lineage": "The song sits in the Texas country / Americana singer-songwriter tradition. It was cut in Austin with Lloyd Maines, a veteran Texas producer and steel player, before McCollum moved to the Nashville major-label sound.",
+    "genres": [
+      "texas country",
+      "country",
+      "americana"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Cedar Creek Studio",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "USA",
+        "source": "https://www.discogs.com/release/15801277-Parker-McCollum-Probably-Wrong"
+      }
+    ]
+  },
+  "draft": "**Hell of a Year** turns on a hedge. \"I could've been right / Was probably wrong,\" Parker McCollum sings, and the second line refuses to commit even to its own guilt. It's the sound of someone who knows the answer and still can't quite say it out loud. That half-step back from a full confession gave the album its title, and it's the emotional key to the whole record.\n\nThe songs on *Probably Wrong* circle a two-year relationship that ended, and McCollum blamed himself for it: he chose music and the road over her. This one he wrote last, at 3 a.m. in a Whataburger parking lot, at the end of a six-week writing stretch he called the lowest point of that time. You can hear the hour in it. The verses are short, blunt and tired. \"I swore that I'd never leave again, and I lied\" doesn't dress the lie up. The third verse is the most honest picture of a relationship going sour, two people numbing out in different ways, one smoking, the other drinking, and then the line that hurts most: \"I love this home but now I hate this house.\" The place is the same. What it holds has changed. He still loves the life they built and can't stand being inside it, and the song leaves both feelings standing.\n\nPride and regret sit next to each other the whole way. \"Who I was ain't who I was gonna be\" can read as a man who outgrew the relationship, or as one who failed to become who he promised. McCollum doesn't pick. The refrain does the rest, repeated until \"hell of a year\" stops sounding like a figure of speech and starts sounding like a person trying to sum up something too big to sum up.\n\nThe sound stays out of the way. There are no drums, just steel-string acoustic guitar, fingerpicked and lightly strummed at a slow ballad pace, with a warm pad and faint swells sitting low underneath. McCollum's voice carries it: a twangy, raspy lead with no harmonies to soften it. He lets held high notes ring out with vibrato and a wash of reverb, then drops to a close, dry, almost spoken register with a catch of vocal fry at the start of phrases. That drop matters. The big note sounds like the feeling, and the quiet talk after it sounds like the man explaining himself.\n\nIt was cut at Cedar Creek Studio in Austin with Lloyd Maines, the veteran Texas producer and steel player, who co-produced with McCollum. That sets it squarely in the Texas singer-songwriter tradition of saying the hard thing plainly over very little, before McCollum's later turn toward the Nashville major-label sound. As the album's closer, it works as a final accounting.\n\nIt sticks because it gives you a way to admit fault without fully surrendering, and you know that \"probably\" is the most human word in the song.",
+  "factCheck": [
+    {
+      "claim": "\"I could've been right / Was probably wrong\" lyric quote",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "The line gave the album Probably Wrong its title",
+      "verdict": "supported",
+      "note": "A key line from the song gives the album its title."
+    },
+    {
+      "claim": "Album circles a two-year relationship that ended; McCollum blamed himself for choosing music and the road",
+      "verdict": "supported",
+      "note": "Matches the Beaumont Enterprise item."
+    },
+    {
+      "claim": "Written last, at 3 a.m. in a Whataburger parking lot, at the end of a six-week stretch he called the lowest point",
+      "verdict": "supported",
+      "note": "Matches the researched facts."
+    },
+    {
+      "claim": "\"I swore that I'd never leave again, and I lied\" quote",
+      "verdict": "removed",
+      "note": "The quote was accurate. It was cut to keep the review within three quoted lines, and the idea is kept as a paraphrase."
+    },
+    {
+      "claim": "Third verse: one smoking, the other drinking",
+      "verdict": "supported",
+      "note": "\"I smoke you away, and then you drink 'til you drown.\""
+    },
+    {
+      "claim": "\"I love this home but now I hate this house.\"",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly."
+    },
+    {
+      "claim": "\"Who I was ain't who I was gonna be\" quote",
+      "verdict": "removed",
+      "note": "The quote was accurate. It was cut to stay within the three-line quote limit, and the reading is kept as a paraphrase."
+    },
+    {
+      "claim": "Refrain repeated",
+      "verdict": "supported",
+      "note": "\"It's been a hell of a year\" repeats throughout the lyrics."
+    },
+    {
+      "claim": "No drums; steel-string acoustic, fingerpicked and lightly strummed; slow ballad pace",
+      "verdict": "supported",
+      "note": "All three passes agree."
+    },
+    {
+      "claim": "Warm pad and faint swells low underneath",
+      "verdict": "supported",
+      "note": "A pad is noted in passes 2 and 3, and swells in passes 1 and 3."
+    },
+    {
+      "claim": "Twangy, raspy lead, no harmonies",
+      "verdict": "supported",
+      "note": "Rasp and no harmonies in all three passes; twang in passes 2 and 3."
+    },
+    {
+      "claim": "Held high notes with vibrato and reverb, then a close, dry, almost spoken register",
+      "verdict": "supported",
+      "note": "Backed by at least two passes each."
+    },
+    {
+      "claim": "Vocal fry at the start of phrases",
+      "verdict": "corrected",
+      "note": "Vocal fry is supported by two passes, but \"at the start of phrases\" appears in only one. The placement was dropped."
+    },
+    {
+      "claim": "Cut at Cedar Creek Studio in Austin with Lloyd Maines, who co-produced with McCollum",
+      "verdict": "corrected",
+      "note": "The sources tie Cedar Creek to the album sessions, not this track specifically. Reworded to refer to the album, while keeping the Austin and Maines link from the lineage note."
+    },
+    {
+      "claim": "Maines is a veteran Texas producer and steel player",
+      "verdict": "supported",
+      "note": "From the lineage note and Discogs."
+    },
+    {
+      "claim": "Later turn toward the Nashville major-label sound",
+      "verdict": "supported",
+      "note": "Lineage note; major-label debut in 2021."
+    },
+    {
+      "claim": "Album closer",
+      "verdict": "supported",
+      "note": "It is the closing track."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2707,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.005133,
+        "detail": "889 in / 1191 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.006018,
+        "detail": "889 in / 1427 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00578175,
+        "detail": "889 in / 1364 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.146706,
+        "detail": "50928 in / 1485 out / 3 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.052208,
+        "detail": "4142 in / 1782 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.054874,
+        "detail": "5337 in / 4420 out"
+      }
+    ]
+  }
+}
