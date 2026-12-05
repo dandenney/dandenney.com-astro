@@ -10,6 +10,55 @@ export interface LibraryLink {
 
 export const libraryLinks: LibraryLink[] = [
   {
+    title: "Commitment issues (app edition)",
+    url: "https://www.bensbites.com/p/commitment-issues-app-edition?utm_source=chatgpt.com",
+    description: "It’s not me, it’s you",
+    created: "2026-12-05",
+    kind: "read",
+  },
+  {
+    title: "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+    url: "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/?utm_source=chatgpt.com",
+    description: "Thariq Shihipar explores how AI can make software cheap to create while leaving time to perfect the details. He shares examples from a fighting game and a Mac Dock, and discusses coding agents, design, and personal…",
+    created: "2026-12-05",
+    kind: "read",
+  },
+  {
+    title: "Introducing Claude Ship",
+    url: "https://claude.com/resources/articles/introducing-claude-ship?utm_source=chatgpt.com",
+    description: "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+    created: "2026-12-05",
+    kind: "read",
+  },
+  {
+    title: "Whose time?",
+    url: "https://aworkinglibrary.com/writing/whose-time?utm_source=chatgpt.com",
+    description: "Morris warns that cheap, efficient production can make work more burdensome, not easier. The author connects this to AI tools that promise to save time. They ask whether workers benefit from that time—or whether it is…",
+    created: "2026-12-05",
+    kind: "read",
+  },
+  {
+    title: "The new set of problems for engineers to solve",
+    url: "https://x.com/katelyn_lesse/status/2114542280535318557/?a=FdKkvkuSqM_6vVgQiP4&s=12&rw_tt_thread=True",
+    description: "AI agents could help solve major problems, but they need better systems to work safely and reliably. Engineers must improve infrastructure, permissions, security, and monitoring. Solving these challenges makes this an…",
+    created: "2026-12-05",
+    kind: "read",
+  },
+  {
+    title: "Why AI Infrastructure must evolve for Agent Experience — Akshat Bubna, Modal CTO",
+    url: "https://www.latent.space/p/modal2026?utm_source=post-email-title&publication_id=1084089&post_id=205716015&utm_campaign=email-post-title&isFreemail=false&r=4zz1q&triedRedirect=true&utm_medium=email",
+    description: "The text does not provide meaningful information beyond repeated affirmations. It suggests a need for AI infrastructure to improve agent experiences. No specific details or insights are given.",
+    created: "2026-11-27",
+    kind: "read",
+  },
+  {
+    title: "Graphics and 3D",
+    url: "https://github.com/luruke/browser-2027?utm_source=chatgpt.com",
+    description: "Same rules: a non-exhaustive list of less-known features implemented in browsers today. It isn't intended for a technical audience; it wants to be an \"I didn't know we could do that in a browser!",
+    created: "2026-11-27",
+    kind: "read",
+  },
+  {
     title: "Tomjohnville",
     url: "https://www.tomjohn.design/content/tomjohnville?ref=sidebar",
     description: "Tomjohnville began as a simple portfolio redesign and grew into an interactive 3D town. The creator tested many ideas, then refined the game with characters, projects, dialogue, multiplayer, and hidden surprises. This…",
