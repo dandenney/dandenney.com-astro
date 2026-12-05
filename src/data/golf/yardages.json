@@ -1,7 +1,7 @@
 {
   "format": "stock-yardage",
   "version": 1,
-  "exportedAt": "2026-11-25T01:08:52.933Z",
+  "exportedAt": "2026-12-05T16:06:28.942Z",
   "goodShots": 5,
   "players": [
     {
@@ -21,25 +21,25 @@
               "n": 4
             },
             "ground": {
-              "low": 98,
-              "typical": 116,
-              "high": 141,
+              "low": 122,
+              "typical": 135,
+              "high": 142,
               "n": 5
             }
           },
           "total": {
             "ground": {
-              "low": 139,
-              "typical": 157,
-              "high": 165,
+              "low": 149,
+              "typical": 162,
+              "high": 175,
               "n": 5
             }
           },
           "venues": {
             "golftec": {
-              "low": 98,
-              "typical": 129,
-              "high": 147,
+              "low": 122,
+              "typical": 135,
+              "high": 142,
               "n": 5
             },
             "topgolf": {
@@ -134,14 +134,27 @@
               "n": 3
             },
             "ground": {
-              "low": 58,
-              "typical": 79,
-              "high": 104,
+              "low": 111,
+              "typical": 122,
+              "high": 134,
               "n": 5
             }
           },
-          "total": {},
+          "total": {
+            "ground": {
+              "low": 116,
+              "typical": 129,
+              "high": 141,
+              "n": 5
+            }
+          },
           "venues": {
+            "golftec": {
+              "low": 111,
+              "typical": 122,
+              "high": 134,
+              "n": 5
+            },
             "topgolf": {
               "low": 74,
               "typical": 96,
