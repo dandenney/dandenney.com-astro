@@ -1,0 +1,100 @@
+---
+/**
+ * Green rate and solid-contact rate per session for one club, 0 to 100%.
+ * Sessions are evenly spaced (it's a practice log, not a calendar). Works
+ * at one session: dots, no line, and a note that the line starts next time.
+ */
+import { fmtDateShort } from '@/data/golf/utils';
+
+export interface RatePoint {
+	date: string;
+	href: string;
+	green: number;
+	solid: number;
+}
+
+interface Props {
+	points: RatePoint[];
+	/** sparkline: no axes or labels */
+	mini?: boolean;
+	label: string;
+	class?: string;
+}
+
+const { points, mini = false, label, class: className } = Astro.props;
+const W = mini ? 120 : 1100;
+const H = mini ? 36 : 240;
+const PAD = mini ? { top: 4, right: 4, bottom: 4, left: 4 } : { top: 16, right: 16, bottom: 30, left: 40 };
+const n = points.length;
+const x = (i: number) => (n <= 1 ? (PAD.left + W - PAD.right) / 2 : PAD.left + (i / (n - 1)) * (W - PAD.left - PAD.right));
+const y = (pct: number) => PAD.top + (1 - pct / 100) * (H - PAD.top - PAD.bottom);
+const line = (key: 'green' | 'solid') => points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(p[key]).toFixed(1)}`).join(' ');
+const grid = [0, 25, 50, 75, 100];
+---
+
+<svg class:list={['rt', { 'is-mini': mini }, className]} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label}>
+	{!mini && grid.map((g) => (
+		<g class="rt-grid">
+			<line x1={PAD.left} x2={W - PAD.right} y1={y(g)} y2={y(g)} />
+			<text x={PAD.left - 8} y={y(g) + 3} text-anchor="end">{g}%</text>
+		</g>
+	))}
+	{n > 1 && <path class="rt-line is-solid" d={line('solid')} />}
+	{n > 1 && <path class="rt-line is-green" d={line('green')} />}
+	{points.map((p, i) => {
+		const Wrap = mini ? 'g' : 'a';
+		return (
+		<Wrap href={mini ? undefined : p.href}>
+			<circle class="rt-dot is-solid" cx={x(i)} cy={y(p.solid)} r={mini ? 2 : 4}>
+				<title>{`${fmtDateShort(p.date)}: ${p.solid}% solid`}</title>
+			</circle>
+			<circle class="rt-dot is-green" cx={x(i)} cy={y(p.green)} r={mini ? 2.5 : 5}>
+				<title>{`${fmtDateShort(p.date)}: ${p.green}% green`}</title>
+			</circle>
+			{!mini && <text class="rt-x" x={x(i)} y={H - 10} text-anchor="middle">{fmtDateShort(p.date)}</text>}
+		</Wrap>
+		);
+	})}
+</svg>
+
+<style>
+	.rt {
+		display: block;
+		width: 100%;
+		height: auto;
+		font-family: var(--gf-mono);
+	}
+	.rt-grid line {
+		stroke: var(--gf-line-soft);
+	}
+	.rt-grid text,
+	.rt-x {
+		font-size: 9px;
+		fill: var(--gf-mute);
+		letter-spacing: 0.04em;
+	}
+	.rt-line {
+		fill: none;
+		stroke-width: 2;
+		stroke-linejoin: round;
+	}
+	.rt.is-mini .rt-line {
+		stroke-width: 1.5;
+	}
+	.rt-line.is-green {
+		stroke: var(--gf-tracer);
+	}
+	.rt-line.is-solid {
+		stroke: var(--gf-dim);
+		stroke-dasharray: 4 4;
+	}
+	.rt-dot.is-green {
+		fill: var(--gf-tracer);
+		filter: drop-shadow(0 0 4px var(--gf-tracer-soft));
+	}
+	.rt-dot.is-solid {
+		fill: var(--gf-bay);
+		stroke: var(--gf-dim);
+		stroke-width: 1.5;
+	}
+</style>

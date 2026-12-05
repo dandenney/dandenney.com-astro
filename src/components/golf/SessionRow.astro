@@ -9,6 +9,9 @@ import { SESSION_KIND_LABEL, ROUND_FORMAT_LABEL, assessmentHref, fmtDateStamp, f
 import ClubTable from '@/components/golf/ClubTable.astro';
 import MetricReadout from '@/components/golf/MetricReadout.astro';
 import ShotHighlights from '@/components/golf/ShotHighlights.astro';
+import BucketBar from '@/components/golf/BucketBar.astro';
+import { CLUB_SHORT } from '@/data/golf/types';
+import { getSessionShotReport, sessionPostHref } from '@/data/golf/shotLog';
 
 interface Props {
 	item: Session | Round;
@@ -44,6 +47,7 @@ const round = !isSession ? (item as Round) : undefined;
 const session = isSession ? (item as Session) : undefined;
 const tp = round ? roundToPar(round) : undefined;
 const kindFilter = isSession ? (item as Session).kind : 'round';
+const shotReport = session ? getSessionShotReport(session) : undefined;
 const clubsFilter = isSession ? (item as Session).clubs.map((c) => c.club).join(' ') : '';
 ---
 
@@ -83,7 +87,20 @@ const clubsFilter = isSession ? (item as Session).clubs.map((c) => c.club).join(
 			{session?.assessmentId && <a class="gf-tag ses-venue-link is-eval" href={assessmentHref(session.assessmentId)}>Game evaluation &rarr;</a>}
 		</div>
 
-		{session && (
+		{shotReport && session && (
+			<div class="ses-shots">
+				{shotReport.clubs.map((c) => (
+					<div class="ses-shot-club">
+						<span class="gf-mono ses-shot-short">{CLUB_SHORT[c.club]}</span>
+						<BucketBar buckets={c.buckets} n={c.n} compact />
+						<span class="gf-mono ses-shot-green">{c.green}/{c.n} green</span>
+					</div>
+				))}
+				<a class="gf-btn ses-read" href={sessionPostHref(session)}>Read the session &rarr;</a>
+			</div>
+		)}
+
+		{session && !shotReport && (
 			session.clubs.length > 0 ? (
 				<ClubTable clubs={session.clubs} prFlags={prFlags} />
 			) : (
@@ -270,6 +287,32 @@ const clubsFilter = isSession ? (item as Session).clubs.map((c) => c.club).join(
 	.ses-hole-n {
 		font-size: 0.58rem;
 		color: var(--gf-mute);
+	}
+	.ses-shots {
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+		max-width: 34rem;
+	}
+	.ses-shot-club {
+		display: grid;
+		grid-template-columns: 2.25rem 1fr 6.5rem;
+		align-items: center;
+		gap: 1rem;
+	}
+	.ses-shot-short {
+		font-size: 0.7rem;
+		letter-spacing: 0.12em;
+		color: var(--gf-tracer);
+	}
+	.ses-shot-green {
+		font-size: 0.72rem;
+		color: var(--gf-ink-soft);
+		text-align: right;
+	}
+	.ses-read {
+		align-self: flex-start;
+		margin-top: 0.4rem;
 	}
 	.ses-take {
 		font-size: 1rem;

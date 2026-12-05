@@ -10,6 +10,8 @@ derived at build time in `src/data/golf/utils.ts`.
 - `/add-golf-session <free text>` logs a practice session, flags PRs, type
   checks, commits, and pushes.
 - `/add-round <free text>` does the same for a scored round.
+- `/add-golf-shots <extractor csv> [club splits] [notes]` imports every shot
+  of a SkyTrak session and publishes a session post. Rules in `SHOT-DATA.md`.
 
 ## Files
 

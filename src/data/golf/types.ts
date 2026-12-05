@@ -188,6 +188,12 @@ export interface Session {
   takeaway?: string;
   /** -> assessments.ts entry produced during this session */
   assessmentId?: number;
+  /**
+   * -> src/data/golf/shots/<file>, the SkyTrak CSV for every shot. When set,
+   * the CSV is the source of truth: leave `clubs` empty, it is derived. The
+   * session also gets a post at /golf/sessions/<date>. See docs/golf/SHOT-DATA.md
+   */
+  shotFile?: string;
   aiGenerated?: boolean;
 }
 

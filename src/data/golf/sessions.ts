@@ -280,18 +280,8 @@ export const sessions: Session[] = [
     date: "2026-12-04",
     venueSlug: "golftec-nashville-west",
     kind: "practice",
-    focus: "9-iron and 6-iron in Stock Yardage",
-    clubs: [
-      {
-        club: "9i",
-        longest: 141,
-        note: "Best total of nine good shots logged in Stock Yardage. Carry ran 111 to 134 and total 116 to 141. Only good shots were logged, so no session averages.",
-      },
-      {
-        club: "6i",
-        longest: 175,
-        note: "Best total of six good shots logged in Stock Yardage. Carry ran 116 to 142 and total 144 to 175. Only good shots were logged, so no session averages.",
-      },
-    ],
+    focus: "9-iron and 6-iron, every shot recorded",
+    shotFile: "2026-12-04-dan.csv",
+    clubs: [],
   },
 ];

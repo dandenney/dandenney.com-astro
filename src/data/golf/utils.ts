@@ -9,6 +9,7 @@ import { rounds } from "@/data/golf/rounds";
 import { bag } from "@/data/golf/bag";
 import { milestones } from "@/data/golf/milestones";
 import { assessments } from "@/data/golf/assessments";
+import { derivedClubMetrics, getSessionShotReport, sessionPostHref } from "@/data/golf/shotLog";
 import {
   CLUB_ORDER,
   CLUB_SHORT,
@@ -81,8 +82,11 @@ function byDate<T extends { date: string; id: number }>(a: T, b: T): number {
   return a.date.localeCompare(b.date) || a.id - b.id;
 }
 
+/** Shot-data sessions get their `clubs` derived from the CSV. */
+const hydrated: Session[] = sessions.map((s) => (s.shotFile ? { ...s, clubs: derivedClubMetrics(s) } : s));
+
 export function getSessions(player?: Player): Session[] {
-  return sessions.filter((s) => !player || s.player === player).sort(byDate);
+  return hydrated.filter((s) => !player || s.player === player).sort(byDate);
 }
 
 export function getRounds(player?: Player): Round[] {
@@ -151,7 +155,8 @@ export function roundToPar(r: Round): number | undefined {
 }
 
 export function sessionHref(id: number): string {
-  return `/golf/sessions#s-${id}`;
+  const s = sessions.find((x) => x.id === id);
+  return s?.shotFile ? sessionPostHref(s) : `/golf/sessions#s-${id}`;
 }
 
 export function roundHref(id: number): string {
@@ -223,6 +228,8 @@ export interface ActivityItem {
 }
 
 function sessionHeadline(s: Session): { value: string; unit: string } | undefined {
+  const shotReport = getSessionShotReport(s);
+  if (shotReport) return { value: `${shotReport.green}/${shotReport.n}`, unit: "on the green" };
   if (s.assessmentId) {
     const a = assessments.find((x) => x.id === s.assessmentId);
     if (a) return { value: fmtNum(Math.round(a.score)), unit: "game score" };

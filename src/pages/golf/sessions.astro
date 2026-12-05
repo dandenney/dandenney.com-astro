@@ -20,6 +20,10 @@ const prFlags = getSessionPRFlags(player);
 
 const items = [...sessions, ...rounds].sort((a, b) => b.date.localeCompare(a.date) || b.id - a.id);
 
+// Everything older than the first shot-data session sits under a divider.
+const firstShotDate = sessions.filter((s) => s.shotFile).map((s) => s.date).sort()[0];
+const dividerAt = firstShotDate ? items.findIndex((i) => i.date < firstShotDate) : -1;
+
 const venueSlugs = Array.from(new Set(items.map((i) => i.venueSlug)));
 const kinds = Array.from(new Set(sessions.map((s) => s.kind)));
 const clubs = CLUB_ORDER.filter((c) => sessions.some((s) => s.clubs.some((x) => x.club === c)));
@@ -65,13 +69,21 @@ const prCount = Array.from(prFlags.values()).reduce((n, set) => n + set.size, 0)
 			<span></span><span>Date</span><span>Venue</span><span>Kind</span><span>Headline</span><span>Note</span><span></span>
 		</div>
 		<div class="log" data-log>
-			{items.map((item) => (
+			{items.map((item, i) => (
+				<>
+				{i === dividerAt && (
+					<div class="era" data-era>
+						<span class="gf-label era-label">Before the shot data</span>
+						<span class="gf-mono era-note">hand-logged summaries and good shots only</span>
+					</div>
+				)}
 				<SessionRow
 					item={item}
 					venue={venueName(vmap, item.venueSlug)}
 					venueHref={venueHref(item.venueSlug)}
 					prFlags={'clubs' in item ? prFlags.get(item.id) : undefined}
 				/>
+				</>
 			))}
 			<p class="gf-empty log-none gf-mono" data-log-none hidden>&mdash; nothing matches &mdash;</p>
 		</div>
@@ -104,6 +116,8 @@ const prCount = Array.from(prFlags.values()).reduce((n, set) => n + set.size, 0)
 				if (ok) shown++;
 			});
 			if (count) count.textContent = `${shown} of ${rows.length}`;
+			const era = document.querySelector<HTMLElement>('[data-era]');
+			if (era) era.hidden = !!(venue || kind || club);
 			if (none) none.hidden = shown > 0;
 		};
 
@@ -199,6 +213,21 @@ const prCount = Array.from(prFlags.values()).reduce((n, set) => n + set.size, 0)
 	}
 	.log :global(details[hidden]) {
 		display: none;
+	}
+	.era {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.25rem 1rem;
+		padding: 2rem 0 0.75rem;
+		border-bottom: 1px solid var(--gf-line);
+	}
+	.era-label {
+		color: var(--gf-ink-soft);
+	}
+	.era-note {
+		font-size: 0.68rem;
+		color: var(--gf-mute);
 	}
 	.log-none {
 		margin-top: 1rem;

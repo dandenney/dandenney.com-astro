@@ -225,10 +225,27 @@ const golfVenues = defineCollection({
   }),
 });
 
+// Ball Flight session posts, one per shot-data session. File name is the
+// session date (YYYY-MM-DD) and becomes /golf/sessions/<date>.
+// The body is Claude's analysis of the shots; `bayNote` is Dan's own words.
+const golfSessions = defineCollection({
+  loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/golf-sessions" }),
+  schema: z.object({
+    title: z.string(),
+    // -> sessions.ts id; the session must have a shotFile
+    sessionId: z.number(),
+    summary: z.string(),
+    pubDate: z.coerce.date(),
+    bayNote: z.string().optional(),
+    aiGenerated: z.boolean().default(true),
+  }),
+});
+
 export const collections = {
   "artificially-intelligent": artificiallyIntelligent,
   blips,
   factory,
+  "golf-sessions": golfSessions,
   "golf-venues": golfVenues,
   "plus-ev": plusEv,
   posts,

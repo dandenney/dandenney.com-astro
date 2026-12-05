@@ -1,0 +1,362 @@
+---
+/**
+ * One club inside a session post: green count and where the rest went,
+ * the landing chart, what the solid shots did, the shape in words, the
+ * change since the last session with this club, and every shot.
+ */
+import BucketBar from '@/components/golf/BucketBar.astro';
+import LandingChart from '@/components/golf/LandingChart.astro';
+import ShotTable from '@/components/golf/ShotTable.astro';
+import { CLUB_LABEL, CLUB_SHORT } from '@/data/golf/types';
+import { LAUNCH_FLOOR, SOLID_SMASH, type ClubReport } from '@/data/golf/shots';
+import { clubHref } from '@/data/golf/shotLog';
+import { fmtDateShort, fmtNum } from '@/data/golf/utils';
+
+interface Props {
+	report: ClubReport;
+	previous?: { date: string; href: string; report: ClubReport };
+}
+
+const { report: r, previous } = Astro.props;
+const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
+const win = r.launchWindow;
+const launchVsWindow =
+	r.launch === undefined || !win
+		? undefined
+		: r.launch < win[0]
+			? `${fmtNum(win[0] - r.launch, 1)}° under`
+			: r.launch > win[1]
+				? `${fmtNum(r.launch - win[1], 1)}° over`
+				: 'inside';
+const side = (o?: number) => (o === undefined ? '—' : o === 0 ? 'on line' : `${fmtNum(Math.abs(o), 1)} ${o > 0 ? 'R' : 'L'}`);
+
+const deltas = previous
+	? [
+			{ label: 'Green', now: `${pct(r.green, r.n)}%`, d: pct(r.green, r.n) - pct(previous.report.green, previous.report.n), unit: 'pts' },
+			{ label: 'Solid', now: `${pct(r.solid, r.n)}%`, d: pct(r.solid, r.n) - pct(previous.report.solid, previous.report.n), unit: 'pts' },
+			...(r.carry && previous.report.carry
+				? [
+						{ label: 'Carry', now: `${fmtNum(r.carry.median)}`, d: Math.round(r.carry.median - previous.report.carry.median), unit: 'yd' },
+						{ label: 'Spread', now: `${fmtNum(r.carry.spread)}`, d: -Math.round(r.carry.spread - previous.report.carry.spread), unit: 'yd tighter' },
+					]
+				: []),
+		]
+	: [];
+---
+
+<section class="cs" id={`club-${r.club}`} aria-labelledby={`cs-title-${r.club}`}>
+	<header class="cs-head">
+		<h2 class="cs-title" id={`cs-title-${r.club}`}>
+			<span class="gf-mono cs-short">{CLUB_SHORT[r.club]}</span>
+			<span>{CLUB_LABEL[r.club]}</span>
+		</h2>
+		<p class="cs-headline">
+			<span class="gf-label">Green</span>
+			<span class="gf-num cs-green">{r.green}</span>
+			<span class="gf-mono cs-of">of {r.n}</span>
+		</p>
+	</header>
+
+	<BucketBar buckets={r.buckets} n={r.n} />
+
+	<div class="cs-grid">
+		<figure class="cs-chart">
+			<LandingChart report={r} />
+			<figcaption class="gf-mono cs-cap">
+				{r.stock !== undefined
+					? `Green box ±${fmtNum(r.tolerance ?? 0, 1)} yd around a ${fmtNum(r.stock)} yd stock carry. Hollow dots are contact mishits.`
+					: 'No solid shots yet, so no stock carry to center a box on.'}
+			</figcaption>
+		</figure>
+
+		<div class="cs-side">
+			<p class="gf-label cs-sub">
+				Solid shots &middot; {r.solid} of {r.n}
+				<span class="cs-rule">smash {SOLID_SMASH.toFixed(2)}+ and launch {LAUNCH_FLOOR}°+</span>
+			</p>
+
+			{r.solid > 0 ? (
+				<dl class="cs-stats">
+					<div class="cs-stat is-wide">
+						<dt class="gf-label">Carry</dt>
+						<dd>
+							<span class="gf-num cs-val">{fmtNum(r.carry?.median ?? 0)}</span>
+							<span class="gf-mono cs-unit">yd</span>
+							<span class="gf-mono cs-aside">middle half {fmtNum(r.carry?.p25 ?? 0)}&ndash;{fmtNum(r.carry?.p75 ?? 0)} &middot; all {r.n} shots {fmtNum(r.carryAll ?? 0)}</span>
+						</dd>
+					</div>
+					<div class="cs-stat">
+						<dt class="gf-label">Launch</dt>
+						<dd>
+							<span class="gf-num cs-val">{fmtNum(r.launch ?? 0)}</span><span class="gf-mono cs-unit">°</span>
+							{win && <span class:list={['gf-mono cs-aside', { 'is-in': launchVsWindow === 'inside' }]}>window {win[0]}&ndash;{win[1]}, {launchVsWindow}</span>}
+						</dd>
+					</div>
+					<div class="cs-stat">
+						<dt class="gf-label">Spin</dt>
+						<dd><span class="gf-num cs-val">{fmtNum(r.backSpin ?? 0)}</span><span class="gf-mono cs-unit">rpm</span></dd>
+					</div>
+					<div class="cs-stat">
+						<dt class="gf-label">Peak</dt>
+						<dd><span class="gf-num cs-val">{fmtNum(r.maxHeight ?? 0)}</span><span class="gf-mono cs-unit">yd</span></dd>
+					</div>
+					<div class="cs-stat">
+						<dt class="gf-label">Descent</dt>
+						<dd><span class="gf-num cs-val">{fmtNum(r.descent ?? 0)}</span><span class="gf-mono cs-unit">°</span></dd>
+					</div>
+					<div class="cs-stat">
+						<dt class="gf-label">Club / ball</dt>
+						<dd><span class="gf-num cs-val">{fmtNum(r.clubSpeed ?? 0)}<span class="cs-slash">/</span>{fmtNum(r.ballSpeed ?? 0)}</span><span class="gf-mono cs-unit">mph</span></dd>
+					</div>
+					<div class="cs-stat">
+						<dt class="gf-label">Smash</dt>
+						<dd><span class="gf-num cs-val">{(r.smash ?? 0).toFixed(2)}</span></dd>
+					</div>
+				</dl>
+			) : (
+				<p class="gf-empty gf-mono cs-none">No solid contact with this club.</p>
+			)}
+
+			{r.shape && (
+				<div class="cs-shape">
+					<p class="gf-label">Shape</p>
+					<p class="cs-shape-words">
+						{r.shape.words.charAt(0).toUpperCase() + r.shape.words.slice(1)}.
+						<span class="gf-mono cs-aside">
+							path {r.shape.path > 0 ? '+' : ''}{fmtNum(r.shape.path, 1)}° &middot; face to path {r.shape.faceToPath > 0 ? '+' : ''}{fmtNum(r.shape.faceToPath, 1)}° &middot; median finish {side(r.offline)}
+						</span>
+					</p>
+				</div>
+			)}
+
+			<div class="cs-since">
+				<p class="gf-label">
+					{previous ? (
+						<>Since <a href={previous.href}>{fmtDateShort(previous.date)}</a></>
+					) : (
+						'Since last time'
+					)}
+				</p>
+				{previous ? (
+					<ul class="cs-deltas gf-mono">
+						{deltas.map((d) => (
+							<li>
+								<span class="cs-delta-label">{d.label}</span>
+								<span class="cs-delta-now">{d.now}</span>
+								<span class:list={['cs-delta', d.d > 0 ? 'is-up' : d.d < 0 ? 'is-down' : 'is-flat']}>
+									{d.d > 0 ? '+' : ''}{d.d} {d.unit}
+								</span>
+							</li>
+						))}
+					</ul>
+				) : (
+					<p class="gf-mono cs-first">First session with shot data for this club.</p>
+				)}
+				<a class="gf-mono cs-club-link" href={clubHref(r.club)}>Every {CLUB_SHORT[r.club]} session &rarr;</a>
+			</div>
+		</div>
+	</div>
+
+	<ShotTable report={r} />
+</section>
+
+<style>
+	.cs {
+		display: flex;
+		flex-direction: column;
+		gap: 1.25rem;
+		padding-block: clamp(2rem, 4vw, 3rem);
+		border-top: 1px solid var(--gf-line);
+		scroll-margin-top: 2rem;
+	}
+	.cs-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 0.75rem 2rem;
+	}
+	.cs-title {
+		display: flex;
+		align-items: baseline;
+		gap: 0.75rem;
+		font-family: var(--gf-display);
+		font-weight: 500;
+		font-size: clamp(1.5rem, 3vw, 2.1rem);
+		letter-spacing: -0.02em;
+		color: var(--gf-ink);
+	}
+	.cs-short {
+		font-size: 0.75rem;
+		letter-spacing: 0.12em;
+		color: var(--gf-tracer);
+	}
+	.cs-headline {
+		display: flex;
+		align-items: baseline;
+		gap: 0.5rem;
+	}
+	.cs-green {
+		font-size: clamp(2.5rem, 5vw, 3.5rem);
+		color: var(--gf-tracer);
+	}
+	.cs-of {
+		font-size: 0.9rem;
+		color: var(--gf-dim);
+	}
+	.cs-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+		gap: clamp(1.5rem, 4vw, 3rem);
+		align-items: start;
+	}
+	.cs-chart {
+		margin: 0;
+		max-width: 26rem;
+	}
+	.cs-cap {
+		margin-top: 0.6rem;
+		font-size: 0.68rem;
+		line-height: 1.5;
+		color: var(--gf-mute);
+	}
+	.cs-side {
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+	.cs-sub {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 0.75rem;
+		align-items: baseline;
+	}
+	.cs-rule {
+		color: var(--gf-mute);
+		letter-spacing: 0.06em;
+		text-transform: none;
+	}
+	.cs-stats {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.1rem 1.5rem;
+	}
+	.cs-stat.is-wide {
+		grid-column: 1 / -1;
+	}
+	.cs-stat dd {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.15rem 0.3rem;
+		margin-top: 0.35rem;
+	}
+	.cs-val {
+		font-size: 1.6rem;
+		color: var(--gf-ink);
+	}
+	.cs-stat.is-wide .cs-val {
+		font-size: 2.2rem;
+	}
+	.cs-slash {
+		color: var(--gf-mute);
+		margin-inline: 0.1em;
+	}
+	.cs-unit {
+		font-size: 0.7rem;
+		color: var(--gf-dim);
+	}
+	.cs-aside {
+		flex-basis: 100%;
+		font-size: 0.68rem;
+		color: var(--gf-mute);
+		letter-spacing: 0.02em;
+	}
+	.cs-stat.is-wide .cs-aside {
+		flex-basis: auto;
+		margin-left: 0.75rem;
+	}
+	.cs-aside.is-in {
+		color: var(--gf-tracer);
+	}
+	.cs-none {
+		padding: 1rem;
+		font-size: 0.75rem;
+	}
+	.cs-shape-words {
+		margin-top: 0.4rem;
+		font-family: var(--gf-serif);
+		font-size: 1.05rem;
+		color: var(--gf-ink-soft);
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.3rem;
+	}
+	.cs-since {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+	.cs-since .gf-label a {
+		color: var(--gf-ink);
+	}
+	.cs-deltas {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+		gap: 0.5rem 1rem;
+		font-size: 0.75rem;
+	}
+	.cs-deltas li {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
+	}
+	.cs-delta-label {
+		font-size: 0.62rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: var(--gf-dim);
+	}
+	.cs-delta-now {
+		color: var(--gf-ink);
+		font-size: 0.95rem;
+	}
+	.cs-delta.is-up {
+		color: var(--gf-tracer);
+	}
+	.cs-delta.is-down {
+		color: var(--gf-miss);
+	}
+	.cs-delta.is-flat {
+		color: var(--gf-mute);
+	}
+	.cs-first {
+		font-size: 0.75rem;
+		color: var(--gf-mute);
+	}
+	.cs-club-link {
+		font-size: 0.7rem;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--gf-dim);
+		text-decoration: none;
+		align-self: flex-start;
+		border-bottom: 1px solid var(--gf-line);
+		padding-bottom: 0.15em;
+	}
+	.cs-club-link:hover {
+		color: var(--gf-ink);
+		border-color: var(--gf-tracer);
+	}
+	@media (max-width: 860px) {
+		.cs-grid {
+			grid-template-columns: 1fr;
+		}
+		.cs-chart {
+			max-width: 22rem;
+		}
+		.cs-stats {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+</style>

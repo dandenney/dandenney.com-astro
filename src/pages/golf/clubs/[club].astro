@@ -1,0 +1,338 @@
+---
+/**
+ * /golf/clubs/<club>, the pattern page for one club. Every shot-data
+ * session with it: green and contact rate, stock carry and its spread,
+ * where the misses go, launch and spin against the window. Numbers from
+ * before the shot data sit at the bottom as faded reference, never on the
+ * line. Rules: docs/golf/SHOT-DATA.md
+ */
+import Golf from '@/layouts/Golf.astro';
+import BucketBar from '@/components/golf/BucketBar.astro';
+import RateTrend from '@/components/golf/RateTrend.astro';
+import MetricReadout from '@/components/golf/MetricReadout.astro';
+import { CLUB_LABEL, CLUB_SHORT, GOLF_SECTION_NAME, type Club } from '@/data/golf/types';
+import { getClubHistory, getShotClubs, sessionPostHref, clubHref } from '@/data/golf/shotLog';
+import { fmtDateShort, fmtDateStamp, fmtNum, getSessions, sessionHref } from '@/data/golf/utils';
+import { getVenueMap, venueShort } from '@/helpers/golf';
+
+export const prerender = true;
+
+export function getStaticPaths() {
+	return getShotClubs('dan').map((club) => ({ params: { club } }));
+}
+
+const club = Astro.params.club as Club;
+const player = 'dan';
+const vmap = await getVenueMap();
+const hist = getClubHistory(club, player);
+const latest = hist[hist.length - 1];
+const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
+const points = hist.map((h) => ({
+	date: h.session.date,
+	href: sessionPostHref(h.session),
+	green: pct(h.report.green, h.report.n),
+	solid: pct(h.report.solid, h.report.n),
+}));
+const totals = hist.reduce(
+	(t, h) => ({ n: t.n + h.report.n, solid: t.solid + h.report.solid, green: t.green + h.report.green }),
+	{ n: 0, solid: 0, green: 0 },
+);
+const missTotals = hist.reduce(
+	(t, h) => ({
+		long: t.long + h.report.buckets.long,
+		short: t.short + h.report.buckets.short,
+		left: t.left + h.report.buckets.left,
+		right: t.right + h.report.buckets.right,
+	}),
+	{ long: 0, short: 0, left: 0, right: 0 },
+);
+
+const inWindow = (launch: number | undefined, w: [number, number] | undefined) =>
+	!!w && launch !== undefined && launch >= w[0] && launch <= w[1];
+const rows = [...hist].reverse().map((h) => ({ ...h, inWin: inWindow(h.report.launch, h.report.launchWindow) }));
+
+const side = (o?: number) => (o === undefined ? '—' : o === 0 ? '0' : `${fmtNum(Math.abs(o), 1)}${o > 0 ? 'R' : 'L'}`);
+
+// Before the shot data: what older sessions logged for this club, reference only.
+const before = getSessions(player)
+	.filter((s) => !s.shotFile)
+	.flatMap((s) => {
+		const c = s.clubs.find((x) => x.club === club);
+		if (!c) return [];
+		const bits = [
+			c.carry !== undefined && `${fmtNum(c.carry)} avg carry`,
+			c.total !== undefined && `${fmtNum(c.total)} avg total`,
+			c.longest !== undefined && `${fmtNum(c.longest)} best`,
+		].filter(Boolean);
+		return bits.length ? [{ s, text: bits.join(' · ') }] : [];
+	})
+	.reverse();
+
+const others = getShotClubs(player).filter((c) => c !== club);
+---
+
+<Golf
+	title={`${CLUB_LABEL[club]} · ${GOLF_SECTION_NAME}`}
+	description={`Every ${CLUB_LABEL[club].toLowerCase()} session with shot data: green rate, contact, stock carry, and where the misses go.`}
+>
+	<section class="gf-wrap page">
+		<header class="page-head">
+			<p class="gf-label"><a class="crumb" href="/golf">{GOLF_SECTION_NAME}</a> &middot; Clubs &middot; {CLUB_SHORT[club]}</p>
+			<h1 class="gf-display page-title">{CLUB_LABEL[club]}</h1>
+			<p class="page-lede">
+				Every session with this club since the shot data started. A shot is green when contact is solid and it lands inside a box ±10% around stock carry.
+				Stock carry follows the last three sessions.
+			</p>
+		</header>
+
+		{latest && (
+			<div class="now">
+				<MetricReadout label="Stock carry" value={Math.round(latest.report.stock ?? 0)} unit="yd" size="xl" tone="tracer" sub={`as of ${fmtDateStamp(latest.session.date)}`} />
+				<MetricReadout label="Green, all time" value={`${totals.green}/${totals.n}`} size="lg" sub={`${pct(totals.green, totals.n)}%`} />
+				<MetricReadout label="Solid contact" value={`${totals.solid}/${totals.n}`} size="lg" sub={`${pct(totals.solid, totals.n)}%`} />
+				<MetricReadout label="Sessions" value={hist.length} size="lg" />
+			</div>
+		)}
+
+		<section class="block" aria-labelledby="rates-title">
+			<div class="block-head">
+				<h2 class="gf-h2" id="rates-title"><span class="gf-idx">01</span> Green and contact</h2>
+				<p class="gf-mono key">
+					<span class="key-item"><span class="key-sw is-green" aria-hidden="true"></span>green</span>
+					<span class="key-item"><span class="key-sw is-solid" aria-hidden="true"></span>solid contact</span>
+				</p>
+			</div>
+			<RateTrend points={points} label={`${CLUB_LABEL[club]} green and solid-contact rate by session`} />
+			{points.length === 1 && <p class="gf-mono first">One session so far. The line starts with the next one.</p>}
+		</section>
+
+		<section class="block" aria-labelledby="sessions-title">
+			<div class="block-head">
+				<h2 class="gf-h2" id="sessions-title"><span class="gf-idx">02</span> Session by session</h2>
+				<span class="gf-label">solid shots only, except the bar</span>
+			</div>
+			<div class="ledger-scroll">
+				<table class="gf-table ledger">
+					<thead>
+						<tr>
+							<th scope="col">Session</th>
+							<th scope="col" class="col-bar">Where they went</th>
+							<th scope="col">Green</th>
+							<th scope="col">Solid</th>
+							<th scope="col">Stock</th>
+							<th scope="col">Carry, middle half</th>
+							<th scope="col">Launch</th>
+							<th scope="col">Spin</th>
+							<th scope="col">Finish</th>
+						</tr>
+					</thead>
+					<tbody>
+						{rows.map((h) => {
+							const r = h.report;
+							const w = r.launchWindow;
+							const inWin = h.inWin;
+							return (
+								<tr>
+									<td><a class="ledger-date" href={sessionPostHref(h.session)}>{fmtDateStamp(h.session.date)}</a></td>
+									<td class="col-bar"><BucketBar buckets={r.buckets} n={r.n} compact /></td>
+									<td class="is-ink">{r.green}/{r.n}</td>
+									<td>{pct(r.solid, r.n)}%</td>
+									<td>{r.stock !== undefined ? fmtNum(r.stock) : '—'}</td>
+									<td>{r.carry ? `${fmtNum(r.carry.median)} (${fmtNum(r.carry.p25)}–${fmtNum(r.carry.p75)})` : '—'}</td>
+									<td class:list={{ 'is-in': inWin }}>{r.launch !== undefined ? `${fmtNum(r.launch)}°` : '—'}{w && <span class="win"> / {w[0]}–{w[1]}</span>}</td>
+									<td>{r.backSpin !== undefined ? fmtNum(r.backSpin) : '—'}</td>
+									<td>{side(r.offline)}</td>
+								</tr>
+							);
+						})}
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<section class="block" aria-labelledby="miss-title">
+			<div class="block-head">
+				<h2 class="gf-h2" id="miss-title"><span class="gf-idx">03</span> Where the solid misses go</h2>
+				<span class="gf-label">solid shots outside the box, every session</span>
+			</div>
+			<dl class="misses gf-mono">
+				<div><dt>Long</dt><dd>{missTotals.long}</dd></div>
+				<div><dt>Short</dt><dd>{missTotals.short}</dd></div>
+				<div><dt>Left</dt><dd>{missTotals.left}</dd></div>
+				<div><dt>Right</dt><dd>{missTotals.right}</dd></div>
+			</dl>
+		</section>
+
+		{before.length > 0 && (
+			<section class="block before" aria-labelledby="before-title">
+				<div class="block-head">
+					<h2 class="gf-h2" id="before-title"><span class="gf-idx">&middot;</span> Before the shot data</h2>
+					<span class="gf-label">hand-logged and good-shots-only, so reference, not trend</span>
+				</div>
+				<ul class="before-list gf-mono">
+					{before.map(({ s, text }) => (
+						<li>
+							<a href={sessionHref(s.id)}>{fmtDateShort(s.date)}</a>
+							<span class="before-venue">{venueShort(vmap, s.venueSlug)}</span>
+							<span>{text}</span>
+						</li>
+					))}
+				</ul>
+			</section>
+		)}
+
+		<nav class="page-nav" aria-label="Other clubs">
+			<a class="gf-btn" href="/golf">&larr; The dashboard</a>
+			{others.map((c) => <a class="gf-btn" href={clubHref(c)}>{CLUB_SHORT[c]}</a>)}
+			<a class="gf-btn" href="/golf/sessions">The log</a>
+		</nav>
+	</section>
+</Golf>
+
+<style>
+	.page {
+		padding-block: clamp(2rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem);
+	}
+	.page-head {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+	}
+	.crumb {
+		color: inherit;
+		text-decoration: none;
+	}
+	.crumb:hover {
+		color: var(--gf-tracer);
+	}
+	.page-title {
+		font-size: clamp(3rem, 8vw, 6.5rem);
+		margin-left: -0.04em;
+	}
+	.page-lede {
+		font-family: var(--gf-serif);
+		font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+		color: var(--gf-ink-soft);
+		max-width: 60ch;
+	}
+	.now {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: flex-end;
+		gap: 1.5rem clamp(2rem, 5vw, 4rem);
+		padding-block: 1.5rem;
+		border-block: 1px solid var(--gf-line);
+	}
+	.block {
+		padding-block: clamp(2rem, 4vw, 3rem);
+		border-bottom: 1px solid var(--gf-line);
+	}
+	.block-head {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.5rem 2rem;
+		margin-bottom: 1.25rem;
+	}
+	.key {
+		display: flex;
+		gap: 1.25rem;
+		font-size: 0.68rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--gf-dim);
+	}
+	.key-item {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+	}
+	.key-sw {
+		width: 1rem;
+		height: 0;
+		border-top: 2px solid var(--gf-tracer);
+	}
+	.key-sw.is-solid {
+		border-top: 2px dashed var(--gf-dim);
+	}
+	.first {
+		margin-top: 0.75rem;
+		font-size: 0.72rem;
+		color: var(--gf-mute);
+	}
+	.ledger-scroll {
+		overflow-x: auto;
+	}
+	.ledger {
+		min-width: 50rem;
+	}
+	.ledger .col-bar {
+		width: 12rem;
+		text-align: left;
+	}
+	.ledger-date {
+		color: var(--gf-ink);
+		text-decoration: none;
+		border-bottom: 1px solid var(--gf-line);
+	}
+	.ledger-date:hover {
+		border-color: var(--gf-tracer);
+	}
+	.ledger td.is-ink {
+		color: var(--gf-tracer);
+	}
+	.ledger td.is-in {
+		color: var(--gf-tracer);
+	}
+	.win {
+		color: var(--gf-mute);
+	}
+	.misses {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem 3rem;
+	}
+	.misses dt {
+		font-size: 0.66rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: var(--gf-dim);
+	}
+	.misses dd {
+		font-family: var(--gf-display);
+		font-size: 2rem;
+		color: var(--gf-ink);
+		margin-top: 0.25rem;
+	}
+	.before {
+		opacity: 0.7;
+	}
+	.before-list {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		font-size: 0.78rem;
+		color: var(--gf-dim);
+	}
+	.before-list li {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 1rem;
+	}
+	.before-list a {
+		color: var(--gf-ink-soft);
+		min-width: 4.5rem;
+	}
+	.before-venue {
+		color: var(--gf-mute);
+		min-width: 6rem;
+	}
+	.page-nav {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		padding-top: 2rem;
+	}
+</style>

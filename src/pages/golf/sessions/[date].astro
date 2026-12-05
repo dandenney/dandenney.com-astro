@@ -1,0 +1,271 @@
+---
+/**
+ * /golf/sessions/<date>, one shot-data session as a post. Headline per
+ * club, Dan's note from the bay, the read Claude drafted from the shots,
+ * then one section per club. Rules: docs/golf/SHOT-DATA.md
+ */
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Golf from '@/layouts/Golf.astro';
+import ClubShotSection from '@/components/golf/ClubShotSection.astro';
+import { CLUB_SHORT, GOLF_SECTION_NAME } from '@/data/golf/types';
+import { sessions } from '@/data/golf/sessions';
+import { getClubHistory, getSessionShotReport, sessionPostHref } from '@/data/golf/shotLog';
+import { SESSION_KIND_LABEL, fmtDateFull, fmtDateStamp } from '@/data/golf/utils';
+import { getVenueMap, venueHref, venueName } from '@/helpers/golf';
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+	const posts = await getCollection('golf-sessions');
+	return posts.map((post) => {
+		const session = sessions.find((s) => s.id === post.data.sessionId);
+		if (!session?.shotFile) throw new Error(`golf-sessions/${post.id}: session ${post.data.sessionId} has no shotFile`);
+		if (post.id !== session.date) throw new Error(`golf-sessions/${post.id}: file name must be the session date, ${session.date}`);
+		return { params: { date: post.id }, props: { post } };
+	});
+}
+
+interface Props {
+	post: CollectionEntry<'golf-sessions'>;
+}
+
+const { post } = Astro.props as Props;
+const session = sessions.find((s) => s.id === post.data.sessionId)!;
+const report = getSessionShotReport(session)!;
+const { Content } = await render(post);
+const vmap = await getVenueMap();
+
+const previousFor = (club: (typeof report.clubs)[number]['club']) => {
+	const hist = getClubHistory(club, session.player);
+	const i = hist.findIndex((h) => h.session.id === session.id);
+	const prev = i > 0 ? hist[i - 1] : undefined;
+	return prev ? { date: prev.session.date, href: sessionPostHref(prev.session), report: prev.report } : undefined;
+};
+
+const posts = (await getCollection('golf-sessions')).sort((a, b) => a.id.localeCompare(b.id));
+const idx = posts.findIndex((p) => p.id === post.id);
+const older = idx > 0 ? posts[idx - 1] : undefined;
+const newer = idx < posts.length - 1 ? posts[idx + 1] : undefined;
+const pct = Math.round((report.green / report.n) * 100);
+---
+
+<Golf
+	title={`${post.data.title} · ${GOLF_SECTION_NAME}`}
+	description={post.data.summary}
+	datePublished={post.data.pubDate}
+>
+	<article class="gf-wrap post">
+		<header class="post-head">
+			<p class="gf-label">
+				<a class="crumb" href="/golf">{GOLF_SECTION_NAME}</a> &middot; <a class="crumb" href="/golf/sessions">The log</a> &middot; {fmtDateStamp(session.date)}
+			</p>
+			<h1 class="gf-display post-title">{post.data.title}</h1>
+			<p class="post-lede">{post.data.summary}</p>
+			<div class="post-meta">
+				<span class="gf-tag"><a href={venueHref(session.venueSlug)}>{venueName(vmap, session.venueSlug)}</a></span>
+				<span class="gf-tag">{SESSION_KIND_LABEL[session.kind]}</span>
+				<span class="gf-tag">{fmtDateFull(session.date)}</span>
+				<span class="gf-tag">{report.n} shots &middot; SkyTrak</span>
+			</div>
+		</header>
+
+		<section class="board" aria-label="Green count by club">
+			<div class="board-total">
+				<span class="gf-label">On the green</span>
+				<span class="gf-num board-num">{report.green}<span class="board-of">/{report.n}</span></span>
+				<span class="gf-mono board-sub">{pct}% &middot; {report.solid} solid</span>
+			</div>
+			{report.clubs.map((c) => (
+				<a class="board-club" href={`#club-${c.club}`}>
+					<span class="gf-mono board-short">{CLUB_SHORT[c.club]}</span>
+					<span class="gf-num board-club-num">{c.green}<span class="board-of">/{c.n}</span></span>
+					<span class="gf-mono board-sub">{c.solid} solid &middot; {c.buckets.contact} contact misses</span>
+				</a>
+			))}
+		</section>
+
+		{post.data.bayNote && (
+			<aside class="note" aria-label="From the bay">
+				<p class="gf-label note-label">From the bay &middot; Dan</p>
+				<div class="note-body">
+					{post.data.bayNote.split(/\n\s*\n/).map((p) => <p>{p}</p>)}
+				</div>
+			</aside>
+		)}
+
+		<section class="read" aria-labelledby="read-title">
+			<p class="gf-label read-label" id="read-title">
+				The read
+				{post.data.aiGenerated && <span class="read-by">drafted by Claude from the shot data</span>}
+			</p>
+			<div class="gf-prose read-body">
+				<Content />
+			</div>
+		</section>
+
+		{report.clubs.map((c) => (
+			<ClubShotSection report={c} previous={previousFor(c.club)} />
+		))}
+
+		<nav class="post-nav" aria-label="More sessions">
+			{older ? <a class="gf-btn" href={`/golf/sessions/${older.id}`}>&larr; {fmtDateStamp(older.id)}</a> : <span></span>}
+			<a class="gf-btn" href="/golf/sessions">The log</a>
+			{newer ? <a class="gf-btn" href={`/golf/sessions/${newer.id}`}>{fmtDateStamp(newer.id)} &rarr;</a> : <span></span>}
+		</nav>
+	</article>
+</Golf>
+
+<style>
+	.post {
+		padding-block: clamp(2rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem);
+	}
+	.post-head {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+	}
+	.crumb {
+		color: inherit;
+		text-decoration: none;
+	}
+	.crumb:hover {
+		color: var(--gf-tracer);
+	}
+	.post-title {
+		font-size: clamp(2.5rem, 6.5vw, 5rem);
+		margin-left: -0.03em;
+		max-width: 18ch;
+	}
+	.post-lede {
+		font-family: var(--gf-serif);
+		font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+		color: var(--gf-ink-soft);
+		max-width: 58ch;
+	}
+	.post-meta {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+	.post-meta a {
+		color: var(--gf-ink);
+		text-decoration: none;
+	}
+
+	.board {
+		display: flex;
+		flex-wrap: wrap;
+		border-block: 1px solid var(--gf-line);
+	}
+	.board-total,
+	.board-club {
+		display: flex;
+		flex-direction: column;
+		gap: 0.45rem;
+		padding: 1.25rem clamp(1rem, 3vw, 2rem) 1.25rem 0;
+		margin-right: clamp(1rem, 3vw, 2rem);
+	}
+	.board-total {
+		border-right: 1px solid var(--gf-line);
+	}
+	.board-club {
+		color: inherit;
+		text-decoration: none;
+	}
+	.board-num {
+		font-size: clamp(2.75rem, 6vw, 4rem);
+		color: var(--gf-tracer);
+	}
+	.board-club-num {
+		font-size: clamp(2rem, 4vw, 2.75rem);
+		color: var(--gf-ink);
+		transition: color 0.2s ease-out;
+	}
+	.board-club:hover .board-club-num {
+		color: var(--gf-tracer);
+	}
+	.board-of {
+		font-size: 0.45em;
+		color: var(--gf-dim);
+		margin-left: 0.1em;
+	}
+	.board-short {
+		font-size: 0.72rem;
+		letter-spacing: 0.12em;
+		color: var(--gf-tracer);
+	}
+	.board-sub {
+		font-size: 0.66rem;
+		letter-spacing: 0.06em;
+		color: var(--gf-mute);
+	}
+
+	.note {
+		margin-top: clamp(2rem, 4vw, 3rem);
+		padding-left: 1.25rem;
+		border-left: 2px solid var(--gf-tracer);
+		max-width: 64ch;
+	}
+	.note-label {
+		color: var(--gf-tracer);
+	}
+	.note-body {
+		margin-top: 0.6rem;
+		font-family: var(--gf-serif);
+		font-size: 1.15rem;
+		line-height: 1.7;
+		color: var(--gf-ink);
+	}
+	.note-body p + p {
+		margin-top: 1em;
+	}
+
+	.read {
+		margin-block: clamp(2rem, 4vw, 3rem);
+	}
+	.read-label {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 0.75rem;
+		align-items: baseline;
+	}
+	.read-by {
+		color: var(--gf-mute);
+		letter-spacing: 0.06em;
+		text-transform: none;
+	}
+	.read-body {
+		margin-top: 0.9rem;
+	}
+	.read-body :global(h2),
+	.read-body :global(h3) {
+		font-family: var(--gf-display);
+		font-weight: 500;
+		font-size: 1.15rem;
+		letter-spacing: -0.01em;
+		color: var(--gf-ink);
+		margin-top: 1.75em;
+		margin-bottom: 0.6em;
+	}
+	.read-body :global(strong) {
+		color: var(--gf-ink);
+		font-weight: 600;
+	}
+	.read-body :global(ul) {
+		margin-top: 1em;
+		padding-left: 1.2em;
+		list-style: disc;
+	}
+	.read-body :global(li + li) {
+		margin-top: 0.4em;
+	}
+
+	.post-nav {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		padding-top: 2rem;
+		border-top: 1px solid var(--gf-line);
+	}
+</style>

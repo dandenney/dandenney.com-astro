@@ -1,0 +1,113 @@
+---
+/**
+ * Where every shot of a club went, as one stacked bar: green first, then
+ * distance misses, direction misses, and contact mishits last. Tracer is
+ * reserved for green; misses use the miss and cool hues; contact is muted.
+ */
+import { BUCKET_LABEL, BUCKET_ORDER, type Bucket } from '@/data/golf/shots';
+
+interface Props {
+	buckets: Record<Bucket, number>;
+	n: number;
+	/** hide the legend, for ledger rows */
+	compact?: boolean;
+	class?: string;
+}
+
+const { buckets, n, compact = false, class: className } = Astro.props;
+const parts = BUCKET_ORDER.filter((b) => buckets[b] > 0);
+const label = BUCKET_ORDER.map((b) => `${buckets[b]} ${BUCKET_LABEL[b].toLowerCase()}`).join(', ');
+---
+
+<div class:list={['bb', { 'is-compact': compact }, className]}>
+	<div class="bb-bar" role="img" aria-label={`${n} shots: ${label}`}>
+		{parts.map((b) => (
+			<span class:list={['bb-seg', `is-${b}`]} style={`flex-grow:${buckets[b]}`} title={`${BUCKET_LABEL[b]}: ${buckets[b]}`}></span>
+		))}
+	</div>
+	{!compact && (
+		<ul class="bb-key gf-mono">
+			{BUCKET_ORDER.map((b) => (
+				<li class:list={['bb-key-item', { 'is-zero': buckets[b] === 0 }]}>
+					<span class:list={['bb-swatch', `is-${b}`]} aria-hidden="true"></span>
+					<span class="bb-key-label">{BUCKET_LABEL[b]}</span>
+					<span class="bb-key-n">{buckets[b]}</span>
+				</li>
+			))}
+		</ul>
+	)}
+</div>
+
+<style>
+	.bb {
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+	}
+	.bb-bar {
+		display: flex;
+		gap: 2px;
+		height: 0.9rem;
+	}
+	.bb.is-compact .bb-bar {
+		height: 0.45rem;
+		gap: 1px;
+	}
+	.bb-seg {
+		flex-basis: 0;
+		min-width: 3px;
+	}
+	.is-green {
+		background: var(--gf-tracer);
+	}
+	.bb-seg.is-green {
+		box-shadow: 0 0 10px var(--gf-tracer-soft);
+	}
+	.is-long,
+	.is-short {
+		background: var(--gf-miss);
+	}
+	.is-short {
+		opacity: 0.7;
+	}
+	.is-left,
+	.is-right {
+		background: var(--gf-cool);
+	}
+	.is-right {
+		opacity: 0.7;
+	}
+	.is-contact {
+		background: repeating-linear-gradient(135deg, var(--gf-mute) 0 2px, transparent 2px 5px);
+		outline: 1px solid var(--gf-line);
+		outline-offset: -1px;
+	}
+	.bb-key {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem 1.1rem;
+		font-size: 0.68rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--gf-dim);
+	}
+	.bb-key-item {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+	}
+	.bb-key-item.is-zero {
+		color: var(--gf-mute);
+	}
+	.bb-swatch {
+		width: 0.6rem;
+		height: 0.6rem;
+		display: inline-block;
+	}
+	.bb-key-n {
+		color: var(--gf-ink);
+	}
+	.bb-key-item.is-zero .bb-key-n {
+		color: var(--gf-mute);
+	}
+</style>

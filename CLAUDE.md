@@ -59,7 +59,11 @@ workflow in `docs/golf/adding-entries.md`. Data lives in `src/data/golf/`
 (`sessions.ts`, `rounds.ts`, `bag.ts`, `milestones.ts`, all append-only ids);
 derivations (PRs, trends, venue rollups) in `src/data/golf/utils.ts`; venue
 writeups in the `golf-venues` collection. Log entries with `/add-golf-session`
-and `/add-round`. Shared identity in `src/styles/golf.css` plus
+and `/add-round`. Shot-by-shot SkyTrak sessions (CSV from the video
+extractor) become posts at `/golf/sessions/<date>` with per-club pattern pages
+at `/golf/clubs/<club>`: rules in `docs/golf/SHOT-DATA.md`, logic in
+`src/data/golf/shots.ts` + `shotLog.ts`, import with `/add-golf-shots`.
+Shared identity in `src/styles/golf.css` plus
 `src/layouts/Golf.astro`; never use `dark:` variants inside `.golf`.
 
 ### UI explorations (`/ui`)

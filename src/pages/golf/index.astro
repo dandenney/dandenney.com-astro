@@ -15,8 +15,10 @@ import YardageCard from '@/components/golf/YardageCard.astro';
 import { getYardages } from '@/data/golf/yardages';
 import AssessmentLadder from '@/components/golf/AssessmentLadder.astro';
 import Range from '@/components/golf/Range.astro';
+import RateTrend from '@/components/golf/RateTrend.astro';
+import { clubHref, getClubHistory, getShotClubs, sessionPostHref } from '@/data/golf/shotLog';
 import { toRangeStation } from '@/data/golf/flight';
-import { CLUB_LABEL, GOLF_EPOCH, GOLF_SECTION_NAME } from '@/data/golf/types';
+import { CLUB_LABEL, CLUB_SHORT, GOLF_EPOCH, GOLF_SECTION_NAME } from '@/data/golf/types';
 import {
 	assessmentHref,
 	fmtDateStamp,
@@ -116,6 +118,25 @@ const annotations: ChartAnnotation[] = getMilestones(player)
 	.filter((m) => m.annotate)
 	.map((m) => ({ t: toT(m.date), label: m.title }));
 
+/* ---- green rate per club, from the shot data ---- */
+const pctOf = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
+const greenStrips = getShotClubs(player).map((club) => {
+	const hist = getClubHistory(club, player);
+	const last = hist[hist.length - 1];
+	return {
+		club,
+		green: last.report.green,
+		n: last.report.n,
+		stock: last.report.stock,
+		points: hist.map((h) => ({
+			date: h.session.date,
+			href: sessionPostHref(h.session),
+			green: pctOf(h.report.green, h.report.n),
+			solid: pctOf(h.report.solid, h.report.n),
+		})),
+	};
+});
+
 const lastT = Math.max(toT(today), ...sessions.map((s) => toT(s.date)), ...rounds.map((r) => toT(r.date)));
 const tMin = toT(GOLF_EPOCH) - 3 * DAY;
 const tMax = lastT + 6 * DAY;
@@ -210,6 +231,25 @@ const tMax = lastT + 6 * DAY;
 				<span class="chart-key"><span class="chart-key-round" aria-hidden="true"></span> round</span>
 				<span class="chart-key"><span class="chart-key-ann" aria-hidden="true"></span> the moment it became a story</span>
 			</p>
+
+			{greenStrips.length > 0 && (
+				<div class="greens">
+					<p class="gf-label greens-head">
+						Green rate by club
+						<span class="greens-sub">every shot recorded, latest session &middot; dashed is solid contact</span>
+					</p>
+					<div class="greens-row" data-reveal data-reveal-children>
+						{greenStrips.map((g) => (
+							<a class="greens-club" href={clubHref(g.club)}>
+								<span class="gf-mono greens-short">{CLUB_SHORT[g.club]}</span>
+								<span class="gf-num greens-num">{g.green}<span class="greens-of">/{g.n}</span></span>
+								<RateTrend points={g.points} mini label={`${CLUB_LABEL[g.club]} green rate by session`} class="greens-spark" />
+								<span class="gf-mono greens-stock">{g.stock !== undefined ? `stock ${Math.round(g.stock)} yd` : 'no solid shots yet'}</span>
+							</a>
+						))}
+					</div>
+				</div>
+			)}
 		</div>
 	</section>
 
@@ -615,5 +655,70 @@ const tMax = lastT + 6 * DAY;
 	/* ---------- origin ---------- */
 	.origin-prose {
 		font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+	}
+	.greens {
+		margin-top: clamp(2rem, 4vw, 3rem);
+		padding-top: 1.5rem;
+		border-top: 1px solid var(--gf-line-soft);
+	}
+	.greens-head {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 0.75rem;
+		align-items: baseline;
+	}
+	.greens-sub {
+		color: var(--gf-mute);
+		letter-spacing: 0.06em;
+		text-transform: none;
+	}
+	.greens-row {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+		gap: 1rem;
+		margin-top: 1rem;
+	}
+	.greens-club {
+		display: grid;
+		grid-template-columns: auto 1fr;
+		grid-template-areas:
+			'short short'
+			'num spark'
+			'stock stock';
+		align-items: end;
+		gap: 0.5rem 1rem;
+		padding: 1rem;
+		background: var(--gf-panel);
+		border: 1px solid var(--gf-line);
+		color: inherit;
+		text-decoration: none;
+		transition: border-color 0.2s ease-out;
+	}
+	.greens-club:hover {
+		border-color: var(--gf-tracer-soft);
+	}
+	.greens-short {
+		grid-area: short;
+		font-size: 0.7rem;
+		letter-spacing: 0.12em;
+		color: var(--gf-tracer);
+	}
+	.greens-num {
+		grid-area: num;
+		font-size: 2rem;
+		color: var(--gf-ink);
+	}
+	.greens-of {
+		font-size: 0.5em;
+		color: var(--gf-dim);
+	}
+	.greens-club :global(.greens-spark) {
+		grid-area: spark;
+	}
+	.greens-stock {
+		grid-area: stock;
+		font-size: 0.66rem;
+		letter-spacing: 0.06em;
+		color: var(--gf-mute);
 	}
 </style>
