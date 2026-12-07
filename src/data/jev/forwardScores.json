@@ -3913,6 +3913,59 @@
         "input_tokens": 651,
         "output_tokens": 109
       }
+    },
+    "336": {
+      "model": "jev-1.14.0",
+      "scoredAt": "2026-12-07T22:49:06.090Z",
+      "state": {
+        "date": "2026-12-13",
+        "sport": "NFL",
+        "matchup": "Chiefs @ Bengals",
+        "pick": "Kansas City Chiefs Moneyline",
+        "odds": "-142",
+        "recentForm": "7/10"
+      },
+      "answers": {
+        "will_hit": {
+          "type": "noul",
+          "noul": 0.53
+        },
+        "form_backs_pick": {
+          "type": "noul",
+          "noul": 0.65
+        },
+        "bet_type": {
+          "type": "choice",
+          "choice": "moneyline",
+          "confidence": 1,
+          "probabilities": {
+            "moneyline": 1,
+            "spread": 0,
+            "game_total": 0,
+            "player_over": 0,
+            "player_under": 0
+          }
+        },
+        "lean": {
+          "type": "score",
+          "score": 0.95,
+          "confidence": 0.72,
+          "legend": {
+            "0": "Pass; the case doesn't justify the price",
+            "1": "Lean; some support, but a small stake at most",
+            "2": "Play; the case clearly beats the price"
+          },
+          "probabilities": {
+            "0": 0.12,
+            "1": 0.81,
+            "2": 0.07
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 642,
+        "output_tokens": 110
+      }
     }
   }
 }
