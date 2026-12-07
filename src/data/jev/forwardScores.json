@@ -3860,6 +3860,59 @@
         "input_tokens": 649,
         "output_tokens": 109
       }
+    },
+    "335": {
+      "model": "jev-1.14.0",
+      "scoredAt": "2026-12-07T22:43:59.932Z",
+      "state": {
+        "date": "2026-12-07",
+        "sport": "NBA",
+        "matchup": "Heat @ Pacers",
+        "pick": "Kelly Oubre Jr. Under 1.5 3-Pointers",
+        "odds": "-155",
+        "recentForm": "4/10"
+      },
+      "answers": {
+        "will_hit": {
+          "type": "noul",
+          "noul": 0.61
+        },
+        "form_backs_pick": {
+          "type": "noul",
+          "noul": 0.4
+        },
+        "bet_type": {
+          "type": "choice",
+          "choice": "player_under",
+          "confidence": 1,
+          "probabilities": {
+            "moneyline": 0,
+            "spread": 0,
+            "game_total": 0,
+            "player_over": 0,
+            "player_under": 1
+          }
+        },
+        "lean": {
+          "type": "score",
+          "score": 0.66,
+          "confidence": 0.19,
+          "legend": {
+            "0": "Pass; the case doesn't justify the price",
+            "1": "Lean; some support, but a small stake at most",
+            "2": "Play; the case clearly beats the price"
+          },
+          "probabilities": {
+            "0": 0.44,
+            "1": 0.46,
+            "2": 0.1
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 651,
+        "output_tokens": 109
+      }
     }
   }
 }

@@ -9,6 +9,7 @@ export type RithhmmPropType =
   | "rebounds-over"
   | "rebounds-under"
   | "points-under"
+  | "three-pointers-under"
   | "combo-over"
   | "combo-under"
   | "pitcher-earned-runs-under"
@@ -5557,5 +5558,28 @@ export const rithhmmPicks: RithhmmPick[] = [
     book: { name: "DraftKings", pick: "Jonathan Kuminga Assists 3+", odds: "-105" },
     gameTime: "2026-12-06T18:10:00-06:00",
     loggedAt: "2026-12-06T10:11:09-06:00",
+  },
+  // 2026-12-07
+  {
+    id: 335,
+    date: "2026-12-07",
+    sport: "NBA",
+    pick: "Kelly Oubre Jr. Under 1.5 3-Pointers",
+    odds: "-155",
+    rithmmOdds: "-146",
+    confidence: 64.1,
+    modelProjection: "Rithmm favors Under 1.5, 64.1% to 35.9%",
+    edge: 11.6,
+    recentForm: "4/10",
+    matchup: "Heat @ Pacers",
+    propType: "three-pointers-under",
+    result: "pending",
+    portfolioAction: "bet",
+    betAmount: 60,
+    bettors: "dan-and-gardenOf",
+    potentialReturn: 98.7,
+    book: { name: "DraftKings", pick: "Kelly Oubre Jr. Three Pointers Made O/U Under 1.5", odds: "-155" },
+    gameTime: "2026-12-07T18:10:00-06:00",
+    loggedAt: "2026-12-07T16:42:48-06:00",
   },
 ];
