@@ -1,0 +1,209 @@
+---
+pubDate: "2027-03-15"
+summary: "A year of real-money sports betting experiments with LLMs, Martingale ladders, and Rithmm picks: what made money, what leaked, and the rules that survived."
+tags:
+  - betting
+  - ai
+title: "A Year of Betting Experiments"
+---
+
+import Stats from "@/components/posts/betting-year/Stats.astro";
+import BankrollChart from "@/components/posts/betting-year/BankrollChart.astro";
+import NetBars from "@/components/posts/betting-year/NetBars.astro";
+import Dumbbell from "@/components/posts/betting-year/Dumbbell.astro";
+import {
+  asOf,
+  headline,
+  martingale,
+  draftKings,
+  sportsline,
+  harnesses,
+  rithmm,
+  bySport,
+  byMarket,
+  confidenceBuckets,
+  receptionSplit,
+  jev,
+  money,
+  pct,
+  rec,
+  longDate,
+} from "@/data/betting/yearInReview";
+
+{/*
+  DRAFT. Every number in {curly braces} is computed from the ledgers in src/data at build time,
+  so it stays current as bets settle. Prose that interprets a number (better, worse, flipped)
+  does not update itself: /update-betting-year checks for that. Sections marked TODO(dan) are
+  scaffolds for Dan to write.
+*/}
+
+A year ago, GardenOf and I put $500 each into a sports betting experiment. The idea was to take a pile of expert picks, have a few LLMs choose the best one, and size every bet with a Martingale ladder so that each decision actually hurt when it was wrong. We turned {money(headline.start)} into {money(headline.final)}, and almost none of it came from the idea we started with.
+
+<Stats
+  kicker={`Through ${longDate(asOf)}`}
+  items={[
+    { value: money(headline.net, true), label: "Combined net", note: `${money(headline.start)} to ${money(headline.final)}` },
+    { value: money(headline.low.combined), label: "Lowest point", note: `${longDate(headline.low.date)}, still on the Martingale` },
+    { value: String(headline.bets), label: "Settled bets", note: `${money(headline.staked)} staked between us` },
+    { value: money(headline.hysa.dan + headline.hysa.gardenOf), label: "The boring alternative", note: "Same $1,000 in a 4.2% HYSA" },
+  ]}
+/>
+
+The short version: the Martingale survived but barely broke even, a separate DraftKings ladder lost most of its money in under three weeks, and the profit came after we stopped trying to pick one winner a day and started betting Rithmm's picks as a portfolio with a few hard rules. Those rules are the actual result of the year.
+
+<BankrollChart />
+
+## We started with a Martingale
+
+The first real-money bet was on March 9: Knicks -2.5 at -106 for $30. It lost. The next day's bet was $60, and it lost too. On March 11 the $120 bet won, and the ladder reset. That's the whole Martingale pitch, and for a few days it felt like it worked.
+
+The plan was to pull every pick from CBS SportsLine's experts and Rithmm, have multiple LLMs argue about them, and bet the one they agreed on. A Martingale doubles the stake after each loss until a win, so every pick mattered. I knew the math was against it. That was kind of the point: I wanted a feedback loop that made bad reasoning expensive.
+
+It actually started well. By {longDate(martingale.peakBeforeLow.date)} the combined bankroll was up to {money(martingale.peakBeforeLow.combined)}. Then March got expensive. The ladder lost {money(-martingale.byMonth[0].net)} that month, the biggest single stake was {money(martingale.biggestStake)} on {martingale.biggestStakeBet.pick}, and by {longDate(martingale.low.date)} our combined bankroll was down to {money(martingale.low.combined)}. My half was {money(martingale.low.dan)}.
+
+{/* TODO(dan): a sentence or two on how that low point felt / whether you considered stopping. */}
+
+Then April and May went {rec(martingale.byMonth[1])} and {rec(martingale.byMonth[2])}, and the ladder clawed all the way back. When we retired it on May 27, the Martingale had gone {rec(martingale)} across {money(martingale.staked)} staked and finished {money(martingale.net, true)}. I ended at {money(martingale.handoff.dan)}, GardenOf at {money(martingale.handoff.gardenOf)}.
+
+That's a proof of concept, but of what? Mostly that the ladder can survive a bad month if the picks get better. It didn't make the picks better.
+
+## The side quest that went sideways
+
+On March 23 I started a separate DraftKings account with its own {money(draftKings.start)} and the same ladder idea, plus promo bets. It's not in the chart above because it was never part of the shared bankroll, but leaving it out of the story would be cheating.
+
+It went {rec(draftKings)} over {draftKings.bets} bets between {longDate(draftKings.first)} and {longDate(draftKings.last)}. A winning record! It also lost {money(-draftKings.net)}, because a {money(draftKings.biggestStake)} recovery bet landing on the wrong side wipes out a lot of $50 wins. This is the Martingale lesson in its purest form: a good hit rate doesn't protect you from the one loss at the top of the ladder.
+
+{/* TODO(dan): fold the DK loss into the headline? Shared bankroll net is {money(headline.net, true)}; with DK it's lower. Decide how you want to frame it. */}
+
+## SportsLine lost our trust
+
+For the first month, SportsLine experts were half of the input. I scraped every NBA and MLB pick they published between late March and April 11. The NBA experts went {rec(sportsline.nba)} ({pct(sportsline.nba.hitRate, 1)}) and the MLB experts went {rec(sportsline.mlb)} ({pct(sportsline.mlb.hitRate, 1)}). At a standard -110 price you need {pct(sportsline.breakEven, 1)} to break even. Taken together, {sportsline.experts} paid experts were basically a coin flip with a vig.
+
+April 10 settled it. Rithmm's listed picks went 3-0. SportsLine's went 0-6. And both of our Martingale branches had placed the same SportsLine bet, Brooklyn Under 104.5 team points, so both lost together. The problem wasn't only picking the wrong side. Two "independent" ladders were running the same thesis from the same source, which isn't diversification at all.
+
+From April 11 on, the boards were Rithmm only.
+
+## The harnesses were better critics than pickers
+
+Once Rithmm was the only source, I ran a little bake-off from April 18 to 29: ChatGPT, Claude, Gemini, and Perplexity each picked from the same Rithmm board, and a "Review" step picked the final bet.
+
+<table>
+  <thead><tr><th>Picker</th><th>Record</th><th>Hit rate</th></tr></thead>
+  <tbody>
+    {harnesses.map((h) => <tr><td>{h.source}</td><td>{rec(h)}</td><td>{pct(h.hitRate)}</td></tr>)}
+  </tbody>
+</table>
+
+About ten picks each isn't a sample, it's an anecdote. What I took from it was something else: the models were much more useful when I asked them to tier the board, find the shakiest pick, and say how a bet could fail than when I asked them to choose a winner. By mid-May, that's all I asked them to do.
+
+{/* TODO(dan): the May 1 override (Hermes said PASS, you bet Kwan U1.5 TB, it lost) is a good story here if you want it. */}
+
+## Rithmm became the source, not the decision-maker
+
+{/* TODO(dan): this section is drafted from the data. Rewrite in your own words. */}
+
+Since April 18, I've logged {rithmm.board.count} settled Rithmm picks, whether we bet them or not. The whole board went {rec(rithmm.board)}, a {pct(rithmm.board.hitRate, 1)} hit rate. The {rithmm.placed.wins + rithmm.placed.losses + rithmm.placed.pushes} we actually bet went {rec(rithmm.placed)} ({pct(rithmm.placed.hitRate, 1)}) and made {money(rithmm.placed.net, true)} on {money(rithmm.placed.staked)} staked, a {pct(rithmm.placed.roi, 1)} return. The prices we took needed {pct(rithmm.placedBreakEven, 1)} to break even.
+
+Here's the uncomfortable part: the picks we skipped hit {pct(rithmm.notPlaced.hitRate, 1)}. Our selection barely beat the board. The money came from Rithmm, and from which sports we leaned into.
+
+<Dumbbell
+  kicker="Figure 2 · By sport"
+  title="How the whole Rithmm board hit vs. the picks we bet"
+  aLabel="Whole board"
+  bLabel="Picks we bet"
+  rows={bySport.map((s) => ({ label: s.sport, note: `${s.wins + s.losses + s.pushes} bets · ${money(s.net, true)}`, a: s.board.hitRate, b: s.hitRate }))}
+  caption="Hit rate excludes pushes and voids. Red means the picks we bet hit at least a point worse than the board. MLB is the outlier: the board was close to a coin flip, and the baseball picks we chose to bet did far worse than the ones we skipped."
+/>
+
+MLB is the expensive lesson. The baseball board hit {pct(bySport.find((s) => s.sport === "MLB")?.board.hitRate ?? 0, 1)}, and the baseball bets we chose went {rec(bySport.find((s) => s.sport === "MLB") ?? rithmm.placed)} for {money(bySport.find((s) => s.sport === "MLB")?.net ?? 0, true)}. NBA was the opposite: {money(bySport.find((s) => s.sport === "NBA")?.net ?? 0, true)} on a {pct(bySport.find((s) => s.sport === "NBA")?.hitRate ?? 0)} hit rate.
+
+## Higher confidence didn't mean more likely
+
+Rithmm shows a confidence percentage on every pick. It would be nice if 70% meant 70%. It didn't, and it got worse as it went up.
+
+<Dumbbell
+  kicker="Figure 3 · Calibration"
+  title="Rithmm's stated confidence vs. how often those picks hit"
+  aLabel="Rithmm said"
+  bLabel="Actually hit"
+  rows={confidenceBuckets.map((b) => ({ label: b.label, note: `${b.count} picks`, a: b.stated, b: b.hitRate }))}
+  caption="Whole settled board, bet or not. The two outer buckets are small, so read the direction, not the exact numbers."
+/>
+
+That became a written rule after the November NFL review: high displayed confidence or edge is not a safety override.
+
+## We retired the ladder and built a portfolio
+
+{/* TODO(dan): May 27. Why stop the Martingale? The new default: bet every supplied Rithmm pick unless Hermes has an evidence-backed historical reason to veto it. Hermes changed from picker to portfolio tracker, veto auditor, concentration monitor. Balances carried over: {money(martingale.handoff.dan)} / {money(martingale.handoff.gardenOf)}. June: the recordkeeping got serious (placed vs. watch, event-date carryovers, the power outage backfill). July to early September: basically nothing. */}
+
+## Football made the experiment real again
+
+{/* TODO(dan): September brought NCAAF and NFL; October settled $60 combined per single ($30 each) and NBA came back. The Nov 16 review: NFL profitable overall, but reception unders at 4.5+ were the leak. Figure 4 is live. */}
+
+<NetBars
+  kicker="Figure 4 · The leak"
+  title="NFL reception unders, by line"
+  rows={receptionSplit}
+  caption="Placed bets only. The November 16 review flagged 4.5+ reception unders for removal or paper tracking and capped reception unders at two per slate."
+/>
+
+## The execution layer mattered as much as the prediction
+
+{/* TODO(dan): Rithmm card vs. sportsbook screen. A moved threshold is a different bet. The -160 cutoff. Jev forward scores. */}
+
+From November on, every pick also got a [Jev](/posts/mini-courses/learning-jev-on-real-bets) score before the game. Of the {jev.scored} scored before tip-off or kickoff and settled, the ones where Jev's probability cleared the break-even price went {rec(jev.rule)} for {jev.rule.units >= 0 ? "+" : ""}{jev.rule.units} units at a flat stake. The {jev.passes.count} it would have passed on dodged {jev.passes.dodged} losers and missed {jev.passes.missed} winners, so following its passes would have cost {Math.abs(jev.passes.units)} units. So far, Jev is better at agreeing than at vetoing.
+
+## What made money, and what leaked
+
+<NetBars
+  kicker="Figure 5 · By market"
+  title="Placed Rithmm bets by market"
+  rows={byMarket(4)}
+  caption="Markets with at least four placed bets, Dan and GardenOf combined. Net is profit after stakes; ROI is net over staked."
+/>
+
+{/* TODO(dan): pick the 2-3 that matter. Candidates as of the draft: NFL rushing unders were the best market; MLB run lines were the worst (1-6); assists unders were the steadiest NBA market. */}
+
+## Rules that survived the year
+
+1. The actual ticket is the record of what we bet. The model card is the record of what it recommended.
+2. A moved line is a different bet. Don't carry the model's probability across it.
+3. Worse than -160 is outside the range.
+4. Correlated tickets are separate money at risk but one thesis.
+5. Board accuracy, recommendation accuracy, and placed-bet profit are three different numbers.
+6. Settle the whole board, including what we passed on. Without that, you can't tell whether passing helped.
+7. Models are better at tiering a board and finding the fragile pick than at choosing the winner.
+8. High model confidence is not a safety override.
+9. Concentration needs its own limit.
+
+{/* TODO(dan): which of these are you carrying into 2027? Cut to the ones you'd actually defend. */}
+
+## What we can claim, and what we can't
+
+- This is one bankroll pair, one year, and a few hundred bets. A {pct(rithmm.placed.roi, 1)} return on {money(rithmm.placed.staked)} is real money, not proof of an edge.
+- The analysis baseline starts April 17, when the boards became Rithmm only and the records got consistent. Earlier data mixes sources and looser recordkeeping.
+- "No logged bets" in the summer means nothing was logged, not that nothing happened.
+- When a daily note and the ledger disagree about whether a bet was placed, the ledger wins for money and the note wins for reasoning.
+
+## Timeline
+
+- **March 9:** First bet. $500 bankroll, $30 base stake, Knicks -2.5. Lost.
+- **March 15:** GardenOf's first recorded bets.
+- **March 23:** The separate DraftKings ladder starts.
+- **March 25:** First process change: settle every candidate, not only the pick.
+- **{longDate(martingale.low.date)}:** Combined bankroll bottoms out at {money(martingale.low.combined)}.
+- **April 10:** Rithmm 3-0, SportsLine 0-6, both ladders lose the same bet.
+- **April 17:** Rithmm-only boards for good.
+- **May 16:** Two lanes: starter bets and recovery bets get different standards.
+- **May 27:** Martingale retired. Rithmm portfolio begins.
+- **September 10:** First NFL bet.
+- **October 18:** $60 combined per single becomes the standard ticket.
+- **November 8:** Rithmm card and sportsbook screen get logged as a pair; Jev forward scores start.
+- **November 16:** NFL season review finds the reception-unders leak.
+{/* TIMELINE: /update-betting-year appends new milestones above this line. */}
+
+## Notes and sources
+
+- Live ledgers: [Martingale tracker](/betting/martingale-tracker), [Rithmm tracker](/betting/rithmm-tracker), [DraftKings tracker](/betting/dk-tracker), [harness picks](/betting/harness-picks), [SportsLine NBA](/betting/expert-picks) and [MLB](/betting/mlb-expert-picks) expert picks.
+- Daily recaps from the early months live at [Plus EV](/plus-ev).
+- Numbers on this page are computed from those ledgers and were last rebuilt with data through {longDate(asOf)}.
