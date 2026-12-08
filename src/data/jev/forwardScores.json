@@ -3966,6 +3966,59 @@
         "input_tokens": 642,
         "output_tokens": 110
       }
+    },
+    "337": {
+      "model": "jev-1.14.0",
+      "scoredAt": "2026-12-08T22:04:22.039Z",
+      "state": {
+        "date": "2026-12-08",
+        "sport": "NBA",
+        "matchup": "Celtics @ Hawks",
+        "pick": "Dyson Daniels Under 0.5 3-Pointers",
+        "odds": "-144",
+        "recentForm": "6/10"
+      },
+      "answers": {
+        "will_hit": {
+          "type": "noul",
+          "noul": 0.61
+        },
+        "form_backs_pick": {
+          "type": "noul",
+          "noul": 0.41
+        },
+        "bet_type": {
+          "type": "choice",
+          "choice": "player_under",
+          "confidence": 1,
+          "probabilities": {
+            "moneyline": 0,
+            "spread": 0,
+            "game_total": 0,
+            "player_over": 0,
+            "player_under": 1
+          }
+        },
+        "lean": {
+          "type": "score",
+          "score": 0.78,
+          "confidence": 0.31,
+          "legend": {
+            "0": "Pass; the case doesn't justify the price",
+            "1": "Lean; some support, but a small stake at most",
+            "2": "Play; the case clearly beats the price"
+          },
+          "probabilities": {
+            "0": 0.34,
+            "1": 0.54,
+            "2": 0.12
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 650,
+        "output_tokens": 109
+      }
     }
   }
 }
