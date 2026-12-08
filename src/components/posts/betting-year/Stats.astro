@@ -1,0 +1,28 @@
+---
+// Stat tiles: the hero numbers at the top of the post.
+import "@/styles/betting-year.css";
+
+interface Props {
+  kicker?: string;
+  title?: string;
+  items: { value: string; label: string; note?: string }[];
+  caption?: string;
+}
+
+const { kicker, title, items, caption } = Astro.props;
+---
+
+<figure class="by-figure">
+  {kicker && <div class="by-kicker">{kicker}</div>}
+  {title && <div class="by-title">{title}</div>}
+  <div class="by-stats">
+    {items.map((item) => (
+      <div class="by-stat">
+        <div class="by-stat-value">{item.value}</div>
+        <div class="by-stat-label">{item.label}</div>
+        {item.note && <div class="by-stat-note">{item.note}</div>}
+      </div>
+    ))}
+  </div>
+  {caption && <figcaption class="by-caption">{caption}</figcaption>}
+</figure>

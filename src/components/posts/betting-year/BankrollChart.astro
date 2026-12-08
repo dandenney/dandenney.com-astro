@@ -1,0 +1,145 @@
+---
+// Combined Dan + GardenOf bankroll by day, with the story's eras as bands and
+// the same $1,000 parked in a 4.2% HYSA as the dashed reference.
+import "@/styles/betting-year.css";
+import { getHysaValue } from "@/data/martingaleBets";
+import { bankroll, eras, headline, longDate, money } from "@/data/betting/yearInReview";
+
+const width = 720;
+const height = 320;
+const plot = { left: 52, right: 708, top: 34, bottom: 290 };
+
+const day = (iso: string) => new Date(`${iso}T12:00:00Z`).getTime();
+const start = day(eras[0].start);
+const end = day(bankroll.at(-1)!.date);
+const x = (iso: string) => plot.left + ((day(iso) - start) / (end - start)) * (plot.right - plot.left);
+
+const gardenOfStart = "2026-03-15";
+const hysaAt = (iso: string) =>
+  getHysaValue(eras[0].start, iso) + (iso >= gardenOfStart ? getHysaValue(gardenOfStart, iso) : 500);
+
+const yMax = Math.ceil((headline.high.combined + 100) / 250) * 250;
+const yMin = Math.floor((headline.low.combined - 50) / 250) * 250;
+const y = (v: number) => plot.bottom - ((v - yMin) / (yMax - yMin)) * (plot.bottom - plot.top);
+const yTicks: number[] = [];
+for (let v = yMin; v <= yMax; v += 250) yTicks.push(v);
+
+const points = [{ date: eras[0].start, combined: 1000, dan: 500, gardenOf: 500 }, ...bankroll];
+const path = points.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p.combined).toFixed(1)}`).join("");
+const refPath = points.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(hysaAt(p.date)).toFixed(1)}`).join("");
+
+const bands = eras.map((era, i) => ({
+  ...era,
+  x1: x(era.start),
+  x2: i + 1 < eras.length ? x(eras[i + 1].start) : plot.right,
+}));
+
+const months = ["2026-04-01", "2026-06-01", "2026-08-01", "2026-10-01", "2026-12-01", "2027-02-01"].filter(
+  (m) => day(m) <= end,
+);
+const monthLabel = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", timeZone: "UTC" });
+
+const tipData = points.map((p) => ({
+  x: Number(x(p.date).toFixed(1)),
+  y: Number(y(p.combined).toFixed(1)),
+  date: longDate(p.date),
+  combined: money(p.combined),
+  dan: money(p.dan),
+  gardenOf: money(p.gardenOf),
+  hysa: money(hysaAt(p.date)),
+}));
+---
+
+<figure class="by-figure by-bankroll">
+  <div class="by-kicker">Figure 1 · The whole year</div>
+  <div class="by-title">Combined bankroll, Dan + GardenOf, from $1,000</div>
+  <div class="by-legend">
+    <span>Betting bankroll</span>
+    <span data-kind="ref">Same money in a 4.2% HYSA</span>
+  </div>
+  <div class="by-chart-wrap">
+    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={`Combined bankroll from $1,000 to ${money(headline.final)}, low of ${money(headline.low.combined)} on ${longDate(headline.low.date)}`}>
+      {bands.map((band, i) => (
+        <g>
+          {i % 2 === 0 && <rect class="by-band" x={band.x1} y={plot.top - 22} width={band.x2 - band.x1} height={plot.bottom - plot.top + 22} />}
+          <text class="by-era-label" x={band.x1 + 4} y={plot.top - 10}>{band.x2 - band.x1 > band.label.length * 6.6 + 8 ? band.label : ""}</text>
+        </g>
+      ))}
+      {yTicks.map((v) => (
+        <g>
+          <line class="by-grid" x1={plot.left} x2={plot.right} y1={y(v)} y2={y(v)} />
+          <text x={plot.left - 8} y={y(v) + 4} text-anchor="end">{`$${v.toLocaleString()}`}</text>
+        </g>
+      ))}
+      {months.map((m) => (
+        <text x={x(m)} y={plot.bottom + 18} text-anchor="middle">{monthLabel(m)}</text>
+      ))}
+      <path class="by-ref" d={refPath} />
+      <path class="by-line" d={path} />
+      <circle class="by-marker" data-kind="low" cx={x(headline.low.date)} cy={y(headline.low.combined)} r={5} />
+      <text x={x(headline.low.date) + 9} y={y(headline.low.combined) + 4} style="fill: var(--by-ink)">
+        {`Low: ${money(headline.low.combined)}, ${longDate(headline.low.date)}`}
+      </text>
+      <circle class="by-marker" cx={x(points.at(-1)!.date)} cy={y(points.at(-1)!.combined)} r={5} />
+      <text x={x(points.at(-1)!.date) - 9} y={y(points.at(-1)!.combined) - 10} text-anchor="end" style="fill: var(--by-ink)">
+        {money(points.at(-1)!.combined)}
+      </text>
+      <line class="by-cross" data-cross x1="0" x2="0" y1={plot.top} y2={plot.bottom} visibility="hidden" />
+      <rect data-hit x={plot.left} y={plot.top} width={plot.right - plot.left} height={plot.bottom - plot.top} fill="transparent" />
+    </svg>
+    <div class="by-tip" data-tip hidden></div>
+  </div>
+  <script is:inline type="application/json" data-points set:html={JSON.stringify(tipData)} />
+  <details>
+    <summary>What happened in each era</summary>
+    <table>
+      <thead><tr><th>Era</th><th>Starts</th><th>What changed</th></tr></thead>
+      <tbody>
+        {eras.map((era) => (
+          <tr><td>{era.label}</td><td>{longDate(era.start)}</td><td style="text-align: left">{era.detail}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </details>
+  <figcaption class="by-caption">
+    Day-end balances from the Martingale ledger and the Rithmm tracker, placed and settled bets only. GardenOf's $500
+    joins on March 15. The DraftKings branch had its own bankroll and isn't in this line. Gaps (July to early September)
+    are stretches with no logged bets.
+  </figcaption>
+</figure>
+
+<script>
+  // BlogPost uses the ClientRouter, so wire up on every page load, not just the first.
+  document.addEventListener("astro:page-load", () => {
+  for (const figure of document.querySelectorAll<HTMLElement>(".by-figure")) {
+    const json = figure.querySelector<HTMLScriptElement>("[data-points]");
+    const svg = figure.querySelector("svg");
+    const hit = figure.querySelector<SVGRectElement>("[data-hit]");
+    const cross = figure.querySelector<SVGLineElement>("[data-cross]");
+    const tip = figure.querySelector<HTMLElement>("[data-tip]");
+    if (!json || !svg || !hit || !cross || !tip) continue;
+    const points: { x: number; y: number; date: string; combined: string; dan: string; gardenOf: string; hysa: string }[] =
+      JSON.parse(json.textContent ?? "[]");
+
+    const show = (event: PointerEvent) => {
+      const box = svg.getBoundingClientRect();
+      const scale = svg.viewBox.baseVal.width / box.width;
+      const vx = (event.clientX - box.left) * scale;
+      const nearest = points.reduce((best, p) => (Math.abs(p.x - vx) < Math.abs(best.x - vx) ? p : best), points[0]);
+      cross.setAttribute("x1", String(nearest.x));
+      cross.setAttribute("x2", String(nearest.x));
+      cross.setAttribute("visibility", "visible");
+      tip.innerHTML = `<strong>${nearest.date}: ${nearest.combined}</strong>Dan ${nearest.dan} · GardenOf ${nearest.gardenOf}<br>HYSA ${nearest.hysa}`;
+      tip.hidden = false;
+      const left = Math.min(Math.max(nearest.x / scale, 90), box.width - 90);
+      tip.style.left = `${left}px`;
+    };
+    const hide = () => {
+      tip.hidden = true;
+      cross.setAttribute("visibility", "hidden");
+    };
+    hit.addEventListener("pointermove", show);
+    hit.addEventListener("pointerleave", hide);
+  }
+  });
+</script>
