@@ -1,0 +1,199 @@
+{
+  "spotifyId": "29nNubDYRUCrYUgNyJPZON",
+  "reviewedAt": "2026-12-11T06:59:05.153Z",
+  "models": {
+    "writer": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "listen": "google/gemini-3.8-flash"
+  },
+  "lyrics": {
+    "status": "found",
+    "source": "https://lrclib.net/api/get/2888651"
+  },
+  "listening": "Pass 1:\n**Tempo & Groove:** \nExtremely slow, plodding tempo with a sparse, dragging pulse. The rhythmic feel is suspended and largely beatless.\n\n**Instruments:** \nA heavily overdriven synthesizer or processed bass sustains a fuzzy, low-frequency drone with buzzing harmonic saturation. Sparse, muffled low-end percussive thumps mark occasional beats, accompanied by subtle ambient synth swells in the background.\n\n**Vocals:** \nA single deep, low-register voice delivering close-mic'd, spoken-sung phrases. The delivery is dry, unhurried, and monotone. Faint unison or octave doubling tracks the lead line; no conventional multi-part harmonies are present.\n\n**Production:** \nHigh-contrast mix placing an intimate, dry vocal right up front against dense, saturated low-end textures. Reverb tails give depth to ambient synth washes, while the distorted low end remains claustrophobic and gritty.\n\n**Arrangement:** \nThe excerpt opens with a vocal phrase over the continuous bass drone and minimal thumps. The vocal drops out, leaving the distorted synthesizer to churn and swell, before the voice re-enters to repeat the phrase over the unchanged, static backing.\n\nPass 2:\n**Instruments:** A low, sustained synthesizer bass progression pulses repeatedly in a slow cycle. Deep, subtle sub-bass thuds provide a minimal rhythmic anchor. A descending pitch-bent synthetic sweep/mechanical noise enters mid-excerpt. No traditional drum kit is present.\n\n**Tempo & Groove:** Very slow tempo with a minimalist, unhurried half-time pulse. \n\n**Vocals:** Monotone, drawn-out delivery in a deep, low register, alternating between spoken and sung pitch. Voice is dry and closely miked, accompanied by subtle room ambience. No harmonies are present. The vocal line repeats once after an instrumental pause.\n\n**Production:** Heavy emphasis on low-end sub frequencies. Spacious, dark texture with sustained reverb tails and slight distortion/saturation on the low synth elements. \n\n**Arrangement:** Starts with the lead vocal over the pulsing low-end synth loop. The vocal drops out, leaving the synth pulse and introducing the descending pitch sweep, followed by the re-entry of the vocal repeating the initial phrase over the same foundational loop.\n\nPass 3:\n- **Instruments**: A low, sustained synthesizer sub-bass pulses rhythmically alongside a sparse, dampened, kick-like percussive thud. A faint, high-frequency synth drone or pad sustains in the background, accompanied by rising electronic noise textures.\n- **Tempo and Groove**: Very slow tempo with an open, spacious half-time pulse. Static, deliberate rhythmic pacing with no syncopation.\n- **Vocals**: Deep, low-register lead voice delivered in an elongated, drawled spoken-sung cadence with subtle terminal vibrato. Monophonic; no vocal harmonies are audible.\n- **Production**: Close-mic’d and dry vocal placement positioned directly against a saturated, prominent low-end. The upper ambient layers have broad, cavernous reverb, yielding a dark, tactile, and gritty texture.\n- **Arrangement**: Opens with vocal over the sparse low pulse and high drone. The vocal rests as an ambient electronic swell builds in the mid-frequency space, then re-enters with the initial vocal phrase while the low-end pulse remains continuous.",
+  "research": {
+    "identity": "confirmed",
+    "facts": [
+      {
+        "claim": "'MTT 420 RR' is the opening track of IDLES' fourth album CRAWLER, released 12 November 2021 on Partisan Records, and runs 5:30.",
+        "source": "https://en.wikipedia.org/wiki/Crawler_(album)"
+      },
+      {
+        "claim": "CRAWLER was produced by Kenny Beats and IDLES guitarist Mark Bowen. It was Bowen's first time producing an IDLES album.",
+        "source": "https://www.soundonsound.com/techniques/idles"
+      },
+      {
+        "claim": "CRAWLER was recorded during the COVID-19 pandemic at Real World Studios in Bath, England.",
+        "source": "https://variety.com/2021/music/news/idles-album-crawler-kenny-beats-1235075664/"
+      },
+      {
+        "claim": "Joe Talbot said that he and Mark Bowen just wrote songs for CRAWLER, and that the title and theme got lost along the way. On the two previous albums, the band had set a theme and title first.",
+        "source": "https://variety.com/2021/music/news/idles-album-crawler-kenny-beats-1235075664/"
+      },
+      {
+        "claim": "The title refers to the model of a motorcycle that overtook Talbot while he was high, nearly causing a fatal crash.",
+        "source": "https://www.nme.com/big-reads/idles-cover-interview-2021-crawler-3093556"
+      },
+      {
+        "claim": "Talbot describes the song as the start of the album's story. He calls the crash a metaphor for how lucky he is to still be around after years of addiction.",
+        "source": "https://consequence.net/2021/11/idles-crawler-track-by-track-stream/6/"
+      },
+      {
+        "claim": "Talbot said the song is about one of the worst moments of his life, which became one of the best changes in his life.",
+        "source": "https://www.pancakesandwhiskey.com/2021/11/11/idlescrawler/"
+      },
+      {
+        "claim": "NME describes the song as an 'electronic thud' of an opener. Reviewers note that the opener is the album's longest track, and that its synth and bass backing contrasts with IDLES' usually louder sound.",
+        "source": "https://www.nme.com/big-reads/idles-cover-interview-2021-crawler-3093556"
+      },
+      {
+        "claim": "Songfacts says the band had just heard of the death of electronic artist SOPHIE when they recorded this song.",
+        "source": "https://www.songfacts.com/facts/idles/mtt-420-rr"
+      },
+      {
+        "claim": "Kenny Beats, a hip-hop producer, first worked with IDLES in an additional production role on Ultra Mono (2020). That album was produced by Nick Launay and Adam Greenspan and recorded at La Frette in France.",
+        "source": "https://www.soundonsound.com/techniques/idles"
+      }
+    ],
+    "lineage": "IDLES are a Bristol punk and post-punk band whose fourth album CRAWLER adds electronic and hip-hop-influenced production to their rock sound.",
+    "genres": [
+      "post-punk",
+      "art punk",
+      "electronic rock"
+    ],
+    "recordedAt": [
+      {
+        "studio": "Real World Studios",
+        "city": "Bath",
+        "state": "England",
+        "country": "United Kingdom",
+        "source": "https://variety.com/2021/music/news/idles-album-crawler-kenny-beats-1235075664/"
+      }
+    ]
+  },
+  "draft": "**MTT 420 RR** begins with a voice telling you where it was and what state it was in: \"I was cold and I was high.\" It says it again, and then again. The repetition sounds like someone going back to the scene of an accident because the mind can't leave it. The title is the scene. It's the model of the motorcycle that overtook Joe Talbot while he was high and nearly caused a fatal crash.\n\nMost of the song doesn't shout, which is unusual for IDLES. The Bristol band built their name on punk volume, but CRAWLER opens on a very slow half-time pulse. A distorted, saturated synth bass sustains underneath, and muffled thumps land like a kick drum heard through a wall. The voice sits close and dry, deep and nearly monotone, somewhere between speech and song, with no harmonies around it. When it drops out, an electronic swell rises through the reverb, and then the same phrase comes back over the same unmoving loop. The effect is dark and gritty, a little like sitting in a stopped car with the engine still ticking.\n\nThe lyrics move from \"I\" to \"he,\" and that shift is the most revealing thing in them. The narrator stays fixed in the cold and the high while \"he\" loses control, and the images turn graphic: \"He was degloved.\" Then the third person wanted love, wanted soul, and there wasn't enough to fill him. The song never says whether that \"he\" is a stranger or the narrator seen from a terrible distance, and the blur feels honest. Near death, the high still turns things beautiful. \"The swell of heaven on my dashboard\" sits right next to glass raining down and promises sworn on the spot. Rapture and horror take up the same line, and the song lets them stay there.\n\nTalbot calls the crash a metaphor for how lucky he is to still be around after years of addiction. He describes it as one of the worst moments of his life that became one of the best changes in it. Both halves of that are in the track. There's shame in the flat, replayed confession. There's a strange gratitude in the heaven on the dashboard. And the long final stretch turns outward, asking over and over whether you're ready for the storm.\n\nKenny Beats, a hip-hop producer, and guitarist Mark Bowen produced CRAWLER at Real World Studios in Bath during the pandemic. It was Bowen's first time producing for the band. Songfacts reports that the band had just heard of electronic artist SOPHIE's death when they recorded this song. It's the album's longest track, and Talbot calls it the start of the album's story.\n\nIt holds you inside the second after the near miss, when you're still shaking and haven't decided yet whether you were saved or only spared.",
+  "factCheck": [
+    {
+      "claim": "The lyric line \"I was cold and I was high\" opens the song and repeats.",
+      "verdict": "supported",
+      "note": "Matches the lyrics exactly, and the line repeats many times."
+    },
+    {
+      "claim": "The title is the model of the motorcycle that overtook Joe Talbot while he was high and nearly caused a fatal crash.",
+      "verdict": "supported",
+      "note": "NME fact in the researched facts."
+    },
+    {
+      "claim": "Most of the song doesn't shout, which is unusual for IDLES; the Bristol band built their name on punk volume.",
+      "verdict": "corrected",
+      "note": "\"Most of the song\" is an overall claim, and \"built their name on\" is unsupported history. Reworded to the supported points: Bristol punk band, backing contrasts with their usually louder sound."
+    },
+    {
+      "claim": "CRAWLER opens on a very slow half-time pulse.",
+      "verdict": "corrected",
+      "note": "Very slow tempo is agreed by all three passes, and half-time by two. Reattached the description to this track (the album opener) instead of the album."
+    },
+    {
+      "claim": "A distorted, saturated synth bass sustains underneath, with muffled thumps like a kick drum.",
+      "verdict": "supported",
+      "note": "All three passes agree on a sustained, saturated synth low end and dampened kick-like thumps."
+    },
+    {
+      "claim": "The voice is close, dry, deep, nearly monotone, between speech and song, with no harmonies.",
+      "verdict": "supported",
+      "note": "All three passes agree on a close, dry, low-register, spoken-sung lead. Pass 1 notes faint doubling but no conventional harmonies."
+    },
+    {
+      "claim": "The vocal drops out, an electronic swell rises, then the same phrase returns over the same loop.",
+      "verdict": "supported",
+      "note": "All three passes agree. Removed \"through the reverb\" as an unneeded detail."
+    },
+    {
+      "claim": "The effect is dark and gritty.",
+      "verdict": "supported",
+      "note": "Passes 1-3 describe a dark, gritty texture."
+    },
+    {
+      "claim": "The lyrics move from \"I\" to \"he\"; \"He was degloved\"; \"He wanted love, he wanted soul, there's not enough to make him whole.\"",
+      "verdict": "supported",
+      "note": "Quotes and paraphrase match the lyrics."
+    },
+    {
+      "claim": "\"The swell of heaven on my dashboard\" sits next to glass raining down and promises sworn on the spot.",
+      "verdict": "corrected",
+      "note": "The quote is accurate. The lyric says \"tonight\", not \"on the spot\", and the images share a stanza, not a line. Fixed."
+    },
+    {
+      "claim": "Talbot calls the crash a metaphor for how lucky he is to still be around after years of addiction.",
+      "verdict": "supported",
+      "note": "Consequence fact."
+    },
+    {
+      "claim": "Talbot calls it one of the worst moments of his life that became one of the best changes.",
+      "verdict": "supported",
+      "note": "Pancakes and Whiskey fact."
+    },
+    {
+      "claim": "The long final stretch asks over and over whether you're ready for the storm.",
+      "verdict": "supported",
+      "note": "The lyrics' structure shows the closing repeated question."
+    },
+    {
+      "claim": "Kenny Beats, a hip-hop producer, and Mark Bowen produced CRAWLER at Real World Studios in Bath during the pandemic; it was Bowen's first time producing for the band.",
+      "verdict": "supported",
+      "note": "Sound On Sound and Variety facts."
+    },
+    {
+      "claim": "Songfacts reports the band had just heard of SOPHIE's death when they recorded the song.",
+      "verdict": "corrected",
+      "note": "The fact is sourced, but the draft named the source, which is not allowed. Stated directly."
+    },
+    {
+      "claim": "It's the album's longest track and Talbot calls it the start of the album's story.",
+      "verdict": "supported",
+      "note": "NME and Consequence facts."
+    }
+  ],
+  "lint": [],
+  "cost": {
+    "totalUsd": 0.2149,
+    "steps": [
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00547575,
+        "detail": "891 in / 1282 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.00586575,
+        "detail": "891 in / 1386 out"
+      },
+      {
+        "step": "listen",
+        "model": "google/gemini-3.8-flash",
+        "usd": 0.0057945,
+        "detail": "891 in / 1367 out"
+      },
+      {
+        "step": "research",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.08141,
+        "detail": "23275 in / 1486 out / 2 searches"
+      },
+      {
+        "step": "write",
+        "model": "claude-opus-5-5",
+        "usd": 0.061388,
+        "detail": "4082 in / 2253 out"
+      },
+      {
+        "step": "fact-check",
+        "model": "claude-sonnet-5-5",
+        "usd": 0.054918,
+        "detail": "5249 in / 4442 out"
+      }
+    ]
+  }
+}
