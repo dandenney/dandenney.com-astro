@@ -9,7 +9,33 @@ import { formatAddedAt, orderByLately, songSlug } from "@/lib/lately";
 
 export const prerender = true;
 
+const normalizeFilterText = (value: string) =>
+  value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
 const { active: songs, retired } = orderByLately(await getCollection("songs"));
+const allSongs = [...songs, ...retired];
+
+const uniqueSorted = (values: Iterable<string>) =>
+  Array.from(new Set(values))
+    .map((v) => v.trim())
+    .filter(Boolean)
+    .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+
+const artistOptions = uniqueSorted(
+  allSongs.flatMap((s) => [s.data.artist, ...s.data.artists]),
+);
+const genreOptions = uniqueSorted(allSongs.flatMap((s) => s.data.genres));
+const albumOptions = uniqueSorted(allSongs.map((s) => s.data.album ?? ""));
+const yearOptions = Array.from(
+  new Set(
+    allSongs
+      .map((s) => s.data.releaseDate.slice(0, 4))
+      .filter((y) => /^\d{4}$/.test(y)),
+  ),
+).sort((a, b) => Number(b) - Number(a));
 
 const formatDuration = (ms: number) => {
   const totalSeconds = Math.round(ms / 1000);
@@ -18,19 +44,26 @@ const formatDuration = (ms: number) => {
   return `${minutes}:${String(seconds).padStart(2, "0")}`;
 };
 
-const searchText = (song: (typeof songs)[number]) =>
-  [
-    song.data.title,
-    song.data.artist,
-    ...song.data.artists,
-    song.data.album,
-    ...song.data.genres,
-    ...song.data.tags,
-  ]
-    .join(" ")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
+const songFilterAttrs = (song: (typeof songs)[number]) => {
+  const year = song.data.releaseDate.slice(0, 4);
+  const artists = [song.data.artist, ...song.data.artists].filter(Boolean);
+  return {
+    "data-search": normalizeFilterText(
+      [
+        song.data.title,
+        ...artists,
+        song.data.album,
+        ...song.data.genres,
+        ...song.data.tags,
+        year,
+      ].join(" "),
+    ),
+    "data-artists": normalizeFilterText(artists.join("|")),
+    "data-genres": normalizeFilterText(song.data.genres.join("|")),
+    "data-album": normalizeFilterText(song.data.album ?? ""),
+    "data-year": year,
+  };
+};
 
 const totalMs = songs.reduce((sum, song) => sum + song.data.duration, 0);
 const runtimeHours = Math.floor(totalMs / 3_600_000);
@@ -96,16 +129,38 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
           <label for="track-filter" class="filter-label text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
             [&nbsp;Filter&nbsp;]
           </label>
-          <input
+          <rich-input
             id="track-filter"
             class="filter-input"
-            type="search"
-            placeholder="Song, artist, album, genre"
-            autocomplete="off"
-            spellcheck="false"
+            operators="-"
+            combinators="AND OR"
+            delimiters="()"
+            placeholder="Try artist:, genre:, year:, or type anything"
+            aria-label="Filter tracks by keyword or text"
             aria-controls="tracklist"
             aria-keyshortcuts="/"
-          />
+          >
+            <datalist id="artist" label="Artist">
+              {artistOptions.map((artist) => (
+                <option value={artist} />
+              ))}
+            </datalist>
+            <datalist id="genre" label="Genre">
+              {genreOptions.map((genre) => (
+                <option value={genre} />
+              ))}
+            </datalist>
+            <datalist id="year" label="Release Year" data-type="number">
+              {yearOptions.map((year) => (
+                <option value={year} />
+              ))}
+            </datalist>
+            <datalist id="album" label="Album">
+              {albumOptions.map((album) => (
+                <option value={album} />
+              ))}
+            </datalist>
+          </rich-input>
           <p class="filter-count text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500" aria-live="polite">
             {songs.length} tracks
           </p>
@@ -118,7 +173,7 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
                 ? song.data.album
                 : null;
             return (
-              <li class="track" data-search={searchText(song)}>
+              <li class="track" {...songFilterAttrs(song)}>
                 <a
                   href={`/music/reviews/${songSlug(song)}/`}
                   class="track-link"
@@ -170,7 +225,7 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
           </p>
           <ul class="retired-list">
             {retired.map((song) => (
-              <li data-search={searchText(song)}>
+              <li {...songFilterAttrs(song)}>
                 <a href={`/music/reviews/${songSlug(song)}/`} class="retired-link">
                   {song.data.title} <span class="retired-artist">&middot; {song.data.artist}</span>
                 </a>
@@ -340,7 +395,7 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
       /* ---------- Filter ---------- */
       .filter {
         display: flex;
-        align-items: baseline;
+        align-items: center;
         gap: 0.75rem 1.5rem;
         padding-block: 1.25rem;
         border-bottom: 1px solid var(--rule);
@@ -353,29 +408,109 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
       .filter-input {
         flex: 1;
         min-width: 0;
-        padding: 0.25rem 0;
+        --ri-input-bg: transparent;
+        --ri-input-border: transparent;
+        --ri-input-radius: 0px;
+        --ri-input-color: var(--ink);
+        --ri-placeholder-color: #94a3b8;
+        --ri-primary: var(--accent);
+        --ri-focus-ring: transparent;
+        --ri-keyword-color: #64748b;
+        --ri-operator-color: var(--accent);
+        --ri-combinator-color: #7c3aed;
+        --ri-delimiter-color: #0284c7;
+        --ri-invalid-color: #ef4444;
+        --ri-clear-bg: #e2e8f0;
+        --ri-clear-color: #475569;
+        --ri-clear-hover-bg: #cbd5e1;
+        --ri-clear-hover-color: #0f172a;
+        --ri-popover-bg: var(--paper);
+        --ri-popover-border: var(--rule);
+        --ri-popover-radius: 8px;
+        --ri-popover-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.16);
+        --ri-header-bg: #f8fafc;
+        --ri-header-color: #64748b;
+        --ri-item-title-color: var(--ink);
+        --ri-item-desc-color: #64748b;
+        --ri-item-active-bg: #f1f5f9;
+        --ri-item-selected-bg: rgba(185, 28, 28, 0.08);
+      }
+
+      :global(.dark) .filter-input {
+        --ri-placeholder-color: #64748b;
+        --ri-keyword-color: #94a3b8;
+        --ri-combinator-color: #a78bfa;
+        --ri-delimiter-color: #38bdf8;
+        --ri-clear-bg: #1e293b;
+        --ri-clear-color: #94a3b8;
+        --ri-clear-hover-bg: #334155;
+        --ri-clear-hover-color: #f1f5f9;
+        --ri-popover-shadow: 0 16px 40px -8px rgba(0, 0, 0, 0.55);
+        --ri-header-bg: #1e293b;
+        --ri-header-color: #94a3b8;
+        --ri-item-desc-color: #94a3b8;
+        --ri-item-active-bg: #1e293b;
+        --ri-item-selected-bg: rgba(248, 113, 113, 0.14);
+      }
+
+      .filter-input::part(icon) {
+        display: none;
+      }
+
+      .filter-input::part(control) {
+        padding: 0;
         border: 0;
         border-bottom: 2px solid transparent;
+        border-radius: 0;
+        box-shadow: none;
         background: transparent;
-        color: var(--ink);
-        font-size: clamp(1.125rem, 2vw, 1.5rem);
-        font-weight: 700;
-        letter-spacing: -0.01em;
         transition: border-color 0.2s var(--ease-out-quart);
       }
 
-      .filter-input::placeholder {
-        color: #94a3b8;
-        font-weight: 500;
-      }
-
-      .filter-input:focus {
-        outline: none;
+      .filter-input:focus-within::part(control) {
         border-bottom-color: var(--accent);
+        box-shadow: none;
       }
 
-      .filter-input::-webkit-search-cancel-button {
-        cursor: pointer;
+      .filter-input::part(input) {
+        padding: 0.25rem 0;
+        font-size: clamp(1.125rem, 2vw, 1.5rem);
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+
+      :global(::highlight(artist)) {
+        background-color: oklch(0.93 0.06 20);
+        color: oklch(0.36 0.15 20);
+      }
+      :global(::highlight(genre)) {
+        background-color: oklch(0.94 0.08 85);
+        color: oklch(0.36 0.12 85);
+      }
+      :global(::highlight(year)) {
+        background-color: oklch(0.92 0.06 250);
+        color: oklch(0.34 0.12 250);
+      }
+      :global(::highlight(album)) {
+        background-color: oklch(0.93 0.06 165);
+        color: oklch(0.33 0.11 165);
+      }
+
+      :global(.dark ::highlight(artist)) {
+        background-color: oklch(0.33 0.1 20);
+        color: oklch(0.9 0.06 20);
+      }
+      :global(.dark ::highlight(genre)) {
+        background-color: oklch(0.35 0.09 85);
+        color: oklch(0.92 0.06 85);
+      }
+      :global(.dark ::highlight(year)) {
+        background-color: oklch(0.32 0.08 250);
+        color: oklch(0.9 0.06 250);
+      }
+      :global(.dark ::highlight(album)) {
+        background-color: oklch(0.32 0.08 165);
+        color: oklch(0.9 0.06 165);
       }
 
       .filter-count {
@@ -709,6 +844,9 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
     <script>
       import gsap from "gsap";
       import { ScrollTrigger } from "gsap/ScrollTrigger";
+      import "rich-input";
+      import type { RichInput } from "rich-input";
+      import { compileRichFilter } from "@/lib/rich-filter";
 
       gsap.registerPlugin(ScrollTrigger);
 
@@ -758,7 +896,7 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
         }
 
         /* ----- Type-to-filter ----- */
-        const input = document.querySelector<HTMLInputElement>("#track-filter");
+        const input = document.querySelector<RichInput>("#track-filter");
         const count = document.querySelector<HTMLElement>(".filter-count");
         const empty = document.querySelector<HTMLElement>(".filter-empty");
         const retired = document.querySelector<HTMLElement>(".retired");
@@ -768,15 +906,35 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
             ? Array.from(retired.querySelectorAll<HTMLElement>("li"))
             : [];
           const total = rows.length;
-          const normalize = (s: string) =>
-            s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+          const matchField = (el: HTMLElement, field: string, value: string) => {
+            switch (field) {
+              case "artist":
+                return (el.dataset.artists ?? "")
+                  .split("|")
+                  .some((a) => a.includes(value));
+              case "genre":
+                return (el.dataset.genres ?? "")
+                  .split("|")
+                  .some((g) => g.includes(value));
+              case "album":
+                return (el.dataset.album ?? "").includes(value);
+              case "year":
+                return (el.dataset.year ?? "").startsWith(value);
+              default:
+                return false;
+            }
+          };
+
+          const matchText = (el: HTMLElement, text: string) =>
+            (el.dataset.search ?? "").includes(text);
 
           const apply = () => {
-            const terms = normalize(input.value).split(/\s+/).filter(Boolean);
-            const matches = (el: HTMLElement) => {
-              const haystack = el.dataset.search ?? "";
-              return terms.every((t) => haystack.includes(t));
-            };
+            const { active, matches } = compileRichFilter(
+              input.value ?? "",
+              matchField,
+              matchText,
+            );
             let shown = 0;
             for (const row of rows) {
               const hit = matches(row);
@@ -791,24 +949,15 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
             }
             if (retired) retired.hidden = retiredShown === 0;
             empty.hidden = shown > 0;
-            count.textContent = terms.length
+            count.textContent = active
               ? `${shown} of ${total} tracks`
               : `${total} tracks`;
-            if (terms.length) gsap.set(rows, { opacity: 1, y: 0 });
+            if (active) gsap.set(rows, { opacity: 1, y: 0 });
             ScrollTrigger.refresh();
           };
 
           input.addEventListener("input", apply, { signal });
-          input.addEventListener(
-            "keydown",
-            (e) => {
-              if (e.key === "Escape" && input.value) {
-                input.value = "";
-                apply();
-              }
-            },
-            { signal },
-          );
+          input.addEventListener("change", apply, { signal });
           document.addEventListener(
             "keydown",
             (e) => {
@@ -816,7 +965,9 @@ const runtimeMinutes = Math.round((totalMs % 3_600_000) / 60_000);
               const t = e.target;
               if (
                 t instanceof HTMLElement &&
-                (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))
+                (t.isContentEditable ||
+                  t.tagName === "RICH-INPUT" ||
+                  /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))
               )
                 return;
               e.preventDefault();
