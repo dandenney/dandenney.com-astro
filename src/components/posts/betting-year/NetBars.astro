@@ -1,0 +1,51 @@
+---
+// One row per group: label + record, a bar for net dollars around zero, net and ROI.
+import "@/styles/betting-year.css";
+import { money, pct, rec, type MoneyRow } from "@/data/betting/yearInReview";
+
+interface Props {
+  kicker?: string;
+  title: string;
+  rows: MoneyRow[];
+  caption?: string;
+}
+
+const { kicker, title, rows, caption } = Astro.props;
+
+const lo = Math.min(0, ...rows.map((r) => r.net));
+const hi = Math.max(0, ...rows.map((r) => r.net));
+const span = hi - lo || 1;
+const at = (v: number) => ((v - lo) / span) * 100;
+const zero = at(0);
+---
+
+<figure class="by-figure">
+  {kicker && <div class="by-kicker">{kicker}</div>}
+  <div class="by-title">{title}</div>
+  <div class="by-rows" role="list">
+    {rows.map((row) => (
+      <div
+        class="by-row"
+        role="listitem"
+        title={`${row.label}: ${rec(row)}, ${money(row.staked)} staked, ${money(row.net, true)} (${pct(row.roi, 1)} ROI)`}
+      >
+        <div class="by-row-label">
+          {row.label}
+          <small>{rec(row)} · {pct(row.hitRate)} hit</small>
+        </div>
+        <div class="by-row-track" style={`--zero: ${zero}%`}>
+          <div
+            class="by-row-bar"
+            data-sign={row.net < 0 ? "neg" : "pos"}
+            style={`left: ${Math.min(zero, at(row.net))}%; width: ${Math.max(Math.abs(at(row.net) - zero), 0.5)}%`}
+          />
+        </div>
+        <div class="by-row-net">
+          {money(row.net, true)}
+          <small>{pct(row.roi)} ROI</small>
+        </div>
+      </div>
+    ))}
+  </div>
+  {caption && <figcaption class="by-caption">{caption}</figcaption>}
+</figure>
