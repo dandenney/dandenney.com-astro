@@ -10,6 +10,27 @@ export interface LibraryLink {
 
 export const libraryLinks: LibraryLink[] = [
   {
+    title: "Most of my tokens go to verification now",
+    url: "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/?utm_source=chatgpt.com",
+    description: "The author found that verification used most of his coding-agent tokens, while first-draft coding used less than 10%. Independent checks caught problems before merge and nearly halved later rework. Strong evidence…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "What 10,000 home pages put in their head",
+    url: "https://deadhead.cevdet.ch/blog/what-10000-home-pages-put-in-their-head?utm_source=chatgpt.com",
+    description: "The study checked 4,570 popular home pages and found that 44% had at least one harmful issue. Common problems included blocking zoom and missing language labels, while many pages also carried outdated or unnecessary…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "AutoSim",
+    url: "https://pub.sakana.ai/autosim/?utm_source=chatgpt.com",
+    description: "AutoSim uses coding agents to create and improve simulations that match real-world data. Scientists can inspect and guide the readable code and its search history. Tests across 20 physics datasets show that AutoSim…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
     title: "Adding a breakout grid layout to my blog template",
     url: "https://cassidoo.co/post/breakout-grid-css/?utm_source=chatgpt.com",
     description: "The author added a breakout grid to their blog after putting it off for years. It lets images, videos, quotes, and other elements stretch wider than regular text. The change took about 75 lines of CSS and makes the…",
