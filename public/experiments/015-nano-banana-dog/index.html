@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIG. 1 — Assembly: Hot Dog, Food Court, Tubular</title>
+  <meta name="description" content="An exploded-view engineering drawing of a food-court hot dog with four toppings. Do not eat drawing.">
+  <meta name="theme-color" content="#F3EEE3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22none%22 stroke=%22%231E2A44%22 stroke-width=%222%22/%3E%3Cpath d=%22M16 2v28M2 16h28%22 stroke=%22%231E2A44%22 stroke-width=%222%22/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/01-bun.png" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/02-frank.png" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/bg-paper.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">Hot dog, food court, tubular: exploded view</h1>
+
+    <!-- ============ STAGE: pinned exploded view ============ -->
+    <section class="explode" id="explode" aria-label="Exploded view, scroll to disassemble">
+      <div class="sheet" id="sheet">
+
+        <!-- registration marks -->
+        <svg class="reg reg--tl" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9"/><path d="M20 2v36M2 20h36"/></svg>
+        <svg class="reg reg--tr" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9"/><path d="M20 2v36M2 20h36"/></svg>
+        <svg class="reg reg--bl" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9"/><path d="M20 2v36M2 20h36"/></svg>
+        <svg class="reg reg--br" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9"/><path d="M20 2v36M2 20h36"/></svg>
+
+        <div class="dwg-head" aria-hidden="true">
+          <span>DWG. NO. HD-0150</span>
+          <span>UNIT, FOOD COURT, TUBULAR</span>
+        </div>
+
+        <div class="rev" aria-hidden="true">
+          <div class="rev__row rev__row--head"><span>REV</span><span>DESCRIPTION</span></div>
+          <div class="rev__row"><span>A</span><span>DO NOT EAT DRAWING</span></div>
+        </div>
+
+        <!-- the drawing -->
+        <div class="stage" id="stage" role="img"
+             aria-label="Hot dog in a steamed bun with yellow mustard, ketchup, sweet relish and diced raw onion, shown in exploded view.">
+          <div class="layer" data-part="bun"><img src="assets/01-bun.png" width="1600" height="941" alt="" fetchpriority="high" decoding="async"></div>
+          <div class="layer" data-part="frank"><img src="assets/02-frank.png" width="1600" height="941" alt="" fetchpriority="high" decoding="async"></div>
+          <div class="layer" data-part="mustard"><img src="assets/03-mustard.png" width="1600" height="941" alt="" decoding="async"></div>
+          <div class="layer" data-part="ketchup"><img src="assets/04-ketchup.png" width="1600" height="941" alt="" decoding="async"></div>
+          <div class="layer" data-part="relish"><img src="assets/05-relish.png" width="1600" height="941" alt="" decoding="async"></div>
+          <div class="layer" data-part="onions"><img src="assets/06-onions.png" width="1600" height="941" alt="" decoding="async"></div>
+        </div>
+
+        <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+        <div class="markers" id="markers" aria-hidden="true"></div>
+
+        <ol class="callouts" id="callouts">
+          <li class="callout" data-part="onions" tabindex="0">
+            <span class="callout__no">06</span>
+            <div class="callout__body">
+              <h2 class="callout__name">Onion, diced, raw</h2>
+              <p class="callout__spec">Dispensed by hand crank. Some loss to table is expected and has been budgeted.</p>
+            </div>
+          </li>
+          <li class="callout" data-part="relish" tabindex="0">
+            <span class="callout__no">05</span>
+            <div class="callout__body">
+              <h2 class="callout__name">Relish, sweet</h2>
+              <p class="callout__spec">Deployed laterally. One spoonful per unit. Color does not occur in nature. Approved.</p>
+            </div>
+          </li>
+          <li class="callout" data-part="ketchup" tabindex="0">
+            <span class="callout__no">04</span>
+            <div class="callout__body">
+              <h2 class="callout__name">Ketchup</h2>
+              <p class="callout__spec">Parallel sine wave, phase-offset from Item 03. Streams will cross. This has been reviewed.</p>
+            </div>
+          </li>
+          <li class="callout" data-part="mustard" tabindex="0">
+            <span class="callout__no">03</span>
+            <div class="callout__body">
+              <h2 class="callout__name">Mustard, yellow</h2>
+              <p class="callout__spec">Applied in sine wave. Amplitude non-negotiable. Frequency at operator&rsquo;s discretion.</p>
+            </div>
+          </li>
+          <li class="callout" data-part="frank" tabindex="0">
+            <span class="callout__no">02</span>
+            <div class="callout__body">
+              <h2 class="callout__name">Frank, 1/4 lb all-beef</h2>
+              <p class="callout__spec">Primary payload. Exceeds housing length on both ends. This is intentional.</p>
+            </div>
+          </li>
+          <li class="callout" data-part="bun" tabindex="0">
+            <span class="callout__no">01</span>
+            <div class="callout__body">
+              <h2 class="callout__name">Bun, steamed</h2>
+              <p class="callout__spec">Structural housing. Load-bearing. Slightly squished by design.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="fig" aria-hidden="true">
+          <div class="fig__title" id="figTitle">FIG. 1 &mdash; ASSEMBLY</div>
+          <div class="fig__meta"><span>SCALE 1:1</span><span id="figSheet">SHEET 1 OF 2</span></div>
+        </div>
+
+        <p class="hint" id="hint" aria-hidden="true">SCROLL TO DISASSEMBLE <span class="hint__arrow">&darr;</span></p>
+      </div>
+    </section>
+
+    <!-- ============ PARTS LIST ============ -->
+    <section class="parts" aria-labelledby="partsTitle">
+      <div class="parts__inner">
+        <figure class="parts__fig">
+          <div class="parts__stack" role="img" aria-label="The hot dog, reassembled.">
+            <img src="assets/01-bun.png" width="1600" height="941" alt="" loading="lazy" decoding="async">
+            <img src="assets/02-frank.png" width="1600" height="941" alt="" loading="lazy" decoding="async">
+            <img src="assets/03-mustard.png" width="1600" height="941" alt="" loading="lazy" decoding="async">
+            <img src="assets/04-ketchup.png" width="1600" height="941" alt="" loading="lazy" decoding="async">
+            <img src="assets/05-relish.png" width="1600" height="941" alt="" loading="lazy" decoding="async">
+            <img src="assets/06-onions.png" width="1600" height="941" alt="" loading="lazy" decoding="async">
+          </div>
+          <figcaption>FIG. 1 &mdash; ASSEMBLY, RESTORED. NO PARTS LEFT OVER.</figcaption>
+        </figure>
+
+        <div class="tb" role="group" aria-labelledby="partsTitle">
+          <h2 class="tb__label" id="partsTitle"><span>Parts list</span><span>Items 01&ndash;06</span></h2>
+          <ol class="tb__parts">
+            <li class="tb__cell" data-part="bun">
+              <div class="tb__top"><span>ITEM 01</span><span>QTY 1</span></div>
+              <div class="tb__name">Bun, steamed</div>
+              <div class="tb__note">Matl: enriched wheat, steam. Hinged one side only.</div>
+            </li>
+            <li class="tb__cell" data-part="frank">
+              <div class="tb__top"><span>ITEM 02</span><span>QTY 1</span></div>
+              <div class="tb__name">Frank, 1/4 lb all-beef</div>
+              <div class="tb__note">Overhang both ends, typ. See Item 01.</div>
+            </li>
+            <li class="tb__cell" data-part="mustard">
+              <div class="tb__top"><span>ITEM 03</span><span>QTY 1 BEAD</span></div>
+              <div class="tb__name">Mustard, yellow</div>
+              <div class="tb__note">Sine profile. Amplitude per spec. Spec is &ldquo;a lot.&rdquo;</div>
+            </li>
+            <li class="tb__cell" data-part="ketchup">
+              <div class="tb__top"><span>ITEM 04</span><span>QTY 1 BEAD</span></div>
+              <div class="tb__name">Ketchup</div>
+              <div class="tb__note">Phase-offset from Item 03. Crossings are not defects.</div>
+            </li>
+            <li class="tb__cell" data-part="relish">
+              <div class="tb__top"><span>ITEM 05</span><span>QTY 1 SPOON</span></div>
+              <div class="tb__name">Relish, sweet</div>
+              <div class="tb__note">Lateral deployment, near side. Do not substitute dill.</div>
+            </li>
+            <li class="tb__cell" data-part="onions">
+              <div class="tb__top"><span>ITEM 06</span><span>QTY &asymp;40</span></div>
+              <div class="tb__name">Onion, diced, raw</div>
+              <div class="tb__note">Quantity varies by crank. See Note 1.</div>
+            </li>
+          </ol>
+          <div class="tb__fig">
+            <div class="tb__figtitle">FIG. 1 &mdash; ASSEMBLY</div>
+            <dl class="tb__meta">
+              <div><dt>DWG. NO.</dt><dd>HD-0150</dd></div>
+              <div><dt>SCALE</dt><dd>1:1</dd></div>
+              <div><dt>REV</dt><dd>A</dd></div>
+              <div><dt>SHEET</dt><dd>2 OF 2</dd></div>
+              <div><dt>DRAWN</dt><dd>&mdash;</dd></div>
+              <div><dt>APPROVED</dt><dd>PENDING LUNCH</dd></div>
+            </dl>
+          </div>
+          <ol class="tb__notes">
+            <li>Onion loss to table is within tolerance.</li>
+            <li>Condiments dispensed by operator. Operator is you.</li>
+            <li>Do not scale drawing. Do not eat drawing.</li>
+          </ol>
+        </div>
+
+        <p class="closing">
+          <span class="closing__label">Unit cost, incl. 20 oz. beverage</span>
+          <span class="closing__price">$1.50</span>
+          <span class="closing__line">Unchanged since 1985. No further revisions are planned.</span>
+        </p>
+
+        <p class="disclaimer">Fan drawing. Not affiliated with any warehouse, food court, or frank.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
