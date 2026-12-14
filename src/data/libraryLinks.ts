@@ -10,6 +10,27 @@ export interface LibraryLink {
 
 export const libraryLinks: LibraryLink[] = [
   {
+    title: "Adding a breakout grid layout to my blog template",
+    url: "https://cassidoo.co/post/breakout-grid-css/?utm_source=chatgpt.com",
+    description: "The author added a breakout grid to their blog after putting it off for years. It lets images, videos, quotes, and other elements stretch wider than regular text. The change took about 75 lines of CSS and makes the…",
+    created: "2026-12-13",
+    kind: "read",
+  },
+  {
+    title: "Build a library of good ideas.",
+    url: "https://texthyper.com/?utm_source=chatgpt.com",
+    description: "Texthyper saves articles from websites, apps, and newsletters so you can read them later, even offline. Highlight ideas and add notes to build a personal library that syncs across devices. It’s open source, and you can…",
+    created: "2026-12-13",
+    kind: "read",
+  },
+  {
+    title: "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    url: "https://github.com/heygen-com/hyperframes",
+    description: "HyperFrames is a free, open-source tool for creating and editing videos with HTML, CSS, and JavaScript. You can use its browser editor, desktop app, command line, or AI coding agents. It previews projects and renders…",
+    created: "2026-12-13",
+    kind: "read",
+  },
+  {
     title: "Commitment issues (app edition)",
     url: "https://www.bensbites.com/p/commitment-issues-app-edition?utm_source=chatgpt.com",
     description: "It’s not me, it’s you",
