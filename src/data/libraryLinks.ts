@@ -10,6 +10,55 @@ export interface LibraryLink {
 
 export const libraryLinks: LibraryLink[] = [
   {
+    title: "Google unveils Nano Banana 3 image model supporting transparency and layers",
+    url: "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/?utm_source=chatgpt.com",
+    description: "Google’s Nano Banana 3 image model is rolling out across its apps and tools. It offers more accurate edits, transparent backgrounds, and support for image layers. Users can also create several versions of an image from…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "Calibre MCP: connect your coding agent to your performance data",
+    url: "https://calibreapp.com/changelog/archive/2026/11-mcp-server?utm_source=chatgpt.com",
+    description: "Calibre MCP lets coding agents analyze RUM, CrUX, and synthetic performance data using plain-language questions. Agents can identify problems and suggest code fixes, but they only have read-only access. Connections are…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "Make Coding Agents Prove Their Work",
+    url: "https://theaiengineer.substack.com/p/make-coding-agents-prove-their-work?utm_source=chatgpt.com",
+    description: "Passing tests only show that the tested rules work, not that the code follows every rule. Ask the agent to break its own code and find gaps the tests miss. Turn those gaps into tests, then check the agent’s results…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+    url: "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=chatgpt.com",
+    description: "研究型AI常先猜一个答案，再搜索支持猜测的资料，导致数据样本被悄悄带偏。测试中，超过一半的模型运行出现这种“搜索走私”，最终估算也明显低于真实数据。核查引用来源未必能发现问题；用户应特别谨慎对待需要AI自行收集和分析的数据。",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "Browser Automation as a Code Optimization Problem",
+    url: "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem?utm_source=chatgpt.com",
+    description: "Ramp replaced slow browser clicks with code, making agents faster and cheaper. It created reusable site playbooks and tests to check that changes still work. Agents can improve these playbooks, while engineers approve…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+    url: "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude?utm_source=chatgpt.com",
+    description: "Claire Vo tested six AI models on 25 tasks, including writing, coding, and creative work. Gemini 4 Neon won, while GPT-6.2 fell short and Opus 5.5 remained her favorite to use. She also created a test to measure how…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
+    title: "Design Engineering",
+    url: "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md?utm_source=chatgpt.com",
+    description: "Good UI animations should feel fast, purposeful, and responsive. Use brief transitions for feedback, and avoid animation for frequent or keyboard-triggered actions. Keep motion accessible and smooth by favoring…",
+    created: "2026-12-14",
+    kind: "read",
+  },
+  {
     title: "Most of my tokens go to verification now",
     url: "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/?utm_source=chatgpt.com",
     description: "The author found that verification used most of his coding-agent tokens, while first-draft coding used less than 10%. Independent checks caught problems before merge and nearly halved later rework. Strong evidence…",
