@@ -10,7 +10,7 @@ When I first was getting into generative AI, images were the magic. I spent hour
 
 The Costco hotdog is a beloved thing in this household and it seemed perfect: an exploded-view diagram, like you'd find in an engineering manual, but for the $1.50 hot dog. Deliciously cheap, with four toppings.
 
-<video src="/experiments/015-nano-banana-dog/scroll.mp4" poster="/experiments/015-nano-banana-dog/poster.webp" autoplay muted loop playsinline width="1280" height="800" aria-label="Scrolling the page: the hot dog's onions, relish, ketchup, mustard and frank lift off one by one with labeled callouts, then reassemble."></video>
+<video class="full-to-half-bleed" src="/experiments/015-nano-banana-dog/scroll.mp4" poster="/experiments/015-nano-banana-dog/poster.webp" autoplay muted loop playsinline width="1280" height="800" aria-label="Scrolling the page: the hot dog's onions, relish, ketchup, mustard and frank lift off one by one with labeled callouts, then reassemble."></video>
 <small>Claude made this video for a demo, which I don't know how I would have done so smoothly on my own</small>
 
 **[See the live page](/experiments/015-nano-banana-dog/index.html)**. It's a scroll piece, so it's best on a laptop screen or larger.
@@ -71,7 +71,7 @@ In the end I only used the master, the six layers and the paper background. The 
 
 Because the frank was regenerated separately, the first thing I asked Claude Code to do was check that every layer still lined up with the master. It wrote a script that searched for the best offset and scale for each layer, comparing only the pixels you can actually see in the finished dog. Every layer, frank included, came back at a 0,0 offset and 1.00 scale. The plan's promise held up.
 
-![Alignment check: the six layers stacked, the stack with the master at 50% opacity, a difference map, and the frank's outline traced over the master](/experiments/015-nano-banana-dog/alignment-check.webp)
+<img class="full-to-half-bleed" src="/experiments/015-nano-banana-dog/alignment-check.webp" alt="Alignment check: the six layers stacked, the stack with the master at 50% opacity, a difference map, and the frank's outline traced over the master" width="1155" height="798" loading="lazy">
 
 The plan's warning held up too. The bright band in the difference map is the bun's shadow, which got lost in the split. On the page, each layer gets a CSS drop-shadow that grows as it lifts.
 
@@ -118,9 +118,9 @@ Before building anything, check the pixel size of every layer against 00-master.
 
 ## How it came out
 
-![The hero: the assembled hot dog on drafting paper with a FIG. 1 — ASSEMBLY title block](/experiments/015-nano-banana-dog/hero-screenshot.webp)
+<img class="full-to-half-bleed" src="/experiments/015-nano-banana-dog/hero-screenshot.webp" alt="The hero: the assembled hot dog on drafting paper with a FIG. 1 — ASSEMBLY title block" width="1440" height="900" loading="lazy">
 
-![Full explosion: six parts spaced out vertically, each with a leader line to a labeled callout](/experiments/015-nano-banana-dog/explosion-screenshot.webp)
+<img class="full-to-half-bleed" src="/experiments/015-nano-banana-dog/explosion-screenshot.webp" alt="Full explosion: six parts spaced out vertically, each with a leader line to a labeled callout" width="1440" height="900" loading="lazy">
 
 I asked for better spec lines, and a few of them landed. The prompt said "Do not cross the streams" for the ketchup, but the ketchup and mustard visibly cross in the photo, so it became "Streams will cross. This has been reviewed." The onion's "loss to table" now "has been budgeted."
 
@@ -130,6 +130,6 @@ On mobile, the parts go straight up, each one gets a numbered marker, and the ca
 
 And it ends with a parts list built in HTML and CSS, plus the only price that matters:
 
-![Parts-list title block with six part cells, FIG. 1 — ASSEMBLY, and the closing line: $1.50, unchanged since 1985](/experiments/015-nano-banana-dog/parts-list-screenshot.webp)
+<img class="full-to-half-bleed" src="/experiments/015-nano-banana-dog/parts-list-screenshot.webp" alt="Parts-list title block with six part cells, FIG. 1 — ASSEMBLY, and the closing line: $1.50, unchanged since 1985" width="1440" height="900" loading="lazy">
 
 This is such a fun time in web development. I used to have to create a running list of things to try out and decide which things were worth some time to dive in and figure out. Now, I can explore something in minutes and create a fun demo for most things I come across. The only blocker these days is my 5-hour and weekly limits.
