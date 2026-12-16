@@ -228,7 +228,15 @@ async function aiTwins(): Promise<TwinItem[]> {
       e.id,
       e.data.title,
       e.data.pubDate,
-      [["GitHub", e.data.githubPath], tagsLine(e.data.tags)],
+      [
+        [
+          "GitHub",
+          e.data.githubPath.startsWith("http")
+            ? e.data.githubPath
+            : `https://github.com/dandenney/artificially-intelligent/tree/main/${e.data.githubPath}`,
+        ],
+        tagsLine(e.data.tags),
+      ],
       e.data.summary,
       e.body ?? "",
     ),

@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kindling · The tutor for data, and whatever comes next</title>
+<meta name="description" content="DataCamp is now Kindling. Thirteen years of learn-by-doing courses in Python, R, and SQL, now taught by an AI tutor that watches you work, asks the right question, and knows when to stay quiet. For individuals and teams.">
+<meta property="og:title" content="Kindling · formerly DataCamp">
+<meta property="og:description" content="Everyone gets the tutor now. Learn-by-doing data education, taught by a tutor that asks before it answers.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f5f1e8'/%3E%3Cpath d='M16 5c1 4-3 5.5-3 9a3.4 3.4 0 0 0 1.6 3C14 14 17 13.4 18.6 10c2 2.4 3.4 4.8 3.4 7.4A6 6 0 0 1 16 23a6 6 0 0 1-6-5.6C10 11 15 10 16 5z' fill='%23c8501e'/%3E%3Crect x='9' y='25' width='14' height='2' rx='1' fill='%23262019'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   KINDLING, formerly DataCamp
+   A workbook with a good teacher's pencil marks in the margin.
+   Schibsted Grotesk (display) / Literata (body) / Spline Sans Mono (code)
+   ========================================================== */
+
+:root{
+  --paper:       oklch(96.5% 0.013 85);
+  --paper-deep:  oklch(92.5% 0.021 82);
+  --ink:         oklch(24% 0.015 60);
+  --ink-soft:    oklch(41% 0.02 60);
+  --ink-faint:   oklch(54% 0.018 64);
+
+  --night:        oklch(20.5% 0.018 48);
+  --night-raised: oklch(25% 0.02 50);
+  --on-night:       oklch(94% 0.015 80);
+  --on-night-soft:  oklch(75% 0.022 76);
+  --on-night-faint: oklch(60% 0.02 70);
+
+  --ember:        oklch(63% 0.185 40);  /* graphics on cream */
+  --ember-ink:    oklch(50% 0.165 38);  /* text on cream */
+  --ember-bright: oklch(74% 0.155 50);  /* text & graphics on night */
+  --ember-drench: oklch(54% 0.182 38);  /* the quote section IS this color */
+  --cobalt:       oklch(50% 0.125 255);
+  --leaf:         oklch(64% 0.14 158);  /* the green badge era */
+
+  --line:       oklch(24% 0.015 60 / .16);
+  --line-soft:  oklch(24% 0.015 60 / .09);
+  --night-line: oklch(94% 0.015 80 / .14);
+
+  --display: "Schibsted Grotesk", "Avenir Next", system-ui, sans-serif;
+  --body:    "Literata", "Iowan Old Style", Georgia, serif;
+  --mono:    "Spline Sans Mono", "SFMono-Regular", Menlo, monospace;
+
+  --s-0: 0.875rem;
+  --s0:  clamp(1.0625rem, 1.02rem + 0.22vw, 1.1875rem);
+  --s1:  clamp(1.3rem, 1.2rem + 0.5vw, 1.55rem);
+  --s2:  clamp(1.65rem, 1.45rem + 1vw, 2.2rem);
+  --s3:  clamp(2.1rem, 1.7rem + 2vw, 3.2rem);
+  --s4:  clamp(2.6rem, 1.9rem + 3.5vw, 4.6rem);
+  --s5:  clamp(3.1rem, 1.7rem + 6.4vw, 6.6rem);
+
+  --wide: 74rem;
+  --pad: clamp(1.25rem, 4vw, 3rem);
+
+  --out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*{ box-sizing: border-box; margin: 0; }
+
+html{ scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior: auto; } }
+
+body{
+  font-family: var(--body);
+  font-size: var(--s0);
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3{
+  font-family: var(--display);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+p{ max-width: 62ch; }
+a{ color: inherit; }
+img{ max-width: 100%; display: block; }
+::selection{ background: var(--ember); color: var(--paper); }
+
+.wrap{ max-width: var(--wide); margin-inline: auto; padding-inline: var(--pad); }
+
+.mono{
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  transition: transform .35s var(--out-quint), background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.btn:hover{ transform: translateY(-2px); }
+.btn:active{ transform: translateY(0); }
+.btn:focus-visible{ outline: 3px solid var(--ember); outline-offset: 3px; }
+.btn--ember{ background: var(--ember-ink); color: var(--paper); }
+.btn--ember:hover{ background: var(--ink); }
+.btn--ghost{ border-color: var(--line); color: var(--ink); }
+.btn--ghost:hover{ border-color: var(--ink); }
+.btn--night{ background: var(--ember-bright); color: var(--night); }
+.btn--night:hover{ background: var(--on-night); }
+.btn--night-ghost{ border-color: var(--night-line); color: var(--on-night); }
+.btn--night-ghost:hover{ border-color: var(--on-night); }
+
+/* ---------- reveal on scroll ---------- */
+.reveal{ opacity: 1; }
+@media (prefers-reduced-motion: no-preference){
+  .reveal{
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .8s var(--out-quint), transform .8s var(--out-quint);
+  }
+  .reveal.is-in{ opacity: 1; transform: none; }
+  @supports (animation-timeline: view()){
+    .reveal{
+      opacity: 1; transform: none; transition: none;
+      animation: rise both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 42%;
+    }
+  }
+}
+@keyframes rise{
+  from{ opacity: 0; transform: translateY(22px); }
+  to{ opacity: 1; transform: none; }
+}
+
+/* ==========================================================
+   NAV
+   ========================================================== */
+.nav{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: oklch(96.5% 0.013 85 / .88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.nav__row{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  min-height: 4.25rem;
+}
+.brand{
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+.brand__name{
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.brand__name svg{ width: 1.05rem; height: auto; }
+.brand__was{
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+}
+.nav__links{
+  display: flex;
+  gap: 1.6rem;
+  margin-left: auto;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+.nav__links a{ text-decoration: none; color: var(--ink-soft); }
+.nav__links a:hover{ color: var(--ember-ink); }
+.nav__cta{ display: flex; gap: 0.75rem; align-items: center; }
+.nav__cta .btn{ padding: 0.55rem 1.15rem; font-size: 0.9rem; }
+.nav__toggle{
+  display: none;
+  margin-left: auto;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.7rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+  color: var(--ink);
+}
+.nav__mobile{ display: none; }
+
+@media (max-width: 860px){
+  .nav__links, .nav__cta{ display: none; }
+  .nav__toggle{ display: block; }
+  .nav[data-open="true"] .nav__mobile{
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    padding: 1.25rem var(--pad) 1.75rem;
+    border-top: 1px solid var(--line-soft);
+    font-family: var(--display);
+    font-weight: 500;
+  }
+  .nav__mobile a{ text-decoration: none; color: var(--ink); font-size: 1.1rem; }
+}
+
+/* ==========================================================
+   HERO
+   ========================================================== */
+.hero{
+  padding-block: clamp(3.5rem, 8vw, 7rem) clamp(4rem, 9vw, 8rem);
+  overflow: clip;
+}
+.hero__grid{
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+.hero__news{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--ember-ink);
+  margin-bottom: 1.75rem;
+}
+.hero__news svg{ width: 0.7rem; height: auto; }
+.hero__news:hover span{ text-decoration: underline; text-underline-offset: 3px; }
+.hero h1{
+  font-size: var(--s5);
+  max-width: 11ch;
+}
+.hero h1 em{
+  font-style: normal;
+  color: var(--ember-ink);
+}
+.hero__lede{
+  margin-top: 1.75rem;
+  font-size: var(--s1);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  max-width: 30ch;
+  text-wrap: pretty;
+}
+.hero__lede strong{ color: var(--ink); font-weight: 600; }
+.hero__actions{
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+}
+.hero__carry{
+  margin-top: 1.4rem;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+}
+.hero__carry b{ color: var(--leaf); font-weight: 500; }
+
+@media (prefers-reduced-motion: no-preference){
+  .hero [data-stagger]{
+    opacity: 0;
+    transform: translateY(18px);
+    animation: rise .9s var(--out-quint) forwards;
+    animation-delay: calc(var(--i, 0) * 110ms);
+  }
+}
+
+/* ----- the vignette: one taught moment ----- */
+.vignette{ position: relative; }
+.vignette__editor{
+  background: var(--night);
+  color: var(--on-night);
+  border-radius: 0.9rem;
+  box-shadow: 0 24px 60px -28px oklch(24% 0.03 50 / .55);
+  overflow: hidden;
+}
+.vignette__bar{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--night-line);
+  color: var(--on-night-faint);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+}
+.vignette__bar i{
+  width: 0.55rem; height: 0.55rem;
+  border-radius: 50%;
+  background: var(--night-raised);
+  border: 1px solid var(--night-line);
+}
+.vignette__bar span{ margin-left: 0.4rem; }
+.vignette pre{
+  margin: 0;
+  padding: 1.2rem 1.3rem 1.5rem;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  line-height: 1.75;
+  overflow-x: auto;
+}
+.tok-c{ color: var(--on-night-faint); font-style: italic; }
+.tok-k{ color: var(--ember-bright); }
+.tok-s{ color: var(--leaf); }
+.tok-err{
+  text-decoration: underline wavy var(--ember-bright);
+  text-decoration-skip-ink: none;
+  text-underline-offset: 4px;
+}
+.vignette__tutor{
+  position: relative;
+  margin: -1.1rem 0 0 clamp(1rem, 8%, 3rem);
+  max-width: 24rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  padding: 1rem 1.2rem 1.1rem;
+  box-shadow: 0 16px 40px -24px oklch(24% 0.03 50 / .5);
+}
+.vignette__who{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--ember-ink);
+  margin-bottom: 0.45rem;
+}
+.vignette__who svg{ width: 0.75rem; height: auto; }
+.vignette__tutor p{
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+.vignette__outcome{
+  margin-top: 0.9rem;
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+.vignette__outcome b{ color: var(--ember-ink); font-weight: 500; }
+
+@media (max-width: 960px){
+  .hero__grid{ grid-template-columns: 1fr; }
+  .hero h1{ max-width: 14ch; }
+  .hero__lede{ max-width: 52ch; }
+}
+
+/* ----- proof line ----- */
+.proof{
+  border-top: 1px solid var(--line-soft);
+  padding-block: 1.4rem;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 2.5rem;
+}
+.proof b{ color: var(--ink-soft); font-weight: 500; }
+
+/* ==========================================================
+   METHOD · a session that annotates itself
+   ========================================================== */
+.night-sec{
+  background: var(--night);
+  color: var(--on-night);
+  padding-block: clamp(4rem, 9vw, 8rem);
+}
+.sec-head{ max-width: 46rem; }
+.sec-head h2{ font-size: var(--s4); }
+.sec-head .lede{
+  margin-top: 1.4rem;
+  font-size: var(--s1);
+  line-height: 1.55;
+  color: var(--on-night-soft);
+  text-wrap: pretty;
+}
+.cream .sec-head .lede{ color: var(--ink-soft); }
+
+.session{
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  border: 1px solid var(--night-line);
+  border-radius: 1rem;
+  background: oklch(22.5% 0.019 49);
+  overflow: hidden;
+}
+.session__head{
+  padding: 0.85rem 1.4rem;
+  border-bottom: 1px solid var(--night-line);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--on-night-faint);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.5rem;
+}
+.session__head b{ color: var(--ember-bright); font-weight: 500; }
+.session__body{ padding: clamp(1.4rem, 4vw, 2.5rem); display: grid; gap: 1.9rem; }
+
+.exchange{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15rem;
+  gap: 1.25rem 2.5rem;
+  align-items: start;
+}
+.turn{ max-width: 36rem; }
+.turn__who{
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--on-night-faint);
+  margin-bottom: 0.4rem;
+}
+.turn--tutor .turn__who{ color: var(--ember-bright); }
+.turn p{ font-size: 1.02rem; line-height: 1.6; color: var(--on-night); }
+.turn--you p{ color: var(--on-night-soft); }
+.turn pre{
+  margin: 0;
+  background: var(--night);
+  border: 1px solid var(--night-line);
+  border-radius: 0.6rem;
+  padding: 0.9rem 1.1rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  overflow-x: auto;
+}
+.turn .result{
+  margin-top: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--on-night-faint);
+}
+
+.note{
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--ember-bright);
+  padding-top: 0.2rem;
+}
+.note::before{
+  content: attr(data-n) " ·";
+  display: block;
+  color: var(--on-night-faint);
+  margin-bottom: 0.2rem;
+}
+
+@media (max-width: 860px){
+  .exchange{ grid-template-columns: 1fr; }
+  .note{ border-top: 1px dashed var(--night-line); padding-top: 0.7rem; max-width: 30rem; }
+}
+
+.method__after{
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 2.5rem;
+  max-width: 60rem;
+}
+.method__after h3{
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.method__after p{
+  margin-top: 0.5rem;
+  color: var(--on-night-soft);
+  font-size: 0.95rem;
+}
+
+/* ==========================================================
+   QUOTE · the page is the color
+   ========================================================== */
+.kindle-quote{
+  background: var(--ember-drench);
+  color: oklch(97% 0.015 80);
+  padding-block: clamp(4.5rem, 11vw, 9rem);
+}
+.kindle-quote blockquote{
+  font-size: var(--s3);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  max-width: 22ch;
+  text-wrap: balance;
+}
+.kindle-quote figcaption{
+  margin-top: 1.75rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: oklch(97% 0.015 80 / .75);
+}
+.kindle-quote .why{
+  margin-top: 2.75rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: var(--s1);
+  max-width: 32ch;
+  line-height: 1.35;
+}
+
+/* ==========================================================
+   HERITAGE · the past is the training data
+   ========================================================== */
+.heritage{ padding-block: clamp(4rem, 9vw, 8rem); }
+.heritage figure{ margin: clamp(2.5rem, 6vw, 4rem) 0 0; }
+.chart{ width: 100%; height: auto; display: block; }
+.chart text{
+  font-family: var(--mono);
+  font-size: 11px;
+  fill: var(--ink-faint);
+}
+.chart .pt-label{ fill: var(--ink); font-size: 11.5px; }
+.chart .pt-year{ fill: var(--ink-faint); }
+.chart .axis{ stroke: var(--line); }
+.chart .grid{ stroke: var(--line-soft); }
+.chart .curve{
+  fill: none;
+  stroke: url(#curve-grad);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.chart .leader{ stroke: var(--line); stroke-dasharray: 2 3; }
+@media (prefers-reduced-motion: no-preference){
+  @supports (animation-timeline: view()){
+    .chart .curve{
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 55%;
+    }
+  }
+}
+@keyframes draw{ to{ stroke-dashoffset: 0; } }
+
+.heritage figcaption{
+  margin-top: 1.1rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  max-width: 58ch;
+}
+.heritage figcaption b{ color: var(--ember-ink); font-weight: 500; }
+.heritage__carry{
+  margin-top: 2.25rem;
+  font-size: var(--s1);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  max-width: 44ch;
+}
+.heritage__carry b{ color: var(--ink); font-weight: 600; }
+
+.visually-hidden{
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ==========================================================
+   LIBRARY · table of contents
+   ========================================================== */
+.library{
+  background: var(--paper-deep);
+  border-block: 1px solid var(--line-soft);
+  padding-block: clamp(4rem, 9vw, 7.5rem);
+}
+.toc{
+  margin-top: clamp(2.25rem, 5vw, 3.5rem);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 0 clamp(2.5rem, 5vw, 5rem);
+}
+.toc__row{
+  padding-block: 1.05rem;
+  border-bottom: 1px solid var(--line);
+}
+.toc__line{
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+.toc__line h3{
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.toc__line .dots{
+  flex: 1;
+  border-bottom: 2px dotted var(--line);
+  transform: translateY(-4px);
+}
+.toc__line .count{
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.toc__row .sample{
+  margin-top: 0.3rem;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--ink-faint);
+}
+.tag-new{
+  font-family: var(--mono);
+  font-style: normal;
+  font-size: 0.65rem;
+  color: var(--paper);
+  background: var(--ember-ink);
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  vertical-align: 0.15em;
+  margin-left: 0.3rem;
+}
+.library__foot{
+  margin-top: 2.5rem;
+  font-size: var(--s1);
+  color: var(--ink-soft);
+  max-width: 40ch;
+  line-height: 1.5;
+}
+.library__foot b{ color: var(--ink); font-weight: 600; }
+
+/* ==========================================================
+   DIPTYCH · two nine o'clocks
+   ========================================================== */
+.clocks{ padding-block: clamp(4rem, 9vw, 8rem) 0; }
+.clocks .sec-head{ margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+.diptych{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.panel{ display: flex; flex-direction: column; }
+.panel img{
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.panel__body{
+  flex: 1;
+  padding: clamp(1.75rem, 4vw, 3.25rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+.panel__body h3{ font-size: var(--s2); }
+.panel__body p{ text-wrap: pretty; }
+.panel__body .btn{ margin-top: auto; }
+.panel--night{ background: var(--night); color: var(--on-night); }
+.panel--night .panel__body p{ color: var(--on-night-soft); }
+.panel--night .panel__body p b{ color: var(--on-night); font-weight: 600; }
+.panel--day{ background: var(--paper-deep); }
+.panel--day .panel__body p{ color: var(--ink-soft); }
+.panel--day .panel__body p b{ color: var(--ink); font-weight: 600; }
+.panel__price{
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+.panel--night .panel__price{ color: var(--on-night-faint); }
+@media (max-width: 860px){
+  .diptych{ grid-template-columns: 1fr; }
+}
+
+/* ==========================================================
+   VOICES
+   ========================================================== */
+.voices{ padding-block: clamp(4.5rem, 10vw, 8rem); }
+.voices__grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: start;
+}
+.voice blockquote{
+  font-size: var(--s2);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+}
+.voice blockquote::before{ content: "\201C"; color: var(--ember); }
+.voice blockquote::after{ content: "\201D"; color: var(--ember); }
+.voice figcaption{
+  margin-top: 1.25rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+.voice figcaption b{ color: var(--ink-soft); font-weight: 500; }
+.voice--shift{ margin-top: clamp(0rem, 8vw, 5rem); }
+@media (max-width: 860px){
+  .voices__grid{ grid-template-columns: 1fr; }
+  .voice--shift{ margin-top: 0; }
+}
+
+/* ==========================================================
+   FINAL CTA + FOOTER
+   ========================================================== */
+.spark{
+  background: var(--night);
+  color: var(--on-night);
+  padding-block: clamp(4.5rem, 11vw, 9rem);
+}
+.spark h2{
+  font-size: var(--s4);
+  max-width: 14ch;
+}
+.spark h2 em{ font-style: normal; color: var(--ember-bright); }
+.spark p{
+  margin-top: 1.4rem;
+  font-size: var(--s1);
+  line-height: 1.5;
+  color: var(--on-night-soft);
+  max-width: 38ch;
+}
+.spark__actions{
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.spark__fine{
+  margin-top: 1.5rem;
+  font-family: var(--mono);
+  font-size: 0.73rem;
+  color: var(--on-night-faint);
+}
+
+.footer{
+  background: var(--night);
+  color: var(--on-night-soft);
+  border-top: 1px solid var(--night-line);
+  padding-block: 3rem 2.5rem;
+}
+.footer__grid{
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+}
+.footer .brand__name{ color: var(--on-night); font-size: 1.2rem; }
+.footer__tag{
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--on-night-faint);
+  max-width: 24ch;
+}
+.footer nav{ display: flex; flex-direction: column; gap: 0.6rem; }
+.footer nav h3{
+  font-family: var(--mono);
+  font-weight: 400;
+  font-size: 0.7rem;
+  color: var(--on-night-faint);
+  margin-bottom: 0.3rem;
+}
+.footer nav a{
+  text-decoration: none;
+  font-family: var(--display);
+  font-size: 0.92rem;
+  color: var(--on-night-soft);
+}
+.footer nav a:hover{ color: var(--ember-bright); }
+.footer__legal{
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--night-line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--on-night-faint);
+}
+@media (max-width: 860px){
+  .footer__grid{ grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header class="nav" data-open="false">
+  <div class="wrap nav__row">
+    <a class="brand" href="#">
+      <span class="brand__name">
+        <svg viewBox="0 0 32 38" aria-hidden="true"><path d="M16 0c1.4 6-4.5 8.2-4.5 13.6a5.1 5.1 0 0 0 2.4 4.5c-.9-4.5 3.6-5.4 6-10.5 3 3.6 5.1 7.2 5.1 11.1A9 9 0 0 1 16 27a9 9 0 0 1-9-8.4C7 9 14.5 7.5 16 0z" fill="oklch(63% .185 40)"/><rect y="31" x="5.5" width="21" height="2.6" rx="1.3" fill="currentColor"/></svg>
+        Kindling
+      </span>
+      <span class="brand__was">formerly DataCamp</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#method">Method</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#library">Library</a>
+      <a href="#teams">For teams</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--ghost" href="#teams">Book a demo</a>
+      <a class="btn btn--ember" href="#start">Start free</a>
+    </div>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-nav">menu</button>
+  </div>
+  <nav class="nav__mobile" id="mobile-nav" aria-label="Mobile">
+    <a href="#method">Method</a>
+    <a href="#heritage">Heritage</a>
+    <a href="#library">Library</a>
+    <a href="#teams">For teams</a>
+    <a href="#start"><strong>Start free</strong></a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <a class="hero__news" href="#heritage" data-stagger style="--i:0">
+        <svg viewBox="0 0 32 38" aria-hidden="true"><path d="M16 0c1.4 6-4.5 8.2-4.5 13.6a5.1 5.1 0 0 0 2.4 4.5c-.9-4.5 3.6-5.4 6-10.5 3 3.6 5.1 7.2 5.1 11.1A9 9 0 0 1 16 27a9 9 0 0 1-9-8.4C7 9 14.5 7.5 16 0z" fill="currentColor"/></svg>
+        <span>DataCamp is now Kindling. Here's why</span> ↓
+      </a>
+      <h1 data-stagger style="--i:1">Everyone gets <em>the tutor</em> now.</h1>
+      <p class="hero__lede" data-stagger style="--i:2">For thirteen years we taught data by doing: real code, in the browser, from minute one. Kindling keeps the doing and adds what was missing, <strong>a tutor who watches you work</strong>, asks the right question, and knows when to stay quiet.</p>
+      <div class="hero__actions" data-stagger style="--i:3">
+        <a class="btn btn--ember" href="#start" id="start">Start learning free</a>
+        <a class="btn btn--ghost" href="#method">Watch it teach</a>
+      </div>
+      <p class="hero__carry" data-stagger style="--i:4">Already with us? Your DataCamp <b>XP, streaks, and certifications</b> carry over.</p>
+    </div>
+
+    <div class="vignette" data-stagger style="--i:3" aria-label="A taught moment: the tutor responds to a learner's pandas error with a question instead of an answer">
+      <div class="vignette__editor">
+        <div class="vignette__bar" aria-hidden="true">
+          <i></i><i></i><i></i><span>quarterly_review.py · live session</span>
+        </div>
+<pre><code><span class="tok-c"># which regions are pulling their weight?</span>
+revenue = df.groupby(<span class="tok-s">"region"</span>).sum()
+top = revenue.<span class="tok-err">sort_values</span>(ascending=<span class="tok-k">False</span>)
+
+<span class="tok-c">ValueError: must specify a column when</span>
+<span class="tok-c">sorting a DataFrame</span></code></pre>
+      </div>
+      <div class="vignette__tutor">
+        <p class="vignette__who">
+          <svg viewBox="0 0 32 38" aria-hidden="true"><path d="M16 0c1.4 6-4.5 8.2-4.5 13.6a5.1 5.1 0 0 0 2.4 4.5c-.9-4.5 3.6-5.4 6-10.5 3 3.6 5.1 7.2 5.1 11.1A9 9 0 0 1 16 27a9 9 0 0 1-9-8.4C7 9 14.5 7.5 16 0z" fill="currentColor"/></svg>
+          tutor · before any hint
+        </p>
+        <p>Before I point at anything: after that <code class="mono">groupby</code>, how many columns does <code class="mono">revenue</code> have? Print it and look.</p>
+        <p class="vignette__outcome">fixed by you, <b>41 seconds</b> later · no answer given</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <p class="proof"><b>15 million learners</b> since 2013 <span aria-hidden="true">·</span> <b>4,200 companies</b> train their data teams here <span aria-hidden="true">·</span> <b>11 career certifications</b>, recognized and unchanged</p>
+  </div>
+</section>
+
+<!-- ============ METHOD ============ -->
+<section class="night-sec" id="method">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>It teaches the way the best humans do.</h2>
+      <p class="lede">Videos play at you. Exercises grade you. A tutor sits beside you while you work. Here is four minutes from a real session, with the pedagogy marked in the margin.</p>
+    </div>
+
+    <div class="session reveal">
+      <div class="session__head">
+        <span><b>live session</b> · tuesday 9:47 p.m.</span>
+        <span>track: data analyst in sql · week three</span>
+        <span>editor: yours, not ours</span>
+      </div>
+      <div class="session__body">
+
+        <div class="exchange">
+          <div class="turn turn--you">
+            <p class="turn__who">you · writing</p>
+<pre><code>SELECT c.name, SUM(o.total) AS revenue
+FROM orders o
+JOIN customers c ON c.id = o.customer_id
+GROUP BY c.name;</code></pre>
+            <p class="result">312 rows · ran in 0.04s</p>
+          </div>
+        </div>
+
+        <div class="exchange">
+          <div class="turn turn--tutor">
+            <p class="turn__who">tutor</p>
+            <p>Your <code class="mono">orders</code> table has 1,204 rows, but this result has 312. Was that the plan?</p>
+          </div>
+          <aside class="note" data-n="01">it notices instead of telling. the bug is yours to find; the nudge is free.</aside>
+        </div>
+
+        <div class="exchange">
+          <div class="turn turn--you">
+            <p class="turn__who">you</p>
+            <p>no... wait. some orders have no customer record?</p>
+          </div>
+        </div>
+
+        <div class="exchange">
+          <div class="turn turn--tutor">
+            <p class="turn__who">tutor</p>
+            <p>Exactly right. So which join keeps those orphan orders in the result?</p>
+          </div>
+          <aside class="note" data-n="02">the question that does the teaching. you say "left join," and now you own it.</aside>
+        </div>
+
+        <div class="exchange">
+          <div class="turn turn--you">
+            <p class="turn__who">you · writing</p>
+<pre><code>FROM orders o
+LEFT JOIN customers c ON c.id = o.customer_id</code></pre>
+            <p class="result">1,204 rows · ran in 0.05s</p>
+          </div>
+        </div>
+
+        <div class="exchange">
+          <div class="turn turn--tutor">
+            <p class="turn__who">tutor</p>
+            <p>Done. Three weeks ago a join like this took you nine minutes. Tonight, ninety seconds. I'll work one into Thursday's warm-up so it stays that way.</p>
+          </div>
+          <aside class="note" data-n="03">it remembers how you learn. spaced recall, scheduled without being asked.</aside>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="method__after reveal">
+      <div>
+        <h3>Asks before it answers</h3>
+        <p>Hints arrive as questions, calibrated to how stuck you actually are. The answer exists, and it is the last resort.</p>
+      </div>
+      <div>
+        <h3>Watches work, not videos</h3>
+        <p>It reads your code, your queries, and your charts as you make them, in our editor or yours via the IDE extension.</p>
+      </div>
+      <div>
+        <h3>Remembers every struggle</h3>
+        <p>Your weak spots become next week's warm-ups. Mastery is measured by what you do, not what you watched.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="kindle-quote">
+  <div class="wrap">
+    <figure class="reveal">
+      <blockquote>The mind is not a vessel to be filled, but a fire to be kindled.</blockquote>
+      <figcaption>after Plutarch, "On Listening," c. 100 AD</figcaption>
+    </figure>
+    <p class="why reveal">Educators have quoted it for nineteen centuries. We renamed the company after it.</p>
+  </div>
+</section>
+
+<!-- ============ HERITAGE ============ -->
+<section class="heritage cream" id="heritage">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>The past isn't decoration. It's the training data.</h2>
+      <p class="lede">Every exercise DataCamp learners ever ran taught us where understanding actually breaks: which error follows which habit, which question unsticks it. The tutor is thirteen years of that, given a voice.</p>
+    </div>
+
+    <figure class="reveal">
+      <svg class="chart" viewBox="0 0 960 400" role="img" aria-labelledby="chart-title">
+        <title id="chart-title">Line chart of cumulative hands-on exercises completed, 2013 to 2026, annotated with company milestones</title>
+        <defs>
+          <linearGradient id="curve-grad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="oklch(64% .14 158)"/>
+            <stop offset="0.62" stop-color="oklch(64% .14 158)"/>
+            <stop offset="0.88" stop-color="oklch(63% .185 40)"/>
+            <stop offset="1" stop-color="oklch(63% .185 40)"/>
+          </linearGradient>
+        </defs>
+
+        <!-- grid + axes -->
+        <line class="grid" x1="60" y1="80"  x2="930" y2="80"/>
+        <line class="grid" x1="60" y1="170" x2="930" y2="170"/>
+        <line class="grid" x1="60" y1="260" x2="930" y2="260"/>
+        <line class="axis" x1="60" y1="350" x2="930" y2="350"/>
+        <text x="54" y="84"  text-anchor="end">6B</text>
+        <text x="54" y="174" text-anchor="end">4B</text>
+        <text x="54" y="264" text-anchor="end">2B</text>
+        <text x="54" y="354" text-anchor="end">0</text>
+
+        <!-- year ticks -->
+        <text x="75"  y="372">2013</text>
+        <text x="270" y="372">2016</text>
+        <text x="465" y="372">2019</text>
+        <text x="660" y="372">2022</text>
+        <text x="855" y="372">2025</text>
+
+        <!-- the curve -->
+        <path class="curve" pathLength="1" d="M75,348 C200,344 280,330 350,308 C430,282 470,262 545,232 C620,202 660,180 725,148 C790,116 830,92 905,58"/>
+
+        <!-- milestones -->
+        <g>
+          <line class="leader" x1="75" y1="348" x2="75" y2="300"/>
+          <circle cx="75" cy="348" r="4" fill="oklch(64% .14 158)"/>
+          <text class="pt-label" x="75" y="282">First in-browser R exercise</text>
+          <text class="pt-year" x="75" y="296">Leuven, 2013</text>
+
+          <line class="leader" x1="310" y1="320" x2="310" y2="252"/>
+          <circle cx="310" cy="320" r="4" fill="oklch(64% .14 158)"/>
+          <text class="pt-label" x="310" y="234">Python, then SQL join the camp</text>
+          <text class="pt-year" x="310" y="248">2015 to 2016</text>
+
+          <line class="leader" x1="545" y1="232" x2="545" y2="164"/>
+          <circle cx="545" cy="232" r="4" fill="oklch(64% .14 158)"/>
+          <text class="pt-label" x="545" y="146">Machine learning tracks, the green badge era</text>
+          <text class="pt-year" x="545" y="160">2018</text>
+
+          <line class="leader" x1="725" y1="148" x2="725" y2="216"/>
+          <circle cx="725" cy="148" r="4" fill="oklch(64% .14 158)"/>
+          <text class="pt-label" x="725" y="238">Career certifications</text>
+          <text class="pt-year" x="725" y="252">2021</text>
+
+          <line class="leader" x1="905" y1="58" x2="905" y2="120"/>
+          <circle cx="905" cy="58" r="5" fill="oklch(63% .185 40)"/>
+          <text class="pt-label" x="905" y="142" text-anchor="end">The tutor. Kindling.</text>
+          <text class="pt-year" x="905" y="156" text-anchor="end">2026</text>
+        </g>
+      </svg>
+      <figcaption>fig. 1 · Cumulative hands-on exercises completed by learners, 2013 to 2026. <b>The tutor learned to teach from all six billion of them.</b></figcaption>
+      <ul class="visually-hidden">
+        <li>2013: first in-browser R exercise, Leuven</li>
+        <li>2015 to 2016: Python and SQL courses launch</li>
+        <li>2018: machine learning tracks</li>
+        <li>2021: career certifications</li>
+        <li>2026: the tutor launches and DataCamp becomes Kindling</li>
+      </ul>
+    </figure>
+
+    <p class="heritage__carry reveal">Nothing you earned is reset. <b>Your XP, your streak, your certifications</b>: same numbers, new name on the certificate frame.</p>
+  </div>
+</section>
+
+<!-- ============ LIBRARY ============ -->
+<section class="library" id="library">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>The library didn't go anywhere.</h2>
+      <p class="lede">Every course is still hands-on from minute one. The difference: the tutor now teaches through them, pacing each one to you.</p>
+    </div>
+
+    <div class="toc reveal">
+      <div class="toc__row">
+        <div class="toc__line"><h3>Python</h3><span class="dots" aria-hidden="true"></span><span class="count">214 courses</span></div>
+        <p class="sample">pandas, NumPy, testing, packaging, production code</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>SQL</h3><span class="dots" aria-hidden="true"></span><span class="count">96 courses</span></div>
+        <p class="sample">PostgreSQL, window functions, modeling, optimization</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>R</h3><span class="dots" aria-hidden="true"></span><span class="count">148 courses</span></div>
+        <p class="sample">tidyverse, ggplot2, Shiny, statistics. The original.</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>Machine learning</h3><span class="dots" aria-hidden="true"></span><span class="count">87 courses</span></div>
+        <p class="sample">scikit-learn, feature engineering, MLOps, evaluation</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>Generative AI <span class="tag-new">new</span></h3><span class="dots" aria-hidden="true"></span><span class="count">52 courses</span></div>
+        <p class="sample">LLM engineering, RAG, evals, agents, working with Claude and friends</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>AI literacy <span class="tag-new">new</span></h3><span class="dots" aria-hidden="true"></span><span class="count">31 courses</span></div>
+        <p class="sample">for the whole company, not just the data team</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>Data engineering</h3><span class="dots" aria-hidden="true"></span><span class="count">64 courses</span></div>
+        <p class="sample">dbt, Airflow, Spark, streaming, warehousing</p>
+      </div>
+      <div class="toc__row">
+        <div class="toc__line"><h3>BI &amp; visualization</h3><span class="dots" aria-hidden="true"></span><span class="count">58 courses</span></div>
+        <p class="sample">Power BI, Tableau, data storytelling</p>
+      </div>
+    </div>
+
+    <p class="library__foot reveal"><b>560 courses, 290 projects, 11 certifications.</b> Now every one of them is taught, not just graded.</p>
+  </div>
+</section>
+
+<!-- ============ DIPTYCH ============ -->
+<section class="clocks" id="teams">
+  <div class="wrap sec-head reveal">
+    <h2>Built for both nine o'clocks.</h2>
+    <p class="lede">Most of our learners show up after 9 p.m. Most of our buyers show up before 5. Kindling is one product that respects both clocks.</p>
+  </div>
+
+  <div class="diptych">
+    <article class="panel panel--night reveal">
+      <img src="images/night-desk.jpg" alt="A kitchen-table desk at night: laptop glowing with code beside a notebook of hand-drawn charts, lit by one warm lamp" loading="lazy" width="1536" height="1024">
+      <div class="panel__body">
+        <h3>9 p.m. Yours.</h3>
+        <p>Twenty honest minutes a night beats a Saturday of video. The tutor picks up exactly where you left off, keeps a portfolio of what you have <b>actually built</b>, and schedules the review you would never schedule yourself.</p>
+        <p class="panel__price">free to start · premium $29/month · certification included</p>
+        <a class="btn btn--night" href="#start">Start free tonight</a>
+      </div>
+    </article>
+
+    <article class="panel panel--day reveal">
+      <img src="images/team-daylight.jpg" alt="A sunlit workshop room just after a training session: whiteboard of charts and SQL, sticky notes, chairs pushed back" loading="lazy" width="1536" height="1024">
+      <div class="panel__body">
+        <h3>9 a.m. Your team's.</h3>
+        <p>The view you have been faking in spreadsheets: a live skill matrix built from <b>real work, not quiz scores</b>. Onboarding paths generated from your actual stack. SSO, SCIM, and one promise in writing: reports describe skills, never surveil people.</p>
+        <p class="panel__price">from $25/seat per month · pilot with one team in a week</p>
+        <a class="btn btn--ember" href="#start">Book a demo</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ VOICES ============ -->
+<section class="voices">
+  <div class="wrap voices__grid">
+    <figure class="voice reveal">
+      <blockquote>I finished three courses a year for two years and stayed a beginner. Four months with the tutor and I shipped a forecasting model my CFO checks every Monday.</blockquote>
+      <figcaption><b>Priya Raman</b> · financial analyst, learning nights and weekends</figcaption>
+    </figure>
+    <figure class="voice voice--shift reveal">
+      <blockquote>The skill matrix ended an argument we had been having for two quarters about whether training was working. It was, for half the team. Now it works for the other half too.</blockquote>
+      <figcaption><b>Tomoko Iida</b> · head of data enablement, Fortune 500 retailer</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="spark">
+  <div class="wrap">
+    <h2 class="reveal">Start with <em>one spark</em>.</h2>
+    <p class="reveal">Free includes the tutor, three full tracks, and your first certification attempt. No card, no trial clock.</p>
+    <div class="spark__actions reveal">
+      <a class="btn btn--night" href="#start">Start learning free</a>
+      <a class="btn btn--night-ghost" href="#teams">Talk to us about your team</a>
+    </div>
+    <p class="spark__fine reveal">returning from DataCamp? sign in as usual. everything is where you left it.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <span class="brand__name">
+          <svg viewBox="0 0 32 38" aria-hidden="true"><path d="M16 0c1.4 6-4.5 8.2-4.5 13.6a5.1 5.1 0 0 0 2.4 4.5c-.9-4.5 3.6-5.4 6-10.5 3 3.6 5.1 7.2 5.1 11.1A9 9 0 0 1 16 27a9 9 0 0 1-9-8.4C7 9 14.5 7.5 16 0z" fill="oklch(63% .185 40)"/><rect y="31" x="5.5" width="21" height="2.6" rx="1.3" fill="currentColor"/></svg>
+          Kindling
+        </span>
+        <p class="footer__tag">Not a vessel to be filled. A fire to be kindled.</p>
+      </div>
+      <nav aria-label="Product">
+        <h3>product</h3>
+        <a href="#method">The tutor</a>
+        <a href="#library">Course library</a>
+        <a href="#start">Certifications</a>
+        <a href="#start">Pricing</a>
+      </nav>
+      <nav aria-label="Teams">
+        <h3>teams</h3>
+        <a href="#teams">Kindling for Teams</a>
+        <a href="#teams">Skill matrix</a>
+        <a href="#teams">Security &amp; SSO</a>
+        <a href="#teams">Book a demo</a>
+      </nav>
+      <nav aria-label="Company">
+        <h3>company</h3>
+        <a href="#heritage">From DataCamp</a>
+        <a href="#heritage">About</a>
+        <a href="#heritage">Careers</a>
+        <a href="#heritage">Press</a>
+      </nav>
+    </div>
+    <div class="footer__legal">
+      <span>© 2026 Kindling, Inc. Formerly DataCamp.</span>
+      <span>certifications issued since 2021 remain valid and verifiable</span>
+      <span id="legal-year"></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.querySelector('.nav');
+  const toggle = nav.querySelector('.nav__toggle');
+  toggle.addEventListener('click', () => {
+    const open = nav.getAttribute('data-open') === 'true';
+    nav.setAttribute('data-open', String(!open));
+    toggle.setAttribute('aria-expanded', String(!open));
+  });
+  nav.querySelectorAll('.nav__mobile a').forEach((a) => {
+    a.addEventListener('click', () => {
+      nav.setAttribute('data-open', 'false');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // reveal fallback where scroll-driven animations are unsupported
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const native = CSS.supports('animation-timeline: view()');
+  if (!reduced && !native && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -12% 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  } else if (!native) {
+    document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-in'));
+  }
+</script>
+
+</body>
+</html>

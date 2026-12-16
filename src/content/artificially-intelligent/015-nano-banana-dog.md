@@ -3,7 +3,7 @@ title: "015 - Exploded Hot Dog"
 pubDate: '2026-12-14'
 summary: An exploded-view engineering drawing of a food-court hot dog, scrubbed by scroll, built from image layers split out of a single photo
 githubPath: '015-nano-banana-dog'
-tags: []
+tags: ['nano-banana', 'gsap', 'scroll', 'images']
 ---
 
 When I first was getting into generative AI, images were the magic. I spent hours in Midjourney and had my own baseline prompt for checking styles. I've fallen out of that with all of the other fun, but Nano Banana 3 shipped something that I had to try: [transparency and layers](https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/?utm_source=chatgpt.com).

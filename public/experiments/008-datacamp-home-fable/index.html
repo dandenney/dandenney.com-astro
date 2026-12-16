@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DataCamp — Meet your personal AI tutor</title>
+<meta name="description" content="Learn AI, data, and engineering with a personal AI tutor that adapts to you. Hands-on courses in SQL, pandas, LangChain, and more — for individuals and teams.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   Tokens
+============================================================ */
+:root {
+  --bg: #050d18;
+  --bg-raise: #0a1626;
+  --bg-panel: #0d1c30;
+  --ink: #eef4fb;
+  --ink-dim: #9db0c4;
+  --ink-faint: #64788f;
+  --line: rgba(157, 176, 196, 0.14);
+  --line-strong: rgba(157, 176, 196, 0.26);
+  --green: #03ef62;
+  --green-ink: #032812;
+  --green-soft: rgba(3, 239, 98, 0.12);
+  --blue: #06bdfc;
+  --violet: #a78bfa;
+  --amber: #fcce0d;
+  --radius: 18px;
+  --radius-lg: 28px;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --nav-h: 72px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ============================================================
+   Base
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection { background: var(--green); color: var(--green-ink); }
+
+img, svg { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.wrap {
+  width: min(1160px, 100% - 3rem);
+  margin-inline: auto;
+}
+
+section { position: relative; }
+
+/* Grain overlay */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.05'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   Reveal animations
+============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+  transition-delay: var(--d, 0s);
+}
+.reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* ============================================================
+   Buttons
+============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out), background 0.2s;
+  white-space: nowrap;
+}
+.btn svg { transition: transform 0.3s var(--ease-out); }
+.btn:hover svg { transform: translateX(3px); }
+
+.btn-primary {
+  background: var(--green);
+  color: var(--green-ink);
+  box-shadow: 0 0 0 0 rgba(3, 239, 98, 0.4);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px -8px rgba(3, 239, 98, 0.45);
+}
+
+.btn-ghost {
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.02);
+}
+.btn-ghost:hover {
+  border-color: var(--ink-dim);
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.btn-lg { padding: 1rem 1.9rem; font-size: 1rem; }
+
+/* ============================================================
+   Nav
+============================================================ */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  transition: background 0.3s, border-color 0.3s, backdrop-filter 0.3s;
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: rgba(5, 13, 24, 0.72);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  border-bottom-color: var(--line);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.logo-mark {
+  width: 30px; height: 30px;
+  border-radius: 8px;
+  background: var(--green);
+  display: grid;
+  place-items: center;
+  color: var(--green-ink);
+}
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-dim);
+}
+.nav-links a { transition: color 0.2s; }
+.nav-links a:hover { color: var(--ink); }
+.nav-cta { display: flex; align-items: center; gap: 0.75rem; }
+.nav-cta .btn { padding: 0.6rem 1.2rem; font-size: 0.875rem; }
+.nav-login { font-size: 0.9rem; font-weight: 500; color: var(--ink-dim); transition: color 0.2s; }
+.nav-login:hover { color: var(--ink); }
+
+@media (max-width: 860px) {
+  .nav-links, .nav-login { display: none; }
+}
+
+/* ============================================================
+   Hero
+============================================================ */
+.hero {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: calc(var(--nav-h) + 4rem) 0 5rem;
+  overflow: hidden;
+}
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(600px 420px at 18% 8%, rgba(6, 189, 252, 0.13), transparent 65%),
+    radial-gradient(720px 540px at 85% 88%, rgba(3, 239, 98, 0.1), transparent 65%),
+    radial-gradient(500px 400px at 70% 15%, rgba(167, 139, 250, 0.09), transparent 65%);
+}
+.hero-grid-lines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, black 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, black 10%, transparent 70%);
+  opacity: 0.5;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 4rem;
+  align-items: center;
+}
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 3.5rem; }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green);
+  border: 1px solid rgba(3, 239, 98, 0.3);
+  background: var(--green-soft);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1.75rem;
+}
+.eyebrow .dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  animation: pulse 2.2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(3, 239, 98, 0.5); }
+  55% { box-shadow: 0 0 0 7px rgba(3, 239, 98, 0); }
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 6.2vw, 4.4rem);
+  margin-bottom: 1.5rem;
+}
+.hero h1 .accent {
+  display: inline-block;
+  color: var(--green);
+  position: relative;
+}
+.hero h1 .accent::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0.06em;
+  height: 0.09em;
+  background: var(--green);
+  opacity: 0.35;
+  border-radius: 2px;
+  transform-origin: left;
+  animation: underline 1.2s var(--ease-out) 0.6s backwards;
+}
+@keyframes underline { from { transform: scaleX(0); } }
+
+.hero-sub {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  color: var(--ink-dim);
+  max-width: 32rem;
+  margin-bottom: 2.25rem;
+}
+.hero-sub strong { color: var(--ink); font-weight: 500; }
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 2.5rem;
+}
+.hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.1rem;
+  font-size: 0.875rem;
+  color: var(--ink-faint);
+}
+.hero-proof .stars { color: var(--amber); letter-spacing: 2px; font-size: 0.8rem; }
+.hero-proof b { color: var(--ink); font-weight: 600; }
+.proof-divider { width: 1px; height: 16px; background: var(--line-strong); }
+
+/* --- Tutor chat mock --- */
+.tutor-window {
+  position: relative;
+  background: linear-gradient(160deg, rgba(13, 28, 48, 0.92), rgba(8, 18, 32, 0.95));
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  box-shadow:
+    0 40px 80px -32px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  overflow: hidden;
+}
+.tutor-window::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(140deg, rgba(3, 239, 98, 0.5), transparent 30%, transparent 70%, rgba(6, 189, 252, 0.4));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.tutor-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+}
+.tutor-bar .traffic { display: flex; gap: 6px; }
+.tutor-bar .traffic span { width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+.tutor-bar .traffic span:first-child { background: rgba(252, 92, 92, 0.7); }
+.tutor-bar .traffic span:nth-child(2) { background: rgba(252, 206, 13, 0.7); }
+.tutor-bar .traffic span:nth-child(3) { background: rgba(3, 239, 98, 0.7); }
+.tutor-live {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--green);
+}
+.tutor-live::before {
+  content: "";
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  animation: pulse 2.2s ease-in-out infinite;
+}
+.tutor-body {
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-height: 380px;
+}
+.msg {
+  max-width: 88%;
+  padding: 0.8rem 1.05rem;
+  border-radius: 16px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: msgIn 0.6s var(--ease-out) forwards;
+}
+@keyframes msgIn { to { opacity: 1; transform: none; } }
+.msg-tutor {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--line);
+  border-top-left-radius: 4px;
+}
+.msg-user {
+  align-self: flex-end;
+  background: var(--green-soft);
+  border: 1px solid rgba(3, 239, 98, 0.28);
+  border-top-right-radius: 4px;
+  color: #d8ffe9;
+}
+.msg-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.35rem;
+  color: var(--ink-faint);
+}
+.msg-tutor .msg-label { color: var(--blue); }
+.msg-user .msg-label { color: var(--green); }
+.msg code {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  background: rgba(6, 189, 252, 0.12);
+  color: #9fdfff;
+  padding: 0.1em 0.4em;
+  border-radius: 5px;
+}
+.msg-typing {
+  align-self: flex-start;
+  display: inline-flex;
+  gap: 5px;
+  padding: 0.95rem 1.1rem;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  border-top-left-radius: 4px;
+  opacity: 0;
+  animation: msgIn 0.4s var(--ease-out) forwards;
+}
+.msg-typing i {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--ink-dim);
+  animation: bounce 1.2s infinite;
+}
+.msg-typing i:nth-child(2) { animation-delay: 0.15s; }
+.msg-typing i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes bounce { 0%, 60%, 100% { transform: none; opacity: 0.4; } 30% { transform: translateY(-5px); opacity: 1; } }
+
+.tutor-chip {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 10px;
+  background: rgba(10, 22, 38, 0.9);
+  border: 1px solid var(--line-strong);
+  backdrop-filter: blur(8px);
+  color: var(--ink-dim);
+  box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.6);
+  animation: floaty 7s ease-in-out infinite;
+}
+.tutor-chip b { color: var(--green); font-weight: 500; }
+.chip-1 { top: 14%; right: -1.25rem; animation-delay: 0s; }
+.chip-2 { bottom: 12%; left: -1.5rem; animation-delay: -3.5s; }
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@media (max-width: 960px) {
+  .chip-1 { right: 0.5rem; }
+  .chip-2 { left: 0.5rem; }
+}
+
+/* ============================================================
+   Marquee
+============================================================ */
+.marquee-section {
+  padding: 2.2rem 0;
+  border-block: 1px solid var(--line);
+  background: var(--bg-raise);
+  overflow: hidden;
+}
+.marquee {
+  display: flex;
+  gap: 3.5rem;
+  width: max-content;
+  animation: scroll 36s linear infinite;
+}
+.marquee-section:hover .marquee { animation-play-state: paused; }
+@keyframes scroll { to { transform: translateX(calc(-50% - 1.75rem)); } }
+.marquee span {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--ink-faint);
+  display: inline-flex;
+  align-items: center;
+  gap: 3.5rem;
+  white-space: nowrap;
+}
+.marquee span::after { content: "✦"; color: var(--green); font-size: 0.8rem; }
+
+/* ============================================================
+   Section shell
+============================================================ */
+.section { padding: 7.5rem 0; }
+.section-head { max-width: 44rem; margin-bottom: 4rem; }
+.section-head.center { margin-inline: auto; text-align: center; }
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  display: block;
+  margin-bottom: 1.1rem;
+}
+.section-head h2 {
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  margin-bottom: 1.1rem;
+}
+.section-head p {
+  color: var(--ink-dim);
+  font-size: 1.075rem;
+}
+
+/* ============================================================
+   Pillars (sticky stacking cards)
+============================================================ */
+.pillars { display: flex; flex-direction: column; gap: 1.5rem; }
+.pillar {
+  position: sticky;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  background: linear-gradient(150deg, var(--bg-panel), var(--bg-raise));
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+  box-shadow: 0 -20px 50px -30px rgba(0, 0, 0, 0.8);
+}
+.pillar:nth-child(1) { top: calc(var(--nav-h) + 2rem); }
+.pillar:nth-child(2) { top: calc(var(--nav-h) + 3.5rem); }
+.pillar:nth-child(3) { top: calc(var(--nav-h) + 5rem); }
+@media (max-width: 860px) {
+  .pillar { grid-template-columns: 1fr; padding: 2rem; gap: 2rem; }
+}
+.pillar-num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  margin-bottom: 1.25rem;
+  display: block;
+}
+.pillar h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); margin-bottom: 1rem; }
+.pillar p { color: var(--ink-dim); max-width: 30rem; }
+.pillar-visual {
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: rgba(5, 13, 24, 0.55);
+  padding: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.9;
+  min-height: 230px;
+  overflow: hidden;
+}
+
+/* pillar 1: adaptive plan */
+.plan-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed var(--line);
+  color: var(--ink-dim);
+}
+.plan-row:last-child { border-bottom: 0; }
+.plan-row .tick {
+  width: 18px; height: 18px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.6rem;
+  background: var(--green-soft);
+  color: var(--green);
+  border: 1px solid rgba(3, 239, 98, 0.35);
+}
+.plan-row.pending .tick { background: transparent; color: var(--ink-faint); border-color: var(--line-strong); }
+.plan-row .tag {
+  margin-left: auto;
+  font-size: 0.62rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.plan-row .tag.hot { border-color: rgba(3, 239, 98, 0.4); color: var(--green); }
+
+/* pillar 2: code editor */
+.code-line { display: flex; gap: 1.1rem; white-space: pre; color: var(--ink-dim); }
+.code-line .ln { color: var(--ink-faint); opacity: 0.5; user-select: none; }
+.code-line .kw { color: var(--blue); }
+.code-line .str { color: var(--green); }
+.code-line .fn { color: var(--violet); }
+.code-line.error { background: rgba(252, 92, 92, 0.08); margin-inline: -1.5rem; padding-inline: 1.5rem; border-left: 2px solid rgba(252, 92, 92, 0.6); }
+.code-hint {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  background: rgba(6, 189, 252, 0.07);
+  border: 1px solid rgba(6, 189, 252, 0.25);
+  color: #b8e9ff;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  white-space: normal;
+}
+.code-hint b { color: var(--blue); font-weight: 500; }
+
+/* pillar 3: work context */
+.ctx-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.25rem; }
+.ctx-chips span {
+  font-size: 0.7rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-dim);
+}
+.ctx-chips span.on { border-color: rgba(3, 239, 98, 0.45); color: var(--green); background: var(--green-soft); }
+.ctx-out { color: var(--ink-dim); white-space: normal; font-size: 0.75rem; line-height: 1.7; }
+.ctx-out b { color: var(--ink); font-weight: 500; }
+
+/* ============================================================
+   Courses
+============================================================ */
+.courses-section { background: var(--bg-raise); border-block: 1px solid var(--line); }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+}
+.filter-btn {
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-dim);
+  transition: all 0.25s var(--ease-out);
+}
+.filter-btn:hover { color: var(--ink); border-color: var(--ink-faint); }
+.filter-btn[aria-pressed="true"] {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--green-ink);
+  font-weight: 600;
+}
+.filter-btn .count { opacity: 0.6; font-weight: 400; margin-left: 0.3rem; font-size: 0.78em; }
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+@media (max-width: 1000px) { .course-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .course-grid { grid-template-columns: 1fr; } }
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  position: relative;
+  transition: transform 0.35s var(--ease-out), border-color 0.35s, box-shadow 0.35s;
+  overflow: hidden;
+}
+.course-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(320px 180px at var(--mx, 50%) var(--my, 0%), rgba(3, 239, 98, 0.08), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+.course-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(3, 239, 98, 0.4);
+  box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.6);
+}
+.course-card:hover::before { opacity: 1; }
+.course-card.hide { display: none; }
+
+.course-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.level {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: 99px;
+}
+.level-basic { background: rgba(6, 189, 252, 0.12); color: var(--blue); border: 1px solid rgba(6, 189, 252, 0.3); }
+.level-intermediate { background: rgba(167, 139, 250, 0.12); color: var(--violet); border: 1px solid rgba(167, 139, 250, 0.3); }
+.duration {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.course-card h3 {
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+.course-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.course-desc {
+  font-size: 0.88rem;
+  color: var(--ink-dim);
+  flex-grow: 1;
+}
+.course-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+}
+.rating { display: inline-flex; align-items: center; gap: 0.4rem; }
+.rating .star { color: var(--amber); }
+.rating b { color: var(--ink); font-weight: 600; }
+.course-cat { font-size: 0.72rem; }
+.course-arrow {
+  position: absolute;
+  top: 1.4rem; right: 1.4rem;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  display: grid;
+  place-items: center;
+  color: var(--ink-faint);
+  opacity: 0;
+  transform: translate(-6px, 6px);
+  transition: all 0.35s var(--ease-out);
+}
+.course-card:hover .course-arrow {
+  opacity: 1;
+  transform: none;
+  color: var(--green);
+  border-color: rgba(3, 239, 98, 0.4);
+}
+.new-badge {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: var(--green);
+}
+
+.courses-footer {
+  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-align: center;
+}
+.courses-footer p { color: var(--ink-faint); font-size: 0.9rem; width: 100%; }
+
+/* ============================================================
+   How it works
+============================================================ */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  counter-reset: step;
+}
+@media (max-width: 960px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+.step {
+  counter-increment: step;
+  padding: 1.9rem 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-panel);
+  position: relative;
+  transition: border-color 0.3s, transform 0.3s var(--ease-out);
+}
+.step:hover { border-color: var(--line-strong); transform: translateY(-4px); }
+.step::before {
+  content: "0" counter(step);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--green);
+  display: block;
+  margin-bottom: 1.4rem;
+}
+.step h3 { font-size: 1.1rem; margin-bottom: 0.6rem; }
+.step p { font-size: 0.88rem; color: var(--ink-dim); }
+
+/* ============================================================
+   Teams
+============================================================ */
+.teams-section {
+  background:
+    radial-gradient(700px 500px at 85% 20%, rgba(6, 189, 252, 0.08), transparent 65%),
+    var(--bg-raise);
+  border-block: 1px solid var(--line);
+}
+.teams-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.5rem;
+  align-items: center;
+}
+@media (max-width: 960px) { .teams-inner { grid-template-columns: 1fr; gap: 3rem; } }
+.teams-copy h2 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); margin-bottom: 1.1rem; }
+.teams-copy > p { color: var(--ink-dim); font-size: 1.05rem; margin-bottom: 2rem; max-width: 30rem; }
+.team-features { list-style: none; display: flex; flex-direction: column; gap: 1.1rem; margin-bottom: 2.4rem; }
+.team-features li { display: flex; gap: 0.9rem; align-items: flex-start; }
+.team-features .ic {
+  flex-shrink: 0;
+  width: 34px; height: 34px;
+  border-radius: 10px;
+  background: var(--green-soft);
+  border: 1px solid rgba(3, 239, 98, 0.3);
+  display: grid;
+  place-items: center;
+  color: var(--green);
+}
+.team-features b { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.15rem; }
+.team-features p { font-size: 0.875rem; color: var(--ink-dim); }
+
+/* team dashboard mock */
+.dash {
+  background: linear-gradient(160deg, rgba(13, 28, 48, 0.9), rgba(8, 18, 32, 0.95));
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: 0 40px 80px -32px rgba(0, 0, 0, 0.7);
+}
+.dash-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.dash-head h4 { font-size: 0.95rem; }
+.dash-head span {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--green);
+  border: 1px solid rgba(3, 239, 98, 0.3);
+  background: var(--green-soft);
+  padding: 0.25rem 0.65rem;
+  border-radius: 99px;
+}
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+.dash-stat {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+.dash-stat b {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  display: block;
+}
+.dash-stat span { font-size: 0.68rem; color: var(--ink-faint); }
+.dash-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+}
+.avatar {
+  width: 30px; height: 30px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.65rem;
+  font-weight: 600;
+  font-family: var(--font-display);
+}
+.dash-row .name { min-width: 5.5rem; color: var(--ink-dim); }
+.bar {
+  flex-grow: 1;
+  height: 6px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  width: 0;
+  transition: width 1.4s var(--ease-out);
+}
+.dash.in .bar i { width: var(--w); }
+.dash-row .pct { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-faint); min-width: 2.6rem; text-align: right; }
+
+/* ============================================================
+   Stats band
+============================================================ */
+.stats-band {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-panel);
+}
+@media (max-width: 860px) { .stats-band { grid-template-columns: repeat(2, 1fr); } }
+.stat-cell {
+  padding: 2.5rem 2rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.stat-cell b {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+.stat-cell b em { font-style: normal; color: var(--green); }
+.stat-cell span { color: var(--ink-faint); font-size: 0.875rem; }
+
+/* ============================================================
+   Quote
+============================================================ */
+.quote {
+  max-width: 52rem;
+  margin-inline: auto;
+  text-align: center;
+}
+.quote blockquote {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  margin-bottom: 2rem;
+}
+.quote blockquote .hl { color: var(--green); }
+.quote figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+}
+.quote figcaption b { color: var(--ink); display: block; font-weight: 600; }
+
+/* ============================================================
+   Final CTA
+============================================================ */
+.cta-section { padding: 8rem 0; }
+.cta-card {
+  position: relative;
+  text-align: center;
+  padding: 5.5rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(3, 239, 98, 0.25);
+  background:
+    radial-gradient(640px 320px at 50% -10%, rgba(3, 239, 98, 0.16), transparent 70%),
+    radial-gradient(500px 300px at 85% 110%, rgba(6, 189, 252, 0.1), transparent 70%),
+    var(--bg-panel);
+  overflow: hidden;
+}
+.cta-card h2 {
+  font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+  margin-bottom: 1.1rem;
+}
+.cta-card p {
+  color: var(--ink-dim);
+  font-size: 1.075rem;
+  max-width: 34rem;
+  margin: 0 auto 2.5rem;
+}
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 1.75rem;
+}
+.cta-fine { font-size: 0.82rem !important; color: var(--ink-faint) !important; margin-bottom: 0 !important; }
+
+/* ============================================================
+   Footer
+============================================================ */
+footer {
+  border-top: 1px solid var(--line);
+  padding: 3.5rem 0 2.5rem;
+}
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 1.75rem; }
+.footer-links a { transition: color 0.2s; }
+.footer-links a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="DataCamp home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 3.2 4.8 2.7L12 11.6 7.2 8.9 12 6.2Z" fill="currentColor"/></svg>
+      </span>
+      datacamp
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#tutor">AI Tutor</a>
+      <a href="#courses">Courses</a>
+      <a href="#how">How it works</a>
+      <a href="#teams">For teams</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-login" href="#cta">Log in</a>
+      <a class="btn btn-primary" href="#cta">Start learning free</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="tutor">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Now in every course</p>
+      <h1 class="reveal" style="--d:.08s">Meet your personal <span class="accent">AI&nbsp;tutor</span></h1>
+      <p class="hero-sub reveal" style="--d:.16s">Uniquely yours. Always hands-on. Built around the work you actually do. Our AI tutor makes learning <strong>AI, data, and engineering</strong> personal — the way a great tutor would.</p>
+      <div class="hero-actions reveal" style="--d:.24s">
+        <a class="btn btn-primary btn-lg" href="#courses">
+          Create your free account
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#teams">Explore for teams</a>
+      </div>
+      <div class="hero-proof reveal" style="--d:.32s">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span><b>4.8</b> avg. course rating</span>
+        <span class="proof-divider" aria-hidden="true"></span>
+        <span><b>140K+</b> learner reviews</span>
+        <span class="proof-divider" aria-hidden="true"></span>
+        <span>No credit card required</span>
+      </div>
+    </div>
+
+    <div class="reveal" style="--d:.2s; position: relative;">
+      <div class="tutor-window" aria-label="Preview of the DataCamp AI tutor">
+        <div class="tutor-bar">
+          <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
+          ai-tutor — intermediate_sql
+          <span class="tutor-live">tutoring</span>
+        </div>
+        <div class="tutor-body" id="chat" aria-live="polite"></div>
+      </div>
+      <div class="tutor-chip chip-1" aria-hidden="true">context: <b>your last 3 exercises</b></div>
+      <div class="tutor-chip chip-2" aria-hidden="true">adapts_to: <b>marketing analytics</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-section" aria-hidden="true">
+  <div class="marquee">
+    <span>SQL</span><span>Python &amp; pandas</span><span>LangChain</span><span>Prompt Engineering</span><span>RAG</span><span>LangGraph Agents</span><span>LLM Evaluation</span><span>AI Safety</span><span>AI for Work</span>
+    <span>SQL</span><span>Python &amp; pandas</span><span>LangChain</span><span>Prompt Engineering</span><span>RAG</span><span>LangGraph Agents</span><span>LLM Evaluation</span><span>AI Safety</span><span>AI for Work</span>
+  </div>
+</div>
+
+<!-- ============ PILLARS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Why it works</span>
+      <h2>Not another chatbot bolted onto videos</h2>
+      <p>The AI tutor lives inside every exercise, sees exactly where you are, and teaches the way great tutors do — with questions, not answers.</p>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar reveal">
+        <div>
+          <span class="pillar-num">01 / Uniquely yours</span>
+          <h3>A curriculum that reshapes itself around you</h3>
+          <p>Your tutor remembers what you've mastered, where you hesitated, and what you're aiming for. It skips what you know, reinforces what you don't, and rebuilds your path after every session.</p>
+        </div>
+        <div class="pillar-visual" aria-hidden="true">
+          <div class="plan-row"><span class="tick">✓</span> SELECT &amp; filtering basics <span class="tag">mastered</span></div>
+          <div class="plan-row"><span class="tick">✓</span> Aggregate functions <span class="tag">mastered</span></div>
+          <div class="plan-row"><span class="tick">→</span> JOIN semantics <span class="tag hot">reinforcing</span></div>
+          <div class="plan-row pending"><span class="tick">·</span> Subqueries &amp; CTEs <span class="tag">up next</span></div>
+          <div class="plan-row pending"><span class="tick">·</span> Window functions <span class="tag">queued</span></div>
+        </div>
+      </article>
+
+      <article class="pillar reveal">
+        <div>
+          <span class="pillar-num">02 / Always hands-on</span>
+          <h3>You write real code from minute one</h3>
+          <p>No passive video marathons. Every concept lands in an in-browser exercise, and when you get stuck, the tutor nudges you toward the fix instead of handing you the solution.</p>
+        </div>
+        <div class="pillar-visual" aria-hidden="true">
+          <div class="code-line"><span class="ln">1</span><span><span class="kw">SELECT</span> customer_id, <span class="fn">COUNT</span>(*)</span></div>
+          <div class="code-line"><span class="ln">2</span><span><span class="kw">FROM</span> orders</span></div>
+          <div class="code-line error"><span class="ln">3</span><span><span class="kw">WHERE</span> <span class="fn">COUNT</span>(*) &gt; <span class="str">5</span></span></div>
+          <div class="code-line"><span class="ln">4</span><span><span class="kw">GROUP BY</span> customer_id;</span></div>
+          <div class="code-hint"><b>tutor:</b> Close! Aggregates can't live in <b>WHERE</b> — it runs before grouping. Which clause filters <i>after</i> GROUP BY?</div>
+        </div>
+      </article>
+
+      <article class="pillar reveal">
+        <div>
+          <span class="pillar-num">03 / Built around your work</span>
+          <h3>Examples pulled from your actual job</h3>
+          <p>Tell the tutor what you do, and abstract exercises become your Tuesday morning: churn queries for marketers, pipeline joins for engineers, evaluation harnesses for AI builders.</p>
+        </div>
+        <div class="pillar-visual" aria-hidden="true">
+          <div class="ctx-chips">
+            <span class="on">marketing analytics</span>
+            <span class="on">HubSpot exports</span>
+            <span>finance</span>
+            <span>healthcare</span>
+          </div>
+          <p class="ctx-out"><b>tutor:</b> Let's practice LEFT JOIN with your world — you have a <b>campaigns</b> table and a <b>conversions</b> export. Write a query that keeps campaigns with <b>zero conversions</b>, since those are the ones your team needs to flag.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COURSES ============ -->
+<section class="section courses-section" id="courses">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">The catalog</span>
+      <h2>Pick a course. Your tutor handles the rest.</h2>
+      <p>Every course below ships with the AI tutor built in. Start with foundations or jump straight to building LLM applications.</p>
+    </div>
+
+    <div class="filters reveal" role="group" aria-label="Filter courses">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">All courses <span class="count">12</span></button>
+      <button class="filter-btn" data-filter="foundations" aria-pressed="false">Data &amp; AI foundations <span class="count">6</span></button>
+      <button class="filter-btn" data-filter="llm" aria-pressed="false">LLM engineering <span class="count">6</span></button>
+    </div>
+
+    <div class="course-grid" id="courseGrid">
+
+      <article class="course-card reveal" data-track="foundations">
+        <div class="course-top"><span class="level level-basic">Basic</span><span class="duration">◷ 2h 30m</span></div>
+        <h3><a href="#cta">Introduction to AI for Work</a></h3>
+        <p class="course-desc">Explore what AI is and how to use it responsibly for smarter, more productive work.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.7</b> (12,717)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="foundations" style="--d:.05s">
+        <div class="course-top"><span class="level level-basic">Basic</span><span class="duration">◷ 45m</span></div>
+        <h3><a href="#cta">Introduction to SQL</a></h3>
+        <p class="course-desc">Learn how to create and query relational databases using SQL — the most-loved starting point on DataCamp.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.8</b> (55,393)</span>
+          <span class="course-cat">Data Manipulation</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="foundations" style="--d:.1s">
+        <div class="course-top"><span class="level level-basic">Basic</span><span class="duration">◷ 5h</span></div>
+        <h3><a href="#cta">Intermediate SQL</a></h3>
+        <p class="course-desc">Learn to analyze data using SQL with hands-on practice queries.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.8</b> (36,204)</span>
+          <span class="course-cat">Data Manipulation</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="foundations" style="--d:.15s">
+        <div class="course-top"><span class="level level-basic">Basic</span><span class="duration">◷ 2h 30m</span></div>
+        <h3><a href="#cta">Joining Data in SQL</a></h3>
+        <p class="course-desc">Learn to join tables, apply relational set theory, and work with subqueries.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.8</b> (22,352)</span>
+          <span class="course-cat">Data Manipulation</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="foundations" style="--d:.2s">
+        <div class="course-top"><span class="level level-basic">Basic</span><span class="duration">◷ 5h</span></div>
+        <h3><a href="#cta">Data Manipulation with pandas</a></h3>
+        <p class="course-desc">Import, clean, analyze, and visualize data using pandas.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.8</b> (14,446)</span>
+          <span class="course-cat">Data Manipulation</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="foundations" style="--d:.25s">
+        <div class="course-top"><span class="level level-basic">Basic</span><span class="duration">◷ 1h 30m</span></div>
+        <h3><a href="#cta">AI Safety and Ethics</a></h3>
+        <p class="course-desc">Develop the judgment to use AI safely, ethically, and responsibly in your work.</p>
+        <div class="course-meta">
+          <span class="new-badge">● NEW COURSE</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="llm">
+        <div class="course-top"><span class="level level-intermediate">Intermediate</span><span class="duration">◷ 3h</span></div>
+        <h3><a href="#cta">LLM Application Fundamentals with LangChain</a></h3>
+        <p class="course-desc">Build conversational LLM applications with structured output, conversation history, and streaming.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.6</b> (158)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="llm" style="--d:.05s">
+        <div class="course-top"><span class="level level-intermediate">Intermediate</span><span class="duration">◷ 2h</span></div>
+        <h3><a href="#cta">Retrieval-Augmented Generation with LangChain</a></h3>
+        <p class="course-desc">Build knowledge-grounded LLM applications using retrieval-augmented generation (RAG).</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.6</b> (51)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="llm" style="--d:.1s">
+        <div class="course-top"><span class="level level-intermediate">Intermediate</span><span class="duration">◷ 3h</span></div>
+        <h3><a href="#cta">LLM Tool Use with LangChain</a></h3>
+        <p class="course-desc">Extend LLM applications with tools for live data, computation, and real-world actions.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.6</b> (38)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="llm" style="--d:.15s">
+        <div class="course-top"><span class="level level-intermediate">Intermediate</span><span class="duration">◷ 2h</span></div>
+        <h3><a href="#cta">Prompt Engineering with LangChain</a></h3>
+        <p class="course-desc">Learn to write and systematically improve prompts through evaluation.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.6</b> (65)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="llm" style="--d:.2s">
+        <div class="course-top"><span class="level level-intermediate">Intermediate</span><span class="duration">◷ 2h</span></div>
+        <h3><a href="#cta">LLM Application Evaluation with LangSmith</a></h3>
+        <p class="course-desc">Measure and improve the quality of LLM applications.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.6</b> (60)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+      <article class="course-card reveal" data-track="llm" style="--d:.25s">
+        <div class="course-top"><span class="level level-intermediate">Intermediate</span><span class="duration">◷ 3h</span></div>
+        <h3><a href="#cta">Agentic Systems with LangGraph</a></h3>
+        <p class="course-desc">Learn to build agentic systems using LangGraph.</p>
+        <div class="course-meta">
+          <span class="rating"><span class="star" aria-hidden="true">★</span><b>4.4</b> (53)</span>
+          <span class="course-cat">Artificial Intelligence</span>
+        </div>
+        <span class="course-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </article>
+
+    </div>
+
+    <div class="courses-footer reveal">
+      <p>Not sure where to start? Create an account and your tutor will place you.</p>
+      <a class="btn btn-primary" href="#cta">Start your first course free
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="kicker">How it works</span>
+      <h2>From signup to shipped skills in four steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>Tell it your goal</h3>
+        <p>Your role, your tools, and what you want to be able to do. Two minutes, once.</p>
+      </div>
+      <div class="step reveal" style="--d:.08s">
+        <h3>Learn by doing</h3>
+        <p>Short lessons, then straight into in-browser exercises with real datasets. No setup, no installs.</p>
+      </div>
+      <div class="step reveal" style="--d:.16s">
+        <h3>Get unstuck instantly</h3>
+        <p>Stuck on line 3? The tutor sees your code and asks the question that gets you moving — 24/7.</p>
+      </div>
+      <div class="step reveal" style="--d:.24s">
+        <h3>Prove your progress</h3>
+        <p>Skill assessments and certificates that map to real capability, not watch time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAMS ============ -->
+<section class="section teams-section" id="teams">
+  <div class="wrap teams-inner">
+    <div class="teams-copy reveal">
+      <span class="kicker">DataCamp for Teams</span>
+      <h2>One tutor per learner. One dashboard for you.</h2>
+      <p>Give every person on your team a personal tutor that adapts to their role — while you see exactly where skills are growing and where they're stuck.</p>
+      <ul class="team-features">
+        <li>
+          <span class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M8 16v-5m5 5V8m5 8v-3"/></svg></span>
+          <div><b>Skill reporting that means something</b><p>Progress measured by exercises completed and assessments passed — not videos watched.</p></div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <div><b>Custom tracks per team</b><p>Assign the SQL path to analysts and the LLM engineering path to your AI builders — from one place.</p></div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></span>
+          <div><b>Enterprise-ready from day one</b><p>SSO, license management, and flexible seat reassignment as your team changes.</p></div>
+        </li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#cta">Set up your team</a>
+        <a class="btn btn-ghost" href="#cta">Talk to sales</a>
+      </div>
+    </div>
+
+    <div class="dash reveal" id="dash" aria-label="Example team skills dashboard">
+      <div class="dash-head">
+        <h4>Growth team — Q3 upskilling</h4>
+        <span>on track</span>
+      </div>
+      <div class="dash-stats">
+        <div class="dash-stat"><b>87%</b><span>weekly active</span></div>
+        <div class="dash-stat"><b>312</b><span>exercises done</span></div>
+        <div class="dash-stat"><b>+2.1</b><span>avg. skill lift</span></div>
+      </div>
+      <div class="dash-row">
+        <span class="avatar" style="background:#173d5c;color:#7cc7f4">AK</span>
+        <span class="name">Amara K.</span>
+        <span class="bar"><i style="--w:92%"></i></span>
+        <span class="pct">92%</span>
+      </div>
+      <div class="dash-row">
+        <span class="avatar" style="background:#1d4a2e;color:#6fe8a3">JR</span>
+        <span class="name">Jonas R.</span>
+        <span class="bar"><i style="--w:74%"></i></span>
+        <span class="pct">74%</span>
+      </div>
+      <div class="dash-row">
+        <span class="avatar" style="background:#41305f;color:#c4aef7">PT</span>
+        <span class="name">Priya T.</span>
+        <span class="bar"><i style="--w:61%"></i></span>
+        <span class="pct">61%</span>
+      </div>
+      <div class="dash-row">
+        <span class="avatar" style="background:#4a3a17;color:#f2d06b">MS</span>
+        <span class="name">Marcus S.</span>
+        <span class="bar"><i style="--w:38%"></i></span>
+        <span class="pct">38%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="stats-band reveal">
+      <div class="stat-cell"><b>16M<em>+</em></b><span>learners worldwide</span></div>
+      <div class="stat-cell"><b>4.8<em>★</em></b><span>average course rating</span></div>
+      <div class="stat-cell"><b>140K<em>+</em></b><span>reviews across these courses</span></div>
+      <div class="stat-cell"><b>24<em>/7</em></b><span>tutor availability</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="section" style="padding-top: 1rem;">
+  <div class="wrap">
+    <figure class="quote reveal">
+      <blockquote>&ldquo;I've bounced off SQL courses three times. This was the first one that <span class="hl">noticed when I was lost</span> — and changed what it taught me next.&rdquo;</blockquote>
+      <figcaption>
+        <span class="avatar" style="background:#173d5c;color:#7cc7f4" aria-hidden="true">SL</span>
+        <span><b>Sarah L.</b>Marketing Operations Lead</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="cta-section" id="cta">
+  <div class="wrap">
+    <div class="cta-card reveal">
+      <h2>Your tutor is ready.<br>Your first course is free.</h2>
+      <p>Create an account, tell the tutor your goal, and write your first real query or build your first LLM app — today.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg" href="#courses">
+          Create your free account
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#teams">Get a team demo</a>
+      </div>
+      <p class="cta-fine">Free forever plan · No credit card required · Cancel anytime</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap footer-inner">
+    <a class="logo" href="#top" style="font-size:1rem">
+      <span class="logo-mark" style="width:24px;height:24px;border-radius:6px" aria-hidden="true">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 3.2 4.8 2.7L12 11.6 7.2 8.9 12 6.2Z" fill="currentColor"/></svg>
+      </span>
+      datacamp
+    </a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#courses">Courses</a>
+      <a href="#teams">For teams</a>
+      <a href="#how">How it works</a>
+      <a href="#cta">Pricing</a>
+    </nav>
+    <span>© 2026 DataCamp concept page — design exploration</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* --- Nav scroll state --- */
+  var nav = document.getElementById("nav");
+  function onScroll() { nav.classList.toggle("scrolled", window.scrollY > 24); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* --- Reveal on scroll (also triggers dashboard bars) --- */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add("in");
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal, .dash").forEach(function (el) { io.observe(el); });
+
+  /* --- Course filters --- */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var cards = document.querySelectorAll(".course-card");
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      var f = btn.dataset.filter;
+      cards.forEach(function (card) {
+        card.classList.toggle("hide", f !== "all" && card.dataset.track !== f);
+      });
+    });
+  });
+
+  /* --- Course card cursor glow --- */
+  cards.forEach(function (card) {
+    card.addEventListener("pointermove", function (e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      card.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+  });
+
+  /* --- Hero tutor chat loop --- */
+  var chat = document.getElementById("chat");
+  var script = [
+    { who: "tutor", label: "AI Tutor", html: "Welcome back. Yesterday you nailed <code>INNER JOIN</code> — quick check before we move on: what happens to rows with no match?" },
+    { who: "user", label: "You", html: "They get dropped from the result?" },
+    { who: "tutor", label: "AI Tutor", html: "Exactly. Now — your campaign report needs to keep campaigns with <em>zero</em> conversions. Which join keeps every row on the left side?" },
+    { who: "user", label: "You", html: "LEFT JOIN… and the missing side comes back as NULL?" },
+    { who: "tutor", label: "AI Tutor", html: "You've got it. I've queued an exercise using a marketing dataset like yours. Ready?" }
+  ];
+
+  function addMsg(m) {
+    var div = document.createElement("div");
+    div.className = "msg msg-" + m.who;
+    div.innerHTML = '<span class="msg-label">' + m.label + "</span>" + m.html;
+    chat.appendChild(div);
+  }
+
+  if (reduceMotion) {
+    script.forEach(addMsg);
+  } else {
+    var i = 0, typing = null;
+    function showTyping() {
+      typing = document.createElement("div");
+      typing.className = "msg-typing";
+      typing.setAttribute("aria-hidden", "true");
+      typing.innerHTML = "<i></i><i></i><i></i>";
+      chat.appendChild(typing);
+    }
+    function step() {
+      if (typing) { typing.remove(); typing = null; }
+      if (i >= script.length) {
+        setTimeout(function () { chat.innerHTML = ""; i = 0; step(); }, 6000);
+        return;
+      }
+      addMsg(script[i]);
+      var isTutorNext = i + 1 < script.length && script[i + 1].who === "tutor";
+      i++;
+      setTimeout(function () {
+        if (i < script.length && isTutorNext) showTyping();
+        setTimeout(step, isTutorNext ? 900 : 0);
+      }, 1400);
+    }
+    step();
+  }
+})();
+</script>
+</body>
+</html>

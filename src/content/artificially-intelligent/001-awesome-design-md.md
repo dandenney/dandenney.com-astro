@@ -2,8 +2,8 @@
 title: "001 - Awesome Design MD"
 pubDate: '2026-04-06'
 summary: Trying out DESIGN.md files from Meng To and awesome-design-md to generate UI from sites like Cal.com and Stripe
-githubPath: 'https://github.com/dandenney/artificially-intelligent'
-tags: []
+githubPath: '001-awesome-design-md'
+tags: ['design-md', 'claude', 'ui']
 ---
 
 It seemed to be `DESIGN.md` day. Early on, I saw a tweet and LinkedIn post from [Meng To](https://x.com/MengTo/status/2041141824283365521?s=20) on creating a tool to generate a DESIGN.md file from a URL. I was hoping to try the DataCamp site, but it seems like our bot detector blocked it. I tried one to get the vibe and it worked pretty well. I'm a fan of his Aura project and that's what it's built into.

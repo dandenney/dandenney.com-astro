@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What the Highway Kept · A sendoff to the Long Island case</title>
+<meta name="description" content="An editorial sendoff to the Long Island Serial Killer case: the victims, the resolution, and a personal note from the author of the original victim map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;1,300;1,400&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: oklch(17% 0.02 250);
+    --night-2: oklch(21% 0.022 252);
+    --water: oklch(19% 0.026 252);
+    --land: oklch(25% 0.02 250);
+    --fog: oklch(92% 0.008 240);
+    --dawn: oklch(96% 0.012 85);
+    --ink: oklch(24% 0.015 250);
+    --ink-soft: oklch(40% 0.015 250);
+    --moon: oklch(90% 0.01 250);
+    --moon-soft: oklch(72% 0.012 250);
+    --amber: oklch(78% 0.11 75);
+    --amber-dim: oklch(66% 0.09 72);
+    --amber-deep: oklch(50% 0.1 65);
+    --serif: "Spectral", "Iowan Old Style", Georgia, serif;
+    --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --measure: 68ch;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--night);
+    color: var(--moon);
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection { background: var(--amber); color: var(--night); }
+
+  img { max-width: 100%; display: block; }
+
+  /* ---------- shared structure ---------- */
+
+  .prose {
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+  }
+
+  .prose p + p { margin-top: 1.35em; }
+
+  .prose a { color: inherit; text-decoration-color: var(--amber-dim); text-underline-offset: 3px; }
+  .light .prose a { text-decoration-color: var(--amber-deep); }
+
+  section { position: relative; }
+
+  .light { color: var(--ink); }
+  .light ::selection { background: var(--amber-deep); color: var(--dawn); }
+
+  em { font-style: italic; font-weight: 300; }
+
+  /* section headings */
+  h2 {
+    font-family: var(--serif);
+    font-weight: 200;
+    font-size: clamp(2.1rem, 1.4rem + 3.2vw, 3.9rem);
+    line-height: 1.12;
+    letter-spacing: 0.005em;
+    max-width: 22ch;
+    margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
+    text-wrap: balance;
+  }
+
+  /* ---------- mile-marker divider ---------- */
+
+  .mile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding-block: clamp(4rem, 9vw, 7.5rem);
+  }
+  .mile i {
+    display: block;
+    width: 30px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--amber);
+    opacity: 0.5;
+  }
+  .mile span {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.32em;
+    text-indent: 0.32em;
+    color: var(--amber);
+    padding-inline: 6px;
+  }
+  .light .mile i { background: var(--amber-deep); }
+  .light .mile span { color: var(--amber-deep); }
+
+  /* ---------- hero ---------- */
+
+  .hero {
+    min-height: 100svh;
+    display: grid;
+    align-content: end;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    opacity: 0.85;
+    animation: hero-settle 3.2s var(--ease-out) both;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(to bottom,
+        oklch(17% 0.02 250 / 0.55) 0%,
+        oklch(17% 0.02 250 / 0.1) 35%,
+        oklch(17% 0.02 250 / 0.62) 78%,
+        var(--night) 100%);
+  }
+  @keyframes hero-settle {
+    from { transform: scale(1.045); opacity: 0; }
+    to   { transform: scale(1); opacity: 0.85; }
+  }
+
+  .hero-inner {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: clamp(1.5rem, 5vw, 4rem);
+    padding-bottom: clamp(3.5rem, 9vh, 7rem);
+  }
+
+  .hero-kicker {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 1.4rem;
+    animation: rise-in 1.4s 0.5s var(--ease-out) both;
+  }
+
+  h1 {
+    font-weight: 200;
+    font-size: clamp(2.9rem, 1.4rem + 7.5vw, 7.2rem);
+    line-height: 1.03;
+    letter-spacing: 0.002em;
+    max-width: 14ch;
+    text-wrap: balance;
+    animation: rise-in 1.6s 0.75s var(--ease-out) both;
+  }
+
+  .hero-dek {
+    font-size: clamp(1.15rem, 1rem + 0.8vw, 1.5rem);
+    font-style: italic;
+    line-height: 1.55;
+    color: var(--moon-soft);
+    max-width: 44ch;
+    margin-top: 1.75rem;
+    animation: rise-in 1.6s 1.05s var(--ease-out) both;
+  }
+
+  .hero-byline {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--moon-soft);
+    margin-top: 2.25rem;
+    animation: rise-in 1.6s 1.3s var(--ease-out) both;
+  }
+  .hero-byline b { color: var(--moon); font-weight: 600; }
+
+  @keyframes rise-in {
+    from { opacity: 0; transform: translateY(26px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---------- editors note ---------- */
+
+  .note {
+    border: 1px solid oklch(90% 0.01 250 / 0.18);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    margin-top: clamp(4rem, 8vw, 6rem);
+    font-size: 0.95em;
+    line-height: 1.75;
+    color: var(--moon-soft);
+    background: var(--night-2);
+  }
+  .note strong {
+    display: block;
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 1rem;
+  }
+
+  /* ---------- full-bleed figures ---------- */
+
+  figure.bleed {
+    position: relative;
+    margin-block: clamp(4rem, 9vw, 8rem);
+  }
+  figure.bleed img {
+    width: 100%;
+    height: clamp(420px, 78vh, 820px);
+    object-fit: cover;
+    filter: brightness(0.92);
+  }
+  figure.bleed::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, var(--night) 0%, transparent 14%, transparent 82%, var(--night) 100%);
+    pointer-events: none;
+  }
+  .light figure.bleed::after {
+    background: linear-gradient(to bottom, var(--dawn) 0%, transparent 14%, transparent 82%, var(--dawn) 100%);
+  }
+  figure.bleed figcaption {
+    position: absolute;
+    left: clamp(1.25rem, 5vw, 3rem);
+    bottom: clamp(1rem, 3vw, 2rem);
+    z-index: 1;
+    font-family: var(--sans);
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: oklch(90% 0.01 250 / 0.72);
+    max-width: 52ch;
+    text-shadow: 0 1px 8px oklch(17% 0.02 250 / 0.9);
+  }
+  .light figure.bleed figcaption {
+    color: oklch(34% 0.015 250 / 0.9);
+    text-shadow: 0 1px 10px oklch(96% 0.012 85 / 0.9);
+  }
+
+  /* ---------- the 4:51 marker ---------- */
+
+  .clock {
+    text-align: center;
+    padding-block: clamp(5rem, 12vw, 9rem) 0;
+  }
+  .clock .time {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: clamp(3.4rem, 2rem + 7vw, 7rem);
+    letter-spacing: 0.06em;
+    color: var(--amber);
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+  .clock .when {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--moon-soft);
+    margin-top: 1.1rem;
+  }
+
+  /* ---------- victims roll ---------- */
+
+  .roll-group { margin-top: clamp(4.5rem, 9vw, 7rem); }
+
+  .roll-group > header {
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    margin-bottom: clamp(2.25rem, 5vw, 3.5rem);
+  }
+  .roll-group h3 {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 0.9rem;
+  }
+  .roll-group header p {
+    font-style: italic;
+    color: var(--moon-soft);
+    font-size: 1.02em;
+    max-width: 52ch;
+  }
+
+  .victim {
+    max-width: 56rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    padding-block: clamp(1.9rem, 4vw, 2.75rem);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.4rem 3rem;
+  }
+  .victim + .victim { border-top: 1px solid oklch(90% 0.01 250 / 0.12); }
+
+  .victim .name {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(1.7rem, 1.2rem + 2.2vw, 2.7rem);
+    line-height: 1.15;
+    color: var(--amber);
+    letter-spacing: 0.004em;
+  }
+  .victim .name small {
+    font-size: 0.5em;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--moon-soft);
+    letter-spacing: 0.02em;
+    margin-left: 0.6em;
+    white-space: nowrap;
+  }
+  .victim .fate {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--moon-soft);
+    line-height: 1.9;
+  }
+  .victim .line {
+    margin-top: 0.55rem;
+    font-style: italic;
+    font-size: 1.04em;
+    color: var(--moon);
+    max-width: 56ch;
+  }
+
+  @media (min-width: 760px) {
+    .victim { grid-template-columns: 13rem 1fr; }
+    .victim .fate { grid-column: 1; grid-row: 1 / span 2; padding-top: 0.85em; }
+    .victim .name { grid-column: 2; }
+    .victim .line { grid-column: 2; }
+  }
+
+  /* ---------- map ---------- */
+
+  .map-wrap {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+  }
+  .map-frame {
+    border: 1px solid oklch(90% 0.01 250 / 0.16);
+    background: var(--water);
+    overflow-x: auto;
+  }
+  .map-frame svg { display: block; min-width: 720px; width: 100%; height: auto; }
+  .map-note {
+    font-family: var(--sans);
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--moon-soft);
+    margin-top: 0.9rem;
+    max-width: 72ch;
+  }
+  .map-note a { color: inherit; text-decoration-color: var(--amber-dim); text-underline-offset: 3px; }
+
+  .chart-label { font-family: var(--sans); font-weight: 600; letter-spacing: 0.34em; fill: oklch(90% 0.01 250 / 0.28); font-size: 12px; }
+  .site-label  { font-family: var(--sans); font-weight: 500; fill: oklch(90% 0.01 250 / 0.8); font-size: 11px; letter-spacing: 0.04em; }
+  .site-sub    { font-family: var(--sans); font-weight: 400; fill: oklch(90% 0.01 250 / 0.5); font-size: 9.5px; letter-spacing: 0.05em; }
+  .legend-label{ font-family: var(--sans); font-weight: 500; fill: oklch(90% 0.01 250 / 0.65); font-size: 10.5px; letter-spacing: 0.06em; }
+
+  /* ---------- pull quotes ---------- */
+
+  blockquote.pull {
+    max-width: 30ch;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    padding-block: clamp(3rem, 7vw, 5rem);
+    font-size: clamp(1.7rem, 1.1rem + 2.6vw, 2.9rem);
+    font-weight: 200;
+    font-style: italic;
+    line-height: 1.32;
+    text-align: center;
+    text-wrap: balance;
+  }
+  blockquote.pull cite {
+    display: block;
+    margin-top: 1.5rem;
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+  .light blockquote.pull cite { color: var(--amber-deep); }
+
+  /* ---------- docket timeline ---------- */
+
+  .docket {
+    max-width: var(--measure);
+    margin: clamp(2.5rem, 6vw, 4rem) auto;
+    padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+  }
+  .docket div {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 1.5rem;
+    padding-block: 0.95rem;
+  }
+  .docket div + div { border-top: 1px solid oklch(24% 0.015 250 / 0.15); }
+  .docket dt {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--amber-deep);
+    padding-top: 0.35em;
+    font-variant-numeric: tabular-nums;
+  }
+  .docket dd { font-size: 0.98em; }
+
+  /* ---------- ground transitions ---------- */
+
+  .to-fog  { height: clamp(14rem, 32vh, 22rem); background: linear-gradient(to bottom, var(--night), var(--fog)); }
+  .to-dawn { height: clamp(10rem, 24vh, 16rem); background: linear-gradient(to bottom, var(--fog), var(--dawn)); }
+  .fogland  { background: var(--fog); }
+  .dawnland { background: var(--dawn); }
+
+  .light h2 { color: var(--ink); }
+  .light .clock .when, .light .victim .fate { color: var(--ink-soft); }
+
+  /* ---------- personal note ---------- */
+
+  .personal .prose { font-size: 1.02em; }
+  .personal .signoff {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--amber-deep);
+    margin-top: 2.5rem;
+  }
+
+  /* ---------- tip line ---------- */
+
+  .tip {
+    max-width: var(--measure);
+    margin: clamp(3rem, 7vw, 5rem) auto 0;
+    margin-inline: auto;
+    padding: clamp(1.75rem, 4vw, 2.75rem);
+    border: 1px solid oklch(50% 0.1 65 / 0.45);
+    background: oklch(96% 0.012 85 / 0.5);
+  }
+  .tip strong {
+    display: block;
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--amber-deep);
+    margin-bottom: 1rem;
+  }
+  .tip p { font-size: 0.95em; }
+  .tip .phone {
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: clamp(1.4rem, 1rem + 1.6vw, 2rem);
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    margin-top: 0.75rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- coda ---------- */
+
+  .coda {
+    position: relative;
+    isolation: isolate;
+    min-height: 92svh;
+    display: grid;
+    align-content: center;
+    text-align: center;
+    overflow: hidden;
+  }
+  .coda img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+  }
+  .coda::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, var(--dawn) 0%, oklch(96% 0.012 85 / 0.14) 22%, oklch(96% 0.012 85 / 0.1) 70%, oklch(96% 0.012 85 / 0.55) 100%);
+  }
+  .coda-inner { padding: clamp(2rem, 6vw, 4rem); }
+  .coda p.close {
+    font-size: clamp(1.5rem, 1rem + 2.4vw, 2.7rem);
+    font-weight: 200;
+    font-style: italic;
+    line-height: 1.35;
+    color: var(--ink);
+    max-width: 30ch;
+    margin-inline: auto;
+    text-wrap: balance;
+    text-shadow: 0 1px 24px oklch(96% 0.012 85 / 0.85);
+  }
+  .coda .names {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    line-height: 2.3;
+    color: var(--ink);
+    max-width: 64ch;
+    margin-inline: auto;
+    text-shadow: 0 1px 16px oklch(96% 0.012 85 / 0.9);
+  }
+  .coda .names span { white-space: nowrap; }
+  .coda .names i { font-style: normal; color: var(--amber-deep); padding-inline: 0.55em; }
+
+  /* ---------- footer ---------- */
+
+  footer {
+    background: var(--dawn);
+    color: var(--ink-soft);
+    padding-block: clamp(3rem, 7vw, 5rem) clamp(4rem, 8vw, 6rem);
+    font-size: 0.85rem;
+    line-height: 1.8;
+  }
+  footer .prose { max-width: 76ch; }
+  footer h4 {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--amber-deep);
+    margin-bottom: 0.9rem;
+  }
+  footer ul { list-style: none; }
+  footer li { padding-left: 1.1em; text-indent: -1.1em; }
+  footer li::before { content: "· "; color: var(--amber-deep); }
+  footer .colophon { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid oklch(24% 0.015 250 / 0.15); font-style: italic; }
+  footer a { color: inherit; text-decoration-color: var(--amber-deep); text-underline-offset: 3px; }
+
+  /* ---------- scroll reveals ---------- */
+
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity 1s var(--ease-out), transform 1s var(--ease-out); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @supports (animation-timeline: view()) {
+    .reveal {
+      opacity: 1; transform: none; transition: none;
+      animation: reveal-rise both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 45%;
+    }
+    @keyframes reveal-rise {
+      from { opacity: 0; transform: translateY(26px); }
+      to   { opacity: 1; transform: none; }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .hero img, .hero-kicker, h1, .hero-dek, .hero-byline { animation: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero">
+  <img src="images/hero-parkway.jpg" alt="Ocean Parkway at night: an empty four-lane road under a single distant streetlight, dune grass crowding the shoulders." fetchpriority="high">
+  <div class="hero-inner">
+    <p class="hero-kicker">Long Island · 1993–2026 · A Sendoff</p>
+    <h1>What the Highway Kept</h1>
+    <p class="hero-dek">For decades, a stretch of parkway between the ocean and the bay held people whose names the world had stopped saying. This is how it ended, told for the ones it happened to.</p>
+    <p class="hero-byline">By <b>Dan Denney</b> · July 2026 · A companion to the original victim map</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ======================= EDITORS NOTE ======================= -->
+<div class="prose reveal">
+  <aside class="note">
+    <strong>A note before you read</strong>
+    <p>This page follows a case this site has covered since long before there was an answer. It is written for the victims and their families, in that order. Details of the crimes appear only where they explain how the case was finally solved, and the man responsible appears only as far as the story requires. Every photograph on this page is a generated photo illustration, disclosed in its caption: the landscape as witness, no recreations, no people. Sources are listed at the end.</p>
+  </aside>
+</div>
+
+<!-- ======================= PROLOGUE ======================= -->
+<section aria-label="Prologue">
+  <div class="clock reveal" role="presentation">
+    <div class="time">4:51</div>
+    <div class="when">a.m. · Oak Beach · May 1, 2010</div>
+  </div>
+  <div class="mile reveal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="prose reveal">
+    <p>Shannan Gilbert was twenty-four years old, and she was frightened. In the dark of a gated community at the end of Ocean Parkway, she called 911, fled a client's house, knocked on a stranger's door, and then ran into the night toward the marsh. No one who could have helped her reached her in time.</p>
+    <p>The search for Shannan is the reason everything that follows was found. In December 2010, a Suffolk County officer and his dog, working the bramble along the parkway a few miles west of Oak Beach, discovered a woman's body wrapped in burlap. She was not Shannan. Two days later, searchers found three more, laid in the thicket at even intervals, a few hundred feet apart, wrapped the same way.</p>
+    <p>By spring 2011 the search had widened along the parkway and the count of the dead had reached ten. The press needed a name for the horror and settled on one: the Long Island Serial Killer. The name would turn out to be wrong in almost every way that mattered. It took sixteen more years to learn how wrong, and to give the dead back their names instead.</p>
+  </div>
+</section>
+
+<figure class="bleed reveal">
+  <img src="images/bramble-fog.jpg" alt="Dense coastal bramble in heavy fog beside a highway shoulder, a rusted marker post barely visible." loading="lazy">
+  <figcaption>The quarter mile: dense bramble along Ocean Parkway concealed the victims for years within sight of passing cars. Photo illustration.</figcaption>
+</figure>
+
+<!-- ======================= THE NAMES ======================= -->
+<section aria-labelledby="names-h">
+  <div class="mile" aria-hidden="true"><i></i><i></i><span>I</span><i></i><i></i></div>
+  <div class="prose reveal">
+    <h2 id="names-h">Before it was a case, it was people</h2>
+    <p>Nearly every victim in this story was living at the margins the world builds and then blames people for occupying. Most were engaged in sex work; several were mothers; all of them were loved and looked for. Their circumstances delayed missing persons reports, softened headlines, and slowed police work, and their killers counted on exactly that. The original map post on this site opened with a line I have never wanted to revise: these are people, like you and me.</p>
+  </div>
+
+  <div class="roll-group reveal">
+    <header>
+      <h3>The Gilgo Four</h3>
+      <p>Found in December 2010, wrapped in burlap, within a quarter mile of one another. Their discovery turned a missing persons search into the defining case of a generation.</p>
+    </header>
+    <article class="victim reveal">
+      <p class="fate">Last seen July 9, 2007<br>Midtown Manhattan<br>Found Dec 13, 2010</p>
+      <p class="name">Maureen Brainard-Barnes <small>25</small></p>
+      <p class="line">She told her friend Sara she would stay in the city through Wednesday. She was gone before then. Her sister carried the weight of it for nineteen years before setting it down in a courtroom.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen July 10, 2009<br>The Bronx<br>Found Dec 11, 2010</p>
+      <p class="name">Melissa Barthelemy <small>24</small></p>
+      <p class="line">Neighbors saw her last on her porch, talking on the phone. In the weeks after, her killer used that phone to torment her fifteen-year-old sister. Melissa was the first to be found.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen June 6, 2010<br>Hauppauge<br>Found Dec 13, 2010</p>
+      <p class="name">Megan Waterman <small>22</small></p>
+      <p class="line">A hotel camera caught her walking toward a gas station just after midnight. It is the last image of her. She was a mother; her daughter grew up inside this case.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen Sept 2, 2010<br>North Babylon<br>Found Dec 13, 2010</p>
+      <p class="name">Amber Lynn Costello <small>27</small></p>
+      <p class="line">She walked out of her house toward a client's car and never came back. Her roommates remembered the client, and the truck he drove, and years later that memory helped end it.</p>
+    </article>
+  </div>
+
+  <div class="roll-group reveal">
+    <header>
+      <h3>The earlier years</h3>
+      <p>The same man's first known decade, scattered across the county and mistaken for separate mysteries. Three of these women waited twenty years or more for their names back.</p>
+    </header>
+    <article class="victim reveal">
+      <p class="fate">Last seen Nov 19, 1993<br>Found Nov 20, 1993<br>North Sea, Southampton</p>
+      <p class="name">Sandra Costilla <small>28</small></p>
+      <p class="line">Hunters found her in the woods of Southampton. For thirty years her murder sat beside another man's crimes, and it took a single hair, retested in 2024, to say otherwise.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen Feb 14, 1996<br>Manhattan<br>Found Apr 1996 · Fire Island</p>
+      <p class="name">Karen Vergata <small>34</small></p>
+      <p class="line">She disappeared on Valentine's Day. For twenty-six years she was Fire Island Jane Doe. In April 2026, as a condition of his plea, her killer finally said her name in open court.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen 2000<br>Found Nov 19, 2000<br>Manorville · Gilgo Beach</p>
+      <p class="name">Valerie Mack <small>24</small></p>
+      <p class="line">For two decades she was Jane Doe No. 6. Her mother told the court: she had dreams, and you took them all away from her.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen July 21, 2003<br>Found July 26, 2003<br>Manorville · Gilgo Beach</p>
+      <p class="name">Jessica Taylor <small>20</small></p>
+      <p class="line">Part of her was found in the pine barrens, the rest along Ocean Parkway eight years later. Twenty-three years passed before anyone answered for her; her cousin faced him in court and did not look away.</p>
+    </article>
+  </div>
+
+  <div class="roll-group reveal">
+    <header>
+      <h3>The one who called</h3>
+      <p>She was never counted among his victims, and her death was officially ruled an accident, a ruling her family has never accepted. But every discovery in this story begins with her.</p>
+    </header>
+    <article class="victim reveal">
+      <p class="fate">Last seen May 1, 2010<br>Oak Beach<br>Found Dec 13, 2011</p>
+      <p class="name">Shannan Gilbert <small>24</small></p>
+      <p class="line">Her 911 call in the dark set everything in motion. Her remains were found in the marsh nineteen months later, a half mile from where she was last seen running. Without Shannan, the bramble keeps its secret.</p>
+    </article>
+  </div>
+
+  <div class="roll-group reveal">
+    <header>
+      <h3>Killed by other hands</h3>
+      <p>The geography held more than one killer's secrets. These four were long presumed part of the same case; they were not, and their families' answers came by other roads.</p>
+    </header>
+    <article class="victim reveal">
+      <p class="fate">Found Nov 2, 1993<br>East Patchogue</p>
+      <p class="name">Rita Tangredi</p>
+      <p class="line">Her killer, John Bittrolff, a Manorville carpenter, was identified through a familial DNA match and convicted in 2017.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Last seen Jan 5, 1994<br>Found Jan 30, 1994 · Shirley</p>
+      <p class="name">Colleen McNamee</p>
+      <p class="line">Last seen leaving the Blue Dawn Diner in a small blue car. Bittrolff was convicted of her murder alongside Rita's.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Found June 28, 1997<br>Hempstead Lake State Park</p>
+      <p class="name">Tanya Jackson <small>26</small></p>
+      <p class="line">A U.S. Army veteran of the Gulf War, from Mobile, Alabama. For twenty-eight years the world knew her only by a tattoo, as "Peaches." She and her daughter were identified in 2025; the man indicted for their deaths was the father of her child.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Found Apr 4, 2011<br>Ocean Parkway</p>
+      <p class="name">Tatiana Marie Dykes <small>2</small></p>
+      <p class="line">Tanya's daughter. She was two years old. For fourteen years she was "Baby Doe," and she was never a serial killer's victim; she was her father's.</p>
+    </article>
+  </div>
+
+  <div class="roll-group reveal">
+    <header>
+      <h3>Still without names</h3>
+      <p>The case is resolved for many. Not for all.</p>
+    </header>
+    <article class="victim reveal">
+      <p class="fate">Found Apr 4, 2011<br>Ocean Parkway</p>
+      <p class="name">A young man, unnamed</p>
+      <p class="line">Seventeen to twenty-three years old, of East Asian descent, found wearing women's clothing; he had died five to ten years before he was found. His case is open. Someone, somewhere, misses him.</p>
+    </article>
+    <article class="victim reveal">
+      <p class="fate">Found Mar 3, 2007<br>Mamaroneck · Oyster Bay</p>
+      <p class="name">"Cherries," unnamed</p>
+      <p class="line">Known only by the tattoo of two cherries on her skin. Her death does not match the convicted killer's methods, and her case remains officially unlinked, and unsolved.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= THE MAP ======================= -->
+<section aria-labelledby="map-h">
+  <div class="mile" aria-hidden="true"><i></i><i></i><span>II</span><i></i><i></i></div>
+  <div class="prose reveal">
+    <h2 id="map-h">The geography of it</h2>
+    <p>The original post on this site existed because the geography was the story: abduction points in Manhattan and the boroughs, disposal sites strung along the barrier islands and buried in the pine barrens, and a quarter mile of bramble where one man returned again and again. Plotted together, the sites created the illusion of a single monster. Pulled apart, they revealed at least three.</p>
+  </div>
+  <div class="map-wrap reveal">
+    <div class="map-frame" role="img" aria-label="Simplified chart of Long Island's south shore marking where victims were found: Hempstead Lake State Park, the Gilgo Beach stretch of Ocean Parkway, Oak Beach, Fire Island, East Patchogue, Shirley, Manorville, and North Sea in Southampton, plus the killer's house in Massapequa Park.">
+      <svg viewBox="0 0 1000 470" xmlns="http://www.w3.org/2000/svg">
+        <!-- water -->
+        <rect x="0" y="0" width="1000" height="470" fill="oklch(19% 0.026 252)"/>
+        <!-- depth contours -->
+        <path d="M 60 360 C 250 348, 480 340, 700 310 S 920 260, 990 250" fill="none" stroke="oklch(90% 0.01 250 / 0.08)" stroke-width="1" stroke-dasharray="1 5"/>
+        <path d="M 40 400 C 260 390, 500 378, 720 348 S 940 300, 995 290" fill="none" stroke="oklch(90% 0.01 250 / 0.06)" stroke-width="1" stroke-dasharray="1 5"/>
+        <path d="M 20 440 C 280 432, 520 418, 740 388 S 950 340, 998 330" fill="none" stroke="oklch(90% 0.01 250 / 0.045)" stroke-width="1" stroke-dasharray="1 5"/>
+
+        <!-- mainland: Nassau + Suffolk with the two forks -->
+        <path d="M 24 150
+                 C 140 138, 260 142, 380 136
+                 C 500 130, 600 112, 700 96
+                 C 760 86, 830 74, 900 64
+                 L 952 56
+                 C 958 60, 958 66, 950 70
+                 C 905 82, 860 98, 825 118
+                 C 808 128, 800 140, 812 148
+                 C 858 146, 910 162, 948 180
+                 C 956 185, 954 192, 944 194
+                 C 898 204, 845 210, 790 212
+                 C 730 214, 680 226, 630 240
+                 C 570 254, 505 260, 440 260
+                 C 375 260, 315 256, 255 250
+                 C 180 243, 100 226, 26 206
+                 Z"
+              fill="oklch(25% 0.02 250)" stroke="oklch(90% 0.01 250 / 0.14)" stroke-width="1"/>
+
+        <!-- barrier islands -->
+        <path d="M 200 300 C 262 294, 330 291, 396 289 L 398 297 C 332 301, 264 304, 202 308 Z"
+              fill="oklch(25% 0.02 250)" stroke="oklch(90% 0.01 250 / 0.14)" stroke-width="1"/>
+        <path d="M 416 296 C 500 289, 578 276, 648 259 L 652 267 C 582 285, 504 297, 419 304 Z"
+              fill="oklch(25% 0.02 250)" stroke="oklch(90% 0.01 250 / 0.14)" stroke-width="1"/>
+
+        <!-- Ocean Parkway dashes along the barrier -->
+        <path d="M 206 303 C 266 298, 330 295, 394 293" fill="none" stroke="oklch(78% 0.11 75)" stroke-width="2" stroke-dasharray="9 8" opacity="0.75"/>
+
+        <!-- water labels -->
+        <text class="chart-label" x="500" y="415" text-anchor="middle">A T L A N T I C&#160;&#160;O C E A N</text>
+        <text class="chart-label" x="330" y="281" text-anchor="middle" font-size="9.5">GREAT SOUTH BAY</text>
+        <text class="legend-label" x="24" y="446">&#8592; Midtown Manhattan, 40 mi: where many of the women were last seen</text>
+
+        <!-- sites: amber = remains found -->
+        <g>
+          <!-- Hempstead Lake -->
+          <circle cx="161" cy="176" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="161" cy="176" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="161" y="156" text-anchor="middle">Hempstead Lake</text>
+          <text class="site-sub" x="161" y="168" text-anchor="middle">Tanya Jackson · 1997</text>
+
+          <!-- Massapequa Park: the house -->
+          <rect x="248" y="216" width="9" height="9" fill="none" stroke="oklch(90% 0.01 250 / 0.7)" stroke-width="1.5"/>
+          <text class="site-label" x="240" y="212" text-anchor="end">Massapequa Park</text>
+          <text class="site-sub" x="240" y="224" text-anchor="end">the house where it happened</text>
+
+          <!-- Gilgo stretch -->
+          <circle cx="284" cy="299" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="284" cy="299" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="284" y="330" text-anchor="middle">Gilgo Beach</text>
+          <text class="site-sub" x="284" y="342" text-anchor="middle">the quarter mile · ten found 2010–11</text>
+
+          <!-- Oak Beach -->
+          <circle cx="352" cy="296" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="352" cy="296" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <line x1="352" y1="302" x2="352" y2="360" stroke="oklch(90% 0.01 250 / 0.25)" stroke-width="1"/>
+          <text class="site-label" x="352" y="376" text-anchor="middle">Oak Beach</text>
+          <text class="site-sub" x="352" y="388" text-anchor="middle">Shannan Gilbert · 2011</text>
+
+          <!-- Fire Island / Blue Point Beach -->
+          <circle cx="470" cy="297" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="470" cy="297" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="470" y="330" text-anchor="middle">Fire Island</text>
+          <text class="site-sub" x="470" y="342" text-anchor="middle">Karen Vergata · 1996</text>
+
+          <!-- East Patchogue -->
+          <circle cx="466" cy="246" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="466" cy="246" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="452" y="230" text-anchor="end">East Patchogue</text>
+          <text class="site-sub" x="452" y="242" text-anchor="end">Rita Tangredi · 1993</text>
+
+          <!-- Shirley -->
+          <circle cx="530" cy="248" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="530" cy="248" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="546" y="228" text-anchor="start">Shirley</text>
+          <text class="site-sub" x="546" y="240" text-anchor="start">Colleen McNamee · 1994</text>
+
+          <!-- Manorville -->
+          <circle cx="560" cy="192" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="560" cy="192" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="560" y="172" text-anchor="middle">Manorville pine barrens</text>
+          <text class="site-sub" x="560" y="184" text-anchor="middle">Valerie Mack · 2000 &#160;·&#160; Jessica Taylor · 2003</text>
+
+          <!-- North Sea -->
+          <circle cx="742" cy="196" r="4.5" fill="oklch(78% 0.11 75)"/><circle cx="742" cy="196" r="9.5" fill="none" stroke="oklch(78% 0.11 75)" stroke-opacity="0.3"/>
+          <text class="site-label" x="742" y="176" text-anchor="middle">North Sea, Southampton</text>
+          <text class="site-sub" x="742" y="188" text-anchor="middle">Sandra Costilla · 1993</text>
+        </g>
+
+        <!-- legend -->
+        <g transform="translate(30, 34)">
+          <circle cx="6" cy="6" r="4.5" fill="oklch(78% 0.11 75)"/>
+          <text class="legend-label" x="18" y="10">remains found</text>
+          <rect x="126" y="1.5" width="9" height="9" fill="none" stroke="oklch(90% 0.01 250 / 0.7)" stroke-width="1.5"/>
+          <text class="legend-label" x="143" y="10">the killer's house</text>
+          <line x1="256" y1="6" x2="290" y2="6" stroke="oklch(78% 0.11 75)" stroke-width="2" stroke-dasharray="7 6" opacity="0.75"/>
+          <text class="legend-label" x="298" y="10">Ocean Parkway</text>
+        </g>
+      </svg>
+    </div>
+    <p class="map-note">Simplified chart; positions are approximate and the coastline is stylized. Mamaroneck, where "Cherries" was found in 2007, lies west of this map across the county line. The interactive, precise version lives in the <a href="https://www.dandenney.com/posts/true-crime/mapping-the-long-island-murder-victims/">original post</a>.</p>
+  </div>
+</section>
+
+<figure class="bleed reveal">
+  <img src="images/pine-barrens.jpg" alt="A narrow sandy fire road running straight into a scrub pine forest and vanishing into shadow." loading="lazy">
+  <figcaption>The Manorville pine barrens, where remains found in 2000 and 2003 were matched, a decade later, to partial remains along Ocean Parkway. Photo illustration.</figcaption>
+</figure>
+
+<!-- ======================= THREE KILLERS ======================= -->
+<section aria-labelledby="three-h">
+  <div class="mile" aria-hidden="true"><i></i><i></i><span>III</span><i></i><i></i></div>
+  <div class="prose reveal">
+    <h2 id="three-h">It was never one story</h2>
+    <p>Years before the arrest, the original post here argued that the singular name was a mistake: given Joel Rifkin, Robert Shulman, and John Bittrolff, all operating in the same corridor of Long Island, "The Long Island Serial Killers is likely more accurate." The resolution of the case proved the point more thoroughly than anyone wanted.</p>
+    <p>Bittrolff came first. A carpenter from Manorville, he was convicted in 2017 of murdering Rita Tangredi and Colleen McNamee, identified after his brother's DNA, taken for an unrelated offense, produced a familial match. Because Sandra Costilla died in the same years, in the same county, in a scene arranged the same way, prosecutors long assumed she was his third. In 2024, new single nucleotide polymorphism testing on a single hair excluded Bittrolff and named someone else entirely. Two serial killers had been hunting the same marginalized women, in the same place, at the same time.</p>
+    <p>Then came the hardest correction. Tanya Jackson and her daughter Tatiana, found fourteen years and fifteen miles apart, were presumed for decades to be a serial killer's earliest victims. Investigative genetic genealogy identified them both in April 2025, and the investigation turned immediately toward home: Tatiana's own father was indicted in December 2025. A mother and her toddler had been folded into a serial killer myth for nearly thirty years, when what happened to them was the oldest story there is, intimate violence, hidden in a place everyone was afraid to look at anyway.</p>
+    <p>The lesson of the disaggregation is quiet and brutal: geography is not guilt. Bodies found together were not killed together. The dark stretch of parkway did not belong to one monster; it was simply where this world let its most vulnerable disappear.</p>
+  </div>
+</section>
+
+<figure class="bleed reveal">
+  <img src="images/suburban-night.jpg" alt="A quiet postwar suburban street at night, modest houses with dark windows, one distant porch light burning." loading="lazy">
+  <figcaption>Massapequa Park. He lived his whole life on the same block, in the house where, his ex-wife later said, he confessed the murders took place. Photo illustration.</figcaption>
+</figure>
+
+<!-- ======================= THE MAN ======================= -->
+<section aria-labelledby="man-h">
+  <div class="mile" aria-hidden="true"><i></i><i></i><span>IV</span><i></i><i></i></div>
+  <div class="prose reveal">
+    <h2 id="man-h">The man on the train</h2>
+    <p>He was an architect. He rode the Long Island Rail Road into Midtown every morning for decades, consulted on building codes, raised a family in a sagging house in Massapequa Park, and killed at least eight people across at least seventeen years. His name is Rex Heuermann, and this page will not spend more on him than it must.</p>
+    <p>What matters is how he was caught, because for thirteen years after the Gilgo Four were found, he wasn't. The investigation stalled through departmental dysfunction and a corruption scandal that consumed the county's police leadership. What broke the stall was the task force formed in 2022, and within weeks it found what had been sitting in the old files all along: a witness description of an ogre of a man and his dark green, first-generation Chevrolet Avalanche, which a records search tied to a house in Massapequa Park.</p>
+    <p>The rest was modern forensics closing like a tide. Burner phones that had contacted the victims, and made the taunting calls, pinged for years off the same towers: Midtown Manhattan by day, Massapequa Park by night, a commuter's rhythm drawn in cell records. In January 2023, a surveillance team retrieved a pizza crust he discarded in a Manhattan trash can; whole genome sequencing matched it to a hair found on one of the burlap wrappings. Other hairs on four of the women matched his wife and daughter, carried out of the house on the victims themselves, and travel records showed his family was away, every time, during every window in which a woman disappeared.</p>
+    <p>On his hard drives, investigators recovered a document he believed he had destroyed: a planning file, kept in meticulous columns, problems and supplies and sites and targets, with notes to himself for next time. He had studied the FBI's own profiling literature to stay ahead of it. It did not save him. He was arrested on the night of July 13, 2023, outside his Manhattan office, and Ocean Parkway's bramble finally gave up its name.</p>
+  </div>
+</section>
+
+<!-- ======================= RECKONING ======================= -->
+<div class="to-fog" aria-hidden="true"></div>
+<section class="fogland light" aria-labelledby="reck-h">
+  <div class="mile" aria-hidden="true"><i></i><i></i><span>V</span><i></i><i></i></div>
+  <div class="prose reveal">
+    <h2 id="reck-h">The reckoning</h2>
+    <p>The case ended the way the families deserved: not with a theory or a documentary's shrug, but with the man himself, standing in a Suffolk County courtroom, saying the word guilty seven times.</p>
+  </div>
+  <dl class="docket reveal">
+    <div><dt>July 13, 2023</dt><dd>Arrested and charged with the murders of Melissa Barthelemy, Megan Waterman, and Amber Costello.</dd></div>
+    <div><dt>Jan 2024</dt><dd>Charged with the murder of Maureen Brainard-Barnes.</dd></div>
+    <div><dt>June 2024</dt><dd>Charged with the murders of Jessica Taylor and Sandra Costilla.</dd></div>
+    <div><dt>Dec 2024</dt><dd>Charged with the murder of Valerie Mack.</dd></div>
+    <div><dt>Apr 8, 2026</dt><dd>Pleads guilty to all seven murders, and admits in open court to killing Karen Vergata.</dd></div>
+    <div><dt>June 17, 2026</dt><dd>Sentenced to three consecutive life terms without parole, plus 100 years to life.</dd></div>
+  </dl>
+  <div class="prose reveal">
+    <p>At sentencing, Judge Timothy Mazzei called him disgusting, despicable, a coward. Given his chance to speak, the man who had planned everything managed only this: "I am responsible. The words I would say would have no meaning." For once, he was right.</p>
+    <p>The room did not belong to him. It belonged to the families, who had waited as long as twenty years to say what follows to his face.</p>
+  </div>
+
+  <blockquote class="pull reveal">
+    <p>"The guilt belongs to Rex and Rex alone."</p>
+    <cite>Melissa Cann · sister of Maureen Brainard-Barnes</cite>
+  </blockquote>
+  <blockquote class="pull reveal">
+    <p>"A million years isn't enough. Nothing will ever make this right."</p>
+    <cite>Jasmine Robinson · cousin of Jessica Taylor</cite>
+  </blockquote>
+  <blockquote class="pull reveal">
+    <p>"I hope you suffer in the way my sister suffered. Save a spot in hell. I'll see you there."</p>
+    <cite>Amanda Funderburg · sister of Melissa Barthelemy</cite>
+  </blockquote>
+  <blockquote class="pull reveal">
+    <p>"She had dreams, and you took them all away from her."</p>
+    <cite>JoAnn Mack · mother of Valerie Mack</cite>
+  </blockquote>
+</section>
+
+<!-- ======================= PERSONAL NOTE ======================= -->
+<div class="to-dawn" aria-hidden="true"></div>
+<section class="dawnland light personal" aria-labelledby="personal-h">
+  <figure class="bleed reveal" style="margin-top:0">
+    <img src="images/desk-map.jpg" alt="A dim home office at night, an old monitor glowing with the outline of a coastal map, papers scattered on the desk." loading="lazy">
+    <figcaption>The map was built at a desk like this one: late nights, public records, and the conviction that the names mattered. Photo illustration.</figcaption>
+  </figure>
+  <div class="prose reveal">
+    <h2 id="personal-h">A personal note</h2>
+    <p>Years ago I built a map. I kept losing the geography of this case in the podcasts and the articles, all those town names strung along a highway I had never driven, so I plotted it: every victim, every discovery site, on an interactive timeline. I published it with a sentence I meant as the whole point of the exercise: these are people, like you and me.</p>
+    <p>That post quietly became one of the most read things I have ever made. I heard from people who followed the case, people who knew the area, people who missed someone. I hoped, the whole time, that it was useful to the right readers, that keeping the victims organized and visible kept a little pressure on a case that official Long Island seemed content to let sink into the marsh.</p>
+    <p>Then, in July 2023, the arrest came, and with it the court documents. Among the killer's hundreds of searches monitoring the investigation that was circling him, there was my page. He had visited the map. The word I used at the time was surreal, and I have never found a better one. You build a small memorial on the internet, and one of the people who visits it is the reason it exists.</p>
+    <p>I have thought about that more than I would like. What I keep arriving at is this: he came to the map to watch the case; everyone else came to remember the women. The map outlived his freedom. The names outlasted his silence. That is the only interaction I will ever have with him, and it is exactly as much as he deserves.</p>
+    <p>This page is the last thing I will build for this case. Not a map this time. A sendoff.</p>
+    <p class="signoff">Dan Denney · July 2026</p>
+  </div>
+</section>
+
+<!-- ======================= WHAT REMAINS ======================= -->
+<section class="dawnland light" aria-labelledby="remains-h">
+  <div class="mile" aria-hidden="true"><i></i><i></i><span>VI</span><i></i><i></i></div>
+  <div class="prose reveal">
+    <h2 id="remains-h">What remains</h2>
+    <p>Resolution is not the same as completion. A young man found along the parkway in 2011 still has no name; he was someone's son, likely missing since the early 2000s, and identifying him is a matter of someone recognizing the details. The woman known as "Cherries" is still unidentified and her killer unknown. And Shannan Gilbert's family still lives with an official ruling of accidental drowning that has never sat right with them, or with many who have studied that night.</p>
+    <p>The tip lines did not close when the courtroom did.</p>
+  </div>
+  <figure class="bleed reveal">
+    <img src="images/marsh-oakbeach.jpg" alt="A tidal salt marsh at first gray light, still water winding between reeds, a weathered wooden post leaning in the shallows." loading="lazy">
+    <figcaption>The marsh at Oak Beach, where Shannan Gilbert was found nineteen months after her 911 call. Her family still disputes the official ruling. Photo illustration.</figcaption>
+  </figure>
+  <div class="prose reveal">
+    <aside class="tip">
+      <strong>If you know something</strong>
+      <p>The Suffolk County Police Department continues to seek information on the unidentified victims and all unresolved cases connected to the Gilgo Beach investigation. Calls can be kept confidential.</p>
+      <p class="phone">1&#8209;800&#8209;220&#8209;TIPS</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ======================= CODA ======================= -->
+<section class="coda light" aria-label="Coda">
+  <img src="images/dawn-atlantic.jpg" alt="First light over the Atlantic seen from a dune, grass in silhouette, pale sun below the horizon." loading="lazy">
+  <div class="coda-inner">
+    <p class="close reveal">The bramble along Ocean Parkway is just bramble again. What the highway kept, it has given back.</p>
+    <p class="names reveal">
+      <span>Sandra Costilla</span> <i>·</i> <span>Karen Vergata</span> <i>·</i> <span>Valerie Mack</span> <i>·</i> <span>Jessica Taylor</span> <i>·</i> <span>Maureen Brainard-Barnes</span> <i>·</i> <span>Melissa Barthelemy</span> <i>·</i> <span>Megan Waterman</span> <i>·</i> <span>Amber Lynn Costello</span> <i>·</i> <span>Shannan Gilbert</span> <i>·</i> <span>Rita Tangredi</span> <i>·</i> <span>Colleen McNamee</span> <i>·</i> <span>Tanya Jackson</span> <i>·</i> <span>Tatiana Dykes</span> <i>·</i> <span>and two still unnamed</span>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer>
+  <div class="prose">
+    <h4>Sources &amp; notes</h4>
+    <ul>
+      <li>"Mapping the Long Island Serial Killer Victims," this site's original post and interactive map.</li>
+      <li>Suffolk County District Attorney's Office: plea and sentencing announcements, People v. Rex Heuermann filings, 2023–2026.</li>
+      <li>Reporting by Newsday, the Associated Press, CBS News, PBS NewsHour, The Guardian, and Courthouse News on the investigation, plea, and sentencing.</li>
+      <li>Nassau County District Attorney's Office on the identification of Tanya Jackson and Tatiana Dykes and the December 2025 indictment.</li>
+      <li>Research compilation: "The Long Island Serial Killer Phenomenon, Geospatial Mapping, Victimology, and the Resolution of the Rex Heuermann Case," 2026.</li>
+    </ul>
+    <p class="colophon">All photographs on this page are generated photo illustrations: landscape as witness, no people, no recreations. Built by hand as a single HTML file. For Shannan, who made every answer possible, and for the families who never stopped asking.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var native = CSS.supports("animation-timeline: view()");
+    var nodes = document.querySelectorAll(".reveal");
+    if (reduced || native || !("IntersectionObserver" in window)) {
+      if (!native) nodes.forEach(function (n) { n.classList.add("in"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -12% 0px", threshold: 0.05 });
+    nodes.forEach(function (n) { io.observe(n); });
+  })();
+</script>
+
+</body>
+</html>

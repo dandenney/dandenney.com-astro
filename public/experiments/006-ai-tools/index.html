@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pull List · Dan Denney's AI tool deck</title>
+<meta name="description" content="Every AI tool Dan Denney actually runs, printed as the trading cards they deserve. Series 006, 1st edition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:ital,wght@0,400;0,700;0,800;1,400&family=Sometype+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   THE PULL LIST · riso trading-card system
+   inks: pink / blue / yellow / green / orange on cream paper
+   ============================================================ */
+:root {
+  --paper: oklch(0.96 0.015 90);
+  --paper-deep: oklch(0.93 0.02 90);
+  --ink: oklch(0.24 0.02 270);
+  --ink-soft: oklch(0.38 0.02 270);
+  --pink: oklch(0.62 0.24 5);
+  --pink-bright: oklch(0.68 0.25 5);
+  --blue: oklch(0.5 0.17 255);
+  --yellow: oklch(0.85 0.16 95);
+  --green: oklch(0.6 0.15 155);
+  --orange: oklch(0.66 0.19 45);
+  --card-w: clamp(240px, 26vw, 300px);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "Sometype Mono", ui-monospace, monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+/* paper grain over everything */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.38 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection { background: var(--yellow); color: var(--ink); }
+
+a { color: inherit; }
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+img { max-width: 100%; display: block; }
+
+/* ---------- type ---------- */
+h1, h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 0.92;
+  letter-spacing: 0.005em;
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ---------- shared section shell ---------- */
+.fold {
+  position: relative;
+  padding: clamp(4rem, 10vw, 8rem) clamp(1.25rem, 5vw, 4rem);
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+.fold-head { max-width: 34ch; margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+.fold-head h2 { font-size: clamp(2.6rem, 7vw, 5.5rem); }
+.fold-head .kicker { display: block; margin-bottom: 0.75rem; color: var(--ink-soft); }
+.fold-head p { margin-top: 1rem; max-width: 42ch; font-size: 1.05em; }
+
+/* ============================================================
+   MASTHEAD
+   ============================================================ */
+.masthead {
+  position: relative;
+  padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 5vw, 4rem) clamp(4rem, 9vw, 7rem);
+  max-width: 1280px;
+  margin-inline: auto;
+  min-height: 92svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.mast-copy { position: relative; z-index: 2; }
+
+.mast-topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.stamp {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  padding: 0.3em 0.65em;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+.stamp.pink { color: var(--pink); transform: rotate(1.5deg); }
+.stamp.blue { color: var(--blue); }
+
+.masthead h1 {
+  font-size: clamp(4rem, 14vw, 11rem);
+  position: relative;
+}
+/* riso misregistration: pink + blue ghost passes */
+.misreg { position: relative; display: inline-block; }
+.misreg::before, .misreg::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.misreg::before { color: var(--pink-bright); transform: translate(-4px, 3px); }
+.misreg::after { color: var(--blue); transform: translate(4px, -3px); opacity: 0.85; }
+
+.mast-sub {
+  margin-top: 1.5rem;
+  font-size: clamp(1.1rem, 1rem + 0.6vw, 1.4rem);
+  font-weight: 400;
+  max-width: 34ch;
+  text-wrap: balance;
+}
+.mast-sub strong { font-weight: 800; }
+
+.mast-note {
+  margin-top: 2rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  max-width: 40ch;
+}
+
+/* corner crop marks */
+.cropmarks { position: absolute; inset: 0; pointer-events: none; }
+.cropmarks span {
+  position: absolute;
+  width: 22px; height: 22px;
+  border: 0 solid var(--ink);
+  opacity: 0.6;
+}
+.cropmarks span:nth-child(1) { top: 1.2rem; left: 1.2rem; border-top-width: 2px; border-left-width: 2px; }
+.cropmarks span:nth-child(2) { top: 1.2rem; right: 1.2rem; border-top-width: 2px; border-right-width: 2px; }
+.cropmarks span:nth-child(3) { bottom: 1.2rem; left: 1.2rem; border-bottom-width: 2px; border-left-width: 2px; }
+.cropmarks span:nth-child(4) { bottom: 1.2rem; right: 1.2rem; border-bottom-width: 2px; border-right-width: 2px; }
+
+/* fanned card stack in the masthead */
+.mast-fan {
+  position: relative;
+  height: clamp(340px, 52vw, 560px);
+  z-index: 1;
+}
+.mast-fan .card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(200px, 22vw, 270px);
+  aspect-ratio: auto;
+}
+.mast-fan .card-name { text-align: center; padding-bottom: 0.35rem; }
+.mast-fan .card:nth-child(1) { transform: translate(-88%, -52%) rotate(-11deg); z-index: 1; }
+.mast-fan .card:nth-child(2) { transform: translate(-50%, -47%) rotate(2deg); z-index: 2; }
+.mast-fan .card:nth-child(3) { transform: translate(-12%, -55%) rotate(12deg); z-index: 3; }
+
+/* ============================================================
+   CARD
+   ============================================================ */
+.card {
+  --ink-c: var(--pink);
+  width: var(--card-w);
+  aspect-ratio: 5 / 7;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 6px 7px 0 color-mix(in oklch, var(--ink) 88%, transparent);
+  padding: 0.65rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  container-type: inline-size;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0 0.15rem 0.45rem;
+}
+.card-rarity { color: var(--ink-c); }
+.card-no { color: var(--ink-soft); font-weight: 500; }
+
+.card-art {
+  position: relative;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 30%, color-mix(in oklch, var(--ink-c) 30%, var(--paper)), var(--paper-deep));
+  aspect-ratio: 1;
+}
+.card-art img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+
+.card-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.3rem, 11cqw, 1.7rem);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  margin-top: 0.6rem;
+  padding: 0 0.15rem;
+}
+.card-name a { text-decoration: none; }
+.card-name a:hover { color: var(--ink-c); }
+
+.card-type {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 0.2rem 0.15rem 0;
+}
+
+.card-stats {
+  margin-top: 0.55rem;
+  padding: 0.45rem 0.15rem;
+  border-top: 2px solid var(--ink);
+  display: grid;
+  gap: 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+}
+.card-stats > div { display: flex; justify-content: space-between; gap: 0.5rem; }
+.card-stats dt { text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
+.card-stats dd { font-weight: 700; text-align: right; }
+.pips { color: var(--ink-c); letter-spacing: 0.15em; }
+.pips .off { color: color-mix(in oklch, var(--ink) 22%, var(--paper)); }
+
+.card-flavor {
+  margin-top: auto;
+  padding: 0.4rem 0.15rem 0.1rem;
+  font-size: 0.78rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+/* holo rares: foil layer, driven by pointer via --mx/--my */
+.holo {
+  --mx: 50%; --my: 35%;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.5s var(--ease-expo);
+  will-change: transform;
+}
+.holo .card-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(140% 90% at var(--mx) var(--my),
+      oklch(0.85 0.14 5 / 0.55) 0%,
+      oklch(0.85 0.13 95 / 0.4) 18%,
+      oklch(0.8 0.12 155 / 0.35) 36%,
+      oklch(0.75 0.13 255 / 0.4) 54%,
+      oklch(0.7 0.15 310 / 0.35) 72%,
+      transparent 95%);
+  mix-blend-mode: color-dodge;
+  opacity: 0.5;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+@media (hover: hover) { .holo:hover .card-art::after { opacity: 0.9; } }
+.holo .card-name { color: var(--ink); }
+.holo::before {
+  /* foil frame shimmer */
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 14px;
+  padding: 3px;
+  background: linear-gradient(130deg, var(--pink), var(--yellow), var(--green), var(--blue), var(--pink));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+          mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* non-holo hover: a modest lift */
+@media (hover: hover) {
+  .card:not(.holo) { transition: transform 0.45s var(--ease-expo), box-shadow 0.45s var(--ease-expo); }
+  .card:not(.holo):hover {
+    transform: translateY(-6px) rotate(-1deg);
+    box-shadow: 9px 12px 0 color-mix(in oklch, var(--ink) 88%, transparent);
+  }
+}
+
+/* ============================================================
+   SECTION: HOLOS
+   ============================================================ */
+.holos { background: transparent; }
+.holo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: flex-start;
+}
+.holo-row > * { flex: 0 1 auto; }
+.holo-row .card:nth-child(1) { rotate: -2deg; }
+.holo-row .card:nth-child(2) { rotate: 1.2deg; margin-top: clamp(1rem, 4vw, 3.5rem); }
+.holo-row .card:nth-child(3) { rotate: -1deg; margin-top: clamp(0.5rem, 2vw, 1.5rem); }
+
+/* ============================================================
+   TICKER
+   ============================================================ */
+.ticker {
+  border-block: 3px solid var(--ink);
+  background: var(--yellow);
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0.55rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.ticker-track { display: inline-flex; animation: tick 36s linear infinite; }
+.ticker-track > span { padding-inline: 1.4rem; }
+.ticker-track > span::after { content: "✂"; margin-left: 2.8rem; opacity: 0.55; }
+@keyframes tick { to { transform: translateX(-50%); } }
+
+/* ============================================================
+   SECTION: DAILY DRIVERS (blue ink field)
+   ============================================================ */
+.drivers-band {
+  background: var(--blue);
+  color: var(--paper);
+}
+.drivers-band .fold-head .kicker { color: color-mix(in oklch, var(--paper) 75%, var(--blue)); }
+.drivers-band .fold-head p { color: color-mix(in oklch, var(--paper) 92%, var(--blue)); }
+.drivers-band .fold {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+}
+.drivers-band .fold-head { margin-bottom: 0; }
+.drivers-layout {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+@media (max-width: 1000px) {
+  .drivers-band .fold { grid-template-columns: 1fr; }
+  .drivers-band .fold-head { margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+}
+.drivers-layout .card { rotate: -2.5deg; }
+.drivers-layout .card + .card { rotate: 2deg; margin-top: clamp(0, 2vw, 2rem); }
+.drivers-band .halftone {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, oklch(0.98 0.01 90 / 0.14) 1.2px, transparent 1.6px);
+  background-size: 9px 9px;
+  mask-image: linear-gradient(115deg, transparent 45%, #000 90%);
+}
+
+/* ============================================================
+   SECTION: COMBO
+   ============================================================ */
+.combo-stage {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+.combo-pair { position: relative; padding-right: 4rem; }
+.energy {
+  --ink-c: var(--blue);
+  position: absolute;
+  right: 0;
+  top: 2.4rem;
+  width: calc(var(--card-w) * 0.62);
+  aspect-ratio: 5 / 7;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 11px;
+  box-shadow: 5px 6px 0 color-mix(in oklch, var(--ink) 88%, transparent);
+  rotate: 9deg;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+.energy .card-top { font-size: 0.55rem; }
+.energy-bolt {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 7px;
+  background:
+    repeating-linear-gradient(45deg, color-mix(in oklch, var(--blue) 14%, var(--paper)) 0 10px, var(--paper) 10px 20px);
+}
+.energy-bolt svg { width: 44%; }
+.energy .card-name { font-size: 1.05rem; text-align: center; padding-bottom: 0.2rem; }
+.combo-copy { max-width: 38ch; }
+.combo-copy h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  line-height: 1;
+  margin-bottom: 0.9rem;
+}
+.combo-copy p + p { margin-top: 0.8rem; }
+.combo-rule {
+  margin-top: 1.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  border: 2px dashed var(--ink);
+  border-radius: 6px;
+  padding: 0.7rem 0.9rem;
+  background: color-mix(in oklch, var(--orange) 12%, var(--paper));
+}
+
+/* ============================================================
+   SECTION: STICKER SHEET
+   ============================================================ */
+.stickers-band { background: var(--paper-deep); }
+.sheet {
+  position: relative;
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle, oklch(0.5 0.02 270 / 0.08) 1px, transparent 1.4px) 0 0 / 14px 14px,
+    var(--paper);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1.2rem, 4vw, 2.8rem);
+  align-items: center;
+  justify-content: space-evenly;
+  box-shadow: 6px 7px 0 color-mix(in oklch, var(--ink) 88%, transparent);
+}
+.sheet::before {
+  content: "SKILL STICKERS · PEEL AND APPLY TO ANY MODEL";
+  position: absolute;
+  top: -0.8em;
+  left: clamp(1rem, 4vw, 2.5rem);
+  background: var(--paper-deep);
+  padding-inline: 0.6em;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.sticker {
+  --stk: var(--pink);
+  position: relative;
+  background: var(--stk);
+  color: var(--paper);
+  border: 4px solid var(--paper);
+  outline: 2px solid oklch(0.5 0.02 270 / 0.25);
+  box-shadow: 0 3px 10px oklch(0.3 0.02 270 / 0.25);
+  padding: 1rem 1.4rem;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(1.4rem, 3.4vw, 2.4rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  display: inline-block;
+}
+.sticker small {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  margin-top: 0.45rem;
+  opacity: 0.9;
+}
+.sticker.burst { border-radius: 50% 45% 55% 48% / 55% 48% 52% 45%; padding: 1.6rem 1.8rem; rotate: -4deg; }
+.sticker.pill  { border-radius: 999px; padding: 1.1rem 1.7rem; rotate: 2.5deg; --stk: var(--blue); }
+.sticker.tag   { border-radius: 6px 24px 6px 24px; rotate: -2deg; --stk: var(--green); }
+.sticker.flame { border-radius: 60% 60% 45% 45% / 80% 80% 35% 35%; padding: 1.5rem 1.6rem 1.1rem; rotate: 4deg; --stk: var(--orange); }
+@media (hover: hover) {
+  a.sticker { transition: transform 0.4s var(--ease-expo); }
+  a.sticker:hover { transform: scale(1.06) rotate(0deg); }
+}
+
+/* the half-peeled blank sticker */
+.sticker.peel {
+  --stk: var(--paper);
+  color: var(--ink-soft);
+  border-style: dashed;
+  border-color: var(--ink-soft);
+  outline: none;
+  box-shadow: none;
+  border-radius: 12px;
+  rotate: 1.5deg;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0.05em;
+  padding: 1.3rem 1.5rem;
+}
+.sticker.peel::after {
+  content: "";
+  position: absolute;
+  right: -2px; top: -2px;
+  width: 26px; height: 26px;
+  background: linear-gradient(225deg, var(--paper-deep) 50%, oklch(0.85 0.02 90) 50%);
+  border-bottom-left-radius: 8px;
+  box-shadow: -2px 2px 4px oklch(0.3 0.02 270 / 0.2);
+}
+
+/* ============================================================
+   SECTION: BINDER (open slots)
+   ============================================================ */
+.binder-band { background: var(--pink); color: var(--paper); }
+.binder-band .fold-head .kicker { color: color-mix(in oklch, var(--paper) 80%, var(--pink)); }
+.binder-band .fold-head p { color: color-mix(in oklch, var(--paper) 94%, var(--pink)); }
+.binder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: clamp(1.2rem, 3vw, 2rem);
+}
+.pocket {
+  aspect-ratio: 5 / 7;
+  border: 3px dashed color-mix(in oklch, var(--paper) 75%, var(--pink));
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+.pocket .stamp { color: color-mix(in oklch, var(--paper) 85%, var(--pink)); }
+.pocket p {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  margin-top: 0.9rem;
+  max-width: 20ch;
+  color: color-mix(in oklch, var(--paper) 88%, var(--pink));
+}
+.pocket-inner { display: grid; justify-items: center; }
+
+/* face-down rumored cards */
+.facedown {
+  aspect-ratio: 5 / 7;
+  background: var(--ink);
+  border: 3px solid var(--paper);
+  border-radius: 14px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 0.9rem;
+  overflow: hidden;
+  rotate: -1.5deg;
+  box-shadow: 6px 7px 0 oklch(0.2 0.05 5 / 0.5);
+}
+.facedown:nth-child(even) { rotate: 2deg; }
+.facedown::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 8px;
+  border: 2px solid color-mix(in oklch, var(--paper) 30%, var(--ink));
+  background:
+    radial-gradient(circle, color-mix(in oklch, var(--pink) 55%, var(--ink)) 1.5px, transparent 2px) 0 0 / 16px 16px;
+}
+.facedown-mark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 8vw, 5rem);
+  color: color-mix(in oklch, var(--paper) 55%, var(--ink));
+  transform: rotate(-8deg);
+}
+.facedown figcaption {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--paper);
+  background: var(--ink);
+  border: 2px solid color-mix(in oklch, var(--paper) 40%, var(--ink));
+  border-radius: 4px;
+  padding: 0.35em 0.6em;
+  rotate: -2deg;
+}
+
+/* ============================================================
+   FOOTER / COLOPHON
+   ============================================================ */
+.colophon {
+  border-top: 3px solid var(--ink);
+  padding: clamp(3rem, 7vw, 5rem) clamp(1.25rem, 5vw, 4rem);
+  max-width: 1280px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.5rem;
+  align-items: start;
+}
+.colophon h2 { font-size: clamp(2rem, 5vw, 3.2rem); max-width: 12ch; }
+.colophon-notes {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.9;
+  color: var(--ink-soft);
+}
+.colophon-notes b { color: var(--ink); font-weight: 700; }
+
+/* ============================================================
+   REVEALS: scroll-driven when supported, IO fallback
+   ============================================================ */
+.reveal { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  /* IO fallback only engages when JS has tagged <html>, so no-JS never hides content */
+  html.js .reveal {
+    opacity: 0;
+    translate: 0 34px;
+    transition: opacity 0.9s var(--ease-expo), translate 0.9s var(--ease-expo);
+  }
+  html.js .reveal.in { opacity: 1; translate: 0 0; }
+
+  @supports (animation-timeline: view()) {
+    .reveal, html.js .reveal, html.js .reveal.in {
+      opacity: 1; translate: none; transition: none;
+      animation: rise both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+    @keyframes rise {
+      from { opacity: 0; translate: 0 34px; }
+      to   { opacity: 1; translate: 0 0; }
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+  .holo { transform: none !important; transition: none; }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 900px) {
+  .masthead { grid-template-columns: 1fr; min-height: 0; padding-top: 3rem; }
+  .mast-fan { height: clamp(360px, 78vw, 460px); margin-top: 1rem; }
+  .mast-fan .card { width: clamp(180px, 40vw, 240px); }
+  .mast-fan .card:nth-child(1) { transform: translate(-96%, -50%) rotate(-10deg); }
+  .mast-fan .card:nth-child(3) { transform: translate(-4%, -54%) rotate(11deg); }
+}
+@media (max-width: 560px) {
+  :root { --card-w: min(300px, 86vw); }
+  .combo-pair { padding-right: 2.5rem; }
+  .mast-fan { height: auto; display: flex; flex-direction: column; align-items: center; gap: 1.2rem; margin-top: 2.5rem; }
+  .mast-fan .card,
+  .mast-fan .card:nth-child(1),
+  .mast-fan .card:nth-child(2),
+  .mast-fan .card:nth-child(3) { position: static; transform: rotate(-2deg); }
+  .mast-fan .card:nth-child(2) { transform: rotate(1.5deg); }
+  .mast-fan .card:nth-child(3) { transform: rotate(-1deg); }
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== MASTHEAD ==================== -->
+<header class="masthead">
+  <div class="cropmarks" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+  <div class="mast-copy">
+    <p class="mast-topline">
+      <span class="stamp">Artificially Intelligent · No. 006</span>
+      <span class="stamp pink">1st Edition</span>
+      <span class="stamp blue">Riso Printed*</span>
+    </p>
+    <h1><span class="misreg" data-text="The">The</span><br><span class="misreg" data-text="Pull List">Pull List</span></h1>
+    <p class="mast-sub">Every AI tool I actually run, printed as the <strong>trading cards</strong> they deserve. Collected, rated, occasionally regretted.</p>
+    <p class="mast-note">*Not actually riso printed. One HTML file pretending very hard to be ink on paper.</p>
+  </div>
+
+  <div class="mast-fan" aria-hidden="true">
+    <div class="card" style="--ink-c: var(--orange)">
+      <div class="card-art"><img src="art/gemini.jpg" alt=""></div>
+      <p class="card-name">???</p>
+    </div>
+    <div class="card" style="--ink-c: var(--blue)">
+      <div class="card-art"><img src="art/openai.jpg" alt=""></div>
+      <p class="card-name">???</p>
+    </div>
+    <div class="card" style="--ink-c: var(--pink)">
+      <div class="card-art"><img src="art/claude.jpg" alt=""></div>
+      <p class="card-name">???</p>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== TICKER ==================== -->
+<div class="ticker" aria-label="Recent pulls">
+  <div class="ticker-track">
+    <span>Recent pulls</span><span>grill-with-docs · Jul 2026</span><span>Impeccable · Jun 2026</span><span>Hermes · Jun 2026</span><span>Warp · evergreen</span><span>Cursor · evergreen</span><span>Binder never closes</span>
+    <span aria-hidden="true">Recent pulls</span><span aria-hidden="true">grill-with-docs · Jul 2026</span><span aria-hidden="true">Impeccable · Jun 2026</span><span aria-hidden="true">Hermes · Jun 2026</span><span aria-hidden="true">Warp · evergreen</span><span aria-hidden="true">Cursor · evergreen</span><span aria-hidden="true">Binder never closes</span>
+  </div>
+</div>
+
+<main>
+
+<!-- ==================== HOLOS ==================== -->
+<section class="fold holos" aria-labelledby="holos-h">
+  <div class="fold-head reveal">
+    <span class="kicker">Series A · Subscriptions</span>
+    <h2 id="holos-h">The Holos</h2>
+    <p>The shiny expensive ones. You keep paying, they keep getting reprinted with better stats.</p>
+  </div>
+
+  <div class="holo-row">
+    <article class="card holo reveal" style="--ink-c: var(--pink)">
+      <header class="card-top"><span class="card-rarity">✦ Holo Rare</span><span class="card-no">001/∞</span></header>
+      <figure class="card-art"><img src="art/claude.jpg" alt="Riso illustration: a starburst creature at a tiny writing desk, quill in hand, radiating thought-lines in pink and orange ink."></figure>
+      <h3 class="card-name"><a href="https://claude.ai" rel="noopener">Claude</a></h3>
+      <p class="card-type">Subscription · Frontier Model</p>
+      <dl class="card-stats">
+        <div><dt>Daily use</dt><dd class="pips">●●●●●</dd></div>
+        <div><dt>Role</dt><dd>First call, every time</dd></div>
+      </dl>
+      <p class="card-flavor">The card the rest of the deck orbits. Wrote the code for this page, then wrote this sentence about writing it.</p>
+    </article>
+
+    <article class="card holo reveal" style="--ink-c: var(--blue)">
+      <header class="card-top"><span class="card-rarity">✦ Holo Rare</span><span class="card-no">002/∞</span></header>
+      <figure class="card-art"><img src="art/openai.jpg" alt="Riso illustration: a monolithic geometric knot floating over a gridded plain while tiny figures look up, in blue and black ink."></figure>
+      <h3 class="card-name"><a href="https://openai.com" rel="noopener">OpenAI</a></h3>
+      <p class="card-type">Subscription · Frontier Model</p>
+      <dl class="card-stats">
+        <div><dt>Daily use</dt><dd class="pips">●●●<span class="off">●●</span></dd></div>
+        <div><dt>Role</dt><dd>Images, second opinions</dd></div>
+      </dl>
+      <p class="card-flavor">Kept in rotation for gpt-image-2 pulls. Painted every card face you see here, which is a solid trick.</p>
+    </article>
+
+    <article class="card holo reveal" style="--ink-c: var(--green)">
+      <header class="card-top"><span class="card-rarity">✦ Holo Rare</span><span class="card-no">003/∞</span></header>
+      <figure class="card-art"><img src="art/gemini.jpg" alt="Riso illustration: twin stars orbiting each other above observatory domes, joined by constellation lines, in blue and pink ink."></figure>
+      <h3 class="card-name"><a href="https://gemini.google.com" rel="noopener">Gemini</a></h3>
+      <p class="card-type">Subscription · Frontier Model</p>
+      <dl class="card-stats">
+        <div><dt>Daily use</dt><dd class="pips">●●<span class="off">●●●</span></dd></div>
+        <div><dt>Role</dt><dd>The long-context lane</dd></div>
+      </dl>
+      <p class="card-flavor">Third chair with a strong lobby. Hand it the whole codebase and it doesn't flinch.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ==================== DAILY DRIVERS ==================== -->
+<section class="drivers-band" aria-labelledby="drivers-h">
+  <div class="halftone" aria-hidden="true"></div>
+  <div class="fold">
+    <div class="fold-head reveal">
+      <span class="kicker">Series B · Daily Drivers</span>
+      <h2 id="drivers-h">In Play Every Day</h2>
+      <p>Uncommons only by rarity. These two never leave the desk; the subscriptions above are useless without somewhere to point them.</p>
+    </div>
+
+    <div class="drivers-layout">
+      <article class="card reveal" style="--ink-c: var(--green)">
+        <header class="card-top"><span class="card-rarity">Uncommon</span><span class="card-no">004/∞</span></header>
+        <figure class="card-art"><img src="art/cursor.jpg" alt="Riso illustration: a giant text cursor plowing through rows of code like a tractor through a field, in green and black ink."></figure>
+        <h3 class="card-name"><a href="https://cursor.com" rel="noopener">Cursor</a></h3>
+        <p class="card-type">Editor · AI Native</p>
+        <dl class="card-stats">
+          <div><dt>Daily use</dt><dd class="pips">●●●●●</dd></div>
+          <div><dt>Signature move</dt><dd>Tab, tab, tab, ship</dd></div>
+        </dl>
+        <p class="card-flavor">The editor that autocompletes intent. Half my keystrokes are now just agreeing with it.</p>
+      </article>
+
+      <article class="card reveal" style="--ink-c: var(--blue)">
+        <header class="card-top"><span class="card-rarity">Uncommon</span><span class="card-no">005/∞</span></header>
+        <figure class="card-art"><img src="art/warp.jpg" alt="Riso illustration: a terminal window drawn as a spaceship cockpit hitting warp speed, star lines streaking, in blue and green ink."></figure>
+        <h3 class="card-name"><a href="https://warp.dev" rel="noopener">Warp</a></h3>
+        <p class="card-type">Terminal · AI Native</p>
+        <dl class="card-stats">
+          <div><dt>Daily use</dt><dd class="pips">●●●●<span class="off">●</span></dd></div>
+          <div><dt>Signature move</dt><dd>Finishes my sentences</dd></div>
+        </dl>
+        <p class="card-flavor">A terminal with opinions. The prompt is the cockpit and it files the flight plan for you.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== COMBO ==================== -->
+<section class="fold" aria-labelledby="combo-h">
+  <div class="fold-head reveal">
+    <span class="kicker">Series C · Agents</span>
+    <h2 id="combo-h">The Combo Play</h2>
+  </div>
+
+  <div class="combo-stage">
+    <div class="combo-pair reveal">
+      <article class="card" style="--ink-c: var(--orange)">
+        <header class="card-top"><span class="card-rarity">Combo Rare</span><span class="card-no">006/∞</span></header>
+        <figure class="card-art"><img src="art/hermes.jpg" alt="Riso illustration: a winged sandal courier dashing between chat bubbles, delivering sealed envelopes, in orange and blue ink."></figure>
+        <h3 class="card-name">Hermes</h3>
+        <p class="card-type">Agent · Messenger Class</p>
+        <dl class="card-stats">
+          <div><dt>Daily use</dt><dd class="pips">●●●●<span class="off">●</span></dd></div>
+          <div><dt>Habitat</dt><dd>My Discord server</dd></div>
+        </dl>
+        <p class="card-flavor">Runs errands while I sleep and reports back in channel, like a coworker who never logs off.</p>
+      </article>
+      <aside class="energy" aria-label="Discord energy card">
+        <header class="card-top"><span class="card-rarity">Energy</span><span class="card-no">E-01</span></header>
+        <div class="energy-bolt" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="card-name">Discord</p>
+      </aside>
+    </div>
+
+    <div class="combo-copy reveal">
+      <h3>Some cards only work paired</h3>
+      <p>Hermes lives in Discord. I message a channel from anywhere, an agent picks up the job, and the thread becomes the audit log. No dashboard, no new app, just chat.</p>
+      <p>It's the card that made agents feel less like a demo and more like staff.</p>
+      <p class="combo-rule"><b>Combo rule:</b> Hermes cannot attack without one Discord energy attached. Effects persist between turns and time zones.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== STICKER SHEET ==================== -->
+<section class="stickers-band" aria-labelledby="stickers-h">
+  <div class="fold">
+    <div class="fold-head reveal">
+      <span class="kicker">Series D · Skills</span>
+      <h2 id="stickers-h">The Skill Sheet</h2>
+      <p>Skills are stickers: cheap to collect, they go on everything, and they quietly change what the deck can do.</p>
+    </div>
+
+    <div class="sheet reveal">
+      <a class="sticker burst" href="https://github.com/wrapdepot/impeccable" rel="noopener">Impeccable<small>frontend taste, enforced</small></a>
+      <a class="sticker pill" href="https://tailwindcss.com" rel="noopener">UI<small>from the Tailwind folks</small></a>
+      <a class="sticker flame" href="https://github.com/mattpocock" rel="noopener">grill-with-docs<small>Matt Pocock asks the hard questions</small></a>
+      <span class="sticker tag">More Pocock<small>the rest of the set, incoming</small></span>
+      <span class="sticker peel">next skill goes here.<br>the sheet reprints monthly.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BINDER ==================== -->
+<section class="binder-band" aria-labelledby="binder-h">
+  <div class="fold">
+    <div class="fold-head reveal">
+      <span class="kicker">Series ? · Unreleased</span>
+      <h2 id="binder-h">The Binder Never Closes</h2>
+      <p>Rumored pulls and reserved pockets. Some of these exist, some are wishes, all of them have a slot waiting.</p>
+    </div>
+
+    <div class="binder reveal">
+      <figure class="facedown">
+        <div class="facedown-mark" aria-hidden="true">?</div>
+        <figcaption>Rumored · Local model rig</figcaption>
+      </figure>
+      <figure class="facedown">
+        <div class="facedown-mark" aria-hidden="true">?</div>
+        <figcaption>Rumored · Voice-first agent</figcaption>
+      </figure>
+      <div class="pocket">
+        <div class="pocket-inner">
+          <span class="stamp">Slot reserved</span>
+          <p>For whatever ships next quarter and ruins my routine.</p>
+        </div>
+      </div>
+      <div class="pocket">
+        <div class="pocket-inner">
+          <span class="stamp">Slot reserved</span>
+          <p>Got a card I'm missing? Tell me what to pull.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==================== COLOPHON ==================== -->
+<footer class="colophon">
+  <h2 class="reveal">Printed in a basement, basically</h2>
+  <div class="colophon-notes reveal">
+    <p><b>The Pull List</b> is experiment 006 of the artificially-intelligent series.</p>
+    <p>Card art: <b>gpt-image-2</b>, played from the OpenAI card.</p>
+    <p>Layout, code, and flavor text: the <b>Claude</b> card, holo variant.</p>
+    <p>Inks simulated in OKLCH. No risograph drums were harmed.</p>
+    <p>Set list subject to change without notice. It's a collection, not a commitment.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  document.documentElement.classList.add("js");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
+
+  /* --- holo foil + tilt --- */
+  const tiltMax = 9;
+  document.querySelectorAll(".holo").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      if (reduced.matches || !finePointer.matches) return;
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width;
+      const y = (e.clientY - r.top) / r.height;
+      card.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+      card.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      card.style.setProperty("--rx", ((0.5 - y) * tiltMax).toFixed(2) + "deg");
+      card.style.setProperty("--ry", ((x - 0.5) * tiltMax * 1.2).toFixed(2) + "deg");
+    });
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--mx", "50%");
+      card.style.setProperty("--my", "35%");
+      card.style.setProperty("--rx", "0deg");
+      card.style.setProperty("--ry", "0deg");
+    });
+  });
+
+  /* --- reveal fallback when scroll-driven animations unsupported --- */
+  if (!CSS.supports("animation-timeline: view()") && !reduced.matches) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+  } else if (reduced.matches) {
+    document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
+  }
+})();
+</script>
+</body>
+</html>

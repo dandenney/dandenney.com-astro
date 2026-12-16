@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAI · The whole record, read</title>
+<meta name="description" content="CAI reads every page of criminal discovery, then shows its work: timelines, conflicts, and overlooked details, each cited to page and line. It never decides. That part is yours.">
+<meta property="og:title" content="CAI · The whole record, read">
+<meta property="og:description" content="AI-assisted review of criminal case discovery. Every finding cited to page and line. Judgment stays human.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&family=Public+Sans:ital,wght@0,300..800;1,300..800&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<style>
+/* ============================================================
+   CAI · "The lamplit record"
+   Warm near-black room, paper as the luminous object,
+   highlighter yellow as the one meaningful accent.
+   ============================================================ */
+
+:root {
+  --ink-0: oklch(16% 0.012 75);       /* room dark */
+  --ink-1: oklch(20.5% 0.014 75);     /* raised dark */
+  --ink-2: oklch(25% 0.015 75);       /* hairlines on dark */
+  --paper: oklch(96% 0.012 90);       /* warm paper */
+  --paper-dim: oklch(90% 0.016 88);
+  --paper-shadow: oklch(84% 0.018 86);
+  --on-dark: oklch(90% 0.01 85);
+  --muted: oklch(67% 0.014 80);
+  --muted-paper: oklch(45% 0.02 78);
+  --hi: oklch(87% 0.168 96);          /* highlighter yellow */
+  --hi-deep: oklch(78% 0.16 92);
+  --stamp: oklch(52% 0.13 32);        /* exhibit-stamp red */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-hero: clamp(2.75rem, 2rem + 7.2vw, 7.25rem);
+  --t-h2: clamp(2.1rem, 1.5rem + 3.4vw, 4.1rem);
+  --t-h3: clamp(1.3rem, 1.1rem + 1vw, 1.85rem);
+  --t-body: clamp(1.02rem, 0.95rem + 0.25vw, 1.16rem);
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  background: var(--ink-0);
+  color: var(--on-dark);
+  font-family: "Public Sans", system-ui, sans-serif;
+  font-size: var(--t-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+::selection { background: var(--hi); color: var(--ink-0); }
+
+.font-display { font-family: "Besley", Georgia, serif; }
+.font-record  { font-family: "Courier Prime", "Courier New", monospace; }
+
+h1, h2 { line-height: 1.06; letter-spacing: -0.015em; text-wrap: balance; }
+p { max-width: 65ch; text-wrap: pretty; }
+
+/* ---- film grain (one small tile, very quiet) ---- */
+.grain {
+  position: fixed; inset: 0; z-index: 60; pointer-events: none;
+  opacity: 0.055; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---- nav: acetate over the record ---- */
+.nav {
+  position: fixed; inset-inline: 0; top: 0; z-index: 50;
+  transition: background-color 0.5s var(--ease-out), border-color 0.5s var(--ease-out), backdrop-filter 0.5s var(--ease-out);
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: oklch(16% 0.012 75 / 0.72);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  backdrop-filter: blur(14px) saturate(1.15);
+  border-bottom-color: oklch(96% 0.012 90 / 0.09);
+}
+.nav-link {
+  position: relative; color: var(--muted);
+  transition: color 0.3s var(--ease-out);
+  padding: 0.5rem 0;
+}
+.nav-link::after {
+  content: ""; position: absolute; left: 0; bottom: 0.15rem;
+  width: 100%; height: 2px; background: var(--hi);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.35s var(--ease-out);
+}
+.nav-link:hover, .nav-link:focus-visible { color: var(--paper); }
+.nav-link:hover::after, .nav-link:focus-visible::after { transform: scaleX(1); }
+
+/* ---- buttons ---- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  min-height: 48px; padding: 0.8rem 1.7rem;
+  font-weight: 650; font-size: 0.95rem; letter-spacing: 0.01em;
+  border-radius: 3px; cursor: pointer;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), background-color 0.25s var(--ease-out), color 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+}
+.btn:focus-visible { outline: 2px solid var(--hi); outline-offset: 3px; }
+.btn-primary { background: var(--hi); color: var(--ink-0); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -8px oklch(87% 0.168 96 / 0.45); background: var(--hi-deep); }
+.btn-primary:active { transform: translateY(0); box-shadow: none; }
+.btn-ghost { border: 1px solid oklch(96% 0.012 90 / 0.28); color: var(--paper); background: transparent; }
+.btn-ghost:hover { border-color: var(--hi); color: var(--hi); transform: translateY(-2px); }
+.btn-ghost:active { transform: translateY(0); }
+.on-paper .btn-ghost { border-color: oklch(16% 0.012 75 / 0.3); color: var(--ink-0); }
+.on-paper .btn-ghost:hover { border-color: var(--hi-deep); color: inherit; background: oklch(87% 0.168 96 / 0.25); }
+
+/* ---- exhibit stamp ---- */
+.stamp {
+  display: inline-block;
+  font-family: "Courier Prime", monospace; font-weight: 700;
+  font-size: clamp(0.68rem, 0.6rem + 0.3vw, 0.82rem);
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--stamp);
+  border: 2px solid currentColor; border-radius: 2px;
+  padding: 0.42em 0.9em 0.34em;
+  rotate: -1.6deg;
+  box-shadow: inset 0 0 0 1px oklch(52% 0.13 32 / 0.25);
+  text-shadow: 0.5px 0.5px 0 oklch(52% 0.13 32 / 0.35);
+}
+.stamp-paper { color: var(--stamp); }
+.stamp-dark { color: oklch(62% 0.14 32); box-shadow: inset 0 0 0 1px oklch(62% 0.14 32 / 0.25); }
+
+/* ---- highlighter sweep ---- */
+.sweep {
+  background-image: linear-gradient(oklch(87% 0.168 96 / 0.92), oklch(87% 0.168 96 / 0.92));
+  background-repeat: no-repeat;
+  background-size: 0% 78%;
+  background-position: 0 62%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0 0.08em;
+  margin: 0 -0.08em;
+  transition: background-size 0.9s var(--ease-out) var(--d, 0s), color 0.6s var(--ease-out) var(--d, 0s);
+}
+.in .sweep, .sweep.in { background-size: 100% 78%; color: var(--ink-0); }
+
+/* ---- entrance reveals (JS + motion-ok only) ---- */
+@media (prefers-reduced-motion: no-preference) {
+  .js .reveal {
+    opacity: 0; transform: translateY(26px);
+    transition: opacity 0.9s var(--ease-out) var(--d, 0s), transform 0.9s var(--ease-out) var(--d, 0s);
+  }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .js .reveal-stamp {
+    display: inline-block;
+    opacity: 0; transform: scale(1.18) rotate(2deg);
+    transition: opacity 0.45s var(--ease-out) var(--d, 0s), transform 0.45s var(--ease-out) var(--d, 0s);
+  }
+  .js .reveal-stamp.in { opacity: 1; transform: none; }
+}
+
+/* ---- hero layers ---- */
+.hero { position: relative; min-height: 100svh; overflow: clip; }
+.hero-media, .hero-vignette { position: absolute; inset: 0; }
+.hero-media img { width: 100%; height: 112%; object-fit: cover; object-position: center 38%; }
+.hero-vignette {
+  background:
+    radial-gradient(115% 85% at 62% 30%, transparent 20%, oklch(16% 0.012 75 / 0.55) 62%, var(--ink-0) 100%),
+    linear-gradient(to top, var(--ink-0) 4%, oklch(16% 0.012 75 / 0.35) 30%, transparent 60%),
+    linear-gradient(to bottom, oklch(16% 0.012 75 / 0.6), transparent 26%);
+}
+/* drifting paper fragments (decorative, no fallback needed) */
+.frag {
+  position: absolute; pointer-events: none;
+  background: var(--paper);
+  color: oklch(30% 0.02 75);
+  font-family: "Courier Prime", monospace;
+  border-radius: 2px;
+  box-shadow: 0 24px 60px -12px oklch(0% 0 0 / 0.55);
+  filter: blur(0.4px);
+}
+.frag::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(oklch(16% 0.012 75 / 0.05), transparent 30%);
+}
+
+/* ---- scroll-driven motion (full-support browsers only) ---- */
+@supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .hero { view-timeline: --hero; }
+    .hero-media {
+      animation: hero-drift linear both;
+      animation-timeline: --hero;
+      animation-range: exit 0% exit 100%;
+    }
+    .hero-fg {
+      animation: hero-lift linear both;
+      animation-timeline: --hero;
+      animation-range: exit 0% exit 80%;
+    }
+    .frag {
+      animation: frag-rise linear both;
+      animation-timeline: --hero;
+      animation-range: exit 0% exit 100%;
+    }
+    .frag-2 { animation-name: frag-rise-2; }
+    .frag-3 { animation-name: frag-rise-3; }
+
+    .pwin { view-timeline: --pwin; }
+    .pwin > img, .pwin > .pwin-inner {
+      animation: pwin-drift linear both;
+      animation-timeline: --pwin;
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+@keyframes hero-drift { to { transform: translateY(-9%); } }
+@keyframes hero-lift  { to { transform: translateY(-14vh); opacity: 0.05; } }
+@keyframes frag-rise   { to { transform: translateY(-24vh) rotate(-7deg); } }
+@keyframes frag-rise-2 { to { transform: translateY(-38vh) rotate(5deg); } }
+@keyframes frag-rise-3 { to { transform: translateY(-16vh) rotate(-3deg); } }
+@keyframes pwin-drift { from { transform: translateY(-7%); } to { transform: translateY(7%); } }
+
+/* ---- parallax window ---- */
+.pwin { position: relative; overflow: clip; }
+.pwin > img { width: 100%; height: 118%; object-fit: cover; position: absolute; inset: -9% 0 auto 0; }
+
+/* ---- pleading paper ---- */
+.pleading {
+  position: relative;
+  background: var(--paper);
+  color: oklch(24% 0.018 75);
+  border-radius: 3px;
+  box-shadow: 0 1px 0 oklch(100% 0 0 / 0.6) inset, 0 30px 70px -30px oklch(0% 0 0 / 0.65);
+}
+.pleading::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 3.1rem;
+  border-left: 1px solid oklch(52% 0.13 32 / 0.45);
+  border-right: 1px solid oklch(52% 0.13 32 / 0.45);
+  width: 3px;
+}
+.pl-body { counter-reset: pline; padding: 1.9rem 1.4rem 1.9rem 0; }
+.pl-line {
+  counter-increment: pline;
+  display: block;
+  padding-left: 4.4rem;
+  position: relative;
+  font-family: "Courier Prime", monospace;
+  font-size: clamp(0.78rem, 0.68rem + 0.5vw, 0.98rem);
+  line-height: 2.1;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.pl-line::before {
+  content: counter(pline);
+  position: absolute; left: 1.1rem; width: 1.4rem;
+  text-align: right;
+  color: oklch(60% 0.02 78);
+  font-size: 0.72em;
+}
+.pl-line.is-blank { visibility: hidden; counter-increment: none; }
+@media (max-width: 480px) {
+  .pleading::before { left: 2.4rem; }
+  .pl-line { padding-left: 3.4rem; font-size: 0.7rem; }
+  .pl-line::before { left: 0.7rem; }
+}
+
+/* dotted docket leaders */
+.docket-row { display: flex; align-items: baseline; gap: 0.9rem; }
+.docket-row .lead { flex: 1; border-bottom: 2px dotted oklch(50% 0.02 78 / 0.6); transform: translateY(-0.35em); min-width: 2rem; }
+
+/* ---- glass margin notes ---- */
+.note-chip {
+  background: oklch(20% 0.015 75 / 0.55);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  backdrop-filter: blur(10px) saturate(1.2);
+  border: 1px solid oklch(96% 0.012 90 / 0.14);
+  border-radius: 4px;
+  color: var(--paper);
+  box-shadow: 0 18px 40px -18px oklch(0% 0 0 / 0.6);
+}
+.note-chip .cite { color: var(--hi); }
+
+/* ---- finding tag ---- */
+.finding {
+  border: 1px solid oklch(87% 0.168 96 / 0.4);
+  background: oklch(87% 0.168 96 / 0.07);
+  border-radius: 4px;
+}
+
+/* ---- section rhythm helpers ---- */
+.on-paper { background: var(--paper); color: oklch(24% 0.018 75); }
+.on-paper ::selection { background: var(--ink-0); color: var(--hi); }
+.on-paper .sweep { transition-property: background-size; }
+.hairline-t { border-top: 1px solid var(--ink-2); }
+
+/* transcript excerpt cards */
+.excerpt {
+  background: var(--ink-1);
+  border: 1px solid var(--ink-2);
+  border-radius: 4px;
+}
+.excerpt mark {
+  background: oklch(87% 0.168 96 / 0.88);
+  color: var(--ink-0);
+  padding: 0.05em 0.15em;
+  border-radius: 1px;
+}
+
+/* connector between the two statements */
+.vs-line { position: relative; }
+.vs-line::before {
+  content: ""; position: absolute; inset: 0; margin: auto;
+  width: 1px; height: 100%;
+  background: linear-gradient(to bottom, transparent, oklch(87% 0.168 96 / 0.5), transparent);
+}
+@media (max-width: 767px) {
+  .vs-line::before { width: 100%; height: 1px; background: linear-gradient(to right, transparent, oklch(87% 0.168 96 / 0.5), transparent); }
+}
+
+/* footnote/caption voice */
+.caption { font-size: 0.78rem; letter-spacing: 0.04em; color: var(--muted); }
+.on-paper .caption { color: var(--muted-paper); }
+
+/* big-type ledger rows */
+.ledger-row {
+  display: grid; grid-template-columns: 4.5rem 1fr; gap: 1.2rem;
+  padding-block: clamp(1.4rem, 3vw, 2.2rem);
+  border-top: 1px solid var(--ink-2);
+  align-items: baseline;
+}
+.ledger-row:last-child { border-bottom: 1px solid var(--ink-2); }
+.ledger-num {
+  font-family: "Courier Prime", monospace; font-weight: 700;
+  color: var(--hi); font-size: 1rem; letter-spacing: 0.1em;
+}
+
+/* scroll cue */
+@media (prefers-reduced-motion: no-preference) {
+  .cue-line { animation: cue 2.4s var(--ease-out) infinite; }
+  @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 55% { transform: scaleY(1); transform-origin: top; } 56% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+}
+
+/* underline links */
+.link-u {
+  color: inherit; text-decoration: underline;
+  text-decoration-color: oklch(87% 0.168 96 / 0.55);
+  text-decoration-thickness: 2px; text-underline-offset: 3px;
+  transition: background-color 0.25s var(--ease-out), text-decoration-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+.link-u:hover { background: var(--hi); color: var(--ink-0); text-decoration-color: transparent; }
+</style>
+</head>
+
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between h-16 sm:h-[4.5rem]">
+    <a href="#top" class="font-display font-extrabold text-2xl tracking-tight" style="color:var(--paper)" aria-label="CAI home">
+      CAI<span style="color:var(--hi)">.</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium" aria-label="Primary">
+      <a class="nav-link" href="#weight">The weight</a>
+      <a class="nav-link" href="#method">The method</a>
+      <a class="nav-link" href="#findings">The findings</a>
+      <a class="nav-link" href="#standard">The standard</a>
+    </nav>
+    <a href="#access" class="btn btn-primary !min-h-[42px] !px-5 !py-2 text-sm">Request access</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="false">
+    <img src="images/hero.jpg" alt="A county records room at night: shelves of banker's boxes fading into darkness behind a desk lit by a single tungsten lamp. Photograph is an illustration." fetchpriority="high" width="1536" height="1024">
+  </div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+
+  <!-- drifting paper fragments -->
+  <div class="frag frag-1 hidden lg:block" style="width:15rem; padding:1.1rem; right:9%; top:24%; rotate:-5deg; font-size:0.6rem; line-height:1.9;" aria-hidden="true">
+    Q&nbsp;&nbsp;And you are certain of the time?<br>
+    A&nbsp;&nbsp;It was dark. I remember the<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;porch light was on.<br>
+    Q&nbsp;&nbsp;But the hour, approximately.<br>
+    A&nbsp;&nbsp;Approximately, yes.
+  </div>
+  <div class="frag frag-2 hidden md:block" style="width:11rem; padding:0.9rem; right:24%; top:56%; rotate:4deg; font-size:0.55rem; line-height:1.9;" aria-hidden="true">
+    SUPPLEMENTAL REPORT<br>
+    Filed: 11 months later<br>
+    Pages: 214<br>
+    Status: UNREVIEWED
+  </div>
+  <div class="frag frag-3 hidden lg:block" style="width:8.5rem; padding:0.8rem; right:16%; top:73%; rotate:-2deg; font-size:0.55rem; line-height:1.9;" aria-hidden="true">
+    EVIDENCE LOG 7 of 12<br>
+    Item 41 · Item 42<br>
+    Item 43 · Item 44
+  </div>
+
+  <div class="hero-fg relative z-10 mx-auto max-w-7xl px-5 sm:px-8 flex flex-col justify-end min-h-[100svh] pb-[max(9svh,4rem)] pt-32">
+    <p class="reveal-stamp"><span class="stamp stamp-dark">AI-assisted case review</span></p>
+    <h1 class="font-display font-extrabold mt-6 max-w-[11ch]" style="font-size:var(--t-hero); color:var(--paper)">
+      The case is <span class="sweep" style="--d:0.7s">in the boxes.</span>
+    </h1>
+    <p class="mt-7 max-w-xl text-base sm:text-lg" style="color:var(--on-dark)">
+      CAI reads every page of discovery, then shows its work: timelines, conflicts,
+      and overlooked details, each cited to page and line.
+      It never decides. That part is yours.
+    </p>
+    <div class="mt-9 flex flex-wrap items-center gap-4">
+      <a href="#access" class="btn btn-primary">Request access</a>
+      <a href="#weight" class="btn btn-ghost">Read the case for it</a>
+    </div>
+    <div class="mt-14 flex items-center gap-4 caption">
+      <span class="cue-line inline-block w-px h-10" style="background:var(--hi)" aria-hidden="true"></span>
+      <span>Exhibit A follows · Photograph is an illustration</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXHIBIT A · THE WEIGHT ================= -->
+<section id="weight" class="hairline-t" style="background:var(--ink-0)">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-[clamp(5rem,12vw,10rem)]">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-start">
+      <div class="lg:col-span-7">
+        <p class="reveal reveal-stamp"><span class="stamp stamp-dark">Exhibit A · The weight</span></p>
+        <h2 class="reveal font-display font-extrabold mt-6" style="font-size:var(--t-h2); color:var(--paper); --d:0.08s">
+          Discovery arrives by the&nbsp;pallet.
+        </h2>
+        <p class="reveal mt-7" style="--d:0.16s">
+          A single felony case can run past ten thousand pages: transcripts, bodycam
+          logs, lab reports, call records, supplemental statements filed months apart.
+          The person defending it may be carrying eighty other files at the same time.
+        </p>
+        <p class="reveal mt-5" style="--d:0.22s">
+          Somewhere in that stack is the line that changes the case.
+          <span class="sweep" style="--d:0.5s">Nothing about the system guarantees anyone reads it.</span>
+        </p>
+
+        <!-- the docket: a case in pleading form -->
+        <div class="reveal pleading mt-12 max-w-xl" style="--d:0.28s" role="figure" aria-label="A composite case, by the numbers">
+          <div class="pl-body">
+            <span class="pl-line is-blank">.</span>
+            <span class="pl-line docket-row"><span>Pages of discovery</span><span class="lead" aria-hidden="true"></span><strong>28,411</strong></span>
+            <span class="pl-line docket-row"><span>Hours of recorded interviews</span><span class="lead" aria-hidden="true"></span><strong>61</strong></span>
+            <span class="pl-line docket-row"><span>Supplemental filings</span><span class="lead" aria-hidden="true"></span><strong>14</strong></span>
+            <span class="pl-line docket-row"><span>Days until trial</span><span class="lead" aria-hidden="true"></span><strong>19</strong></span>
+            <span class="pl-line docket-row"><span>People assigned to read it all</span><span class="lead" aria-hidden="true"></span><strong>1</strong></span>
+            <span class="pl-line is-blank">.</span>
+          </div>
+        </div>
+        <p class="reveal caption mt-4" style="--d:0.34s">A composite case. The arithmetic is ordinary.</p>
+      </div>
+
+      <figure class="reveal lg:col-span-5 lg:mt-20" style="--d:0.2s">
+        <div class="pwin rounded-[3px] aspect-[3/4] max-h-[42rem]">
+          <img src="images/boxes.jpg" alt="A stack of worn banker's boxes in a single pool of lamplight, dust drifting through the beam. Photograph is an illustration." loading="lazy" width="1024" height="1536">
+        </div>
+        <figcaption class="caption mt-3">The record, as it actually arrives.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXHIBIT B · THE METHOD ================= -->
+<section id="method" class="on-paper">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-[clamp(5rem,12vw,10rem)]">
+    <div class="max-w-3xl">
+      <p class="reveal reveal-stamp"><span class="stamp stamp-paper">Exhibit B · The method</span></p>
+      <h2 class="reveal font-display font-extrabold mt-6" style="font-size:var(--t-h2); --d:0.08s">
+        Reads like a second chair. Cites like a clerk.
+      </h2>
+      <p class="reveal mt-7" style="--d:0.16s">
+        CAI takes the whole record and builds what a tired human cannot: a complete
+        timeline of every hour, every name, vehicle, and phone number indexed across
+        thousands of pages, and
+        <span class="sweep" style="--d:0.45s">every assertion linked to the exact page and line where it lives.</span>
+      </p>
+    </div>
+
+    <!-- the living document demo -->
+    <div class="mt-16 grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7">
+        <div class="relative">
+        <div class="reveal pleading" style="--d:0.1s; background:oklch(97.5% 0.01 92)" role="figure" aria-label="Illustrative transcript page with CAI review marks">
+          <div class="pl-body">
+            <span class="pl-line is-blank">.</span>
+            <span class="pl-line">Q&nbsp;&nbsp;Tell me what you saw from the window.</span>
+            <span class="pl-line">A&nbsp;&nbsp;A car pulled up across the street. It</span>
+            <span class="pl-line">&nbsp;&nbsp;&nbsp;&nbsp;idled there for a while, then left.</span>
+            <span class="pl-line">Q&nbsp;&nbsp;Can you describe it?</span>
+            <span class="pl-line">A&nbsp;&nbsp;<span class="sweep" data-sweep style="--d:0.2s">A gray sedan, heading north.</span></span>
+            <span class="pl-line">Q&nbsp;&nbsp;And this was at what time?</span>
+            <span class="pl-line">A&nbsp;&nbsp;<span class="sweep" data-sweep style="--d:0.55s">Around 9:40 at night, I'd say.</span></span>
+            <span class="pl-line">Q&nbsp;&nbsp;Was anyone else on the street?</span>
+            <span class="pl-line">A&nbsp;&nbsp;<span class="sweep" data-sweep style="--d:0.9s">No. No one else was out there.</span></span>
+            <span class="pl-line">Q&nbsp;&nbsp;You're certain.</span>
+            <span class="pl-line">A&nbsp;&nbsp;As certain as I can be.</span>
+            <span class="pl-line is-blank">.</span>
+          </div>
+          <p class="caption px-5 pb-4 !text-[0.68rem]" style="color:var(--muted-paper)">Illustrative excerpt. Not a real record.</p>
+        </div>
+
+        <!-- glass margin notes, pinned to the page like case notes -->
+        <div class="hidden xl:block" aria-hidden="true">
+          <div class="reveal note-chip absolute -right-8 top-[24%] w-64 p-4 text-[0.78rem] leading-relaxed" style="--d:0.5s; rotate:1deg">
+            <span class="font-record font-bold" style="color:var(--hi)">CONFLICT</span><br>
+            Tow log places a gray sedan southbound.
+            <span class="cite font-record block mt-1">→ p. 1,204 : 12</span>
+          </div>
+          <div class="reveal note-chip absolute -right-4 top-[46%] w-60 p-4 text-[0.78rem] leading-relaxed" style="--d:0.75s; rotate:-1deg">
+            <span class="font-record font-bold" style="color:var(--hi)">TIMELINE</span><br>
+            Entry 47 of 312. Two other statements bracket this hour.
+            <span class="cite font-record block mt-1">→ p. 86 : 3 · p. 212 : 22</span>
+          </div>
+          <div class="reveal note-chip absolute -right-6 top-[70%] w-64 p-4 text-[0.78rem] leading-relaxed" style="--d:1s; rotate:0.5deg">
+            <span class="font-record font-bold" style="color:var(--hi)">CONTRADICTED</span><br>
+            Dispatch log records a second caller on the block.
+            <span class="cite font-record block mt-1">→ p. 3,114 : 7</span>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <!-- capabilities as ledger, visible margin notes on smaller screens -->
+      <div class="lg:col-span-5 lg:pl-6">
+        <div class="xl:hidden space-y-3 mb-10">
+          <div class="reveal note-chip p-4 text-[0.82rem] leading-relaxed" style="--d:0.3s">
+            <span class="font-record font-bold" style="color:var(--hi)">CONFLICT</span> · Tow log places a gray sedan southbound. <span class="cite font-record">→ p. 1,204 : 12</span>
+          </div>
+          <div class="reveal note-chip p-4 text-[0.82rem] leading-relaxed" style="--d:0.45s">
+            <span class="font-record font-bold" style="color:var(--hi)">CONTRADICTED</span> · Dispatch log records a second caller on the block. <span class="cite font-record">→ p. 3,114 : 7</span>
+          </div>
+        </div>
+
+        <div class="reveal ledger-row !border-t-0 lg:!border-t" style="--d:0.2s; border-color:oklch(16% 0.012 75 / 0.15)">
+          <span class="ledger-num" style="color:var(--hi-deep)">01</span>
+          <div>
+            <h3 class="font-display font-bold" style="font-size:var(--t-h3)">Full-record reading</h3>
+            <p class="mt-2 text-[0.95rem]" style="color:var(--muted-paper)">Every page, every filing, every late supplemental. Volume is the point, so volume is the baseline.</p>
+          </div>
+        </div>
+        <div class="reveal ledger-row" style="--d:0.3s; border-color:oklch(16% 0.012 75 / 0.15)">
+          <span class="ledger-num" style="color:var(--hi-deep)">02</span>
+          <div>
+            <h3 class="font-display font-bold" style="font-size:var(--t-h3)">Built timelines</h3>
+            <p class="mt-2 text-[0.95rem]" style="color:var(--muted-paper)">Hours, movements, calls, and claims assembled into one sequence you can walk end to end.</p>
+          </div>
+        </div>
+        <div class="reveal ledger-row" style="--d:0.4s; border-color:oklch(16% 0.012 75 / 0.15)">
+          <span class="ledger-num" style="color:var(--hi-deep)">03</span>
+          <div>
+            <h3 class="font-display font-bold" style="font-size:var(--t-h3)">Page-and-line citations</h3>
+            <p class="mt-2 text-[0.95rem]" style="color:var(--muted-paper)">Every finding carries its source. If it can't cite the page, it doesn't get to say it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FULL-BLEED BAND ================= -->
+<figure class="pwin relative h-[52svh] min-h-[22rem]" aria-label="A highlighter stroke across a transcript page under lamplight">
+  <img src="images/highlight.jpg" alt="Macro of a typewritten transcript page under lamplight, one line marked with a yellow highlighter stroke. Photograph is an illustration." loading="lazy" width="1536" height="1024">
+  <div class="absolute inset-0" style="background:linear-gradient(to right, oklch(16% 0.012 75 / 0.72), oklch(16% 0.012 75 / 0.15) 60%)" aria-hidden="true"></div>
+  <figcaption class="absolute inset-0 flex items-center">
+    <blockquote class="mx-auto max-w-7xl px-5 sm:px-8 w-full">
+      <p class="reveal font-display font-bold max-w-[22ch]" style="font-size:clamp(1.5rem, 1.1rem + 2.4vw, 2.9rem); color:var(--paper); line-height:1.2">
+        The highlighter was always the honest tool. CAI is a highlighter that never gets tired.
+      </p>
+    </blockquote>
+  </figcaption>
+</figure>
+
+<!-- ================= EXHIBIT C · THE FINDINGS ================= -->
+<section id="findings" style="background:var(--ink-0)">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-[clamp(5rem,12vw,10rem)]">
+    <div class="max-w-3xl">
+      <p class="reveal reveal-stamp"><span class="stamp stamp-dark">Exhibit C · The findings</span></p>
+      <h2 class="reveal font-display font-extrabold mt-6" style="font-size:var(--t-h2); color:var(--paper); --d:0.08s">
+        It notices when the story&nbsp;changes.
+      </h2>
+      <p class="reveal mt-7" style="--d:0.16s">
+        Statements drift. A time moves by ninety minutes between interviews. A witness
+        who was certain becomes approximate. CAI lays the record against itself and
+        flags <span class="sweep" style="--d:0.4s">what moved, what is missing, and what quietly agrees.</span>
+      </p>
+    </div>
+
+    <!-- the comparison -->
+    <div class="mt-16 grid md:grid-cols-2 gap-10 md:gap-14 relative vs-line">
+      <article class="reveal excerpt p-6 sm:p-8" style="--d:0.1s">
+        <p class="font-record text-[0.72rem] tracking-[0.18em] uppercase" style="color:var(--muted)">Statement · March 4 · p. 12 : 19</p>
+        <p class="font-record mt-5 leading-loose text-[0.95rem]">
+          Q&nbsp;&nbsp;When did you get to the house?<br>
+          A&nbsp;&nbsp;<mark>Right around 9:30.</mark> I know because
+          the game had just ended and I left at the
+          final whistle.
+        </p>
+      </article>
+      <article class="reveal excerpt p-6 sm:p-8" style="--d:0.25s">
+        <p class="font-record text-[0.72rem] tracking-[0.18em] uppercase" style="color:var(--muted)">Statement · May 22 · p. 4 : 3</p>
+        <p class="font-record mt-5 leading-loose text-[0.95rem]">
+          Q&nbsp;&nbsp;And you arrived at what time?<br>
+          A&nbsp;&nbsp;<mark>It would have been just after 11.</mark>
+          I remember the porch light was already
+          off when I came up the walk.
+        </p>
+      </article>
+    </div>
+
+    <div class="reveal finding mt-10 max-w-2xl mx-auto p-5 sm:p-6 flex flex-wrap items-baseline gap-x-4 gap-y-2" style="--d:0.35s" role="note">
+      <span class="font-record font-bold text-[0.8rem] tracking-[0.15em]" style="color:var(--hi)">FINDING 12</span>
+      <span class="text-[0.95rem]">Arrival time moved ninety minutes between interviews, across two statements taken eleven weeks apart.</span>
+      <span class="font-record text-[0.8rem]" style="color:var(--muted)">p. 12 : 19 ↔ p. 4 : 3</span>
+    </div>
+    <p class="reveal caption mt-4 text-center" style="--d:0.4s">Illustrative excerpts. Not a real record.</p>
+
+    <div class="mt-16 max-w-3xl">
+      <p class="reveal" style="--d:0.1s">CAI surfaces four kinds of findings, and only four:</p>
+      <ul class="reveal mt-6 grid sm:grid-cols-2 gap-x-10 gap-y-4 text-[1.02rem]" style="--d:0.18s">
+        <li class="flex gap-3"><span class="font-record" style="color:var(--hi)" aria-hidden="true">¶</span> Contradictions across the record</li>
+        <li class="flex gap-3"><span class="font-record" style="color:var(--hi)" aria-hidden="true">¶</span> Gaps in the timeline</li>
+        <li class="flex gap-3"><span class="font-record" style="color:var(--hi)" aria-hidden="true">¶</span> Assertions nothing corroborates</li>
+        <li class="flex gap-3"><span class="font-record" style="color:var(--hi)" aria-hidden="true">¶</span> Corroboration nobody noticed</li>
+      </ul>
+      <p class="reveal mt-8" style="--d:0.26s; color:var(--muted)">
+        No theories. No probability of guilt. No "insights."
+        A finding is a pointer into the record, and the record is the authority.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXHIBIT D · THE STANDARD ================= -->
+<section id="standard" class="hairline-t" style="background:var(--ink-0)">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-[clamp(5rem,12vw,10rem)]">
+    <div class="grid lg:grid-cols-12 gap-12 items-start">
+      <figure class="reveal lg:col-span-5 order-2 lg:order-1" style="--d:0.2s">
+        <div class="pwin rounded-[3px] aspect-[4/3] lg:aspect-[3/4] max-h-[40rem]">
+          <img src="images/tag.jpg" alt="A manila case folder tied with cotton twine, a blank exhibit tag resting on it in warm lamplight. Photograph is an illustration." loading="lazy" width="1536" height="1024">
+        </div>
+        <figcaption class="caption mt-3">Chain of custody, for reasoning.</figcaption>
+      </figure>
+
+      <div class="lg:col-span-7 order-1 lg:order-2">
+        <p class="reveal reveal-stamp"><span class="stamp stamp-dark">Exhibit D · The standard</span></p>
+        <h2 class="reveal font-display font-extrabold mt-6" style="font-size:var(--t-h2); color:var(--paper); --d:0.08s">
+          It cites. <em class="font-display" style="color:var(--hi); font-style:italic">You decide.</em>
+        </h2>
+        <p class="reveal mt-7" style="--d:0.16s">
+          CAI produces no verdicts, no risk scores, no recommendations. It is a reading
+          instrument for people who carry the burden of proof, and it is built to be
+          challenged: every line of its output can be traced, checked, and thrown out.
+        </p>
+
+        <div class="mt-10">
+          <div class="reveal ledger-row" style="--d:0.2s">
+            <span class="ledger-num">§1</span>
+            <div>
+              <h3 class="font-display font-bold" style="font-size:var(--t-h3); color:var(--paper)">Provenance on every line</h3>
+              <p class="mt-2 text-[0.95rem]" style="color:var(--muted)">Findings without citations do not exist. The page and line come first; the sentence comes second.</p>
+            </div>
+          </div>
+          <div class="reveal ledger-row" style="--d:0.28s">
+            <span class="ledger-num">§2</span>
+            <div>
+              <h3 class="font-display font-bold" style="font-size:var(--t-h3); color:var(--paper)">A full audit trail</h3>
+              <p class="mt-2 text-[0.95rem]" style="color:var(--muted)">Every session, every query, every output is logged and exportable. Discovery about the discovery tool is fair game.</p>
+            </div>
+          </div>
+          <div class="reveal ledger-row" style="--d:0.36s">
+            <span class="ledger-num">§3</span>
+            <div>
+              <h3 class="font-display font-bold" style="font-size:var(--t-h3); color:var(--paper)">Your record stays yours</h3>
+              <p class="mt-2 text-[0.95rem]" style="color:var(--muted)">Case materials are never used to train models. Encrypted in transit, at rest, and deleted on your schedule.</p>
+            </div>
+          </div>
+          <div class="reveal ledger-row" style="--d:0.44s">
+            <span class="ledger-num">§4</span>
+            <div>
+              <h3 class="font-display font-bold" style="font-size:var(--t-h3); color:var(--paper)">Built beside the work</h3>
+              <p class="mt-2 text-[0.95rem]" style="color:var(--muted)">Shaped with public defenders, conviction-integrity units, and innocence-project teams from the first prototype.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="reveal mt-10 text-[0.95rem]" style="--d:0.5s; color:var(--muted)">
+          For public defender offices, defense firms, innocence projects,
+          conviction-integrity units, and
+          <span style="color:var(--on-dark)">prosecutors who want the same rigor.</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING CTA ================= -->
+<section id="access" class="on-paper">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-[clamp(6rem,14vw,12rem)] text-center">
+    <p class="reveal reveal-stamp"><span class="stamp stamp-paper">No page unread</span></p>
+    <h2 class="reveal font-display font-extrabold mt-8 mx-auto max-w-[17ch]" style="font-size:clamp(2.6rem, 1.8rem + 5.5vw, 6rem); --d:0.08s">
+      Read everything. <span class="sweep" style="--d:0.55s">Miss nothing.</span>
+    </h2>
+    <p class="reveal mt-8 mx-auto max-w-xl" style="--d:0.16s; color:var(--muted-paper)">
+      CAI is rolling out to a limited number of offices at a time.
+      Casework never waits, so the queue is kept short.
+    </p>
+    <div class="reveal mt-10 flex flex-wrap justify-center items-center gap-4" style="--d:0.24s">
+      <a href="mailto:access@cai.example" class="btn btn-primary !text-base !px-9 !min-h-[54px]">Request access</a>
+      <a href="mailto:team@cai.example" class="btn btn-ghost !min-h-[54px]">Talk to the team</a>
+    </div>
+    <p class="reveal caption mt-8" style="--d:0.3s">
+      Reviewing a possible wrongful conviction?
+      <a class="link-u" href="mailto:justice@cai.example">Innocence and integrity work is always free.</a>
+    </p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer style="background:var(--ink-0)" class="hairline-t">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-14">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-10">
+      <div>
+        <p class="font-display font-extrabold text-3xl" style="color:var(--paper)">CAI<span style="color:var(--hi)">.</span></p>
+        <p class="mt-3 max-w-sm text-[0.9rem]" style="color:var(--muted)">
+          An instrument for reading the whole record.
+          CAI assists review; it does not make legal judgments.
+        </p>
+      </div>
+      <nav class="flex flex-wrap gap-x-8 gap-y-3 text-[0.9rem]" aria-label="Footer" style="color:var(--muted)">
+        <a class="link-u" href="#weight">The weight</a>
+        <a class="link-u" href="#method">The method</a>
+        <a class="link-u" href="#findings">The findings</a>
+        <a class="link-u" href="#standard">The standard</a>
+        <a class="link-u" href="mailto:team@cai.example">Contact</a>
+      </nav>
+    </div>
+    <div class="mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-3 caption" style="border-top:1px solid var(--ink-2)">
+      <p>© <span id="yr">2026</span> CAI. Photographs are illustrations; excerpts are not real records.</p>
+      <p class="font-record">FILED AFTER HOURS · READ IN FULL</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  document.documentElement.classList.replace('no-js', 'js');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* year */
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* nav acetate */
+  const nav = document.getElementById('nav');
+  const setNav = () => nav.classList.toggle('scrolled', scrollY > 24);
+  addEventListener('scroll', setNav, { passive: true });
+  setNav();
+
+  /* entrance reveals + highlighter sweeps */
+  const targets = document.querySelectorAll('.reveal, .reveal-stamp, h1 .sweep');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    targets.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      for (const e of entries) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      }
+    }, { threshold: 0.18, rootMargin: '0px 0px -6% 0px' });
+    targets.forEach(el => io.observe(el));
+    /* hero headline sweep fires on load, not on scroll */
+    addEventListener('load', () => {
+      document.querySelectorAll('.hero .sweep, .hero .reveal-stamp').forEach(el => el.classList.add('in'));
+    });
+  }
+
+  /* parallax fallback for browsers without scroll-driven animations */
+  const sda = CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+  if (!sda && !reduceMotion) {
+    const wins = [...document.querySelectorAll('.pwin > img')];
+    const heroMedia = document.querySelector('.hero-media');
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const vh = innerHeight;
+      for (const img of wins) {
+        const r = img.parentElement.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) continue;
+        const p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); /* -1..1 */
+        img.style.transform = `translateY(${(-p * 7).toFixed(2)}%)`;
+      }
+      if (heroMedia) {
+        const hp = Math.min(scrollY / vh, 1);
+        heroMedia.style.transform = `translateY(${(-hp * 9).toFixed(2)}%)`;
+      }
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+  }
+})();
+</script>
+</body>
+</html>

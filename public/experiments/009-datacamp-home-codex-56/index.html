@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Learn AI, data, and engineering with DataCamp's personal AI tutor." />
+    <title>DataCamp AI Tutor — Learn by doing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="DataCamp home">
+        <svg viewBox="0 0 33 36" aria-hidden="true"><path d="M31 8.5 16.5 1 2 8.5v19L16.5 35 31 27.5v-9l-8 4v1.8l-6.5 3.3-6.5-3.3V11.7l6.5-3.3 6.5 3.3v2.8l8-4z"/></svg>
+        <span>DataCamp</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#experience">How it works</a>
+        <a href="#courses">Courses</a>
+        <a href="#teams">For teams</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-link" href="#">Log in</a>
+        <a class="button button-dark button-small" href="#courses">Start learning <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="live-dot"></span> AI Tutor is ready</div>
+          <h1>Your curiosity,<br><span class="scribble">in good hands.</span></h1>
+          <p class="hero-lede">A personal AI tutor built into every lesson—so you can ask, try, get unstuck, and keep moving.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#courses">Start learning for free <span aria-hidden="true">↗</span></a>
+            <a class="inline-link" href="#teams">Explore DataCamp for Business <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true"><span>MK</span><span>JL</span><span>AS</span><span>+</span></div>
+            <p><strong>14M+ learners</strong><br>building skills that matter</p>
+          </div>
+        </div>
+
+        <div class="tutor-stage reveal" id="experience">
+          <div class="stage-toolbar">
+            <span class="window-dots"><i></i><i></i><i></i></span>
+            <span>Introduction to SQL</span>
+            <span class="lesson-count">Lesson 03 / 08</span>
+          </div>
+          <div class="stage-body">
+            <div class="code-panel">
+              <div class="panel-label">Practice</div>
+              <p class="task">Select the <code>name</code> and <code>rating</code> of every course rated above 4.7.</p>
+              <div class="code-editor" aria-label="SQL code example">
+                <span class="line-no">1</span><span><b>SELECT</b> name, rating</span>
+                <span class="line-no">2</span><span><b>FROM</b> courses</span>
+                <span class="line-no">3</span><span><b>WHERE</b> rating <em>&gt; 4.7</em><i class="cursor"></i></span>
+              </div>
+              <button class="run-button" type="button"><span>Run code</span><kbd>⌘ ↵</kbd></button>
+            </div>
+            <div class="tutor-card">
+              <div class="tutor-head">
+                <div class="tutor-orb"><span></span></div>
+                <div><strong>AI Tutor</strong><small>Right here with you</small></div>
+                <span class="online">Online</span>
+              </div>
+              <div class="chat">
+                <div class="bubble tutor-bubble">Nice. Before you run it—what do you expect the result to include?</div>
+                <div class="bubble user-bubble">Only courses with ratings above 4.7, not including 4.7 itself.</div>
+                <div class="bubble tutor-bubble typing-bubble">Exactly. That distinction is the key.<span class="typing"><i></i><i></i><i></i></span></div>
+              </div>
+              <div class="chat-input"><span>Ask anything about this lesson…</span><button aria-label="Send message">↑</button></div>
+            </div>
+          </div>
+          <div class="floating-note note-one"><span>01</span> Explain it<br>my way</div>
+          <div class="floating-note note-two"><span>02</span> Practice with<br>real feedback</div>
+        </div>
+      </section>
+
+      <section class="manifesto section-pad reveal">
+        <p class="section-kicker">Not another chatbot</p>
+        <h2>It knows what you’re learning.<br>It sees where you’re stuck.<br><span>It helps you find the answer.</span></h2>
+      </section>
+
+      <section class="feature-marquee" aria-label="AI Tutor benefits">
+        <div class="marquee-track">
+          <span>Ask without judgment</span><i>✦</i><span>Learn by doing</span><i>✦</i><span>Get instant feedback</span><i>✦</i><span>Build real confidence</span><i>✦</i><span>Ask without judgment</span><i>✦</i><span>Learn by doing</span><i>✦</i>
+        </div>
+      </section>
+
+      <section class="steps section-pad">
+        <div class="steps-intro reveal">
+          <p class="section-kicker">A tutor that adapts</p>
+          <h2>Learning isn’t linear.<br>Your tutor shouldn’t be either.</h2>
+          <p>Move at your pace, ask the questions on your mind, and practice until it clicks.</p>
+        </div>
+        <div class="step-grid">
+          <article class="step-card step-card-yellow reveal">
+            <span class="step-number">01 / ASK</span>
+            <div class="mini-chat">
+              <div>Why does a LEFT JOIN keep all rows from the first table?</div>
+              <div>Think of the left table as your guest list…</div>
+            </div>
+            <h3>Never stay stuck</h3>
+            <p>Ask anything, at any point. Your tutor understands the lesson and meets you exactly where you are.</p>
+          </article>
+          <article class="step-card step-card-purple reveal">
+            <span class="step-number">02 / TRY</span>
+            <div class="practice-visual">
+              <span>TRY AGAIN</span>
+              <div class="practice-line"><i style="--w:75%"></i></div>
+              <div class="practice-line"><i style="--w:54%"></i></div>
+              <div class="practice-line"><i style="--w:83%"></i></div>
+              <b>Almost. Check line 3 ↗</b>
+            </div>
+            <h3>Practice, not passive watching</h3>
+            <p>Write real code and solve realistic problems. Get feedback that explains the why—not just right or wrong.</p>
+          </article>
+          <article class="step-card step-card-blue reveal">
+            <span class="step-number">03 / GROW</span>
+            <div class="growth-visual">
+              <div class="growth-ring"><span>82<small>%</small></span></div>
+              <div><b>SQL fluency</b><span>+18% this week</span></div>
+            </div>
+            <h3>Make progress you can feel</h3>
+            <p>Build confidence with every exercise and turn new knowledge into skills you’ll actually use.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="courses section-pad" id="courses">
+        <div class="courses-head reveal">
+          <div>
+            <p class="section-kicker">Choose your next skill</p>
+            <h2>Start with a question.<br>Leave with a capability.</h2>
+          </div>
+          <p>Every course includes hands-on practice and an AI tutor who knows the material.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter courses">
+          <button class="filter active" data-filter="all" type="button">All courses <span>12</span></button>
+          <button class="filter" data-filter="Artificial Intelligence" type="button">AI <span>8</span></button>
+          <button class="filter" data-filter="Data Manipulation" type="button">Data & SQL <span>4</span></button>
+          <button class="filter" data-filter="Basic" type="button">Beginner <span>7</span></button>
+          <button class="filter" data-filter="Intermediate" type="button">Intermediate <span>5</span></button>
+        </div>
+        <div class="course-list" id="course-list"></div>
+      </section>
+
+      <section class="teams" id="teams">
+        <div class="team-panel reveal">
+          <div class="team-copy">
+            <p class="section-kicker">DataCamp for Business</p>
+            <h2>One tutor for every learner. One clear view for you.</h2>
+            <p>Give your team personalized, hands-on learning at scale—and see skills grow across the organization.</p>
+            <ul>
+              <li><span>✓</span> Role-based learning paths</li>
+              <li><span>✓</span> Team progress and skill reporting</li>
+              <li><span>✓</span> Enterprise-grade security</li>
+            </ul>
+            <div class="team-actions">
+              <a class="button button-dark" href="#">Get a demo <span aria-hidden="true">↗</span></a>
+              <a class="inline-link" href="#">Explore team plans <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="dashboard-card" aria-label="Team skills dashboard preview">
+            <div class="dash-head"><span>Team skills</span><span>Last 30 days⌄</span></div>
+            <div class="dash-score"><strong>+24%</strong><span>Skill growth</span></div>
+            <div class="chart">
+              <div class="bar" style="--h:35%"><span>Jan</span></div><div class="bar" style="--h:45%"><span>Feb</span></div><div class="bar" style="--h:54%"><span>Mar</span></div><div class="bar" style="--h:68%"><span>Apr</span></div><div class="bar active" style="--h:86%"><span>May</span></div>
+            </div>
+            <div class="dash-footer"><span><i class="green-dot"></i> 128 active learners</span><span>View report ↗</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing section-pad reveal">
+        <div class="closing-orb"><span></span></div>
+        <p class="section-kicker">Your tutor is ready</p>
+        <h2>What will you<br>learn first?</h2>
+        <p>Join millions of learners building the skills to work smarter and shape what’s next.</p>
+        <a class="button button-lime" href="#courses">Create your free account <span aria-hidden="true">↗</span></a>
+        <small>No credit card required</small>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand brand-light" href="#"><svg viewBox="0 0 33 36" aria-hidden="true"><path d="M31 8.5 16.5 1 2 8.5v19L16.5 35 31 27.5v-9l-8 4v1.8l-6.5 3.3-6.5-3.3V11.7l6.5-3.3 6.5 3.3v2.8l8-4z"/></svg><span>DataCamp</span></a>
+      <p>Learn the skills that move you forward.</p>
+      <div class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie preferences</a></div>
+      <span>© 2026 DataCamp, Inc.</span>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

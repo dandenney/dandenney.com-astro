@@ -6,8 +6,10 @@ import { SITE_TITLE } from '../../consts';
 import { getCollection } from 'astro:content';
 import { ClientRouter } from 'astro:transitions';
 
+export const prerender = true;
+
 const experiments = (await getCollection('artificially-intelligent')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || b.id.localeCompare(a.id)
 );
 ---
 <BaseLayout
@@ -32,7 +34,7 @@ const experiments = (await getCollection('artificially-intelligent')).sort(
           </p>
         </div>
 
-        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 border-y border-gray-200 dark:border-slate-700">
+        <div class="finds-grid mt-12 grid grid-cols-1 md:grid-cols-3 border-y border-gray-200 dark:border-slate-700">
           {experiments.map((experiment, i) => {
             const wideIndices = new Set([0, 5, 11, 18, 24, 31, 37, 44]);
             const isWide = wideIndices.has(i);
@@ -45,7 +47,7 @@ const experiments = (await getCollection('artificially-intelligent')).sort(
               <a
                 href={`/artificially-intelligent/${experiment.id.replace(/\.mdx?$/, '')}/`}
                 class:list={[
-                  "group relative flex items-center justify-between no-underline p-6 md:p-8 bg-slate-50 dark:bg-slate-800",
+                  "finds-grid-item group relative flex items-center justify-between no-underline p-6 md:p-8 bg-slate-50 dark:bg-slate-800",
                   isWide ? "md:col-span-2" : "",
                 ]}
               >

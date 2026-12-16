@@ -1,0 +1,2026 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>013 · The case file that answers</title>
+<meta name="description" content="A generative-UI experiment: true-crime case files rebuilt as loadable corpora that a simulated model composes interfaces over, streamed as JSON and rendered progressively, maps included." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Fragment+Mono&display=swap" rel="stylesheet" />
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0b0d12;
+    --bg-2: #0e1118;
+    --ink: #e9ebef;
+    --ink-2: #a3abba;
+    --ink-3: #666e7d;
+    --hairline: rgba(233, 235, 239, 0.14);
+    --hairline-2: rgba(233, 235, 239, 0.08);
+    --lastseen: #e3a94f;
+    --sighting: #62b6cb;
+    --remains: #e05252;
+    --residence: #edf1f7;
+    --charge: #b487e0;
+    --conviction: #58b98a;
+    --poi: #9aa3b2;
+    --mono: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sans: "Archivo", system-ui, sans-serif;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.6;
+  }
+
+  a { color: inherit; text-decoration-color: rgba(233,235,239,0.35); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--lastseen); }
+
+  .k {
+    margin: 0 0 0.9rem;
+    font-family: var(--mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  /* ---------- Frame ---------- */
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem clamp(1rem, 4vw, 3rem);
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+  }
+  .nav a { text-decoration: none; color: var(--ink-2); }
+  .nav a:hover { color: var(--ink); }
+  .nav span { color: var(--ink-3); }
+
+  .hero {
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 7vh, 5rem) clamp(1rem, 4vw, 3rem) clamp(2rem, 5vh, 3.5rem);
+  }
+
+  .hero h1 {
+    margin: 0 0 2rem;
+    font-size: clamp(2.6rem, 8vw, 6.5rem);
+    font-weight: 870;
+    font-variation-settings: "wdth" 118;
+    line-height: 0.94;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  .lede {
+    max-width: 62ch;
+    display: grid;
+    gap: 1rem;
+  }
+  .lede p {
+    margin: 0;
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    line-height: 1.7;
+    color: #c3c9d4;
+  }
+  .lede .sim {
+    font-size: 0.875rem;
+    color: var(--ink-2);
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--hairline-2);
+    border-radius: 6px;
+    background: rgba(227, 169, 79, 0.04);
+  }
+  .lede .sim strong { color: var(--lastseen); font-weight: 600; }
+
+  /* ---------- Shelf ---------- */
+
+  .console {
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: 0 clamp(1rem, 4vw, 3rem) clamp(3rem, 8vh, 5rem);
+  }
+
+  .shelf { border-top: 1px solid var(--hairline); padding-top: 1.75rem; margin-bottom: 2.25rem; }
+  .shelf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0.9rem;
+  }
+  .corpus {
+    text-align: left;
+    padding: 1.1rem 1.25rem 1.2rem;
+    background: var(--bg-2);
+    border: 1px solid var(--hairline-2);
+    border-radius: 8px;
+    color: var(--ink);
+    font-family: var(--sans);
+    cursor: pointer;
+    transition: border-color 180ms var(--ease);
+  }
+  .corpus:hover { border-color: var(--ink-3); }
+  .corpus:focus-visible { outline: 2px solid var(--lastseen); outline-offset: 2px; }
+  .corpus[aria-pressed="true"] { border-color: var(--lastseen); }
+  .corpus h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.05rem;
+    font-weight: 780;
+    font-variation-settings: "wdth" 110;
+    letter-spacing: -0.005em;
+    text-transform: uppercase;
+  }
+  .corpus .span { margin: 0 0 0.75rem; font-size: 0.8125rem; color: var(--ink-2); }
+  .corpus .meta {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+    color: var(--ink-3);
+  }
+  .corpus .meta b { color: var(--ink-2); font-weight: 400; }
+  .corpus .load-state { margin: 0.6rem 0 0; font-family: var(--mono); font-size: 0.65rem; color: var(--lastseen); min-height: 1em; }
+
+  /* ---------- Ask ---------- */
+
+  .ask form {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .ask input {
+    flex: 1 1 20rem;
+    padding: 0.8rem 1rem;
+    font: 500 0.9375rem var(--sans);
+    color: var(--ink);
+    background: var(--bg-2);
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 180ms var(--ease), opacity 180ms var(--ease);
+  }
+  .ask input::placeholder { color: var(--ink-3); }
+  .ask input:focus-visible { border-color: var(--lastseen); }
+  .ask input:disabled { opacity: 0.45; }
+
+  .ask button[type="submit"] {
+    padding: 0.8rem 1.4rem;
+    font: 600 0.8125rem var(--mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--lastseen);
+    border: 1px solid var(--lastseen);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 180ms var(--ease), opacity 180ms var(--ease);
+  }
+  .ask button[type="submit"]:hover { background: #ecbd72; }
+  .ask button[type="submit"]:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .ask button[type="submit"]:disabled { opacity: 0.45; cursor: default; }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
+    min-height: 2rem;
+  }
+  .chips button {
+    padding: 0.45rem 0.9rem;
+    font: 400 0.75rem var(--mono);
+    letter-spacing: 0.02em;
+    color: var(--ink-2);
+    background: transparent;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: color 180ms var(--ease), border-color 180ms var(--ease);
+  }
+  .chips button:hover { color: var(--ink); border-color: var(--ink-3); }
+  .chips button:focus-visible { outline: 2px solid var(--lastseen); outline-offset: 2px; }
+
+  /* ---------- Stage: wire + surface ---------- */
+
+  .stage {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+    align-items: start;
+    margin-top: 2.25rem;
+  }
+
+  .wire {
+    position: sticky;
+    top: 1.25rem;
+    border: 1px solid var(--hairline-2);
+    border-radius: 8px;
+    background: var(--bg-2);
+    overflow: hidden;
+  }
+  .wire-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid var(--hairline-2);
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+  }
+  .wire-head .status { color: var(--ink-2); text-align: right; }
+  .wire-head .status.live { color: var(--lastseen); }
+
+  .wire pre {
+    margin: 0;
+    padding: 1rem;
+    height: min(58vh, 32rem);
+    overflow: auto;
+    font-family: var(--mono);
+    font-size: 0.6875rem;
+    line-height: 1.6;
+    color: var(--ink-3);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .wire pre .comp-span { transition: color 180ms var(--ease); }
+  .wire pre .comp-span.hl { color: var(--lastseen); }
+  .wire .caret {
+    display: inline-block;
+    width: 0.55em;
+    height: 1em;
+    vertical-align: text-bottom;
+    background: var(--lastseen);
+    animation: blink 1s steps(2) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* ---------- Surface ---------- */
+
+  .surface-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid var(--hairline);
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+    min-height: 1.5rem;
+  }
+  .surface-head .echo { color: var(--ink-2); }
+  .surface-head button {
+    font: 400 0.65rem var(--mono);
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.2rem 0;
+    text-transform: uppercase;
+  }
+  .surface-head button:hover { color: var(--lastseen); }
+  .surface-head button:focus-visible { outline: 2px solid var(--lastseen); outline-offset: 2px; }
+  .surface-head button[hidden] { display: none; }
+
+  .canvas { min-height: 24rem; }
+
+  .empty {
+    padding: 5rem 1rem;
+    text-align: center;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    line-height: 2;
+    color: var(--ink-3);
+  }
+  .empty b { color: var(--ink-2); font-weight: 400; }
+
+  /* ---------- Generated components ---------- */
+
+  .comp {
+    padding: 1.9rem 0 2.1rem;
+    border-bottom: 1px solid var(--hairline-2);
+  }
+  .comp.is-in { animation: mount 260ms var(--ease) both; }
+  @keyframes mount {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .spec-chip {
+    margin: 0 0 1.1rem;
+    font-family: var(--mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.08em;
+    color: var(--ink-3);
+  }
+  .spec-chip em { font-style: normal; color: var(--lastseen); }
+
+  .comp.is-skel .skel {
+    height: 0.8rem;
+    margin: 0.7rem 0;
+    border-radius: 3px;
+    background: var(--hairline-2);
+    animation: pulse 1.1s ease-in-out infinite;
+  }
+  .comp.is-skel .skel:nth-child(3) { width: 72%; }
+  .comp.is-skel .skel:nth-child(4) { width: 46%; }
+  @keyframes pulse { 50% { opacity: 0.45; } }
+
+  .comp h2 {
+    margin: 0 0 0.8rem;
+    font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+    font-weight: 820;
+    font-variation-settings: "wdth" 112;
+    letter-spacing: -0.015em;
+    line-height: 1.02;
+    text-transform: uppercase;
+  }
+  .comp h3 {
+    margin: 0 0 1.1rem;
+    font-size: 1.15rem;
+    font-weight: 780;
+    font-variation-settings: "wdth" 110;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  .comp .deck {
+    margin: 0;
+    max-width: 58ch;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    color: var(--ink-2);
+  }
+
+  /* facts */
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 0;
+    margin: 0;
+    border-top: 1px solid var(--hairline-2);
+  }
+  .facts > div {
+    padding: 0.8rem 0.25rem 0.9rem 0;
+    border-bottom: 1px solid var(--hairline-2);
+  }
+  .facts dt {
+    font-family: var(--mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 0.3rem;
+  }
+  .facts dd { margin: 0; font-size: 0.9375rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .facts [data-tone="lastSeen"] dd { color: var(--lastseen); }
+  .facts [data-tone="sighting"] dd { color: var(--sighting); }
+  .facts [data-tone="remains"] dd { color: var(--remains); }
+  .facts [data-tone="charge"] dd { color: var(--charge); }
+  .facts [data-tone="conviction"] dd { color: var(--conviction); }
+  .facts [data-tone="residence"] dd { color: var(--residence); }
+
+  /* timeline */
+  .tl { list-style: none; margin: 0; padding: 0; }
+  .tl li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 0 1.75rem;
+    padding: 0 0 1.6rem 0;
+  }
+  .tl li::before {
+    content: "";
+    position: absolute;
+    left: calc(8.5rem + 0.875rem - 0.5px);
+    top: 0.35rem;
+    bottom: -0.35rem;
+    width: 1px;
+    background: var(--hairline);
+  }
+  .tl li:last-child::before { bottom: auto; height: 1rem; }
+  .tl li::after {
+    content: "";
+    position: absolute;
+    left: calc(8.5rem + 0.875rem - 3.5px);
+    top: 0.35rem;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--poi);
+  }
+  .tl li[data-tone="lastSeen"]::after { background: var(--lastseen); }
+  .tl li[data-tone="sighting"]::after { background: var(--sighting); }
+  .tl li[data-tone="remains"]::after { background: var(--remains); }
+  .tl li[data-tone="charge"]::after { background: var(--charge); }
+  .tl li[data-tone="conviction"]::after { background: var(--conviction); }
+  .tl li[data-tone="residence"]::after { background: var(--residence); }
+  .tl-date {
+    font-family: var(--mono);
+    font-size: 0.6875rem;
+    line-height: 1.7;
+    color: var(--ink-2);
+    text-align: right;
+  }
+  .tl-date time, .tl-date span { white-space: nowrap; }
+  .tl-date .delta { display: block; color: var(--ink-3); }
+  .tl-body { padding-left: 1.75rem; min-width: 0; }
+  .tl-body h4 { margin: 0 0 0.35rem; font-size: 1rem; font-weight: 700; letter-spacing: -0.005em; }
+  .tl-body p { margin: 0; max-width: 56ch; font-size: 0.875rem; line-height: 1.7; color: var(--ink-2); }
+
+  /* gap figure */
+  .gap-times {
+    position: relative;
+    height: 1.2rem;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    color: var(--ink-2);
+  }
+  .gap-times span { position: absolute; top: 0; white-space: nowrap; }
+  .gap-band {
+    display: flex;
+    height: 2.4rem;
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .gap-band .seg { border-right: 1px solid var(--hairline); }
+  .gap-band .seg:last-child { border-right: none; }
+  .gap-band .seg.contact { background: rgba(98, 182, 203, 0.14); }
+  .gap-band .seg.silence {
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(227, 169, 79, 0.13) 0 6px,
+      rgba(227, 169, 79, 0.04) 6px 12px
+    );
+  }
+  .gap-legend { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
+  .gap-legend li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+  .gap-legend .dot { flex: none; width: 7px; height: 7px; border-radius: 999px; background: var(--ink-3); translate: 0 -1px; }
+  .gap-legend .dot.contact { background: var(--sighting); }
+  .gap-legend .dot.silence { background: var(--lastseen); }
+  .gap-legend .val { font-family: var(--mono); font-size: 0.75rem; color: var(--ink); white-space: nowrap; }
+  .gap-line { margin: 1.2rem 0 0; max-width: 56ch; font-size: 0.9375rem; line-height: 1.7; color: var(--ink-2); }
+
+  /* person poster */
+  .person .name {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    font-weight: 850;
+    font-variation-settings: "wdth" 115;
+    letter-spacing: -0.015em;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+  .person .status {
+    margin: 0 0 1rem;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--lastseen);
+  }
+  .person .sum { margin: 0; max-width: 62ch; font-size: 0.9375rem; line-height: 1.75; color: var(--ink-2); }
+
+  /* roster */
+  .roster { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline-2); }
+  .roster li {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--hairline-2);
+  }
+  .roster .dot { width: 7px; height: 7px; border-radius: 999px; background: var(--poi); translate: 0 -1px; }
+  .roster li[data-role="victim"] .dot { background: var(--remains); }
+  .roster li[data-role="missing"] .dot { background: var(--lastseen); }
+  .roster li[data-role="suspect"] .dot { background: var(--residence); }
+  .roster .r-name { font-size: 0.9375rem; font-weight: 600; }
+  .roster .r-name span { font-weight: 400; color: var(--ink-3); }
+  .roster .r-status {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+    color: var(--ink-2);
+    text-align: right;
+  }
+
+  /* map */
+  .gen-map {
+    height: 24rem;
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--bg-2);
+  }
+  .gen-map .map-fallback {
+    padding: 1.25rem;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    line-height: 1.9;
+    color: var(--ink-2);
+  }
+  .map-marker {
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    border: 2px solid rgba(11, 13, 18, 0.9);
+    background: var(--poi);
+    cursor: pointer;
+  }
+  .map-marker[data-kind="lastSeen"] { background: var(--lastseen); }
+  .map-marker[data-kind="remains"] { background: var(--remains); }
+  .map-marker[data-kind="residence"] { background: var(--residence); }
+  .map-marker[data-kind="sighting"] { background: var(--sighting); }
+  .maplibregl-popup-content {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    background: var(--bg-2);
+    color: var(--ink);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 0.5rem 0.7rem;
+  }
+  .maplibregl-popup-tip { display: none; }
+  .maplibregl-popup-close-button { color: var(--ink-3); }
+  .map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.3rem;
+    margin: 0.9rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+    color: var(--ink-2);
+  }
+  .map-legend .dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; margin-right: 0.45rem; background: var(--poi); }
+  .map-legend .line-swatch { display: inline-block; width: 14px; height: 2px; margin: 0 0.45rem 3px 0; background: var(--poi); }
+  .map-legend [data-kind="lastSeen"] { background: var(--lastseen); }
+  .map-legend [data-kind="remains"] { background: var(--remains); }
+  .map-legend [data-kind="residence"] { background: var(--residence); }
+  .map-legend [data-kind="trace"] { background: var(--remains); }
+  .map-legend [data-kind="charge"] { background: var(--charge); }
+  .map-legend [data-kind="conviction"] { background: var(--conviction); }
+  .map-computed { margin: 1.2rem 0 0; }
+  .map-computed .k { margin-bottom: 0.4rem; }
+  .map-computed ul { list-style: none; margin: 0; padding: 0; }
+  .map-computed li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid var(--hairline-2);
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+  .map-computed .val { font-family: var(--mono); font-size: 0.75rem; color: var(--ink); white-space: nowrap; }
+
+  /* note */
+  .note-box {
+    padding: 1.2rem 1.35rem;
+    border: 1px solid var(--hairline-2);
+    border-radius: 6px;
+    background: rgba(227, 169, 79, 0.05);
+  }
+  .note-box h3 { margin-bottom: 0.6rem; }
+  .note-box p { margin: 0 0 0.6rem; max-width: 58ch; font-size: 0.9375rem; line-height: 1.7; color: var(--ink-2); }
+  .note-box p:last-child { margin-bottom: 0; }
+
+  /* sources */
+  .sources .grp { margin: 0 0 1.4rem; }
+  .sources .grp:last-child { margin-bottom: 0; }
+  .sources ul { list-style: none; margin: 0; padding: 0; }
+  .sources li { padding: 0.65rem 0; border-bottom: 1px solid var(--hairline-2); }
+  .sources li a { font-size: 0.9375rem; font-weight: 600; }
+  .sources li .outlet {
+    margin-left: 0.6rem;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+  }
+  .sources li p { margin: 0.3rem 0 0; max-width: 58ch; font-size: 0.8125rem; line-height: 1.6; color: var(--ink-2); }
+
+  /* ---------- Catalog + how ---------- */
+
+  .below {
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: clamp(3rem, 8vh, 5rem) clamp(1rem, 4vw, 3rem);
+    border-top: 1px solid var(--hairline);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: clamp(2rem, 5vw, 4.5rem);
+  }
+  .below h2 {
+    margin: 0 0 1.1rem;
+    font-size: 1.4rem;
+    font-weight: 780;
+    font-variation-settings: "wdth" 110;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  .below p { margin: 0 0 1rem; max-width: 58ch; font-size: 0.9375rem; line-height: 1.7; color: var(--ink-2); }
+
+  .catalog-list { list-style: none; margin: 0; padding: 0; }
+  .catalog-list li {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--hairline-2);
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+  .catalog-list code {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink);
+  }
+
+  .how-steps { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  .how-steps li {
+    counter-increment: step;
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    gap: 0.75rem;
+    padding: 0.7rem 0;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    color: var(--ink-2);
+  }
+  .how-steps li::before {
+    content: counter(step, decimal-leading-zero);
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--lastseen);
+    padding-top: 0.25rem;
+  }
+  .how-steps b { color: var(--ink); font-weight: 600; }
+
+  .footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem clamp(1rem, 4vw, 3rem) 2rem;
+    border-top: 1px solid var(--hairline);
+    font-family: var(--mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    color: var(--ink-3);
+  }
+  .footer a { color: var(--ink-2); text-decoration: none; }
+  .footer a:hover { color: var(--ink); }
+
+  /* ---------- Responsive ---------- */
+
+  @media (max-width: 900px) {
+    .stage { grid-template-columns: 1fr; }
+    .wire { position: sticky; top: 0; z-index: 5; border-radius: 0 0 8px 8px; }
+    .wire pre { height: 10.5rem; }
+    .tl li { grid-template-columns: 1fr; }
+    .tl li::before, .tl li::after { display: none; }
+    .tl-date { text-align: left; margin-bottom: 0.3rem; }
+    .tl-date .delta { display: inline; margin-left: 0.75rem; }
+    .tl-body { padding-left: 0; }
+    .gen-map { height: 18rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .comp.is-in { animation: none; }
+    .comp.is-skel .skel { animation: none; }
+    .wire .caret { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="https://www.dandenney.com">dandenney.com</a>
+  <span>artificially-intelligent / 013</span>
+</nav>
+
+<header class="hero">
+  <p class="k">Experiment 013 · Generative interface</p>
+  <h1>The case file<br />that answers</h1>
+  <div class="lede">
+    <p>
+      Load a case the way you'd load a corpus into a RAG: the whole file (people, events, geometry, sources)
+      becomes the context, and a fixed catalog of case-file components becomes the vocabulary. Then ask. A
+      model streams a JSON spec composed for your question, and the client renders it: text, timelines, and
+      now maps, with geometry referenced from the file rather than invented. Nothing on the surface exists
+      until you ask for it.
+    </p>
+    <p class="sim">
+      <strong>Simulation notice.</strong> No API is called. A local planner reads the loaded case, composes a
+      spec at the moment you ask (with seeded variation, so the same question can answer differently), and
+      streams it over a fake wire. Swap the planner for a model and the corpus, the schema, and the renderer
+      stay exactly the same. Pattern per json-render; maps per the json-maps idea, constrained to Tier 1:
+      the model may only reference and choreograph geometry that exists in the file.
+    </p>
+  </div>
+</header>
+
+<main class="console">
+  <div class="shelf">
+    <p class="k">Load a case</p>
+    <div class="shelf-grid" id="shelf" role="group" aria-label="Available case files"></div>
+  </div>
+
+  <div class="ask">
+    <p class="k">Ask the file</p>
+    <form id="ask-form">
+      <input id="ask-input" type="text" placeholder="Load a case first…" autocomplete="off" disabled />
+      <button type="submit" disabled>Generate</button>
+    </form>
+    <div class="chips" id="chips" role="group" aria-label="Suggested questions"></div>
+  </div>
+
+  <div class="stage">
+    <aside class="wire" aria-label="Streamed UI spec">
+      <div class="wire-head">
+        <span id="wire-model">case-console-sim/0.2 · case-ui/v1</span>
+        <span class="status" id="wire-status" aria-live="polite">no corpus</span>
+      </div>
+      <pre id="wire-body"></pre>
+    </aside>
+
+    <section aria-label="Generated interface">
+      <div class="surface-head">
+        <span class="echo" id="echo">no spec rendered</span>
+        <button type="button" id="regen" hidden>↻ regenerate</button>
+      </div>
+      <div class="canvas" id="canvas">
+        <div class="empty" id="empty">
+          <b>Nothing is rendered yet.</b><br />
+          Load a case above, then ask it a question.<br />
+          The interface for your answer does not exist until you do.
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="below">
+  <div>
+    <h2>The catalog</h2>
+    <p>
+      The model never invents pixels, and on the map it never invents places. It composes from nine
+      components, each already part of the shipped case-file design system, and map geometry is referenced
+      by id from the loaded corpus. Distances are computed, not asserted.
+    </p>
+    <ul class="catalog-list">
+      <li><code>header</code><span>kicker, title, and a one-line deck framing the answer</span></li>
+      <li><code>person</code><span>typographic poster: name, status, summary</span></li>
+      <li><code>roster</code><span>the people index: names, roles, standing of each case</span></li>
+      <li><code>facts</code><span>vital statistics with the shared semantic tones</span></li>
+      <li><code>timeline</code><span>dated entries on the spine, with computed deltas</span></li>
+      <li><code>gap</code><span>interval figure: the record measured against the clock</span></li>
+      <li><code>map</code><span>markers and lines by reference, camera choreography, computed distances</span></li>
+      <li><code>note</code><span>a quiet aside: quotes, caveats, calls to action</span></li>
+      <li><code>sources</code><span>grouped citations and places to send a tip</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>How this would really work</h2>
+    <ol class="how-steps">
+      <li><span><b>Each case is its own corpus.</b> The file ships as typed data (people, events, markers,
+        lines, sources), loaded whole into context like a small RAG. The console is constant; the corpus
+        swaps.</span></li>
+      <li><span><b>Ship the schema, not the page.</b> The component catalog goes to the model as a tool
+        definition, with the loaded case as its only world.</span></li>
+      <li><span><b>The model streams a spec.</b> Constrained JSON, validated as it arrives. Map geometry is
+        by reference: a hallucinated coordinate has nowhere to render.</span></li>
+      <li><span><b>The renderer you just watched mounts it.</b> Same tokens, tones, and type system as the
+        static pages; the map is the same dark board the case files already use.</span></li>
+    </ol>
+    <p>
+      One person, one case, one question at a time. A reader who asks where gets a map; a reader who asks
+      how far gets the distances measured; a reader who asks how to help gets the tip line first.
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <a href="https://www.dandenney.com/true-crime/cases/jodi-huisentruit">The full static case files</a>
+  <span>These are real people. If you know something: <a href="https://www.findjodi.com/">FindJodi.com</a> · <a href="https://www.voicesfromgilgo.com">Voices from Gilgo</a></span>
+</footer>
+
+<script>
+/* ============================================================
+   Case corpora: verbatim from dandenney.com-astro/src/data/cases/
+   (jodiHuisentruit.ts and longIsland.ts), normalized for the
+   console. Machine-readable clocks added where the record has
+   them; event tones derived from the geometry each event reveals.
+   ============================================================ */
+const CASES = {};
+
+CASES["jodi-huisentruit"] = {
+  id: "jodi-huisentruit",
+  title: "The Disappearance of Jodi Huisentruit",
+  shelfTitle: "Jodi Huisentruit",
+  span: "Mason City, Iowa · 1995–",
+  subtitle: "A morning news anchor oversleeps, tells her producer she'll be right in, and is never seen again.",
+  defaultCamera: { center: [-93.1840687, 43.156816], zoom: 13 },
+  boundsMaxZoom: 15,
+  askPlaceholder: "Ask about Jodi's case…",
+  chips: [
+    "Walk me through the last morning",
+    "Where did this happen?",
+    "Where does the record go quiet?",
+    "What do we actually know about Jodi?",
+    "Who is keeping the case alive?"
+  ],
+  people: [
+    {
+      id: "jodi-huisentruit",
+      name: "Jodi Huisentruit",
+      role: "missing",
+      status: "Missing since June 27, 1995",
+      summary:
+        "Jodi was a news anchor in Mason City, Iowa, and the last known contact with her was at 4:10 a.m. on June 27, 1995, when a colleague called her home because she was late for work. After she didn't show up hours later, the team at the station called the police for a welfare check. When they arrived, police quickly realized that they were dealing with “unusual circumstances,” as Jodi's belongings were on the ground outside of her car, but she could not be found. She was ruled legally dead in 2001.",
+      facts: [
+        { label: "Last seen", value: "June 27, 1995", tone: "lastSeen" },
+        { label: "Location", value: "Mason City, Iowa" },
+        { label: "Date of birth", value: "June 5, 1968" },
+        { label: "Age at the time", value: "27" },
+        { label: "Height", value: "5'4\"" },
+        { label: "Weight", value: "115 lbs" },
+        { label: "Hair", value: "Blonde" },
+        { label: "Eyes", value: "Brown" },
+        { label: "Ruled legally dead", value: "May 14, 2001" }
+      ]
+    }
+  ],
+  markers: [
+    { id: "jodi-apartment", kind: "lastSeen", coords: [-93.1840687, 43.156816], label: "Jodi's apartment, her last known location" }
+  ],
+  lines: [],
+  events: [
+    {
+      id: "first-call", dateLabel: "June 27, 1995", time: "4:10 am", clock: "04:10", tone: "sighting",
+      title: "Producer Amy Kuns calls and wakes Jodi up",
+      body: "Jodi was due at the station to prepare for the morning broadcast, and she had overslept. She quickly asked the time and said she'd be right in. That call to her apartment is the last known contact with her."
+    },
+    {
+      id: "second-call", dateLabel: "June 27, 1995", time: "5:00 am", clock: "05:00", tone: "poi",
+      title: "Amy calls again, but there is no answer",
+      body: "The times of this second call have been reported slightly differently, but it seems to be around 5 a.m."
+    },
+    {
+      id: "welfare-check", dateLabel: "June 27, 1995", time: "7:15 am", clock: "07:15", tone: "lastSeen",
+      title: "A co-worker calls police for a welfare check",
+      body: "Upon arriving outside her apartment, Mason City Police officers found signs of a struggle. Jodi's belongings, including dress shoes, a hair dryer, hair spray, and her car keys, were on the ground outside of the car. Jodi was nowhere to be found, and police quickly realized that they were dealing with “unusual circumstances.”"
+    },
+    {
+      id: "legally-dead", dateLabel: "May 14, 2001", tone: "plain",
+      title: "The court rules Jodi legally dead",
+      body: "In honor of her family's request, Judge Steven P. Carroll signed the court order. Jodi has been missing ever since that June morning, and the case remains open."
+    }
+  ],
+  sources: [
+    {
+      label: "The search",
+      items: [
+        { title: "FindJodi.com", href: "https://www.findjodi.com/", outlet: "findjodi.com",
+          note: "A team of investigative journalists keeping the case active, and the place to share any information." }
+      ]
+    },
+    {
+      label: "Watch and listen",
+      items: [
+        { title: "Jodi Huisentruit: The Next Chapter", href: "https://www.youtube.com/watch?v=MhjCdPAyPLg",
+          outlet: "FindJodi.com", note: "A quick synopsis of the case." },
+        { title: "The Huisentruit File: Ep. 1, The Case", href: "https://www.youtube.com/watch?v=k_cQRRlt_Cs",
+          outlet: "Josh Benson and Gary Peterson", note: "The first in a series focused on Jodi's disappearance." },
+        { title: "Jodi Huisentruit, episodes 208 and 209", href: "https://truecrimegarage.com/podcast/blog/jodi-huisentruit-208-209",
+          outlet: "True Crime Garage", note: "A two-part series." }
+      ]
+    },
+    {
+      label: "Coverage",
+      items: [
+        { title: "Jodi Huisentruit", href: "https://en.wikipedia.org/wiki/Jodi_Huisentruit", outlet: "Wikipedia" },
+        { title: "IA - Jodi Huisentruit, 27, Mason City, 27 June 1995", href: "https://www.websleuths.com/forums/threads/ia-jodi-huisentruit-27-mason-city-27-june-1995-anchorwoman.36810/", outlet: "Websleuths" }
+      ]
+    }
+  ],
+  notes: {
+    findjodi: {
+      title: "If you know something",
+      body: "Decades later, tips still move this case. The investigative journalists at FindJodi.com keep it active, and the Mason City Police Department takes information directly.",
+      href: "https://www.findjodi.com/", linkLabel: "FindJodi.com"
+    },
+    unusual: {
+      title: "In the officers' words",
+      body: "“Unusual circumstances.” Dress shoes, a hair dryer, hair spray, and a set of car keys on the ground beside her car. The scene outside the apartment is nearly the entire physical record of the case."
+    },
+    onlyq: {
+      title: "Only questions",
+      body: "No one has ever been charged. Everything the case has to work with comes from one small scene outside her apartment, in the narrow window between her producer's calls and the welfare check."
+    }
+  }
+};
+
+CASES["long-island"] = {
+  id: "long-island",
+  title: "The Long Island Murders",
+  shelfTitle: "Long Island",
+  span: "Long Island, New York · 1993–2024",
+  subtitle: "Ten murder victims and one highly debated death, from 1993 to the Gilgo Beach discoveries, and the arrests that came decades later.",
+  defaultCamera: { center: [-73.15, 40.75], zoom: 8.6 },
+  boundsMaxZoom: 11.2,
+  askPlaceholder: "Ask about the Long Island cases…",
+  chips: [
+    "Where were the remains found?",
+    "How far from where they were last seen?",
+    "Who has been charged?",
+    "Who were the victims?",
+    "Walk me through the case"
+  ],
+  people: [
+    { id: "rita-tangredi", name: "Rita Tangredi", role: "victim", status: "John Bittrolff convicted, 2017",
+      summary: "Rita was seen hitchhiking in East Patchogue on the evening of November 1, 1993. Her remains were found in a wooded area the next day. The details of the scene later became an important part of identifying her killer, and in 2017 John Bittrolff was convicted of her murder." },
+    { id: "sandra-costilla", name: "Sandra Costilla", role: "victim", status: "Rex Heuermann charged, 2024",
+      summary: "Sandra was found in a wooded area by a group of hunters on November 20, 1993. In June 2024, Rex Heuermann was charged with her murder." },
+    { id: "colleen-mcnamee", name: "Colleen McNamee", role: "victim", status: "John Bittrolff convicted, 2017",
+      summary: "Colleen was last seen on January 5, 1994, getting into a small blue car at the Blue Dawn Diner. Her remains were found in the woods on January 30. John Bittrolff was convicted of her murder in 2017." },
+    { id: "karen-vergata", name: "Karen Vergata", aka: "formerly Jane Doe No. 7", role: "victim", status: "Murder unsolved",
+      summary: "Partial remains of Karen were found along Blue Point Beach on April 20, 1996, wrapped in plastic. Further remains were found near Ocean Parkway in April 2011. She was known as Jane Doe No. 7 until she was identified." },
+    { id: "peaches", name: "Jane Doe No. 3", aka: "“Peaches”", role: "victim", status: "Unidentified",
+      summary: "Her torso was discovered at Hempstead Lake State Park on June 28, 1997. Authorities released the image of her peaches tattoo in hopes of identifying her, but there still is not an official match. She was later found to be the mother of Baby Doe." },
+    { id: "valerie-mack", name: "Valerie Mack", aka: "formerly Jane Doe No. 6", role: "victim", status: "Rex Heuermann charged, 2024",
+      summary: "Her partial remains were found in Manorville on November 19, 2000, and more were found near Ocean Parkway in April 2011. She was known as Jane Doe No. 6 for two decades. In December 2024, Rex Heuermann was charged with her murder." },
+    { id: "jessica-taylor", name: "Jessica Taylor", role: "victim", status: "Rex Heuermann charged, 2024",
+      summary: "Partial remains of Jessica were found in Manorville on July 26, 2003, and her skull and forearm were matched near Ocean Parkway in March 2011. In June 2024, Rex Heuermann was charged with her murder." },
+    { id: "maureen-brainard-barnes", name: "Maureen Brainard-Barnes", role: "victim", status: "Rex Heuermann charged",
+      summary: "Maureen was last seen at the Super 8 Midtown in Manhattan on July 9, 2007. Her remains were found along Ocean Parkway on December 13, 2010, one of the Gilgo Four. Rex Heuermann has been charged with her murder." },
+    { id: "melissa-barthelemy", name: "Melissa Barthelemy", role: "victim", status: "Rex Heuermann charged, 2023",
+      summary: "Melissa was last seen by neighbors on July 10, 2009. On December 11, 2010, a cadaver dog led an officer to her remains along Ocean Parkway, the discovery that began the Gilgo Beach searches. Rex Heuermann has been charged with her murder." },
+    { id: "shannan-gilbert", name: "Shannan Gilbert", role: "victim", status: "Ruling debated",
+      summary: "Shannan called 911 at 4:51 a.m. on May 1, 2010, after running from a client's house in Oak Beach. Searches for her led to many of the Gilgo Beach discoveries. Her remains were found in a marsh in December 2011, and the original ruling of “death by misadventure” has been debated ever since." },
+    { id: "megan-waterman", name: "Megan Waterman", role: "victim", status: "Rex Heuermann charged, 2023",
+      summary: "Megan was last seen on hotel camera footage on June 6, 2010. Her remains were found along Ocean Parkway on December 13, 2010, one of the Gilgo Four. Rex Heuermann has been charged with her murder." },
+    { id: "amber-costello", name: "Amber Lynn Costello", role: "victim", status: "Rex Heuermann charged, 2023",
+      summary: "Amber was last seen on September 2, 2010, walking toward a client's car near her home in West Babylon. Her remains were found along Ocean Parkway on December 13, 2010, one of the Gilgo Four. Rex Heuermann has been charged with her murder." },
+    { id: "baby-doe", name: "Baby Doe", role: "victim", status: "Unidentified",
+      summary: "Discovered as part of the group found on April 4, 2011. She was later found to be the daughter of Jane Doe No. 3, aka “Peaches”. There were no signs of trauma." },
+    { id: "john-doe", name: "John Doe", aka: "“Asian Male”", role: "victim", status: "Unidentified",
+      summary: "The only male victim in the group found on April 4, 2011. He died of blunt-force trauma and was wearing women's clothing." },
+    { id: "john-bittrolff", name: "John Bittrolff", role: "suspect", status: "Convicted of two murders, 2017",
+      summary: "A Manorville resident arrested in July 2014, twenty years after the murders of Rita Tangredi and Colleen McNamee, when DNA connected him to both. He was convicted in 2017. The Suffolk County District Attorney has said there is no evidentiary link between his case and Gilgo.",
+      facts: [
+        { label: "Arrested", value: "July 21, 2014" },
+        { label: "Convicted", value: "July 5, 2017", tone: "conviction" },
+        { label: "Residence", value: "Manorville, NY", tone: "residence" },
+        { label: "Evidence", value: "DNA" }
+      ] },
+    { id: "rex-heuermann", name: "Rex Heuermann", role: "suspect", status: "Charged with seven murders",
+      summary: "A Massapequa Park resident arrested on July 13, 2023. As of December 17, 2024, he has been charged with the murders of Sandra Costilla, Jessica Taylor, Amber Costello, Megan Waterman, Melissa Barthelemy, Maureen Brainard-Barnes, and Valerie Mack.",
+      facts: [
+        { label: "Arrested", value: "July 13, 2023" },
+        { label: "Charges", value: "Seven murders", tone: "charge" },
+        { label: "Residence", value: "Massapequa Park, NY", tone: "residence" },
+        { label: "As of", value: "December 17, 2024" }
+      ] }
+  ],
+  markers: [
+    { id: "rita-remains", kind: "remains", coords: [-72.970514, 40.755681], label: "Rita Tangredi found", personId: "rita-tangredi" },
+    { id: "sandra-remains", kind: "remains", coords: [-72.4107357, 40.933967], label: "Sandra Costilla found", personId: "sandra-costilla" },
+    { id: "colleen-lastseen", kind: "lastSeen", coords: [-73.1790966, 40.8021165], label: "Colleen McNamee last seen", personId: "colleen-mcnamee" },
+    { id: "colleen-remains", kind: "remains", coords: [-72.9129887, 40.796087], label: "Colleen McNamee found", personId: "colleen-mcnamee" },
+    { id: "karen-partial", kind: "remains", coords: [-73.009932, 40.682775], label: "Karen Vergata, partial remains", personId: "karen-vergata" },
+    { id: "peaches-partial", kind: "remains", coords: [-73.6473005, 40.6734285], label: "Jane Doe No. 3, partial remains", personId: "peaches" },
+    { id: "valerie-partial", kind: "remains", coords: [-72.823336, 40.862609], label: "Valerie Mack, partial remains", personId: "valerie-mack" },
+    { id: "jessica-partial", kind: "remains", coords: [-72.782624, 40.87809], label: "Jessica Taylor, partial remains", personId: "jessica-taylor" },
+    { id: "maureen-lastseen", kind: "lastSeen", coords: [-73.9813194, 40.757136], label: "Maureen Brainard-Barnes last seen", personId: "maureen-brainard-barnes" },
+    { id: "melissa-lastseen", kind: "lastSeen", coords: [-73.86232, 40.829701], label: "Melissa Barthelemy last seen", personId: "melissa-barthelemy" },
+    { id: "shannan-lastseen", kind: "lastSeen", coords: [-73.2767838, 40.6384703], label: "Shannan Gilbert's 911 call", personId: "shannan-gilbert" },
+    { id: "megan-lastseen", kind: "lastSeen", coords: [-73.2213584, 40.8075961], label: "Megan Waterman last seen", personId: "megan-waterman" },
+    { id: "amber-lastseen", kind: "lastSeen", coords: [-73.3530307, 40.7228315], label: "Amber Costello last seen", personId: "amber-costello" },
+    { id: "melissa-remains", kind: "remains", coords: [-73.376259, 40.624613], label: "Melissa Barthelemy found", personId: "melissa-barthelemy" },
+    { id: "maureen-remains", kind: "remains", coords: [-73.374864, 40.625077], label: "Maureen Brainard-Barnes found", personId: "maureen-brainard-barnes" },
+    { id: "megan-remains", kind: "remains", coords: [-73.373233, 40.62559], label: "Megan Waterman found", personId: "megan-waterman" },
+    { id: "amber-remains", kind: "remains", coords: [-73.377814, 40.624157], label: "Amber Costello found", personId: "amber-costello" },
+    { id: "jessica-remains", kind: "remains", coords: [-73.359936, 40.629753], label: "Jessica Taylor, further remains", personId: "jessica-taylor" },
+    { id: "valerie-remains", kind: "remains", coords: [-73.334313, 40.63716], label: "Valerie Mack, further remains", personId: "valerie-mack" },
+    { id: "baby-doe-remains", kind: "remains", coords: [-73.334077, 40.637266], label: "Baby Doe found", personId: "baby-doe" },
+    { id: "john-doe-remains", kind: "remains", coords: [-73.369828, 40.626528], label: "John Doe found", personId: "john-doe" },
+    { id: "karen-remains", kind: "remains", coords: [-73.449677, 40.606655], label: "Karen Vergata, further remains", personId: "karen-vergata" },
+    { id: "peaches-remains", kind: "remains", coords: [-73.47802, 40.600857], label: "Jane Doe No. 3, further remains", personId: "peaches" },
+    { id: "shannan-remains", kind: "remains", coords: [-73.271089, 40.639732], label: "Shannan Gilbert found", personId: "shannan-gilbert" },
+    { id: "bittrolff-home", kind: "residence", coords: [-72.8080842, 40.8413791], label: "John Bittrolff's home", personId: "john-bittrolff" },
+    { id: "heuermann-home", kind: "residence", coords: [-73.44742, 40.68435], label: "Rex Heuermann's home", personId: "rex-heuermann" }
+  ],
+  lines: [
+    { id: "colleen-trace", kind: "trace", from: [-73.1790966, 40.8021165], to: [-72.9129887, 40.796087], personId: "colleen-mcnamee" },
+    { id: "melissa-trace", kind: "trace", from: [-73.86232, 40.829701], to: [-73.376259, 40.624613], personId: "melissa-barthelemy" },
+    { id: "maureen-trace", kind: "trace", from: [-73.9813194, 40.757136], to: [-73.374864, 40.625077], personId: "maureen-brainard-barnes" },
+    { id: "megan-trace", kind: "trace", from: [-73.2213584, 40.8075961], to: [-73.373233, 40.62559], personId: "megan-waterman" },
+    { id: "amber-trace", kind: "trace", from: [-73.3530307, 40.7228315], to: [-73.377814, 40.624157], personId: "amber-costello" },
+    { id: "jessica-trace", kind: "trace", from: [-72.782624, 40.87809], to: [-73.359936, 40.629753], personId: "jessica-taylor" },
+    { id: "valerie-trace", kind: "trace", from: [-72.823336, 40.862609], to: [-73.334313, 40.63716], personId: "valerie-mack" },
+    { id: "baby-doe-trace", kind: "trace", from: [-73.334077, 40.637266], to: [-73.6473005, 40.6734285], personId: "baby-doe" },
+    { id: "karen-trace", kind: "trace", from: [-73.009932, 40.682775], to: [-73.449677, 40.606655], personId: "karen-vergata" },
+    { id: "peaches-trace", kind: "trace", from: [-73.6473005, 40.6734285], to: [-73.47802, 40.600857], personId: "peaches" },
+    { id: "shannan-trace", kind: "trace", from: [-73.2767838, 40.6384703], to: [-73.271089, 40.639732], personId: "shannan-gilbert" },
+    { id: "bittrolff-rita", kind: "conviction", from: [-72.8080842, 40.8413791], to: [-72.970514, 40.755681], personId: "john-bittrolff" },
+    { id: "bittrolff-colleen", kind: "conviction", from: [-72.8080842, 40.8413791], to: [-73.1790966, 40.8021165], personId: "john-bittrolff" },
+    { id: "heuermann-melissa", kind: "charge", from: [-73.44742, 40.68435], to: [-73.376259, 40.624613], personId: "rex-heuermann" },
+    { id: "heuermann-megan", kind: "charge", from: [-73.44742, 40.68435], to: [-73.373233, 40.62559], personId: "rex-heuermann" },
+    { id: "heuermann-amber", kind: "charge", from: [-73.44742, 40.68435], to: [-73.377814, 40.624157], personId: "rex-heuermann" },
+    { id: "heuermann-maureen", kind: "charge", from: [-73.44742, 40.68435], to: [-73.374864, 40.625077], personId: "rex-heuermann" },
+    { id: "heuermann-jessica-gilgo", kind: "charge", from: [-73.44742, 40.68435], to: [-73.359936, 40.629753], personId: "rex-heuermann" },
+    { id: "heuermann-jessica-manorville", kind: "charge", from: [-73.44742, 40.68435], to: [-72.782624, 40.87809], personId: "rex-heuermann" },
+    { id: "heuermann-sandra", kind: "charge", from: [-73.44742, 40.68435], to: [-72.4107357, 40.933967], personId: "rex-heuermann" },
+    { id: "heuermann-valerie", kind: "charge", from: [-73.44742, 40.68435], to: [-72.823336, 40.862609], personId: "rex-heuermann" }
+  ],
+  events: [
+    { id: "rita-lastseen", dateLabel: "November 1, 1993", tone: "lastSeen", title: "Rita Tangredi is seen hitchhiking in East Patchogue",
+      body: "On that evening, a woman had been seen hitchhiking in East Patchogue, NY. Her name was Rita Tangredi." },
+    { id: "rita-found", dateLabel: "November 2, 1993", tone: "remains", title: "Rita Tangredi's remains are found in a wooded area",
+      body: "The details are an important part of identifying her killer: she had been beaten, strangled, her body was found in a distinct pose, and wood chips were used to cover her." },
+    { id: "sandra-found", dateLabel: "November 20, 1993", tone: "remains", title: "Sandra Costilla's remains are found",
+      body: "She was found in a wooded area by a group of hunters." },
+    { id: "colleen-lastseen", dateLabel: "January 5, 1994", tone: "lastSeen", title: "Colleen McNamee is last seen",
+      body: "She was getting into a small blue car at the Blue Dawn Diner." },
+    { id: "colleen-found", dateLabel: "January 30, 1994", tone: "remains", title: "Colleen's remains are found",
+      body: "Similarly to Rita Tangredi, she was found in the woods, beaten, strangled, and left in the same pose." },
+    { id: "karen-partial", dateLabel: "April 20, 1996", tone: "remains", title: "Partial remains of Karen Vergata are found",
+      body: "Along Blue Point Beach, wrapped in plastic. She was known as Jane Doe No. 7 until she was identified." },
+    { id: "peaches-partial", dateLabel: "June 28, 1997", tone: "remains", title: "Partial remains of Jane Doe No. 3, aka “Peaches”, are found",
+      body: "Her torso was discovered at Hempstead Lake State Park." },
+    { id: "valerie-partial", dateLabel: "November 19, 2000", tone: "remains", title: "Partial remains of Valerie Mack are found",
+      body: "Her torso was found in Manorville, wrapped in garbage bags." },
+    { id: "jessica-partial", dateLabel: "July 26, 2003", tone: "remains", title: "Partial remains of Jessica Taylor are found",
+      body: "She was on a plastic sheet in Manorville, and the killer had attempted to obscure a tattoo." },
+    { id: "maureen-lastseen", dateLabel: "July 9, 2007", tone: "lastSeen", title: "Maureen Brainard-Barnes is last seen by a friend",
+      body: "Her friend left her at the Super 8 Midtown in Manhattan." },
+    { id: "melissa-lastseen", dateLabel: "July 10, 2009", tone: "lastSeen", title: "Melissa Barthelemy is last seen by neighbors",
+      body: "The last known sighting of Melissa was her on her porch, talking on her phone." },
+    { id: "shannan-911", dateLabel: "May 1, 2010", tone: "lastSeen", title: "Shannan Gilbert calls 911 at 4:51 a.m.",
+      body: "She ran from a client's house in Oak Beach, knocking on doors and calling 911. Searches for her led to many of the following discoveries." },
+    { id: "megan-lastseen", dateLabel: "June 6, 2010", tone: "lastSeen", title: "Megan Waterman is last seen on hotel camera footage",
+      body: "She was last seen walking from her motel toward a gas station." },
+    { id: "amber-lastseen", dateLabel: "September 2, 2010", tone: "lastSeen", title: "Amber Costello is last seen",
+      body: "A friend walked her toward the car of a client, down the street from their home in West Babylon." },
+    { id: "melissa-found", dateLabel: "December 11, 2010", tone: "remains", title: "Police find the remains of Melissa Barthelemy",
+      body: "During a search near Gilgo Beach, a cadaver dog reacted and an officer found her remains, wrapped in burlap." },
+    { id: "gilgo-four", dateLabel: "December 13, 2010", tone: "remains", title: "Police find three more sets of remains",
+      body: "Later identified as Maureen Brainard-Barnes, Megan Waterman, and Amber Costello. Like Melissa, each was in a burlap sack, spaced apart evenly. The group became known as the Gilgo Four." },
+    { id: "jessica-found", dateLabel: "March 29, 2011", tone: "remains", title: "Police find Jessica Taylor's remains",
+      body: "Her skull and forearm, found along Ocean Parkway, were matched with her prior remains in Manorville." },
+    { id: "april-4-group", dateLabel: "April 4, 2011", tone: "remains", title: "Police find three more sets of remains",
+      body: "Jane Doe No. 6 (identified in 2020 as Valerie Mack, connecting this site to Manorville), Baby Doe (later found to be the daughter of “Peaches”), and John Doe, the only male victim in the group." },
+    { id: "karen-peaches-found", dateLabel: "April 11, 2011", tone: "remains", title: "Police find two more sets of remains",
+      body: "Later matched to Karen Vergata and Jane Doe No. 3, aka “Peaches”, connecting them to the partial discoveries from 1996 and 1997." },
+    { id: "shannan-found", dateLabel: "December 13, 2011", tone: "remains", title: "Police find the remains of Shannan Gilbert",
+      body: "She was found in a marsh not far from where she had called 911. The findings of her autopsy have been debated, with the original ruling of “death by misadventure”." },
+    { id: "bittrolff-arrest", dateLabel: "July 21, 2014", tone: "residence", title: "Police arrest John Bittrolff for two of the murders",
+      body: "He lived in Manorville, and DNA connected him to Rita Tangredi and Colleen McNamee. Twenty years passed between the last murder he is convicted of and his arrest." },
+    { id: "bittrolff-conviction", dateLabel: "July 5, 2017", tone: "conviction", title: "John Bittrolff is convicted of two murders",
+      body: "There was physical evidence linking him to Rita Tangredi and Colleen McNamee. The Suffolk County District Attorney has said there is no evidentiary or investigative link between his case and Gilgo." },
+    { id: "heuermann-arrest", dateLabel: "July 13, 2023", tone: "charge", title: "Rex Heuermann is arrested",
+      body: "He was arrested in relation to the Gilgo Four, initially facing charges for three of the murders. The bail documentation has extensive information about the evidence against him." },
+    { id: "heuermann-more-charges", dateLabel: "June 6, 2024", tone: "charge", title: "Two more charges: Jessica Taylor and Sandra Costilla",
+      body: "The charges reach beyond Ocean Parkway, to the Manorville site from 2003 and to Sandra Costilla's case from 1993." },
+    { id: "heuermann-seven", dateLabel: "December 17, 2024", tone: "charge", title: "A seventh charge: Valerie Mack",
+      body: "Rex Heuermann now stands charged with the murders of Sandra Costilla, Jessica Taylor, Amber Costello, Megan Waterman, Melissa Barthelemy, Maureen Brainard-Barnes, and Valerie Mack." }
+  ],
+  sources: [
+    {
+      label: "Documents",
+      items: [
+        { title: "People v. Rex A. Heuermann, bail application", href: "https://www.dandenney.com/docs/cases/long-island/people-v-heuermann-bail-application-2023-07-14.pdf",
+          outlet: "Suffolk County Court", note: "Extensive detail on the evidence, including the list of searches and viewed articles where the original version of this case file appears." },
+        { title: "Gilgo case filings archive", href: "https://www.suffolkcountyda.org/category/gilgo/",
+          outlet: "Suffolk County District Attorney", note: "The superseding indictments and bail applications from the later charges." }
+      ]
+    },
+    {
+      label: "Coverage",
+      items: [
+        { title: "Suspect arrested in Gilgo Beach murders", href: "https://www.cnn.com/2023/07/14/us/gilgo-beach-murders-suspect-arrest/index.html", outlet: "CNN" },
+        { title: "Rex Heuermann charged in killing of seventh woman", href: "https://www.cnn.com/2024/12/17/us/gilgo-beach-killings-rex-heuermann-charges/index.html", outlet: "CNN" },
+        { title: "“There is no evidentiary or investigative link between this case and Gilgo”", href: "https://pix11.com/2017/09/12/convicted-killer-may-be-tied-to-gilgo-beach-murders-prosecutor", outlet: "PIX11",
+          note: "The Suffolk County District Attorney on John Bittrolff." }
+      ]
+    },
+    {
+      label: "Watch and listen",
+      items: [
+        { title: "The Killing Season", href: "https://www.aetv.com/shows/the-killing-season", outlet: "A&E",
+          note: "Where you'll meet family and friends of many of the people on this board." },
+        { title: "Voices from Gilgo", href: "https://www.voicesfromgilgo.com" },
+        { title: "The Long Island Serial Killer", href: "https://truecrimegarage.com/podcast/blog/long-island-serial-killer-04", outlet: "True Crime Garage" }
+      ]
+    }
+  ],
+  notes: {
+    unresolved: {
+      title: "Not every story is closed",
+      body: "Karen Vergata's murder is unsolved. Jane Doe No. 3, Baby Doe, and John Doe are still unidentified, and Shannan Gilbert's ruling is still debated. The arrests answered some of this map, not all of it.",
+      href: "https://www.voicesfromgilgo.com", linkLabel: "Voices from Gilgo"
+    },
+    daquote: {
+      title: "Two patterns, not one",
+      body: "“There is no evidentiary or investigative link between this case and Gilgo.” The Suffolk County District Attorney on John Bittrolff, whose convictions sit on the same map as the Gilgo charges but remain a separate answer."
+    },
+    affidavit: {
+      title: "About this file",
+      body: "The mapping post this data grew from appears in the list of searches and viewed articles in Rex Heuermann's bail application. The coordinates here are unchanged from that original research."
+    }
+  }
+};
+
+/* ============================================================
+   Small utilities
+   ============================================================ */
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const pick = (rng, arr) => arr[Math.floor(rng() * arr.length)];
+const esc = (s) =>
+  String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+const toMin = (clock) => {
+  const [h, m] = clock.split(":").map(Number);
+  return h * 60 + m;
+};
+const fmtMin = (m) =>
+  m < 60 ? m + " min" : (Math.floor(m / 60) + " h " + (m % 60 ? (m % 60) + " min" : "")).trim();
+
+/* Straight-line distance, computed from the record, not authored */
+function milesBetween(a, b) {
+  const R = 6371, rad = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * rad, dLng = (b[0] - a[0]) * rad;
+  const s = Math.sin(dLat / 2) ** 2 +
+    Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(s)) * 0.621371;
+}
+
+function computeGaps(data) {
+  const timed = data.events.filter((e) => e.clock);
+  const segs = [];
+  for (let i = 1; i < timed.length; i++) {
+    segs.push({
+      from: timed[i - 1], to: timed[i],
+      minutes: toMin(timed[i].clock) - toMin(timed[i - 1].clock)
+    });
+  }
+  return { segs, total: segs.reduce((n, s) => n + s.minutes, 0), timed };
+}
+
+/* ============================================================
+   Component constructors: spec objects, not DOM
+   ============================================================ */
+const headerComp = (kicker, title, deck) => ({ type: "header", kicker, title, deck });
+const ROLE_LABEL = { victim: "Victim", suspect: "Suspect", missing: "Missing person", personOfInterest: "Person of interest" };
+const personComp = (p) => ({
+  type: "person", role: ROLE_LABEL[p.role] || p.role,
+  name: p.name, status: p.status, summary: p.summary
+});
+const rosterComp = (title, people) => ({
+  type: "roster", title,
+  people: people.map((p) => ({ name: p.name, aka: p.aka, role: p.role, status: p.status }))
+});
+const factsComp = (title, items) => ({ type: "facts", title, items });
+const timelineComp = (title, events, opts = {}) => ({
+  type: "timeline",
+  title,
+  entries: events.map((e, i) => {
+    const entry = { date: e.dateLabel, time: e.time, tone: e.tone, title: e.title };
+    if (opts.bodies) entry.body = e.body;
+    if (opts.deltas && i > 0 && e.clock && events[i - 1].clock)
+      entry.delta = "+" + fmtMin(toMin(e.clock) - toMin(events[i - 1].clock));
+    return entry;
+  })
+});
+const gapComp = (gaps) => ({
+  type: "gap",
+  title: "The morning, measured",
+  start: gaps.timed[0].time,
+  end: gaps.timed[gaps.timed.length - 1].time,
+  totalMinutes: gaps.total,
+  segments: gaps.segs.map((s, i) => ({
+    kind: i === gaps.segs.length - 1 ? "silence" : "contact",
+    minutes: s.minutes,
+    from: s.from.time,
+    to: s.to.time,
+    label: i === gaps.segs.length - 1 ? "no answer, no witness" : "between Amy's two calls"
+  })),
+  line:
+    gaps.total + " minutes between the call that woke her and the welfare check. " +
+    fmtMin(gaps.segs[gaps.segs.length - 1].minutes) + " of them with no answer. " +
+    "That interval is the entire known record of the morning."
+});
+const mapComp = (title, markerIds, lineIds, opts = {}) => {
+  const c = { type: "map", title, markers: markerIds, lines: lineIds };
+  if (opts.camera) c.camera = opts.camera;
+  if (opts.computed) c.computed = opts.computed;
+  return c;
+};
+const noteComp = (data, variant) =>
+  typeof variant === "string" ? { type: "note", ...data.notes[variant] } : { type: "note", ...variant };
+const sourcesComp = (groups) => ({ type: "sources", groups });
+
+/* ============================================================
+   Per-case intents. This is the part an LLM would replace:
+   given a question and the loaded corpus, compose a spec.
+   ============================================================ */
+function jodiIntents() {
+  return [
+    {
+      id: "morning",
+      words: ["morning", "walk", "happen", "june 27", "that day", "call", "story", "through", "night", "chronolog", "timeline"],
+      decks: [
+        "Three hours and five minutes, reconstructed from two phone calls and a welfare check. The deltas are computed from the record.",
+        "Everything known about June 27, 1995 fits in three timestamps. Here they are, with the silence measured between them."
+      ],
+      compose(rng, data) {
+        const gaps = computeGaps(data);
+        const morning = data.events.filter((e) => e.clock);
+        const tl = timelineComp("The last morning", morning, { deltas: true, bodies: true });
+        const middle = rng() < 0.5 ? [tl, gapComp(gaps)] : [gapComp(gaps), tl];
+        return [
+          headerComp("Chronology · June 27, 1995", "The last morning", pick(rng, this.decks)),
+          ...middle,
+          noteComp(data, pick(rng, ["unusual", "findjodi"]))
+        ];
+      }
+    },
+    {
+      id: "where",
+      words: ["where did", "where was", "map", "place", "location", "apartment", "address", "show me where"],
+      decks: [
+        "One address holds nearly the entire physical record. The map has a single amber marker because the file has a single known place.",
+        "The geography of this case is one parking lot in Mason City. That is what makes it so hard, and so open."
+      ],
+      compose(rng, data) {
+        return [
+          headerComp("Geography", "Where it happened", pick(rng, this.decks)),
+          mapComp("The last known location", ["jodi-apartment"], [], {
+            camera: { center: data.markers[0].coords, zoom: 14.2 }
+          }),
+          noteComp(data, pick(rng, ["unusual", "findjodi"]))
+        ];
+      }
+    },
+    {
+      id: "gap",
+      words: ["gap", "quiet", "go quiet", "window", "silence", "between", "unobserved", "missing time", "unknown", "when was"],
+      decks: [
+        "The case lives inside 185 minutes. Two intervals, one of them unanswered.",
+        "Measured against the clock, the record is mostly silence. This is where it goes quiet."
+      ],
+      compose(rng, data) {
+        const gaps = computeGaps(data);
+        return [
+          headerComp("Interval analysis", "The unobserved window", pick(rng, this.decks)),
+          gapComp(gaps),
+          timelineComp("The three timestamps", data.events.filter((e) => e.clock), { deltas: true }),
+          noteComp(data, pick(rng, ["unusual", "onlyq"]))
+        ];
+      }
+    },
+    {
+      id: "facts",
+      words: ["know", "fact", "who is jodi", "who was", "describe", "record", "detail", "stat", "about jodi"],
+      decks: [
+        "The verified record: who Jodi is, what is documented, and where the file stands. No inference.",
+        "What the file can state without qualification. Everything else in this case is a question."
+      ],
+      compose(rng, data) {
+        const p = data.people[0];
+        const full = rng() < 0.5;
+        return [
+          headerComp("The record", "What the file holds", pick(rng, this.decks)),
+          personComp(p),
+          factsComp(full ? "Vital statistics, complete" : "Vital statistics", full ? p.facts : p.facts.slice(0, 5)),
+          noteComp(data, pick(rng, ["onlyq", "findjodi"]))
+        ];
+      }
+    },
+    {
+      id: "sources",
+      words: ["source", "alive", "keep", "tip", "find", "help", "link", "active", "cite", "read", "watch", "listen"],
+      decks: [
+        "The people who never put the file down, and where a tip should go.",
+        "Three decades on, this case is open because people keep it open."
+      ],
+      compose(rng, data) {
+        return [
+          headerComp("Citations", "Keeping the case alive", pick(rng, this.decks)),
+          noteComp(data, "findjodi"),
+          sourcesComp(rng() < 0.5 ? data.sources : data.sources.slice(0, 2))
+        ];
+      }
+    },
+    {
+      id: "overview",
+      words: [],
+      decks: [
+        "A general view of the file: the person, the record, the morning, and where to go deeper.",
+        "Composed from the whole file. Ask something narrower and the interface narrows with it."
+      ],
+      compose(rng, data) {
+        return [
+          headerComp("Case file", data.title, pick(rng, this.decks)),
+          personComp(data.people[0]),
+          factsComp("Vital statistics", data.people[0].facts.slice(0, 6)),
+          timelineComp("The record", data.events),
+          sourcesComp(data.sources.slice(0, 1)),
+          noteComp(data, pick(rng, ["findjodi", "onlyq"]))
+        ];
+      }
+    }
+  ];
+}
+
+function liskIntents() {
+  const personName = (data, id) => data.people.find((p) => p.id === id)?.name || id;
+  return [
+    {
+      id: "remains",
+      words: ["where were", "remains", "found", "sites", "locations", "bodies", "discover", "map of", "show me"],
+      decks: [
+        "Every recovery site in the file, from Hempstead Lake to North Sea. The dense cluster along Ocean Parkway is why the case carries Gilgo's name.",
+        "The map is most of what investigators had for years. Red is where someone was found."
+      ],
+      compose(rng, data) {
+        const remains = data.markers.filter((m) => m.kind === "remains");
+        const people = new Set(remains.map((m) => m.personId));
+        return [
+          headerComp("Geography", "The recovery sites", pick(rng, this.decks)),
+          mapComp("Where remains were found", remains.map((m) => m.id), []),
+          noteComp(data, {
+            title: "What the map holds",
+            body: remains.length + " recovery sites for " + people.size + " people, spanning " +
+              Math.round(milesBetween([-73.6473005, 40.6734285], [-72.4107357, 40.933967])) +
+              " miles of Long Island. Several people appear twice: partial remains inland, further remains along Ocean Parkway, years apart."
+          }),
+          noteComp(data, pick(rng, ["unresolved", "affidavit"]))
+        ];
+      }
+    },
+    {
+      id: "traces",
+      words: ["how far", "far from", "distance", "last seen", "between", "trace", "moved", "traveled", "miles"],
+      decks: [
+        "Amber lines end where red ones begin. Each distance below is computed straight-line from the file's coordinates.",
+        "The gap between a last sighting and a recovery site is the space the case lives in. Measured, person by person."
+      ],
+      compose(rng, data) {
+        const traces = data.lines.filter((l) => l.kind === "trace");
+        const markerIds = data.markers
+          .filter((m) => m.kind !== "residence")
+          .map((m) => m.id);
+        const rows = traces
+          .map((l) => ({ name: personName(data, l.personId), miles: Math.round(milesBetween(l.from, l.to) * 10) / 10 }))
+          .sort((a, b) => b.miles - a.miles);
+        return [
+          headerComp("Interval analysis", "Last seen, and found", pick(rng, this.decks)),
+          mapComp("Traces: last seen → found", markerIds, traces.map((l) => l.id), {
+            computed: { label: "straight-line, from the file's coordinates", rows }
+          }),
+          noteComp(data, "unresolved")
+        ];
+      }
+    },
+    {
+      id: "suspects",
+      words: ["suspect", "charged", "charge", "arrest", "who did", "heuermann", "bittrolff", "convicted", "conviction", "killer", "responsible"],
+      decks: [
+        "Two men, two patterns, one map. Green lines are convictions; purple lines are charges awaiting trial.",
+        "The answers came twenty and thirty years late, and they came in two separate shapes."
+      ],
+      compose(rng, data) {
+        const lines = data.lines.filter((l) => l.kind === "charge" || l.kind === "conviction");
+        const endpoints = new Set();
+        lines.forEach((l) => { endpoints.add(l.from.join(",")); endpoints.add(l.to.join(",")); });
+        const markerIds = data.markers.filter((m) => endpoints.has(m.coords.join(","))).map((m) => m.id);
+        const bittrolff = data.people.find((p) => p.id === "john-bittrolff");
+        const heuermann = data.people.find((p) => p.id === "rex-heuermann");
+        const posters = rng() < 0.5 ? [personComp(heuermann), personComp(bittrolff)] : [personComp(bittrolff), personComp(heuermann)];
+        return [
+          headerComp("The accused", "Charges and convictions", pick(rng, this.decks)),
+          ...posters,
+          mapComp("Residence → victim, by case", markerIds, lines.map((l) => l.id)),
+          noteComp(data, "daquote")
+        ];
+      }
+    },
+    {
+      id: "victims",
+      words: ["victims", "who were", "who are", "people", "names", "roster", "women"],
+      decks: [
+        "Names first. Each person here is a story, not a data point, and some of the stories still have no ending.",
+        "Fourteen people, three of them still without their names. This is the index the whole file serves."
+      ],
+      compose(rng, data) {
+        const victims = data.people.filter((p) => p.role === "victim");
+        return [
+          headerComp("The people", "The victims", pick(rng, this.decks)),
+          rosterComp(victims.length + " victims", victims),
+          noteComp(data, "unresolved")
+        ];
+      }
+    },
+    {
+      id: "story",
+      words: ["walk", "through", "story", "chronolog", "history", "happened", "beginning", "timeline"],
+      decks: [
+        "Thirty-one years, compressed to the entries the record can date. The dots carry the board's tones: amber for last seen, red for found.",
+        "From a hitchhiker in East Patchogue to a seventh charge in 2024. The whole arc, dated."
+      ],
+      compose(rng, data) {
+        const full = rng() < 0.45;
+        const events = full ? data.events : data.events.filter((e, i) => i >= data.events.length - 11);
+        return [
+          headerComp("Chronology · 1993–2024", full ? "The whole record" : "Ocean Parkway to the arrests", pick(rng, this.decks)),
+          timelineComp(full ? "Thirty-one years" : "2010 onward", events, { bodies: !full }),
+          mapComp("Every place the record names", data.markers.map((m) => m.id), []),
+          noteComp(data, pick(rng, ["affidavit", "unresolved"]))
+        ];
+      }
+    },
+    {
+      id: "sources",
+      words: ["source", "read", "watch", "listen", "document", "tip", "help", "cite", "filing", "affidavit"],
+      decks: [
+        "The filings, the coverage, and the people telling the victims' stories in their own voices.",
+        "Where this file comes from, and where to go deeper."
+      ],
+      compose(rng, data) {
+        return [
+          headerComp("Citations", "The record behind the record", pick(rng, this.decks)),
+          noteComp(data, "affidavit"),
+          sourcesComp(data.sources)
+        ];
+      }
+    },
+    {
+      id: "overview",
+      words: [],
+      decks: [
+        "A general view of the file: the people, the map, the arc, and where to go deeper.",
+        "Composed from the whole corpus. Ask something narrower and the interface narrows with it."
+      ],
+      compose(rng, data) {
+        return [
+          headerComp("Case file", data.title, pick(rng, this.decks)),
+          rosterComp("The people", data.people.filter((p) => p.role === "victim").slice(0, 6).concat(data.people.filter((p) => p.role === "suspect"))),
+          mapComp("The board", data.markers.map((m) => m.id), []),
+          timelineComp("The record, condensed", data.events.filter((e, i) => i % 3 === 0)),
+          noteComp(data, pick(rng, ["unresolved", "affidavit"]))
+        ];
+      }
+    }
+  ];
+}
+
+CASES["jodi-huisentruit"].intents = jodiIntents();
+CASES["long-island"].intents = liskIntents();
+
+function plan(data, prompt, seed) {
+  const rng = mulberry32(seed);
+  const q = prompt.toLowerCase();
+  let best = data.intents[data.intents.length - 1]; // overview fallback
+  let bestScore = 0;
+  for (const intent of data.intents) {
+    // longer phrase matches are more specific, so they outweigh short ones
+    const score = intent.words.reduce((n, w) => n + (q.includes(w) ? w.length : 0), 0);
+    if (score > bestScore) { best = intent; bestScore = score; }
+  }
+  return {
+    spec: "case-ui/v1",
+    corpus: data.id,
+    prompt,
+    seed,
+    intent: best.id,
+    components: best.compose(rng, data)
+  };
+}
+
+/* Retrieval summary: what the spec pulled out of the corpus */
+function retrievalCounts(spec) {
+  let markers = 0, people = 0, events = 0;
+  for (const c of spec.components) {
+    if (c.type === "map") markers += c.markers.length;
+    if (c.type === "person") people += 1;
+    if (c.type === "roster") people += c.people.length;
+    if (c.type === "timeline") events += c.entries.length;
+  }
+  const parts = [];
+  if (markers) parts.push(markers + " markers");
+  if (events) parts.push(events + " events");
+  if (people) parts.push(people + " people");
+  return parts.join(" · ");
+}
+
+/* ============================================================
+   Renderers: spec object in, HTML out (map hydrates after mount)
+   ============================================================ */
+const RENDER = {
+  header: (c) => `
+    <p class="k">${esc(c.kicker)}</p>
+    <h2>${esc(c.title)}</h2>
+    <p class="deck">${esc(c.deck)}</p>`,
+
+  person: (c) => `
+    <div class="person">
+      <p class="k">${esc(c.role)}</p>
+      <h3 class="name">${esc(c.name)}</h3>
+      <p class="status">${esc(c.status)}</p>
+      <p class="sum">${esc(c.summary)}</p>
+    </div>`,
+
+  roster: (c) => `
+    <h3>${esc(c.title)}</h3>
+    <ul class="roster">
+      ${c.people.map((p) => `
+        <li data-role="${esc(p.role)}">
+          <span class="dot"></span>
+          <span class="r-name">${esc(p.name)}${p.aka ? ` <span>· ${esc(p.aka)}</span>` : ""}</span>
+          <span class="r-status">${esc(p.status)}</span>
+        </li>`).join("")}
+    </ul>`,
+
+  facts: (c) => `
+    <h3>${esc(c.title)}</h3>
+    <dl class="facts">
+      ${c.items.map((f) => `
+        <div${f.tone ? ` data-tone="${esc(f.tone)}"` : ""}>
+          <dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd>
+        </div>`).join("")}
+    </dl>`,
+
+  timeline: (c) => `
+    <h3>${esc(c.title)}</h3>
+    <ol class="tl">
+      ${c.entries.map((e) => `
+        <li data-tone="${esc(e.tone || "plain")}">
+          <div class="tl-date">
+            <time>${esc(e.date)}</time>${e.time ? `<span> · ${esc(e.time)}</span>` : ""}
+            ${e.delta ? `<span class="delta">${esc(e.delta)} later</span>` : ""}
+          </div>
+          <div class="tl-body">
+            <h4>${esc(e.title)}</h4>
+            ${e.body ? `<p>${esc(e.body)}</p>` : ""}
+          </div>
+        </li>`).join("")}
+    </ol>`,
+
+  gap: (c) => {
+    const times = [c.start, ...c.segments.map((s) => s.to)];
+    const cum = [0];
+    c.segments.forEach((s) => cum.push(cum[cum.length - 1] + s.minutes));
+    return `
+    <h3>${esc(c.title)}</h3>
+    <div class="gap-times" aria-hidden="true">
+      ${times.map((t, i) => {
+        const x = (cum[i] / c.totalMinutes) * 100;
+        const style = i === 0 ? "left:0" : i === times.length - 1 ? "right:0" : `left:${x.toFixed(1)}%;transform:translateX(-50%)`;
+        return `<span style="${style}">${esc(t)}</span>`;
+      }).join("")}
+    </div>
+    <div class="gap-band">
+      ${c.segments.map((s) => `
+        <div class="seg ${esc(s.kind)}" style="width:${((s.minutes / c.totalMinutes) * 100).toFixed(1)}%"></div>`).join("")}
+    </div>
+    <ul class="gap-legend">
+      ${c.segments.map((s) => `
+        <li><span class="dot ${esc(s.kind)}"></span>
+          <span class="val">${esc(s.from)} → ${esc(s.to)} · ${esc(fmtMin(s.minutes))}</span>
+          <span>${esc(s.label)}</span></li>`).join("")}
+      <li><span class="dot"></span>
+        <span class="val">total · ${esc(fmtMin(c.totalMinutes))}</span>
+        <span>the entire known record of the morning</span></li>
+    </ul>
+    <p class="gap-line">${esc(c.line)}</p>`;
+  },
+
+  map: (c) => `
+    <h3>${esc(c.title)}</h3>
+    <div class="gen-map" data-map></div>
+    <ul class="map-legend" data-map-legend hidden></ul>
+    ${c.computed ? `
+    <div class="map-computed">
+      <p class="k">Computed · ${esc(c.computed.label)}</p>
+      <ul>
+        ${c.computed.rows.map((r) => `
+          <li><span>${esc(r.name)}</span><span class="val">${esc(r.miles)} mi</span></li>`).join("")}
+      </ul>
+    </div>` : ""}`,
+
+  note: (c) => `
+    <div class="note-box">
+      <h3>${esc(c.title)}</h3>
+      <p>${esc(c.body)}</p>
+      ${c.href ? `<p><a href="${esc(c.href)}">${esc(c.linkLabel)}</a></p>` : ""}
+    </div>`,
+
+  sources: (c) => `
+    <h3>Sources</h3>
+    <div class="sources">
+      ${c.groups.map((g) => `
+        <div class="grp">
+          <p class="k">${esc(g.label)}</p>
+          <ul>
+            ${g.items.map((s) => `
+              <li>
+                <a href="${esc(s.href)}">${esc(s.title)}</a>
+                ${s.outlet ? `<span class="outlet">${esc(s.outlet)}</span>` : ""}
+                ${s.note ? `<p>${esc(s.note)}</p>` : ""}
+              </li>`).join("")}
+          </ul>
+        </div>`).join("")}
+    </div>`
+};
+
+/* ============================================================
+   Map hydration: Tier 1, strictly by reference. The spec names
+   marker and line ids; the coordinates come from the corpus.
+   ============================================================ */
+const LINE_COLORS = { trace: "#e05252", charge: "#b487e0", conviction: "#58b98a", lead: "#62b6cb" };
+const KIND_LABEL = { lastSeen: "last seen", remains: "remains found", residence: "residence", sighting: "sighting", poi: "point of interest" };
+const LINE_LABEL = { trace: "last seen → found", charge: "charge", conviction: "conviction", lead: "lead" };
+const CARTO_STYLE = {
+  version: 8,
+  sources: {
+    carto: {
+      type: "raster",
+      tiles: ["a", "b", "c"].map((s) => `https://${s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png`),
+      tileSize: 256,
+      attribution: "© OpenStreetMap contributors © CARTO"
+    }
+  },
+  layers: [{ id: "carto", type: "raster", source: "carto" }]
+};
+let activeMaps = [];
+
+function hydrateMap(section, c, data, reduced) {
+  const el = section.querySelector("[data-map]");
+  const legendEl = section.querySelector("[data-map-legend]");
+  const markers = c.markers.map((id) => data.markers.find((m) => m.id === id)).filter(Boolean);
+  const lines = (c.lines || []).map((id) => data.lines.find((l) => l.id === id)).filter(Boolean);
+
+  // Legend with counts, computed from what the spec referenced
+  const kindCounts = {};
+  markers.forEach((m) => { kindCounts[m.kind] = (kindCounts[m.kind] || 0) + 1; });
+  const lineKinds = [...new Set(lines.map((l) => l.kind))];
+  legendEl.innerHTML =
+    Object.entries(kindCounts).map(([k, n]) =>
+      `<li><span class="dot" data-kind="${esc(k)}"></span>${n} ${esc(KIND_LABEL[k] || k)}</li>`).join("") +
+    lineKinds.map((k) =>
+      `<li><span class="line-swatch" data-kind="${esc(k)}"></span>${esc(LINE_LABEL[k] || k)}</li>`).join("");
+  legendEl.hidden = false;
+
+  const fallback = () => {
+    el.innerHTML = `<div class="map-fallback">map engine unavailable here · the spec referenced:<br />` +
+      markers.map((m) => `· ${esc(m.label)}`).join("<br />") + `</div>`;
+  };
+  if (!window.maplibregl) { fallback(); return; }
+
+  let map;
+  try {
+    map = new maplibregl.Map({
+      container: el,
+      style: CARTO_STYLE,
+      center: c.camera ? c.camera.center : data.defaultCamera.center,
+      zoom: c.camera ? c.camera.zoom : data.defaultCamera.zoom,
+      attributionControl: { compact: true },
+      cooperativeGestures: true
+    });
+  } catch (e) { fallback(); return; }
+  activeMaps.push(map);
+
+  map.on("load", () => {
+    lines.forEach((l) => {
+      map.addSource(l.id, {
+        type: "geojson",
+        data: { type: "Feature", geometry: { type: "LineString", coordinates: [l.from, l.to] } }
+      });
+      map.addLayer({
+        id: l.id, type: "line", source: l.id,
+        paint: { "line-color": LINE_COLORS[l.kind] || "#9aa3b2", "line-width": 1.5, "line-opacity": 0.75 }
+      });
+    });
+
+    markers.forEach((m, i) => {
+      const dot = document.createElement("div");
+      dot.className = "map-marker";
+      dot.dataset.kind = m.kind;
+      dot.setAttribute("role", "img");
+      dot.setAttribute("aria-label", m.label);
+      const add = () => new maplibregl.Marker({ element: dot })
+        .setLngLat(m.coords)
+        .setPopup(new maplibregl.Popup({ offset: 10 }).setText(m.label))
+        .addTo(map);
+      reduced ? add() : setTimeout(add, 200 + i * 55);
+    });
+
+    if (!c.camera && markers.length + lines.length > 0) {
+      const coords = [
+        ...markers.map((m) => m.coords),
+        ...lines.flatMap((l) => [l.from, l.to])
+      ];
+      const bounds = coords.reduce(
+        (b, xy) => b.extend(xy),
+        new maplibregl.LngLatBounds(coords[0], coords[0])
+      );
+      map.fitBounds(bounds, {
+        padding: 46,
+        maxZoom: data.boundsMaxZoom || 11.2,
+        duration: reduced ? 0 : 1200
+      });
+    }
+  });
+}
+
+/* ============================================================
+   The wire: serialize with known char ranges per component,
+   stream, and mount components as they close.
+   ============================================================ */
+const indentStr = (str, n) => str.split("\n").map((l) => " ".repeat(n) + l).join("\n");
+
+function serialize(spec) {
+  const head =
+    "{\n" +
+    `  "spec": ${JSON.stringify(spec.spec)},\n` +
+    `  "corpus": ${JSON.stringify(spec.corpus)},\n` +
+    `  "prompt": ${JSON.stringify(spec.prompt)},\n` +
+    `  "seed": ${spec.seed},\n` +
+    `  "intent": ${JSON.stringify(spec.intent)},\n` +
+    `  "components": [\n`;
+  const parts = spec.components.map((c) => indentStr(JSON.stringify(c, null, 2), 4));
+  const tail = "\n  ]\n}";
+  let pos = head.length;
+  const ranges = parts.map((p, i) => {
+    const start = pos;
+    pos += p.length + (i < parts.length - 1 ? 2 : 0); // ",\n"
+    return { start, end: start + p.length };
+  });
+  return { text: head + parts.map((p, i) => p + (i < spec.components.length - 1 ? ",\n" : "")).join("") + tail, ranges };
+}
+
+const $ = (id) => document.getElementById(id);
+const wireBody = $("wire-body");
+const wireStatus = $("wire-status");
+const canvas = $("canvas");
+const echo = $("echo");
+const regenBtn = $("regen");
+const askInput = $("ask-input");
+const askSubmit = document.querySelector("#ask-form button[type=submit]");
+const chipsEl = $("chips");
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+let job = null;
+let lastPrompt = null;
+let activeCase = null;
+
+function setStatus(text, live) {
+  wireStatus.textContent = text;
+  wireStatus.classList.toggle("live", !!live);
+}
+
+function clearCanvas() {
+  activeMaps.forEach((m) => { try { m.remove(); } catch (e) {} });
+  activeMaps = [];
+  canvas.innerHTML = "";
+}
+
+function makeSection(c, i) {
+  const el = document.createElement("section");
+  el.className = "comp is-skel";
+  el.innerHTML =
+    `<p class="spec-chip">components[${i}] · <em>${esc(c.type)}</em></p>` +
+    `<div class="skel"></div><div class="skel"></div><div class="skel"></div>`;
+  return el;
+}
+
+function fillSection(el, c, i, data) {
+  el.classList.remove("is-skel");
+  el.classList.add("is-in");
+  el.innerHTML = `<p class="spec-chip">components[${i}] · <em>${esc(c.type)}</em></p>` + RENDER[c.type](c);
+  el.dataset.comp = i;
+  el.addEventListener("mouseenter", () => hlSpan(i, true));
+  el.addEventListener("mouseleave", () => hlSpan(i, false));
+  if (c.type === "map") hydrateMap(el, c, data, RM);
+}
+
+function hlSpan(i, on) {
+  const span = wireBody.querySelector(`[data-span="${i}"]`);
+  if (!span) return;
+  span.classList.toggle("hl", on);
+  if (on) span.scrollIntoView({ block: "nearest", behavior: RM ? "auto" : "smooth" });
+}
+
+function finalizeWire(text, ranges) {
+  wireBody.textContent = "";
+  let cursor = 0;
+  ranges.forEach((r, i) => {
+    wireBody.appendChild(document.createTextNode(text.slice(cursor, r.start)));
+    const span = document.createElement("span");
+    span.className = "comp-span";
+    span.dataset.span = i;
+    span.textContent = text.slice(r.start, r.end);
+    wireBody.appendChild(span);
+    cursor = r.end;
+  });
+  wireBody.appendChild(document.createTextNode(text.slice(cursor)));
+}
+
+function generate(prompt) {
+  if (!activeCase) return;
+  if (job) { cancelAnimationFrame(job.raf); clearTimeout(job.timer); }
+  const data = activeCase;
+  lastPrompt = prompt;
+  regenBtn.hidden = false;
+  echo.textContent = "“" + prompt + "”";
+
+  const seed = Math.floor(Math.random() * 1e6);
+  const spec = plan(data, prompt, seed);
+  const { text, ranges } = serialize(spec);
+  const started = performance.now();
+
+  clearCanvas();
+  wireBody.textContent = "";
+  $("wire-model").textContent = `case-console-sim/0.2 · corpus ${data.id} · seed ${seed}`;
+  const retrieved = retrievalCounts(spec);
+  setStatus("planning · retrieved " + (retrieved || "corpus context"), true);
+
+  const sections = spec.components.map((c, i) => makeSection(c, i));
+  const mounted = new Array(spec.components.length).fill(false);
+  const filled = new Array(spec.components.length).fill(false);
+
+  const finish = () => {
+    finalizeWire(text, ranges);
+    const secs = ((performance.now() - started) / 1000).toFixed(1);
+    setStatus(`${spec.components.length} components · ${(text.length / 1024).toFixed(1)} KB · ${secs}s`, false);
+    job = null;
+  };
+
+  if (RM) {
+    // Reduced motion: still composed on the fly, mounted at once.
+    wireBody.textContent = text;
+    spec.components.forEach((c, i) => {
+      canvas.appendChild(sections[i]);
+      fillSection(sections[i], c, i, data);
+      sections[i].classList.remove("is-in");
+    });
+    finish();
+    job = { raf: 0, timer: 0 };
+    return;
+  }
+
+  job = { raf: 0, timer: 0 };
+  job.timer = setTimeout(() => {
+    let pos = 0;
+    const caret = document.createElement("span");
+    caret.className = "caret";
+    const step = () => {
+      pos = Math.min(text.length, pos + 16 + Math.floor(Math.random() * 22));
+      wireBody.textContent = text.slice(0, pos);
+      wireBody.appendChild(caret);
+      wireBody.scrollTop = wireBody.scrollHeight;
+      setStatus(`streaming · ${pos.toLocaleString()} / ${text.length.toLocaleString()} chars`, true);
+
+      ranges.forEach((r, i) => {
+        if (!mounted[i] && pos >= r.start + 24) {
+          mounted[i] = true;
+          canvas.appendChild(sections[i]);
+        }
+        if (!filled[i] && pos >= r.end) {
+          filled[i] = true;
+          fillSection(sections[i], spec.components[i], i, data);
+        }
+      });
+
+      if (pos < text.length) {
+        job.raf = requestAnimationFrame(step);
+      } else {
+        caret.remove();
+        finish();
+      }
+    };
+    job.raf = requestAnimationFrame(step);
+  }, 420);
+}
+
+/* ============================================================
+   The shelf: load a case like a corpus
+   ============================================================ */
+function corpusMeta(data) {
+  return `<b>${data.people.length}</b> people · <b>${data.events.length}</b> events · ` +
+    `<b>${data.markers.length}</b> markers · <b>${data.lines.length}</b> lines`;
+}
+
+function loadCase(id, btn) {
+  const data = CASES[id];
+  if (job) { cancelAnimationFrame(job.raf); clearTimeout(job.timer); job = null; }
+
+  document.querySelectorAll(".corpus").forEach((b) => b.setAttribute("aria-pressed", "false"));
+  btn.setAttribute("aria-pressed", "true");
+  const state = btn.querySelector(".load-state");
+
+  activeCase = null;
+  lastPrompt = null;
+  regenBtn.hidden = true;
+  askInput.disabled = true;
+  askSubmit.disabled = true;
+  chipsEl.innerHTML = "";
+  clearCanvas();
+  wireBody.textContent = "";
+  echo.textContent = "no spec rendered";
+  $("wire-model").textContent = `case-console-sim/0.2 · corpus ${id}`;
+
+  const steps = [
+    "reading file…",
+    `indexing · ${data.people.length} people · ${data.events.length} events`,
+    `indexing · ${data.markers.length} markers · ${data.lines.length} lines`,
+    "corpus ready"
+  ];
+  const delay = RM ? 0 : 260;
+  steps.forEach((s, i) => {
+    setTimeout(() => {
+      state.textContent = s;
+      setStatus(i < steps.length - 1 ? "loading corpus" : "corpus loaded · ask", i < steps.length - 1);
+      if (i === steps.length - 1) {
+        activeCase = data;
+        askInput.disabled = false;
+        askSubmit.disabled = false;
+        askInput.placeholder = data.askPlaceholder;
+        data.chips.forEach((q) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.textContent = q;
+          b.addEventListener("click", () => { askInput.value = q; generate(q); });
+          chipsEl.appendChild(b);
+        });
+        canvas.innerHTML =
+          `<div class="empty"><b>${esc(data.title)}</b><br />` +
+          `${esc(data.subtitle)}<br />` +
+          `Corpus loaded. Ask it a question.</div>`;
+      }
+    }, delay * (i + 1));
+  });
+}
+
+const shelf = $("shelf");
+Object.values(CASES).forEach((data) => {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "corpus";
+  btn.setAttribute("aria-pressed", "false");
+  btn.innerHTML =
+    `<h3>${esc(data.shelfTitle)}</h3>` +
+    `<p class="span">${esc(data.span)}</p>` +
+    `<p class="meta">${corpusMeta(data)}</p>` +
+    `<p class="load-state"></p>`;
+  btn.addEventListener("click", () => loadCase(data.id, btn));
+  shelf.appendChild(btn);
+});
+
+$("ask-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const q = askInput.value.trim();
+  if (q) generate(q);
+});
+
+regenBtn.addEventListener("click", () => {
+  if (lastPrompt) generate(lastPrompt);
+});
+</script>
+</body>
+</html>

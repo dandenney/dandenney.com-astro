@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOM Clinic · Patient Flow</title>
+<style>
+  :root {
+    --paper: oklch(0.955 0.007 85);
+    --panel: oklch(0.985 0.004 85);
+    --panel-deep: oklch(0.935 0.009 85);
+    --ink: oklch(0.25 0.014 80);
+    --ink-2: oklch(0.46 0.016 80);
+    --ink-3: oklch(0.62 0.014 80);
+    --line: oklch(0.885 0.010 85);
+    --line-strong: oklch(0.80 0.012 85);
+    --head-bg: oklch(0.245 0.014 80);
+    --head-ink: oklch(0.955 0.006 85);
+    --head-ink-2: oklch(0.72 0.012 80);
+    --accent: oklch(0.50 0.16 262);
+    --ok: oklch(0.55 0.13 152);
+    --warn: oklch(0.62 0.13 72);
+    --danger: oklch(0.55 0.19 27);
+    --blue: oklch(0.53 0.13 240);
+    --c-HYG: oklch(0.58 0.12 155);
+    --c-RES: oklch(0.52 0.13 285);
+    --c-OS:  oklch(0.55 0.16 25);
+    --c-PED: oklch(0.60 0.15 345);
+    --c-ENDO: oklch(0.60 0.12 62);
+    font-size: 15px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* ---------- Header ---------- */
+  header {
+    background: var(--head-bg);
+    color: var(--head-ink);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 0 1.1rem;
+    height: 52px;
+    flex: none;
+  }
+  .clinic {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    white-space: nowrap;
+  }
+  .clinic h1 {
+    font-size: 0.95rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+  }
+  .clinic .date {
+    font-size: 0.75rem;
+    color: var(--head-ink-2);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .stats {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    margin-left: auto;
+  }
+  .stat {
+    display: flex;
+    align-items: baseline;
+    gap: 0.45rem;
+    white-space: nowrap;
+  }
+  .stat b {
+    font-size: 1.15rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat span {
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--head-ink-2);
+  }
+  .stat.reentry b { color: oklch(0.78 0.10 240); }
+  #checkin {
+    background: var(--accent);
+    color: oklch(0.97 0.01 262);
+    font-size: 0.78rem;
+    font-weight: 650;
+    padding: 0.42rem 0.8rem;
+    border-radius: 7px;
+    white-space: nowrap;
+    transition: background 150ms ease-out;
+  }
+  #checkin:hover { background: oklch(0.44 0.16 262); }
+  #checkin:active { background: oklch(0.40 0.15 262); }
+
+  /* ---------- Board ---------- */
+  #board {
+    flex: 1;
+    display: flex;
+    gap: 0.6rem;
+    padding: 0.75rem 1rem 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    min-height: 0;
+  }
+  .col {
+    flex: none;
+    width: 199px;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .col.grid-col { width: auto; }
+  .col-head {
+    flex: none;
+    padding: 0.6rem 0.7rem 0.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .col-head .row1 {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .col-head .icon { flex: none; color: var(--ink-2); display: flex; }
+  .col-head h2 {
+    font-size: 0.72rem;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    flex: 1;
+    min-width: 0;
+  }
+  .col-head .count {
+    font-size: 0.72rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-2);
+    background: var(--panel-deep);
+    border-radius: 20px;
+    padding: 0.1rem 0.5rem;
+  }
+  .col-head .count.full { color: var(--danger); background: color-mix(in oklch, var(--danger) 11%, var(--panel)); }
+  .col-head .sub {
+    font-size: 0.68rem;
+    color: var(--ink-3);
+    margin-top: 0.18rem;
+    letter-spacing: 0.01em;
+  }
+  .col-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    min-height: 0;
+  }
+  .empty {
+    color: var(--ink-3);
+    font-size: 0.74rem;
+    text-align: center;
+    padding: 1.2rem 0;
+  }
+
+  /* Drop-target states */
+  body.dragging .col.can-drop { border-style: dashed; border-color: color-mix(in oklch, var(--accent) 55%, var(--line)); }
+  .col.can-drop.over {
+    border-color: var(--accent);
+    background: color-mix(in oklch, var(--accent) 6%, var(--panel));
+  }
+
+  /* ---------- Patient card ---------- */
+  .card {
+    background: color-mix(in oklch, var(--spec) 7%, var(--panel));
+    border: 1px solid color-mix(in oklch, var(--spec) 26%, var(--line));
+    border-radius: 8px;
+    padding: 0.45rem 0.55rem 0.5rem;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: box-shadow 150ms ease-out, translate 150ms ease-out;
+  }
+  .card:hover {
+    box-shadow: 0 2px 8px oklch(0.25 0.014 80 / 0.10);
+    translate: 0 -1px;
+  }
+  .card:active { cursor: grabbing; }
+  .card[data-spec="HYG"]  { --spec: var(--c-HYG); }
+  .card[data-spec="RES"]  { --spec: var(--c-RES); }
+  .card[data-spec="OS"]   { --spec: var(--c-OS); }
+  .card[data-spec="PED"]  { --spec: var(--c-PED); }
+  .card[data-spec="ENDO"] { --spec: var(--c-ENDO); }
+  .card.reentry {
+    background: color-mix(in oklch, var(--blue) 9%, var(--panel));
+    border-color: color-mix(in oklch, var(--blue) 45%, var(--line));
+  }
+  .card-top {
+    display: flex;
+    align-items: baseline;
+    gap: 0.35rem;
+  }
+  .uid {
+    font-size: 1.02rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.01em;
+  }
+  .flow {
+    color: var(--ink-3);
+    font-size: 0.8rem;
+    line-height: 1;
+  }
+  .card.reentry .flow { color: var(--blue); font-weight: 700; }
+  .timer {
+    margin-left: auto;
+    font-size: 0.74rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-2);
+  }
+  .timer.warn { color: var(--warn); }
+  .timer.late { color: var(--danger); font-weight: 750; }
+  .card-mid {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.2rem;
+  }
+  .pname {
+    font-size: 0.76rem;
+    color: var(--ink-2);
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .chip {
+    font-size: 0.66rem;
+    font-weight: 750;
+    letter-spacing: 0.03em;
+    font-variant-numeric: tabular-nums;
+    color: var(--spec);
+    background: color-mix(in oklch, var(--spec) 13%, var(--panel));
+    border-radius: 5px;
+    padding: 0.12rem 0.35rem;
+  }
+  .card-tags {
+    display: flex;
+    gap: 0.35rem;
+    margin-top: 0.35rem;
+    align-items: center;
+  }
+  .badge {
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    border-radius: 5px;
+    padding: 0.16rem 0.42rem;
+    transition: background 150ms ease-out;
+  }
+  .badge.ready { background: var(--ok); color: oklch(0.97 0.01 152); }
+  .badge.waiting {
+    background: var(--panel);
+    color: var(--ink-2);
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+  }
+  .badge.bluesheet { background: var(--blue); color: oklch(0.97 0.01 240); }
+  .badge.reentry-tag { background: var(--blue); color: oklch(0.97 0.01 240); }
+  .depart {
+    margin-left: auto;
+    font-size: 0.66rem;
+    font-weight: 650;
+    color: var(--ink-2);
+    padding: 0.14rem 0.4rem;
+    border-radius: 5px;
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+    transition: all 150ms ease-out;
+  }
+  .depart:hover { color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok); }
+
+  /* ---------- Treatment grid ---------- */
+  .grid-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.55rem 0.6rem;
+    min-height: 0;
+  }
+  .op-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 45px);
+    gap: 4px;
+  }
+  .chair {
+    height: 39px;
+    border-radius: 6px;
+    position: relative;
+    font-variant-numeric: tabular-nums;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: box-shadow 150ms ease-out;
+  }
+  .chair[data-spec="HYG"]  { --spec: var(--c-HYG); }
+  .chair[data-spec="RES"]  { --spec: var(--c-RES); }
+  .chair[data-spec="OS"]   { --spec: var(--c-OS); }
+  .chair[data-spec="PED"]  { --spec: var(--c-PED); }
+  .chair[data-spec="ENDO"] { --spec: var(--c-ENDO); }
+  .chair.av {
+    background: color-mix(in oklch, var(--spec) 7%, var(--panel));
+    border: 1px dashed color-mix(in oklch, var(--spec) 40%, var(--line));
+    color: color-mix(in oklch, var(--spec) 75%, var(--ink));
+    font-size: 0.68rem;
+    font-weight: 650;
+    cursor: default;
+  }
+  .chair.oc {
+    background: var(--spec);
+    color: oklch(0.98 0.005 85);
+    cursor: grab;
+  }
+  .chair.oc:active { cursor: grabbing; }
+  .chair.oc .ch-no {
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    font-size: 0.52rem;
+    font-weight: 600;
+    opacity: 0.75;
+  }
+  .chair.oc .ch-uid {
+    font-size: 0.72rem;
+    font-weight: 800;
+    margin-top: 4px;
+  }
+  .chair.as {
+    box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--danger);
+    animation: assist-pulse 1.2s ease-out infinite;
+  }
+  .chair.as::after {
+    content: "!";
+    position: absolute;
+    top: -6px;
+    right: -5px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--danger);
+    color: oklch(0.98 0.01 27);
+    font-size: 0.62rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  @keyframes assist-pulse {
+    0%   { box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--danger); }
+    55%  { box-shadow: 0 0 0 2px var(--panel), 0 0 0 6px color-mix(in oklch, var(--danger) 45%, transparent); }
+    100% { box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--danger); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .chair.as { animation: none; }
+    .card, .card:hover { transition: none; translate: none; }
+  }
+  body.dragging .chair.av.can-drop {
+    border-style: solid;
+    border-color: color-mix(in oklch, var(--accent) 60%, var(--line));
+    box-shadow: 0 0 0 1px color-mix(in oklch, var(--accent) 35%, transparent);
+  }
+  body.dragging .chair.av.can-drop.match {
+    border-color: var(--spec);
+    box-shadow: 0 0 0 2px color-mix(in oklch, var(--spec) 55%, transparent);
+  }
+  .chair.av.over {
+    background: color-mix(in oklch, var(--accent) 16%, var(--panel));
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+
+  /* Grid legend */
+  .legend {
+    flex: none;
+    border-top: 1px solid var(--line);
+    padding: 0.45rem 0.7rem 0.55rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.75rem;
+    align-items: center;
+  }
+  .lg {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.64rem;
+    color: var(--ink-2);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  .lg i {
+    width: 9px;
+    height: 9px;
+    border-radius: 3px;
+    flex: none;
+  }
+  .lg .sw-HYG { background: var(--c-HYG); }
+  .lg .sw-RES { background: var(--c-RES); }
+  .lg .sw-OS { background: var(--c-OS); }
+  .lg .sw-PED { background: var(--c-PED); }
+  .lg .sw-ENDO { background: var(--c-ENDO); }
+  .lg .sw-av { border: 1px dashed var(--line-strong); background: var(--panel); }
+  .lg .sw-as { background: var(--panel-deep); box-shadow: 0 0 0 1.5px var(--danger); }
+  .lg-sep { width: 1px; height: 14px; background: var(--line); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="clinic">
+    <h1>MOM CLINIC: NASHVILLE 2026</h1>
+    <span class="date" id="date"></span>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="s-total">0</b><span>Registered</span></div>
+    <div class="stat"><b id="s-tx">0</b><span>In Treatment</span></div>
+    <div class="stat"><b id="s-exit">0</b><span>Exited</span></div>
+    <div class="stat reentry"><b id="s-re">0</b><span>Re-Entry</span></div>
+    <button id="checkin">+ Check-in</button>
+  </div>
+</header>
+
+<main id="board"></main>
+
+<script>
+"use strict";
+
+/* ---------- Domain ---------- */
+const SPECS = {
+  HYG:  { label: "Hygiene",      codes: ["D1110", "D4341"] },
+  RES:  { label: "Restorative",  codes: ["D2391", "D2330", "D2740"] },
+  OS:   { label: "Oral Surgery", codes: ["D7140", "D7210"] },
+  PED:  { label: "Pedodontics",  codes: ["D2930", "D1120"] },
+  ENDO: { label: "Endodontics",  codes: ["D3310", "D3330"] },
+};
+
+const ICON_CROWD = `<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="5.2" cy="4.6" r="2.3"/><path d="M1.2 13.4c0-2.5 1.8-4.2 4-4.2s4 1.7 4 4.2z"/><circle cx="11.6" cy="4.9" r="1.9" opacity=".55"/><path d="M10.3 13.4c.2-2 1.2-3.3 2.6-3.7 1.2.4 2 1.7 2 3.7z" opacity=".55"/></svg>`;
+const ICON_TRAFFIC = `<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="5" y="1" width="6" height="14" rx="3"/><circle cx="8" cy="4.4" r="1.35" fill="var(--panel)"/><circle cx="8" cy="8" r="1.35" fill="var(--panel)"/><circle cx="8" cy="11.6" r="1.35" fill="var(--panel)"/></svg>`;
+
+const STAGES = [
+  { id: "queue", label: "Queue / Holding", sub: "External holding", icon: ICON_CROWD },
+  { id: "reg",   label: "Registration",    sub: "25 stations", cap: 25 },
+  { id: "med",   label: "Medical Triage",  sub: "15 chairs", cap: 15 },
+  { id: "rad",   label: "Radiology",       sub: "5 imaging units", cap: 5 },
+  { id: "dent",  label: "Dental Triage",   sub: "10 chairs · critical path", cap: 10 },
+  { id: "route", label: "Routing Hub",     sub: "Traffic control", icon: ICON_TRAFFIC },
+  { id: "anes",  label: "Anesthesia Staging", sub: "20 buffer chairs", cap: 20 },
+  { id: "tx",    label: "Clinical Treatment", sub: "100 operatories", grid: true },
+  { id: "exit",  label: "Exit / Pharmacy",  sub: "10 stations", cap: 10 },
+];
+
+const CHAIR_ZONES = [
+  [1, 20, "HYG"], [21, 50, "RES"], [51, 75, "OS"], [76, 90, "PED"], [91, 100, "ENDO"],
+];
+
+/* ---------- State ---------- */
+const state = {
+  patients: [],
+  chairs: [],        // { n, spec, uid, assist }
+  departed: 0,
+  nextUid: 1,
+};
+
+for (const [lo, hi, spec] of CHAIR_ZONES)
+  for (let n = lo; n <= hi; n++)
+    state.chairs.push({ n, spec, uid: null, assist: false });
+
+/* ---------- Seed data ---------- */
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const rng = mulberry32(20260702);
+const pick = (arr) => arr[Math.floor(rng() * arr.length)];
+
+const FIRST = ["Maria","James","Tonya","Luis","Dwight","Keisha","Robert","Angela","Carlos","Brenda","Terry","Sonia","Marcus","Patty","Hector","Denise","Ray","Carmen","Willie","Gloria","Sam","Rosa","Eddie","Tammy","Victor","Nadia","Frank","Leticia","Otis","June","Darnell","Ivy","Pablo","Ruth","Gene","Marisol","Cliff","Dora","Amos","Faye"];
+const LETTERS = "ABCDEFGHJKLMNPRSTVW";
+
+function randSpec() {
+  const r = rng();
+  if (r < 0.34) return "OS";
+  if (r < 0.62) return "RES";
+  if (r < 0.82) return "HYG";
+  if (r < 0.92) return "PED";
+  return "ENDO";
+}
+
+function makePatient(stage, minutesMax, spec) {
+  spec = spec || randSpec();
+  return {
+    uid: state.nextUid++,
+    name: `${pick(FIRST)} ${pick([...LETTERS])}.`,
+    spec,
+    code: pick(SPECS[spec].codes),
+    stage,
+    since: Date.now() - Math.floor(rng() * minutesMax * 60000),
+    ready: false,
+    blue: false,     // blue sheet issued at exit
+    reentry: false,  // actively re-entering the flow
+  };
+}
+
+function seed() {
+  state.departed = 14;
+  state.nextUid = 15; // #001 to #014 already exited for the day
+
+  for (let i = 0; i < 5; i++) {
+    const p = makePatient("exit", 12);
+    if (i < 2) p.blue = true;
+    state.patients.push(p);
+  }
+
+  // 52 occupied operatories, specialty matched to the chair's zone
+  const shuffled = [...state.chairs].sort(() => rng() - 0.5);
+  for (const chair of shuffled.slice(0, 52)) {
+    const p = makePatient("tx", 40, chair.spec);
+    p.chair = chair.n;
+    chair.uid = p.uid;
+    chair.assist = rng() < 0.11;
+    state.patients.push(p);
+  }
+
+  for (let i = 0; i < 9; i++) {
+    const p = makePatient("anes", 25);
+    p.ready = i < 5;
+    state.patients.push(p);
+  }
+  for (let i = 0; i < 3; i++) {
+    const p = makePatient("route", 8);
+    if (i === 0) { p.blue = true; p.reentry = true; }
+    state.patients.push(p);
+  }
+  for (let i = 0; i < 6; i++) state.patients.push(makePatient("dent", 15));
+  for (let i = 0; i < 3; i++) state.patients.push(makePatient("rad", 10));
+  for (let i = 0; i < 5; i++) state.patients.push(makePatient("med", 12));
+  for (let i = 0; i < 7; i++) state.patients.push(makePatient("reg", 15));
+  for (let i = 0; i < 12; i++) state.patients.push(makePatient("queue", 50));
+}
+
+/* ---------- Helpers ---------- */
+const board = document.getElementById("board");
+const fmtUid = (uid) => "#" + String(uid).padStart(3, "0");
+
+function fmtElapsed(since) {
+  const s = Math.max(0, Math.floor((Date.now() - since) / 1000));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+  return h > 0
+    ? `${h}:${String(m).padStart(2, "0")}:${String(ss).padStart(2, "0")}`
+    : `${m}:${String(ss).padStart(2, "0")}`;
+}
+function timerClass(since) {
+  const min = (Date.now() - since) / 60000;
+  return min >= 40 ? "late" : min >= 20 ? "warn" : "";
+}
+const inStage = (id) => state.patients.filter((p) => p.stage === id);
+const byUid = (uid) => state.patients.find((p) => p.uid === uid);
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* ---------- Rendering ---------- */
+function cardHTML(p) {
+  const flow = p.reentry ? "«" : "›";
+  let tags = "";
+  if (p.stage === "anes") {
+    tags += p.ready
+      ? `<button class="badge ready" data-act="toggle-ready" data-uid="${p.uid}" title="Numbed and ready. Click to set waiting.">READY</button>`
+      : `<button class="badge waiting" data-act="toggle-ready" data-uid="${p.uid}" title="Waiting on anesthesia. Click to set ready.">WAITING</button>`;
+  }
+  if (p.reentry) tags += `<span class="badge reentry-tag">RE-ENTRY</span>`;
+  else if (p.blue && p.stage === "exit") tags += `<span class="badge bluesheet">BLUE SHEET</span>`;
+  if (p.stage === "exit") tags += `<button class="depart" data-act="depart" data-uid="${p.uid}" title="Patient has left the clinic">Depart ✓</button>`;
+
+  return `<article class="card${p.reentry ? " reentry" : ""}" draggable="true" data-uid="${p.uid}" data-spec="${p.spec}">
+    <div class="card-top">
+      <span class="uid">${fmtUid(p.uid)}</span>
+      <span class="flow">${flow}</span>
+      <span class="timer ${timerClass(p.since)}" data-uid="${p.uid}">${fmtElapsed(p.since)}</span>
+    </div>
+    <div class="card-mid">
+      <span class="pname">${esc(p.name)}</span>
+      <span class="chip" title="${SPECS[p.spec].label}">${p.code}</span>
+    </div>
+    ${tags ? `<div class="card-tags">${tags}</div>` : ""}
+  </article>`;
+}
+
+function chairHTML(c) {
+  const zone = SPECS[c.spec].label;
+  if (!c.uid) {
+    return `<button class="chair av" data-chair="${c.n}" data-spec="${c.spec}" title="Op ${c.n} · ${zone} · Available">${c.n}</button>`;
+  }
+  const cls = c.assist ? "chair oc as" : "chair oc";
+  const status = c.assist ? "Assistance needed" : "Occupied";
+  const p = byUid(c.uid);
+  const spec = p ? p.spec : c.spec;
+  return `<button class="${cls}" draggable="true" data-uid="${c.uid}" data-chair="${c.n}" data-spec="${spec}"
+    title="Op ${c.n} · ${SPECS[spec].label} · ${status} · ${fmtUid(c.uid)}. Click to toggle assistance, drag to move patient.">
+    <span class="ch-no">${c.n}</span><span class="ch-uid">${fmtUid(c.uid)}</span>
+  </button>`;
+}
+
+function columnHTML(st) {
+  const patients = inStage(st.id).sort((a, b) =>
+    st.id === "anes" ? (b.ready - a.ready) || (a.since - b.since) : a.since - b.since
+  );
+
+  if (st.grid) {
+    const oc = state.chairs.filter((c) => c.uid).length;
+    const as = state.chairs.filter((c) => c.assist).length;
+    return `<section class="col grid-col" data-stage="tx">
+      <div class="col-head">
+        <div class="row1"><h2>${st.label}</h2><span class="count">${oc}/100</span></div>
+        <div class="sub">${100 - oc} available · ${as} need assistance</div>
+      </div>
+      <div class="grid-body"><div class="op-grid">${state.chairs.map(chairHTML).join("")}</div></div>
+      <div class="legend">
+        ${Object.entries(SPECS).map(([k, s]) => `<span class="lg"><i class="sw-${k}"></i>${s.label}</span>`).join("")}
+        <span class="lg-sep"></span>
+        <span class="lg"><i class="sw-av"></i>Available</span>
+        <span class="lg"><i class="sw-as"></i>Assist</span>
+      </div>
+    </section>`;
+  }
+
+  const full = st.cap && patients.length >= st.cap;
+  const count = st.cap ? `${patients.length}/${st.cap}` : `${patients.length}`;
+  return `<section class="col" data-stage="${st.id}">
+    <div class="col-head">
+      <div class="row1">
+        ${st.icon ? `<span class="icon">${st.icon}</span>` : ""}
+        <h2>${st.label}</h2>
+        <span class="count${full ? " full" : ""}">${count}</span>
+      </div>
+      <div class="sub">${st.sub}</div>
+    </div>
+    <div class="col-body">
+      ${patients.length ? patients.map(cardHTML).join("") : `<div class="empty">No patients</div>`}
+    </div>
+  </section>`;
+}
+
+function render() {
+  board.innerHTML = STAGES.map(columnHTML).join("");
+  document.getElementById("s-total").textContent = state.nextUid - 1;
+  document.getElementById("s-tx").textContent = inStage("tx").length;
+  document.getElementById("s-exit").textContent = state.departed;
+  document.getElementById("s-re").textContent = state.patients.filter((p) => p.reentry).length;
+}
+
+function tick() {
+  for (const el of board.querySelectorAll(".timer")) {
+    const p = byUid(+el.dataset.uid);
+    if (!p) continue;
+    el.textContent = fmtElapsed(p.since);
+    el.className = `timer ${timerClass(p.since)}`;
+  }
+}
+
+/* ---------- Moves ---------- */
+function move(uid, toStage, chairN) {
+  const p = byUid(uid);
+  if (!p) return;
+  const from = p.stage;
+  if (from === toStage && chairN == null) return;
+
+  // Free the chair the patient came from
+  const oldChair = state.chairs.find((c) => c.uid === uid);
+  if (oldChair) { oldChair.uid = null; oldChair.assist = false; }
+
+  // Leaving Exit backwards activates Blue Sheet re-entry
+  if (from === "exit" && toStage !== "exit") {
+    p.blue = true;
+    p.reentry = true;
+  }
+
+  if (toStage === "tx") {
+    const chair = state.chairs.find((c) => c.n === chairN);
+    if (!chair || chair.uid) { if (oldChair) { oldChair.uid = uid; } return; }
+    chair.uid = uid;
+    p.reentry = false; // re-entry resolved once back in a chair
+  }
+  if (toStage === "anes" && from !== "anes") p.ready = false;
+  if (toStage === "exit") p.reentry = false;
+
+  p.stage = toStage;
+  p.since = Date.now(); // timer resets on drag
+  render();
+}
+
+/* ---------- Drag and drop ---------- */
+let dragUid = null;
+
+board.addEventListener("dragstart", (e) => {
+  const el = e.target.closest("[draggable][data-uid]");
+  if (!el) return;
+  dragUid = +el.dataset.uid;
+  e.dataTransfer.setData("text/plain", String(dragUid));
+  e.dataTransfer.effectAllowed = "move";
+  const p = byUid(dragUid);
+  document.body.classList.add("dragging");
+  for (const col of board.querySelectorAll(".col:not(.grid-col)")) {
+    if (col.dataset.stage !== p.stage) col.classList.add("can-drop");
+  }
+  for (const ch of board.querySelectorAll(".chair.av")) {
+    ch.classList.add("can-drop");
+    if (ch.dataset.spec === p.spec) ch.classList.add("match");
+  }
+});
+
+board.addEventListener("dragover", (e) => {
+  const target = e.target.closest(".can-drop");
+  if (!target || dragUid == null) return;
+  e.preventDefault();
+  e.dataTransfer.dropEffect = "move";
+  if (!target.classList.contains("over")) {
+    for (const el of board.querySelectorAll(".over")) el.classList.remove("over");
+    target.classList.add("over");
+  }
+});
+
+board.addEventListener("dragleave", (e) => {
+  const target = e.target.closest(".can-drop.over");
+  if (target && !target.contains(e.relatedTarget)) target.classList.remove("over");
+});
+
+board.addEventListener("drop", (e) => {
+  const target = e.target.closest(".can-drop");
+  if (!target || dragUid == null) return;
+  e.preventDefault();
+  const uid = dragUid;
+  cleanupDrag();
+  if (target.classList.contains("chair")) move(uid, "tx", +target.dataset.chair);
+  else move(uid, target.dataset.stage);
+});
+
+board.addEventListener("dragend", cleanupDrag);
+
+function cleanupDrag() {
+  dragUid = null;
+  document.body.classList.remove("dragging");
+  for (const el of board.querySelectorAll(".can-drop, .over, .match"))
+    el.classList.remove("can-drop", "over", "match");
+}
+
+/* ---------- Clicks ---------- */
+board.addEventListener("click", (e) => {
+  const act = e.target.closest("[data-act]");
+  if (act) {
+    const p = byUid(+act.dataset.uid);
+    if (!p) return;
+    if (act.dataset.act === "toggle-ready") { p.ready = !p.ready; render(); }
+    if (act.dataset.act === "depart") {
+      state.patients = state.patients.filter((x) => x.uid !== p.uid);
+      state.departed++;
+      render();
+    }
+    return;
+  }
+  const chairEl = e.target.closest(".chair.oc");
+  if (chairEl) {
+    const chair = state.chairs.find((c) => c.n === +chairEl.dataset.chair);
+    if (chair) { chair.assist = !chair.assist; render(); }
+  }
+});
+
+document.getElementById("checkin").addEventListener("click", () => {
+  const p = makePatient("queue", 0);
+  p.since = Date.now();
+  state.patients.push(p);
+  render();
+});
+
+/* ---------- Boot ---------- */
+document.getElementById("date").textContent = new Date().toLocaleDateString("en-US", {
+  weekday: "short", month: "short", day: "numeric", year: "numeric",
+});
+seed();
+render();
+setInterval(tick, 1000);
+</script>
+</body>
+</html>
