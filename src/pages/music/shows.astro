@@ -158,7 +158,7 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
 <BaseLayout
   title="Admit One - Every Show on Record | Dan Denney"
-  description="Every concert, comedy set, songwriter round and game I've bought a ticket to, pulled from my order history and tied back to the songs I review"
+  description="Every concert, comedy set, songwriter round and game I've been to, pulled from my order history and tied back to the songs I review"
   bodyClass="bg-white dark:bg-slate-900"
 >
   <Fragment slot="head">
@@ -182,9 +182,10 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
       </h1>
       <div class="hero-fade hero-foot">
         <p class="hero-copy text-gray-600 dark:text-slate-300">
-          Every show I can prove I bought a ticket to: concerts mostly, plus
-          comedy, songwriter rounds, a few games and one circus. Pulled from
-          {lastYear - firstYear} years of order confirmations.
+          Every show I've been able to dig up: concerts mostly, plus comedy,
+          songwriter rounds, a few games and one circus. Pulled from
+          {lastYear - firstYear} years of order confirmations, with a few
+          filled in from memory.
         </p>
         <div class="hero-aside">
           <p class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
@@ -281,7 +282,7 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
         })}
       </ol>
       <p class="tally-note text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
-        [&nbsp;Ticketed shows only. Paper stubs and cash at the door never made it into an inbox.&nbsp;]
+        [&nbsp;Mostly from order confirmations, plus a few from memory. Paper stubs and cash at the door still slip through.&nbsp;]
       </p>
     </section>
 

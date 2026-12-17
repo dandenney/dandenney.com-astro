@@ -41,3 +41,4 @@ ui/**/.*.reply.txt
 # Raw ticket-history exports (order ids, names); public copy is src/data/shows/shows.json
 /shows.json
 /listening_room.json
+/remembered_shows.json

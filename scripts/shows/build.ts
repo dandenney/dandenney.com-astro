@@ -1,7 +1,7 @@
 /**
  * Merge raw ticket-history exports into the public show log.
  *
- *   yarn shows:build                      # shows.json + listening_room.json in the repo root
+ *   yarn shows:build                      # shows.json, listening_room.json, remembered_shows.json in the repo root
  *   yarn shows:build a.json b.json ...    # any set of exports sharing the show schema
  *
  * The raw exports carry order ids, account handles, seat numbers and free-text
@@ -31,7 +31,7 @@ type RawShow = {
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const outPath = resolve(root, "src/data/shows/shows.json");
-const inputs = (process.argv.slice(2).length ? process.argv.slice(2) : ["shows.json", "listening_room.json"]).map(
+const inputs = (process.argv.slice(2).length ? process.argv.slice(2) : ["shows.json", "listening_room.json", "remembered_shows.json"]).map(
   (p) => resolve(root, p),
 );
 

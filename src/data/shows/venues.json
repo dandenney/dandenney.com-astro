@@ -179,18 +179,6 @@
     "source": "nominatim",
     "matched": "Kia Center, 400, West Church Street, Holden Heights, Orlando, Orange County, Florida, 32801, United States"
   },
-  "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds|Tampa|FL": {
-    "name": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
-    "city": "Tampa",
-    "state": "FL",
-    "coordinates": [
-      -82.36607,
-      27.9882
-    ],
-    "approximate": true,
-    "source": "manual",
-    "matched": "Florida State Fairgrounds, 4800 US-301, Tampa (the amphitheatre is on the grounds)"
-  },
   "Madison Square Garden|New York|NY": {
     "name": "Madison Square Garden",
     "city": "New York",
@@ -213,6 +201,29 @@
     "source": "nominatim",
     "matched": "Marathon Music Works, 1402, Clinton Street, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
   },
+  "Mercedes-Benz Stadium|Atlanta|GA": {
+    "name": "Mercedes-Benz Stadium",
+    "city": "Atlanta",
+    "state": "GA",
+    "coordinates": [
+      -84.40085,
+      33.75541
+    ],
+    "source": "nominatim",
+    "matched": "Mercedes-Benz Stadium, 1414, Andrew Young International Boulevard, Atlanta, Fulton County, Georgia, 30313, United States"
+  },
+  "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds|Tampa|FL": {
+    "name": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
+    "city": "Tampa",
+    "state": "FL",
+    "coordinates": [
+      -82.36607,
+      27.9882
+    ],
+    "approximate": true,
+    "source": "manual",
+    "matched": "Florida State Fairgrounds, 4800 US-301, Tampa (the amphitheatre is on the grounds)"
+  },
   "Mr. Smalls Theatre|Millvale|PA": {
     "name": "Mr. Smalls Theatre",
     "city": "Millvale",
@@ -234,6 +245,17 @@
     ],
     "source": "nominatim",
     "matched": "Nashville Municipal Auditorium, Rep. John Lewis Way North, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37208, United States"
+  },
+  "Nissan Stadium|Nashville|TN": {
+    "name": "Nissan Stadium",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77131,
+      36.16652
+    ],
+    "source": "nominatim",
+    "matched": "Nissan Stadium, 1, Titans Way, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37201, United States"
   },
   "Opry House|Nashville|TN": {
     "name": "Opry House",
