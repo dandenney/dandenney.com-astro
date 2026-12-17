@@ -1,0 +1,493 @@
+{
+  "3rd and Lindsley|Nashville|TN": {
+    "name": "3rd and Lindsley",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.76996,
+      36.15249
+    ],
+    "source": "nominatim",
+    "matched": "3rd & Lindsley Bar & Grill, 818, 3rd Avenue South, Downtown Nashville, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37210, United States"
+  },
+  "Ascend Amphitheater|Nashville|TN": {
+    "name": "Ascend Amphitheater",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77185,
+      36.15988
+    ],
+    "source": "nominatim",
+    "matched": "Ascend Amphitheater, Ascend Amphitheater Bypass, Downtown Nashville, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37201, United States"
+  },
+  "Benchmark International Arena|Tampa|FL": {
+    "name": "Benchmark International Arena",
+    "nameThen": "St. Pete Times Forum",
+    "city": "Tampa",
+    "state": "FL",
+    "coordinates": [
+      -82.45189,
+      27.9427
+    ],
+    "source": "nominatim",
+    "matched": "Benchmark International Arena, 401, Channelside Drive, Wilhelmina, Harbour Island, Tampa, Hillsborough County, Florida, 33602, United States"
+  },
+  "Bridgestone Arena|Nashville|TN": {
+    "name": "Bridgestone Arena",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77838,
+      36.15898
+    ],
+    "source": "nominatim",
+    "matched": "Bridgestone Arena, 501, Broadway, Downtown Nashville, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "Brooklyn Bowl Nashville|Nashville|TN": {
+    "name": "Brooklyn Bowl Nashville",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.78397,
+      36.17345
+    ],
+    "source": "nominatim",
+    "matched": "Brooklyn Bowl Nashville, 925, 3rd Avenue North, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37201, United States"
+  },
+  "Caesars Superdome|New Orleans|LA": {
+    "name": "Caesars Superdome",
+    "city": "New Orleans",
+    "state": "LA",
+    "coordinates": [
+      -90.08231,
+      29.95105
+    ],
+    "source": "nominatim",
+    "matched": "Caesars Superdome, 1500, Sugar Bowl Drive, Storyville, New Orleans, Orleans Parish, Louisiana, 70112, United States"
+  },
+  "Cannery Hall - The Mil|Nashville|TN": {
+    "name": "Cannery Hall - The Mil",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.78012,
+      36.15307
+    ],
+    "source": "nominatim",
+    "matched": "Cannery Row, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "Eastside Bowl|Madison|TN": {
+    "name": "Eastside Bowl",
+    "city": "Madison",
+    "state": "TN",
+    "coordinates": [
+      -86.72656,
+      36.23796
+    ],
+    "source": "nominatim",
+    "matched": "Eastside Bowl, 1508A, Gallatin Pike, Maplewood, Nashville, Davidson County, Middle Tennessee, Tennessee, 37115, United States"
+  },
+  "Exit/In|Nashville|TN": {
+    "name": "Exit/In",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.80444,
+      36.15148
+    ],
+    "source": "nominatim",
+    "matched": "EXIT/IN, Elliston Place, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "FirstBank Amphitheater|Franklin|TN": {
+    "name": "FirstBank Amphitheater",
+    "city": "Franklin",
+    "state": "TN",
+    "coordinates": [
+      -86.84,
+      35.81
+    ],
+    "approximate": true,
+    "source": "manual",
+    "matched": "Wikipedia's rounded coordinates for 4525 Graystone Quarry Ln"
+  },
+  "Forest Hills Stadium|Forest Hills|NY": {
+    "name": "Forest Hills Stadium",
+    "city": "Forest Hills",
+    "state": "NY",
+    "coordinates": [
+      -73.85018,
+      40.7197
+    ],
+    "source": "nominatim",
+    "matched": "Forest Hills Stadium, 69th Avenue, Forest Hills Gardens, Queens, Queens County, New York, 11375, United States"
+  },
+  "GEODIS Park|Nashville|TN": {
+    "name": "GEODIS Park",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.76594,
+      36.13003
+    ],
+    "source": "nominatim",
+    "matched": "GEODIS Park, 501, Benton Avenue, Wedgewood-Houston, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "Historic Courthouse Square|Martinsville|VA": {
+    "name": "Historic Courthouse Square",
+    "city": "Martinsville",
+    "state": "VA",
+    "coordinates": [
+      -79.87277,
+      36.69215
+    ],
+    "approximate": true,
+    "source": "nominatim",
+    "matched": "Henry County Courthouse, 1, East Main Street, Martinsville, Virginia, 24112, United States"
+  },
+  "Jacobs Pavilion at Nautica|Cleveland|OH": {
+    "name": "Jacobs Pavilion at Nautica",
+    "city": "Cleveland",
+    "state": "OH",
+    "coordinates": [
+      -81.70307,
+      41.49631
+    ],
+    "source": "nominatim",
+    "matched": "Jacobs Pavilion at Nautica, 2014, Sycamore Street, Flats West Bank, Ohio City, Cleveland, Cuyahoga County, Ohio, 44113, United States"
+  },
+  "Jannus Live|St. Petersburg|FL": {
+    "name": "Jannus Live",
+    "nameThen": "Jannus Landing Courtyard",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "coordinates": [
+      -82.63607,
+      27.77192
+    ],
+    "source": "nominatim",
+    "matched": "Jannus Live, 200, 1st Avenue North, Downtown, Saint Petersburg, Pinellas County, Florida, 33701, United States"
+  },
+  "Kia Center|Orlando|FL": {
+    "name": "Kia Center",
+    "city": "Orlando",
+    "state": "FL",
+    "coordinates": [
+      -81.38389,
+      28.53929
+    ],
+    "source": "nominatim",
+    "matched": "Kia Center, 400, West Church Street, Holden Heights, Orlando, Orange County, Florida, 32801, United States"
+  },
+  "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds|Tampa|FL": {
+    "name": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
+    "city": "Tampa",
+    "state": "FL",
+    "coordinates": [
+      -82.36607,
+      27.9882
+    ],
+    "approximate": true,
+    "source": "manual",
+    "matched": "Florida State Fairgrounds, 4800 US-301, Tampa (the amphitheatre is on the grounds)"
+  },
+  "Madison Square Garden|New York|NY": {
+    "name": "Madison Square Garden",
+    "city": "New York",
+    "state": "NY",
+    "coordinates": [
+      -73.99352,
+      40.75051
+    ],
+    "source": "nominatim",
+    "matched": "Madison Square Garden, 4, Pennsylvania Plaza, Chelsea District, Manhattan Community Board 5, Manhattan, New York County, New York, 10001, United States"
+  },
+  "Marathon Music Works|Nashville|TN": {
+    "name": "Marathon Music Works",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.79737,
+      36.16412
+    ],
+    "source": "nominatim",
+    "matched": "Marathon Music Works, 1402, Clinton Street, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "Mr. Smalls Theatre|Millvale|PA": {
+    "name": "Mr. Smalls Theatre",
+    "city": "Millvale",
+    "state": "PA",
+    "coordinates": [
+      -79.97228,
+      40.48089
+    ],
+    "source": "nominatim",
+    "matched": "The Funhouse at Mr. Smalls, 400, Lincoln Avenue, Millvale, Allegheny County, Pennsylvania, 15209, United States"
+  },
+  "Nashville Municipal Auditorium|Nashville|TN": {
+    "name": "Nashville Municipal Auditorium",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.7822,
+      36.16738
+    ],
+    "source": "nominatim",
+    "matched": "Nashville Municipal Auditorium, Rep. John Lewis Way North, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37208, United States"
+  },
+  "Opry House|Nashville|TN": {
+    "name": "Opry House",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.69181,
+      36.20696
+    ],
+    "source": "nominatim",
+    "matched": "Grand Ole Opry House, 2804, Opryland Drive, Music Valley Village, Dalewood, Nashville, Davidson County, Middle Tennessee, Tennessee, 37214, United States"
+  },
+  "Peoria Civic Center|Peoria|IL": {
+    "name": "Peoria Civic Center",
+    "city": "Peoria",
+    "state": "IL",
+    "coordinates": [
+      -89.59435,
+      40.69242
+    ],
+    "source": "nominatim",
+    "matched": "Peoria Civic Center, 201, Southwest Jefferson Avenue, Central Business District, Peoria, Peoria County, Illinois, 61602, United States"
+  },
+  "Prudential Center|Newark|NJ": {
+    "name": "Prudential Center",
+    "city": "Newark",
+    "state": "NJ",
+    "coordinates": [
+      -74.17115,
+      40.73343
+    ],
+    "source": "nominatim",
+    "matched": "Prudential Center, 25, Lafayette Street, Teachers Village, The Ironbound, Newark, Essex County, New Jersey, 07102, United States"
+  },
+  "Raymond James Stadium|Tampa|FL": {
+    "name": "Raymond James Stadium",
+    "city": "Tampa",
+    "state": "FL",
+    "coordinates": [
+      -82.50335,
+      27.97598
+    ],
+    "source": "nominatim",
+    "matched": "Raymond James Stadium, West Tampa Bay Boulevard, Tampa, Hillsborough County, Florida, 33607, United States"
+  },
+  "Red Rocks Amphitheatre|Morrison|CO": {
+    "name": "Red Rocks Amphitheatre",
+    "city": "Morrison",
+    "state": "CO",
+    "coordinates": [
+      -105.20572,
+      39.66539
+    ],
+    "source": "nominatim",
+    "matched": "Red Rocks Amphitheatre, 18300, West Alameda Parkway, Morrison, Jefferson County, Colorado, 80465, United States"
+  },
+  "Ryman Auditorium|Nashville|TN": {
+    "name": "Ryman Auditorium",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.7785,
+      36.16125
+    ],
+    "source": "nominatim",
+    "matched": "Ryman Auditorium, #116, Rep. John Lewis Way North, Downtown Nashville, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37219, United States"
+  },
+  "State Theatre|St. Petersburg|FL": {
+    "name": "State Theatre",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "coordinates": [
+      -82.64337,
+      27.77146
+    ],
+    "source": "nominatim",
+    "matched": "The State Theatre, 687, Central Avenue, Downtown, Saint Petersburg, Pinellas County, Florida, 33701, United States"
+  },
+  "The Basement East|Nashville|TN": {
+    "name": "The Basement East",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.75562,
+      36.17569
+    ],
+    "source": "nominatim",
+    "matched": "The Basement East, 917, Woodland Street, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37206, United States"
+  },
+  "The Basement|Nashville|TN": {
+    "name": "The Basement",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.7784,
+      36.13709
+    ],
+    "source": "nominatim",
+    "matched": "The Basement, 1604, 8th Avenue South, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "The Blue Room|Nashville|TN": {
+    "name": "The Blue Room",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77818,
+      36.15217
+    ],
+    "source": "nominatim",
+    "matched": "Third Man Records, 623, 7th Avenue South, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "The Eastern|Atlanta|GA": {
+    "name": "The Eastern",
+    "city": "Atlanta",
+    "state": "GA",
+    "coordinates": [
+      -84.36053,
+      33.74538
+    ],
+    "source": "nominatim",
+    "matched": "The Eastern, 800, Old Flat Shoals Road Southeast, Reynoldstown, Atlanta, Fulton County, Georgia, 30316, United States"
+  },
+  "The Floridian Social|St. Petersburg|FL": {
+    "name": "The Floridian Social",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "coordinates": [
+      -82.64337,
+      27.77146
+    ],
+    "source": "nominatim",
+    "matched": "The State Theatre, 687, Central Avenue, Downtown, Saint Petersburg, Pinellas County, Florida, 33701, United States"
+  },
+  "The Green Room at Crosstown Arts|Memphis|TN": {
+    "name": "The Green Room at Crosstown Arts",
+    "city": "Memphis",
+    "state": "TN",
+    "coordinates": [
+      -90.01518,
+      35.15222
+    ],
+    "source": "nominatim",
+    "matched": "Crosstown Concourse, 1350, Concourse Avenue, Crosstown, Stonewall Place, Midtown, Memphis, Shelby County, West Tennessee, Tennessee, 38104, United States"
+  },
+  "The Listening Room Cafe|Nashville|TN": {
+    "name": "The Listening Room Cafe",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77222,
+      36.15412
+    ],
+    "source": "nominatim",
+    "matched": "Listening Room Cafe, 4th Avenue South, Downtown Nashville, East Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37210, United States"
+  },
+  "The Nashville Palace|Nashville|TN": {
+    "name": "The Nashville Palace",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.69832,
+      36.21769
+    ],
+    "source": "nominatim",
+    "matched": "Nashville Palace, McGavock Pike, Music Valley Village, Dalewood, Nashville, Davidson County, Middle Tennessee, Tennessee, 37216, United States"
+  },
+  "The Pinnacle|Nashville|TN": {
+    "name": "The Pinnacle",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.78493,
+      36.16011
+    ],
+    "source": "nominatim",
+    "matched": "The Pinnacle, 10th Avenue North, Downtown Nashville, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "The Ritz Ybor|Tampa|FL": {
+    "name": "The Ritz Ybor",
+    "city": "Tampa",
+    "state": "FL",
+    "coordinates": [
+      -82.44276,
+      27.96007
+    ],
+    "source": "nominatim",
+    "matched": "The RITZ Ybor, 1503, East 7th Avenue, Ybor City, Tampa, Hillsborough County, Florida, 33605, United States"
+  },
+  "The Truth|Nashville|TN": {
+    "name": "The Truth",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.76557,
+      36.14541
+    ],
+    "approximate": true,
+    "source": "nominatim",
+    "matched": "Chestnut Street, Wedgewood-Houston, Nashville, Davidson County, Middle Tennessee, Tennessee, 37210, United States"
+  },
+  "Town Hall|New York|NY": {
+    "name": "Town Hall",
+    "city": "New York",
+    "state": "NY",
+    "coordinates": [
+      -73.98456,
+      40.75602
+    ],
+    "source": "nominatim",
+    "matched": "The Town Hall, 123, West 43rd Street, Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States"
+  },
+  "Warner Parks Equestrian Center|Nashville|TN": {
+    "name": "Warner Parks Equestrian Center",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.88668,
+      36.05165
+    ],
+    "source": "nominatim",
+    "matched": "2500, Old Hickory Boulevard, Devonshire Manor, Nashville, Davidson County, Middle Tennessee, Tennessee, 37221, United States"
+  },
+  "Worlds|Nashville|TN": {
+    "name": "Worlds",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77598,
+      36.14709
+    ],
+    "source": "nominatim",
+    "matched": "800, Fort Negley Boulevard, Wedgewood-Houston, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States"
+  },
+  "Yuengling Center|Tampa|FL": {
+    "name": "Yuengling Center",
+    "nameThen": "USF Sun Dome",
+    "city": "Tampa",
+    "state": "FL",
+    "coordinates": [
+      -82.40662,
+      28.05924
+    ],
+    "source": "nominatim",
+    "matched": "Yuengling Center, 4202, East Fowler Avenue, Tampa, Hillsborough County, Florida, 33620, United States"
+  },
+  "Zanies Comedy Club|Nashville|TN": {
+    "name": "Zanies Comedy Club",
+    "city": "Nashville",
+    "state": "TN",
+    "coordinates": [
+      -86.77933,
+      36.13197
+    ],
+    "source": "nominatim",
+    "matched": "Zanies Comedy Night Club, 2025, 8th Avenue South, Melrose/Waverly Nashville TN, Nashville, Davidson County, Middle Tennessee, Tennessee, 37204, United States"
+  }
+}

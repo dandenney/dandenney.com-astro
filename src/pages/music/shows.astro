@@ -5,6 +5,7 @@ import Footer from "@/components/Footer.astro";
 import { SITE_TITLE } from "@/consts";
 import { getCollection } from "astro:content";
 import { songSlug } from "@/lib/lately";
+import venuePins from "@/data/shows/venues.json";
 import {
   formatSeat,
   formatShowTime,
@@ -13,6 +14,7 @@ import {
   showDateParts,
   shows,
   todayInNashville,
+  venueKey,
   venueTallies,
   type Show,
 } from "@/lib/shows";
@@ -83,6 +85,43 @@ const tallyMax = Math.max(...yearTally.map((y) => y.seen + y.ahead));
 const venues = venueTallies(past);
 const regulars = venues.filter((venue) => venue.count > 1);
 const oneNighters = venues.filter((venue) => venue.count === 1);
+const quoted = (value: string) => (/\s/.test(value) ? `"${value}"` : value);
+
+type Pin = { coordinates: [number, number]; approximate?: boolean };
+const pins = venuePins as unknown as Record<string, Pin>;
+const seenSpots = new Map<string, number>();
+const roomPins = venues.flatMap((venue) => {
+  const key = venueKey(venue);
+  const pin = pins[key];
+  if (!pin) {
+    console.warn(`[shows] no map pin for "${key}", run yarn shows:geocode`);
+    return [];
+  }
+  // Renamed rooms in one building (State Theatre / Floridian Social) share a
+  // spot; nudge repeats a few metres apart so both pins stay clickable.
+  const spot = pin.coordinates.join(",");
+  const repeat = seenSpots.get(spot) ?? 0;
+  seenSpots.set(spot, repeat + 1);
+  return [
+    {
+      key,
+      name: venue.name,
+      city: venue.city,
+      state: venue.state,
+      count: venue.count,
+      years: venue.firstYear === venue.lastYear ? venue.firstYear : `${venue.firstYear} to ${venue.lastYear}`,
+      coordinates: [pin.coordinates[0] + repeat * 0.00018, pin.coordinates[1]] as [number, number],
+      approximate: Boolean(pin.approximate),
+      filter: `venue:${quoted(venue.name)}`,
+      recent: venue.shows.slice(0, 4).map((show) => ({ act: show.headliner, year: show.date.slice(0, 4) })),
+    },
+  ];
+});
+const pinned = new Set(roomPins.map((pin) => pin.key));
+const roomAttrs = (venue: (typeof venues)[number]) =>
+  pinned.has(venueKey(venue))
+    ? { "data-room": venueKey(venue) }
+    : { "data-filter": `venue:${quoted(venue.name)}` };
 const cityCount = new Set(past.map((show) => `${show.venue.city}, ${show.venue.state}`)).size;
 
 /* ----- Filter options ----- */
@@ -114,7 +153,6 @@ const filterAttrs = (show: Show) => {
 const daysUntil = (date: string) =>
   Math.round((Date.parse(`${date}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86_400_000);
 const countdown = (days: number) => (days === 0 ? "Tonight" : days === 1 ? "Tomorrow" : `In ${days} days`);
-const quoted = (value: string) => (/\s/.test(value) ? `"${value}"` : value);
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 ---
 
@@ -123,6 +161,9 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
   description="Every concert, comedy set, songwriter round and game I've bought a ticket to, pulled from my order history and tied back to the songs I review"
   bodyClass="bg-white dark:bg-slate-900"
 >
+  <Fragment slot="head">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet" />
+  </Fragment>
   <main class="stubs-page bg-white relative shadow-xs z-10 dark:bg-slate-900 dark:text-slate-200">
     <Header title={SITE_TITLE} />
 
@@ -339,45 +380,61 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
     <div class="hatch-band" aria-hidden="true"></div>
 
-    <section class="rooms px-8" aria-labelledby="rooms-label">
-      <p id="rooms-label" class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
-        [&nbsp;The rooms / {venues.length} venues&nbsp;]
-      </p>
-      <h2 class="section-title">Where I keep ending up</h2>
-      <ol class="room-list">
-        {regulars.map((venue, i) => (
-          <li>
-            <button type="button" class="room" data-filter={`venue:${quoted(venue.name)}`}>
-              <span class="room-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-              <span class="room-main">
-                <span class="room-name">{venue.name}</span>
-                <span class="room-where">
-                  {venue.city}, {venue.state} &middot;
-                  {venue.firstYear === venue.lastYear ? venue.firstYear : `${venue.firstYear} to ${venue.lastYear}`}
-                </span>
-              </span>
-              <span class="room-bar" aria-hidden="true" style={`--w: ${venue.count / regulars[0].count}`} />
-              <span class="room-count">{venue.count}<span class="sr-only"> shows</span></span>
-            </button>
-          </li>
-        ))}
-      </ol>
-      {oneNighters.length > 0 && (
-        <div class="once">
-          <p class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
-            [&nbsp;Once each / {oneNighters.length}&nbsp;]
-          </p>
-          <ul class="once-list">
-            {oneNighters.map((venue) => (
+    <section class="rooms" aria-labelledby="rooms-label">
+      <div class="rooms-head px-8">
+        <p id="rooms-label" class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+          [&nbsp;The rooms / {venues.length} venues&nbsp;]
+        </p>
+        <h2 class="section-title">Where I keep ending up</h2>
+        <p class="rooms-copy">
+          Pins are sized by how many nights I've spent in the room. Pick one to
+          see who played, then pull up every show from there.
+        </p>
+      </div>
+      <div class="rooms-grid">
+        <div class="rooms-map">
+          <div id="venue-map" role="region" aria-label="Map of every venue I've bought a ticket to"></div>
+          <button type="button" class="map-reach" id="map-reach" aria-pressed="false">
+            Show all {roomPins.length} rooms
+          </button>
+        </div>
+        <div class="rooms-list">
+          <ol class="room-list">
+            {regulars.map((venue, i) => (
               <li>
-                <button type="button" class="once-room" data-filter={`venue:${quoted(venue.name)}`}>
-                  {venue.name} <span class="once-city">&middot; {venue.city}</span>
+                <button type="button" class="room" {...roomAttrs(venue)}>
+                  <span class="room-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                  <span class="room-main">
+                    <span class="room-name">{venue.name}</span>
+                    <span class="room-where">
+                      {venue.city}, {venue.state} &middot;
+                      {venue.firstYear === venue.lastYear ? venue.firstYear : `${venue.firstYear} to ${venue.lastYear}`}
+                    </span>
+                  </span>
+                  <span class="room-bar" aria-hidden="true" style={`--w: ${venue.count / regulars[0].count}`} />
+                  <span class="room-count">{venue.count}<span class="sr-only"> shows</span></span>
                 </button>
               </li>
             ))}
-          </ul>
+          </ol>
+          {oneNighters.length > 0 && (
+            <div class="once">
+              <p class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+                [&nbsp;Once each / {oneNighters.length}&nbsp;]
+              </p>
+              <ul class="once-list">
+                {oneNighters.map((venue) => (
+                  <li>
+                    <button type="button" class="once-room" {...roomAttrs(venue)}>
+                      {venue.name} <span class="once-city">&middot; {venue.city}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
-      )}
+      </div>
     </section>
 
     {rotationActs.length > 0 && (
@@ -1080,19 +1137,108 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
     }
 
     /* ---------- Rooms ---------- */
-    .rooms,
     .rotation {
       padding-block: clamp(3rem, 8vh, 5rem);
     }
+    .rooms {
+      padding-block: clamp(3rem, 8vh, 5rem) 0;
+    }
+    .rooms-copy {
+      max-width: 46ch;
+      margin-top: 1rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      margin-top: 2rem;
+      border-top: 1px solid var(--rule);
+    }
+    .rooms-list {
+      padding: 2rem 2rem clamp(3rem, 8vh, 5rem);
+    }
+    @media (min-width: 1024px) {
+      .rooms-grid {
+        grid-template-columns: minmax(0, 1.25fr) minmax(24rem, 1fr);
+      }
+    }
+    .rooms-map {
+      position: relative;
+      border-bottom: 1px solid var(--rule);
+    }
+    #venue-map {
+      height: 58vh;
+      min-height: 22rem;
+    }
+    @media (min-width: 1024px) {
+      .rooms-map {
+        border-bottom: 0;
+        border-right: 1px solid var(--rule);
+      }
+      #venue-map {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        max-height: 54rem;
+      }
+    }
+    .map-reach {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      z-index: 2;
+      padding: 0.5rem 0.875rem;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition:
+        background-color 0.2s var(--ease-out-quart),
+        color 0.2s var(--ease-out-quart);
+    }
+    @media (min-width: 1024px) {
+      .map-reach {
+        position: sticky;
+        top: calc(min(100vh, 54rem) - 3.25rem);
+        display: block;
+        margin: -3.25rem 0 0 1rem;
+        width: max-content;
+      }
+    }
+    @media (hover: hover) {
+      .map-reach:hover {
+        background: var(--ink);
+        color: var(--paper);
+      }
+    }
+    .map-reach:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .room.is-active .room-name,
+    .room.is-active .room-num {
+      color: var(--accent);
+    }
+    .room.is-active .room-bar {
+      background: var(--accent);
+    }
+    .once-room.is-active {
+      color: var(--accent);
+    }
     .room-list {
       list-style: none;
-      margin: 2rem 0 0;
+      margin: 0;
       padding: 0;
       border-top: 1px solid var(--rule);
     }
     .room {
       display: grid;
-      grid-template-columns: 2rem minmax(0, 1.1fr) minmax(0, 1fr) 2rem;
+      grid-template-columns: 2rem minmax(0, 1.25fr) minmax(0, 0.75fr) 2rem;
       align-items: center;
       gap: 1rem;
       width: 100%;
@@ -1121,10 +1267,14 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
       font-weight: 900;
       text-transform: uppercase;
       letter-spacing: -0.01em;
-      font-size: clamp(1.0625rem, 2vw, 1.375rem);
+      font-size: clamp(1rem, 1.5vw, 1.25rem);
       line-height: 1.1;
       color: var(--ink);
+      overflow-wrap: anywhere;
       transition: color 0.2s var(--ease-out-quart);
+    }
+    .room-main {
+      min-width: 0;
     }
     .room-where {
       display: block;
@@ -1279,6 +1429,115 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
       }
     }
 
+    :global(.venue-pin) {
+      width: var(--size);
+      height: var(--size);
+      border-radius: 50%;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle, #b91c1c 0 30%, transparent 30%),
+        repeating-radial-gradient(circle, #0f172a 0 2px, #334155 2px 3px);
+      box-shadow: 0 2px 8px rgb(15 23 42 / 0.35);
+      transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+    :global(.venue-pin.is-approximate) {
+      outline: 2px dashed #b91c1c;
+      outline-offset: 3px;
+    }
+    :global(.venue-pin-count) {
+      color: #fff;
+      font: 700 0.6875rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    :global(.venue-pin.is-active),
+    :global(.venue-pin:focus-visible) {
+      transform: scale(1.15);
+      outline: 2px solid #f87171;
+      outline-offset: 3px;
+      z-index: 2;
+    }
+    @media (hover: hover) {
+      :global(.venue-pin:hover) {
+        transform: scale(1.1);
+      }
+    }
+    :global(.venue-popup .mapboxgl-popup-content) {
+      padding: 1rem 1.25rem;
+      border-radius: 0.5rem;
+      font-family: inherit;
+      color: #0f172a;
+    }
+    :global(.dark .venue-popup .mapboxgl-popup-content) {
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    :global(.dark .venue-popup.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip) {
+      border-top-color: #0f172a;
+    }
+    :global(.dark .venue-popup.mapboxgl-popup-anchor-top .mapboxgl-popup-tip) {
+      border-bottom-color: #0f172a;
+    }
+    :global(.dark .venue-popup.mapboxgl-popup-anchor-left .mapboxgl-popup-tip) {
+      border-right-color: #0f172a;
+    }
+    :global(.dark .venue-popup.mapboxgl-popup-anchor-right .mapboxgl-popup-tip) {
+      border-left-color: #0f172a;
+    }
+    :global(.venue-popup-where) {
+      margin: 0;
+      font: 0.6875rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.7;
+    }
+    :global(.venue-popup-name) {
+      margin: 0.25rem 0 0.625rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 1.125rem;
+      line-height: 1.1;
+    }
+    :global(.venue-popup-shows) {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.875rem;
+      line-height: 1.4;
+    }
+    :global(.venue-popup-shows li) {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    :global(.venue-popup-shows li + li) {
+      margin-top: 0.25rem;
+    }
+    :global(.venue-popup-shows span) {
+      opacity: 0.6;
+      font-variant-numeric: tabular-nums;
+    }
+    :global(.venue-popup-filter) {
+      margin-top: 0.875rem;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #b91c1c;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    :global(.dark .venue-popup-filter) {
+      color: #f87171;
+    }
+    :global(.venue-popup .mapboxgl-popup-close-button) {
+      font-size: 1.25rem;
+      padding: 0.25rem 0.5rem;
+      color: inherit;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .hero-disc,
       .rotation-song:hover .rotation-disc {
@@ -1287,6 +1546,8 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
     }
   </style>
 
+  <script is:inline type="application/json" id="room-data" set:html={JSON.stringify(roomPins)} />
+  <script is:inline src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
   <script>
     import gsap from "gsap";
     import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -1420,13 +1681,13 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
       input.addEventListener("input", apply);
       input.addEventListener("change", apply);
 
-      /* Bars and rooms are shortcuts into the same filter */
-      document.querySelectorAll<HTMLButtonElement>("button[data-filter]").forEach((button) => {
-        button.addEventListener("click", () => {
-          input.value = button.dataset.filter!;
-          apply();
-          filterBar?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-        });
+      /* Bars, rooms and map popups are all shortcuts into the same filter */
+      document.addEventListener("click", (e) => {
+        const button = e.target instanceof Element ? e.target.closest<HTMLElement>("[data-filter]") : null;
+        if (!button) return;
+        input.value = button.dataset.filter!;
+        apply();
+        filterBar?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
       });
 
       document.addEventListener("keydown", (e) => {
@@ -1439,6 +1700,121 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
           return;
         e.preventDefault();
         input.focus();
+      });
+    }
+
+    /* ----- Venue map ----- */
+    type RoomPin = {
+      key: string;
+      name: string;
+      city: string;
+      state: string;
+      count: number;
+      years: string;
+      coordinates: [number, number];
+      approximate: boolean;
+      filter: string;
+      recent: { act: string; year: string }[];
+    };
+
+    const mapboxgl = (window as any).mapboxgl;
+    const rooms: RoomPin[] = JSON.parse(document.getElementById("room-data")!.textContent || "[]");
+    const esc = (text: string) =>
+      text.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+    const mapStyle = () =>
+      document.documentElement.classList.contains("dark")
+        ? "mapbox://styles/mapbox/dark-v11"
+        : "mapbox://styles/mapbox/light-v11";
+
+    if (mapboxgl && rooms.length) {
+      mapboxgl.accessToken = "pk.eyJ1IjoiZGFuZGVubmV5IiwiYSI6Indwc05iZW8ifQ.X8KMtaHslofn7K0TY8A8Ug";
+      const map = new mapboxgl.Map({
+        container: "venue-map",
+        style: mapStyle(),
+        center: [-86.78, 36.16],
+        zoom: 11,
+        cooperativeGestures: true,
+      });
+      map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
+
+      // Everything within ~14 km of downtown Nashville is "home"; the rest is the road.
+      const nearHome = (pin: RoomPin) =>
+        Math.hypot((pin.coordinates[1] - 36.16) * 111, (pin.coordinates[0] + 86.78) * 89) < 14;
+      const homeBounds = new mapboxgl.LngLatBounds();
+      const allBounds = new mapboxgl.LngLatBounds();
+      const markers = new Map<string, { marker: any; el: HTMLElement }>();
+
+      for (const room of rooms) {
+        allBounds.extend(room.coordinates);
+        if (nearHome(room)) homeBounds.extend(room.coordinates);
+
+        const el = document.createElement("button");
+        el.type = "button";
+        el.className = `venue-pin${room.approximate ? " is-approximate" : ""}`;
+        el.style.setProperty("--size", `${Math.min(18 + room.count * 2.5, 46)}px`);
+        // Big rooms sit behind small ones so a downtown pile stays clickable.
+        el.style.zIndex = String(100 - room.count);
+        el.setAttribute("aria-label", `${room.name}, ${room.count} show${room.count === 1 ? "" : "s"}`);
+        el.innerHTML = `<span class="venue-pin-count">${room.count}</span>`;
+
+        const popup = new mapboxgl.Popup({ offset: 16, maxWidth: "280px", className: "venue-popup" }).setHTML(
+          `<p class="venue-popup-where">${esc(room.city)}, ${esc(room.state)} &middot; ${esc(room.years)}${room.approximate ? " &middot; approximate" : ""}</p>
+           <h3 class="venue-popup-name">${esc(room.name)}</h3>
+           <ul class="venue-popup-shows">${room.recent
+             .map((show) => `<li><strong>${esc(show.act)}</strong> <span>${esc(show.year)}</span></li>`)
+             .join("")}</ul>
+           <button type="button" class="venue-popup-filter" data-filter="${esc(room.filter)}">${
+             room.count === 1 ? "See this show" : `See all ${room.count} shows`
+           } &darr;</button>`,
+        );
+        popup.on("open", () => select(room.key, false));
+
+        const marker = new mapboxgl.Marker({ element: el }).setLngLat(room.coordinates).setPopup(popup).addTo(map);
+        markers.set(room.key, { marker, el });
+      }
+
+      const reach = document.getElementById("map-reach") as HTMLButtonElement | null;
+      let everywhere = false;
+      const frame = (wide: boolean, animate: boolean) => {
+        everywhere = wide;
+        if (reach) {
+          reach.setAttribute("aria-pressed", String(wide));
+          reach.textContent = wide ? "Back to Nashville" : `Show all ${rooms.length} rooms`;
+        }
+        map.fitBounds(wide ? allBounds : homeBounds, {
+          padding: wide ? 48 : 64,
+          maxZoom: wide ? 6 : 14,
+          duration: animate && !reduceMotion ? 1200 : 0,
+        });
+      };
+      map.on("load", () => frame(false, false));
+      reach?.addEventListener("click", () => frame(!everywhere, true));
+
+      const select = (key: string, fly: boolean) => {
+        document.querySelectorAll<HTMLElement>("[data-room]").forEach((el) =>
+          el.classList.toggle("is-active", el.dataset.room === key),
+        );
+        markers.forEach(({ el }, k) => el.classList.toggle("is-active", k === key));
+        const room = rooms.find((r) => r.key === key);
+        if (!fly || !room) return;
+        const { marker } = markers.get(key)!;
+        map.flyTo({ center: room.coordinates, zoom: Math.max(map.getZoom(), 14), duration: reduceMotion ? 0 : 1200 });
+        if (!marker.getPopup().isOpen()) marker.togglePopup();
+        if (window.matchMedia("(max-width: 1023px)").matches) {
+          document.getElementById("venue-map")!.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+        }
+      };
+
+      document.querySelectorAll<HTMLButtonElement>("[data-room]").forEach((button) => {
+        button.addEventListener("click", () => {
+          markers.forEach(({ marker }, key) => key !== button.dataset.room && marker.getPopup().isOpen() && marker.togglePopup());
+          select(button.dataset.room!, true);
+        });
+      });
+
+      new MutationObserver(() => map.setStyle(mapStyle())).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["class"],
       });
     }
   </script>

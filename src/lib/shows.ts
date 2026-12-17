@@ -67,6 +67,10 @@ export const formatSeat = (show: Show) => {
   return seat.type;
 };
 
+/** Cache key shared with scripts/shows/geocode.ts and venues.json. */
+export const venueKey = (venue: { name: string; city: string; state: string }) =>
+  `${venue.name}|${venue.city}|${venue.state}`;
+
 export interface VenueTally {
   name: string;
   city: string;
@@ -74,6 +78,8 @@ export interface VenueTally {
   count: number;
   firstYear: string;
   lastYear: string;
+  /** Newest first, in the order given. */
+  shows: Show[];
 }
 
 export const venueTallies = (list: Show[]): VenueTally[] => {
@@ -89,10 +95,12 @@ export const venueTallies = (list: Show[]): VenueTally[] => {
         count: 1,
         firstYear: year,
         lastYear: year,
+        shows: [show],
       });
       continue;
     }
     tally.count++;
+    tally.shows.push(show);
     if (year < tally.firstYear) tally.firstYear = year;
     if (year > tally.lastYear) tally.lastYear = year;
   }

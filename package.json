@@ -27,7 +27,8 @@
     "ui:generate": "node --experimental-strip-types --no-warnings scripts/ui/generate.ts",
     "ui:critique": "node --experimental-strip-types --no-warnings scripts/ui/critique.ts",
     "ui:og": "node --experimental-strip-types --no-warnings scripts/ui/og.ts",
-    "shows:build": "node --experimental-strip-types --no-warnings scripts/shows/build.ts"
+    "shows:build": "node --experimental-strip-types --no-warnings scripts/shows/build.ts",
+    "shows:geocode": "node --experimental-strip-types --no-warnings scripts/shows/geocode.ts"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.9",
