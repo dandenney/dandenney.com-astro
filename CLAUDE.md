@@ -66,6 +66,10 @@ at `/golf/clubs/<club>`: rules in `docs/golf/SHOT-DATA.md`, logic in
 Shared identity in `src/styles/golf.css` plus
 `src/layouts/Golf.astro`; never use `dark:` variants inside `.golf`.
 
+### Admit One (`/music/shows`)
+
+Every ticketed show on record, in the Heavy Rotation identity with a ticket-stub motif. `yarn shows:build` merges the raw ticket-history exports in the repo root (`shows.json`, `listening_room.json`, both gitignored because they hold order ids and other people's names) into the public `src/data/shows/shows.json`; pass other paths as arguments to merge more exports. Helpers in `src/lib/shows.ts`; acts are matched to song reviews by normalized name, which also drives the "Seen live" credit in `SongReview.astro`.
+
 ### UI explorations (`/ui`)
 
 Each exploration is `ui/<slug>/` (`BRIEF.md`, one `<variant>.html` per model or agent, optional `NOTES.md` and `CRITIQUE.md`), served as self-contained frames with Tailwind compiled at build time (`src/lib/ui-lab.ts`). Workflow and `yarn ui:generate` / `yarn ui:critique` / `yarn ui:og` in `ui/README.md`; the contract for generating agents is `ui/AGENTS.md`.

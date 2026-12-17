@@ -6,6 +6,7 @@ import MarkdownToggle from "../components/MarkdownToggle.astro";
 import { ClientRouter } from "astro:transitions";
 import { formatAddedAt } from "@/lib/lately";
 import { findStudio } from "@/lib/studios";
+import { showsSeenLive } from "@/lib/shows";
 
 const {
   title,
@@ -65,6 +66,7 @@ const recordedPlaces = ((recordedAt ?? []) as { studio?: string; city: string; s
     href: studio ? `/music/nashville#${studio.slug}` : null,
   };
 });
+const seenLive = showsSeenLive([artist]);
 const soundsLike = [...new Set([...(genres ?? []), ...(tags ?? [])])] as string[];
 ---
 
@@ -173,6 +175,19 @@ const soundsLike = [...new Set([...(genres ?? []), ...(tags ?? [])])] as string[
                   <>
                     {i > 0 && " · "}
                     {place.href ? <a href={place.href} class="credit-link">{place.label}</a> : place.label}
+                  </>
+                ))}
+              </dd>
+            </div>
+          )}
+          {seenLive.length > 0 && (
+            <div class="credit">
+              <dt>Seen live</dt>
+              <dd>
+                {seenLive.map((show, i) => (
+                  <>
+                    {i > 0 && " · "}
+                    <a href={`/music/shows#${show.id}`} class="credit-link">{show.venue.nameThen ?? show.venue.name}, {show.date.slice(0, 4)}</a>
                   </>
                 ))}
               </dd>

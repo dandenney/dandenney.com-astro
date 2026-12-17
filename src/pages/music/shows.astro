@@ -1,0 +1,1445 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE_TITLE } from "@/consts";
+import { getCollection } from "astro:content";
+import { songSlug } from "@/lib/lately";
+import {
+  formatSeat,
+  formatShowTime,
+  normalizeAct,
+  showActs,
+  showDateParts,
+  shows,
+  todayInNashville,
+  venueTallies,
+  type Show,
+} from "@/lib/shows";
+
+export const prerender = true;
+
+// Mirrors normalizeFilterText in @/lib/rich-filter, which can't be imported
+// on the server because rich-input touches `document` at module load.
+const normalizeFilterText = (value: string) =>
+  value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
+const today = todayInNashville();
+const upcoming = shows.filter((show) => show.date >= today).reverse();
+const past = shows.filter((show) => show.date < today);
+
+/* ----- Song reviews by act, for "seen live and in rotation" ----- */
+const songs = await getCollection("songs");
+const songsByAct = new Map<string, { title: string; url: string }[]>();
+for (const song of songs) {
+  const link = { title: song.data.title, url: `/music/reviews/${songSlug(song)}/` };
+  for (const name of new Set([song.data.artist, ...song.data.artists].map(normalizeAct))) {
+    if (!name) continue;
+    songsByAct.set(name, [...(songsByAct.get(name) ?? []), link]);
+  }
+}
+const reviewsFor = (show: Show) =>
+  showActs(show).flatMap((act) => {
+    const reviews = songsByAct.get(normalizeAct(act));
+    return reviews ? [{ act, reviews }] : [];
+  });
+
+const inRotation = new Map<string, { act: string; reviews: { title: string; url: string }[]; shows: Show[] }>();
+for (const show of [...shows].reverse()) {
+  for (const { act, reviews } of reviewsFor(show)) {
+    const key = normalizeAct(act);
+    const entry = inRotation.get(key) ?? { act, reviews, shows: [] };
+    entry.shows.push(show);
+    inRotation.set(key, entry);
+  }
+}
+const rotationActs = [...inRotation.values()].sort(
+  (a, b) => b.reviews.length - a.reviews.length || a.act.localeCompare(b.act),
+);
+
+/* ----- Year groups and the per-year tally ----- */
+const pastYears = Array.from(new Set(past.map((show) => show.date.slice(0, 4))));
+const yearGroups = pastYears.map((year) => ({
+  year,
+  shows: past.filter((show) => show.date.startsWith(year)),
+}));
+
+const firstYear = Number(shows[shows.length - 1].date.slice(0, 4));
+const lastYear = Number(shows[0].date.slice(0, 4));
+const yearTally = Array.from({ length: lastYear - firstYear + 1 }, (_, i) => {
+  const year = String(firstYear + i);
+  return {
+    year,
+    seen: past.filter((show) => show.date.startsWith(year)).length,
+    ahead: upcoming.filter((show) => show.date.startsWith(year)).length,
+  };
+});
+const tallyMax = Math.max(...yearTally.map((y) => y.seen + y.ahead));
+
+/* ----- Rooms ----- */
+const venues = venueTallies(past);
+const regulars = venues.filter((venue) => venue.count > 1);
+const oneNighters = venues.filter((venue) => venue.count === 1);
+const cityCount = new Set(past.map((show) => `${show.venue.city}, ${show.venue.state}`)).size;
+
+/* ----- Filter options ----- */
+const uniqueSorted = (values: Iterable<string>) =>
+  Array.from(new Set(values)).sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+const typeOptions = uniqueSorted(past.map((show) => show.type));
+const venueOptions = uniqueSorted(past.map((show) => show.venue.name));
+const cityOptions = uniqueSorted(past.map((show) => show.venue.city));
+const artistOptions = uniqueSorted(past.flatMap(showActs));
+
+const filterAttrs = (show: Show) => {
+  const acts = showActs(show);
+  const venueNames = [show.venue.name, show.venue.nameThen ?? ""].filter(Boolean);
+  const year = show.date.slice(0, 4);
+  return {
+    "data-search": normalizeFilterText(
+      [show.headliner, ...acts, show.tour ?? "", ...venueNames, show.venue.city, show.venue.state, show.type, year].join(
+        " ",
+      ),
+    ),
+    "data-artists": normalizeFilterText(acts.join("|")),
+    "data-venue": normalizeFilterText(venueNames.join("|")),
+    "data-city": normalizeFilterText(show.venue.city),
+    "data-type": normalizeFilterText(show.type),
+    "data-year": year,
+  };
+};
+
+const daysUntil = (date: string) =>
+  Math.round((Date.parse(`${date}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86_400_000);
+const countdown = (days: number) => (days === 0 ? "Tonight" : days === 1 ? "Tomorrow" : `In ${days} days`);
+const quoted = (value: string) => (/\s/.test(value) ? `"${value}"` : value);
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+---
+
+<BaseLayout
+  title="Admit One - Every Show on Record | Dan Denney"
+  description="Every concert, comedy set, songwriter round and game I've bought a ticket to, pulled from my order history and tied back to the songs I review"
+  bodyClass="bg-white dark:bg-slate-900"
+>
+  <main class="stubs-page bg-white relative shadow-xs z-10 dark:bg-slate-900 dark:text-slate-200">
+    <Header title={SITE_TITLE} />
+
+    <section class="hero px-8">
+      <p class="hero-fade text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+        <span class="whitespace-nowrap">[&nbsp;Music / {shows.length} shows on record&nbsp;]</span>
+      </p>
+      <h1 class="hero-title text-slate-900 dark:text-slate-100">
+        <span class="hero-line"><span class="hero-line-inner">Admit</span></span>
+        <span class="hero-line"
+          ><span class="hero-line-inner hero-line-accent"
+            ><span class="hero-o"><span class="sr-only">O</span><span class="hero-disc" aria-hidden="true"></span></span
+            >ne</span
+          ></span
+        >
+      </h1>
+      <div class="hero-fade hero-foot">
+        <p class="hero-copy text-gray-600 dark:text-slate-300">
+          Every show I can prove I bought a ticket to: concerts mostly, plus
+          comedy, songwriter rounds, a few games and one circus. Pulled from
+          {lastYear - firstYear} years of order confirmations.
+        </p>
+        <div class="hero-aside">
+          <p class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+            {venues.length} rooms &middot; {cityCount} cities &middot; Since {firstYear}
+          </p>
+          <a
+            href="/music/reviews"
+            class="text-sm font-semibold text-red-700 dark:text-red-400 hover:text-red-800 dark:hover:text-red-300"
+            >View song reviews &rarr;</a
+          >
+          <a
+            href="/music"
+            class="text-sm font-semibold text-red-700 dark:text-red-400 hover:text-red-800 dark:hover:text-red-300"
+            >View listening history &rarr;</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <div class="hatch-band" aria-hidden="true"></div>
+
+    {upcoming.length > 0 && (
+      <section class="upnext px-8" aria-labelledby="upnext-label">
+        <h2 id="upnext-label" class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+          [&nbsp;Up next / <span class="upnext-count">{upcoming.length}</span> on the books&nbsp;]
+        </h2>
+        <ol class="tickets">
+          {upcoming.map((show) => {
+            const date = showDateParts(show.date);
+            const time = formatShowTime(show.startTime);
+            const seat = formatSeat(show);
+            const days = daysUntil(show.date);
+            return (
+              <li class:list={["ticket", { "is-tonight": days === 0 }]} data-date={show.date}>
+                <div class="ticket-main">
+                  <p class="ticket-when">
+                    {date.weekday} &middot; {date.month} {date.day} &middot; {date.year}
+                    {time && <> &middot; {time}</>}
+                  </p>
+                  <h3 class="ticket-act">{show.headliner}</h3>
+                  {show.tour && <p class="ticket-tour">{show.tour}</p>}
+                  <p class="ticket-venue">
+                    {show.venue.name} &middot; {show.venue.city}, {show.venue.state}
+                  </p>
+                </div>
+                <div class="ticket-stub">
+                  <span class="ticket-admit">Admit</span>
+                  {show.tickets && <span class="ticket-count">{show.tickets}</span>}
+                  <span class="ticket-countdown">{countdown(days)}</span>
+                  {seat && (
+                    <span class="ticket-seat">
+                      {seat.split(" · ").map((part) => <span>{part}</span>)}
+                    </span>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    )}
+
+    <section class="tally px-8" aria-labelledby="tally-label">
+      <h2 id="tally-label" class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+        [&nbsp;Shows per year&nbsp;]
+      </h2>
+      <ol class="tally-bars" style={`--years: ${yearTally.length}`}>
+        {yearTally.map(({ year, seen, ahead }) => {
+          const total = seen + ahead;
+          const label = `${year}: ${plural(seen, "show")}${ahead ? `, ${ahead} upcoming` : ""}`;
+          const bars = (
+            <>
+              <span class="tally-num">{total || ""}</span>
+              <span class="tally-col">
+                {ahead > 0 && <span class="tally-ahead" style={`--h: ${ahead / tallyMax}`} />}
+                {seen > 0 && <span class="tally-seen" style={`--h: ${seen / tallyMax}`} />}
+              </span>
+              <span class="tally-year">&rsquo;{year.slice(2)}</span>
+            </>
+          );
+          return (
+            <li class="tally-item">
+              {seen > 0 ? (
+                <button type="button" class="tally-btn" data-filter={`year:${year}`} aria-label={label}>
+                  {bars}
+                </button>
+              ) : (
+                <span class="tally-btn" aria-label={label} role="img">
+                  {bars}
+                </span>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+      <p class="tally-note text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+        [&nbsp;Ticketed shows only. Paper stubs and cash at the door never made it into an inbox.&nbsp;]
+      </p>
+    </section>
+
+    <div class="filter px-8" role="search" id="the-run">
+      <label for="show-filter" class="filter-label text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+        [&nbsp;Filter&nbsp;]
+      </label>
+      <rich-input
+        id="show-filter"
+        class="filter-input"
+        operators="-"
+        combinators="AND OR"
+        delimiters="()"
+        placeholder="Try venue:, type:, city:, year:, or type anything"
+        aria-label="Filter shows by keyword or text"
+        aria-controls="stub-years"
+        aria-keyshortcuts="/"
+      >
+        <datalist id="venue" label="Venue">
+          {venueOptions.map((venue) => <option value={venue} />)}
+        </datalist>
+        <datalist id="type" label="Type">
+          {typeOptions.map((type) => <option value={type} />)}
+        </datalist>
+        <datalist id="city" label="City">
+          {cityOptions.map((city) => <option value={city} />)}
+        </datalist>
+        <datalist id="year" label="Year" data-type="number">
+          {pastYears.map((year) => <option value={year} />)}
+        </datalist>
+        <datalist id="artist" label="Artist">
+          {artistOptions.map((artist) => <option value={artist} />)}
+        </datalist>
+      </rich-input>
+      <p class="filter-count text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500" aria-live="polite">
+        {past.length} shows
+      </p>
+    </div>
+
+    <div class="years" id="stub-years" data-total={past.length}>
+      {yearGroups.map((group) => (
+        <section class="year" data-year={group.year}>
+          <h2 class="year-head">
+            <span class="year-num">{group.year}</span>
+            <span class="year-hatch" aria-hidden="true" />
+            <span class="year-count">{plural(group.shows.length, "show")}</span>
+          </h2>
+          <ol class="stubs">
+            {group.shows.map((show) => {
+              const date = showDateParts(show.date);
+              const seat = formatSeat(show);
+              const reviews = reviewsFor(show);
+              const isRound = show.performers.length > 1;
+              return (
+                <li class="stub" id={show.id} {...filterAttrs(show)}>
+                  <div class="stub-date">
+                    <span class="stub-month">{date.month}</span>
+                    <span class="stub-day">{date.day}</span>
+                    <span class="stub-weekday">{date.weekday}</span>
+                  </div>
+                  <div class="stub-main">
+                    <h3 class:list={["stub-act", { "is-round": isRound }]}>{show.headliner}</h3>
+                    <p class="stub-meta">
+                      {show.venue.nameThen ?? show.venue.name} &middot; {show.venue.city}, {show.venue.state}
+                      {show.venue.nameThen && <span class="stub-now"> (now {show.venue.name})</span>}
+                    </p>
+                    {(show.openers.length > 0 || show.tour) && (
+                      <p class="stub-bill">
+                        {show.tour && <span>{show.tour}</span>}
+                        {show.tour && show.openers.length > 0 && " · "}
+                        {show.openers.length > 0 && <span>with {show.openers.join(", ")}</span>}
+                      </p>
+                    )}
+                    {reviews.length > 0 && (
+                      <p class="stub-rotation">
+                        <span class="stub-rotation-label">In rotation</span>
+                        {reviews.flatMap(({ reviews: list }) => list).map((review) => (
+                          <a href={review.url} class="stub-review">{review.title}</a>
+                        ))}
+                      </p>
+                    )}
+                  </div>
+                  <div class="stub-side">
+                    {show.type !== "concert" && <span class="stub-type">{show.type}</span>}
+                    {seat && <span class="stub-seat">{seat}</span>}
+                    {show.tickets && <span class="stub-tickets">&times;{show.tickets}</span>}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      ))}
+    </div>
+    <p class="filter-empty px-8" hidden>No stub in the drawer matches that. Try a venue or a year.</p>
+
+    <div class="hatch-band" aria-hidden="true"></div>
+
+    <section class="rooms px-8" aria-labelledby="rooms-label">
+      <p id="rooms-label" class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+        [&nbsp;The rooms / {venues.length} venues&nbsp;]
+      </p>
+      <h2 class="section-title">Where I keep ending up</h2>
+      <ol class="room-list">
+        {regulars.map((venue, i) => (
+          <li>
+            <button type="button" class="room" data-filter={`venue:${quoted(venue.name)}`}>
+              <span class="room-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+              <span class="room-main">
+                <span class="room-name">{venue.name}</span>
+                <span class="room-where">
+                  {venue.city}, {venue.state} &middot;
+                  {venue.firstYear === venue.lastYear ? venue.firstYear : `${venue.firstYear} to ${venue.lastYear}`}
+                </span>
+              </span>
+              <span class="room-bar" aria-hidden="true" style={`--w: ${venue.count / regulars[0].count}`} />
+              <span class="room-count">{venue.count}<span class="sr-only"> shows</span></span>
+            </button>
+          </li>
+        ))}
+      </ol>
+      {oneNighters.length > 0 && (
+        <div class="once">
+          <p class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+            [&nbsp;Once each / {oneNighters.length}&nbsp;]
+          </p>
+          <ul class="once-list">
+            {oneNighters.map((venue) => (
+              <li>
+                <button type="button" class="once-room" data-filter={`venue:${quoted(venue.name)}`}>
+                  {venue.name} <span class="once-city">&middot; {venue.city}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+
+    {rotationActs.length > 0 && (
+      <>
+        <div class="hatch-band" aria-hidden="true"></div>
+        <section class="rotation px-8" aria-labelledby="rotation-label">
+          <p id="rotation-label" class="text-xs font-mono uppercase tracking-widest text-gray-400 dark:text-slate-500">
+            [&nbsp;Seen live and in rotation / {rotationActs.length} acts&nbsp;]
+          </p>
+          <h2 class="section-title">The ones I went to see</h2>
+          <ul class="rotation-list">
+            {rotationActs.map(({ act, reviews, shows: actShows }) => (
+              <li class="rotation-act">
+                <h3 class="rotation-name">{act}</h3>
+                <p class="rotation-shows">
+                  {actShows.map((show, i) => (
+                    <>
+                      {i > 0 && " · "}
+                      {show.date >= today ? (
+                        <span>{show.venue.name}, {show.date.slice(0, 4)} (upcoming)</span>
+                      ) : (
+                        <a href={`#${show.id}`}>{show.venue.name}, {show.date.slice(0, 4)}</a>
+                      )}
+                    </>
+                  ))}
+                </p>
+                <ul class="rotation-songs">
+                  {reviews.map((review) => (
+                    <li>
+                      <a href={review.url} class="rotation-song">
+                        <span class="rotation-disc" aria-hidden="true" />
+                        {review.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </>
+    )}
+
+    <div class="hatch-band" aria-hidden="true"></div>
+  </main>
+  <Footer />
+
+  <style>
+    .stubs-page {
+      --ink: #0f172a;
+      --paper: #ffffff;
+      --accent: #b91c1c;
+      --on-accent: #ffffff;
+      --hatch: #cbd5e1;
+      --rule: #e2e8f0;
+      --muted: #64748b;
+      --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+    }
+    :global(.dark) .stubs-page {
+      --ink: #f1f5f9;
+      --paper: #0f172a;
+      --accent: #f87171;
+      --on-accent: #0f172a;
+      --hatch: #1e293b;
+      --rule: #334155;
+      --muted: #94a3b8;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding-top: clamp(4rem, 9vh, 7rem);
+      padding-bottom: clamp(2.5rem, 6vh, 4.5rem);
+    }
+    .hero-title {
+      margin-top: 1.25rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: clamp(3.25rem, 11.5vw, 8.5rem);
+      line-height: 0.92;
+      letter-spacing: -0.02em;
+    }
+    .hero-line {
+      display: block;
+      overflow: hidden;
+      padding-right: 0.05em;
+    }
+    .hero-line-inner {
+      display: inline-block;
+      will-change: transform;
+    }
+    .hero-line-accent {
+      color: var(--accent);
+    }
+    .hero-o {
+      position: relative;
+      display: inline-block;
+    }
+    .hero-disc {
+      position: relative;
+      display: inline-block;
+      width: 0.76em;
+      height: 0.76em;
+      margin-inline: 0.015em;
+      border-radius: 50%;
+      transform: translateY(0.055em);
+      background:
+        radial-gradient(circle, var(--paper) 0 11%, var(--accent) 11% 35%, transparent 35%),
+        repeating-radial-gradient(
+          circle,
+          var(--ink) 0 0.045em,
+          color-mix(in oklab, var(--ink), var(--paper) 22%) 0.045em 0.06em
+        );
+      animation: disc-spin 6s linear infinite;
+    }
+    @keyframes disc-spin {
+      to {
+        transform: translateY(0.055em) rotate(360deg);
+      }
+    }
+    .hero-foot {
+      margin-top: clamp(1.75rem, 4vh, 3rem);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem 3rem;
+    }
+    .hero-copy {
+      max-width: 46ch;
+      font-size: 1.125rem;
+      line-height: 1.7;
+    }
+    .hero-aside {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .hatch-band {
+      height: 0.875rem;
+      border-block: 1px solid var(--rule);
+      background-image: repeating-linear-gradient(-45deg, transparent, transparent 4px, var(--hatch) 4px, var(--hatch) 5px);
+    }
+
+    .section-title {
+      margin-top: 0.75rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      font-size: clamp(1.75rem, 4.5vw, 3rem);
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    /* ---------- Up next: whole tickets ---------- */
+    .upnext {
+      padding-block: clamp(2.5rem, 6vh, 4rem);
+      border-bottom: 1px solid var(--rule);
+    }
+    .tickets {
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+      gap: 1.25rem;
+    }
+    .ticket {
+      --notch: 0.625rem;
+      --stub: 7.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) var(--stub);
+      min-height: 11rem;
+      background: var(--ink);
+      color: var(--paper);
+      border-radius: 0.375rem;
+      -webkit-mask:
+        radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 0, #0000 calc(100% - 1px), #000),
+        radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 100%, #0000 calc(100% - 1px), #000);
+      -webkit-mask-composite: source-in;
+      mask:
+        radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 0, #0000 calc(100% - 1px), #000),
+        radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 100%, #0000 calc(100% - 1px), #000);
+      mask-composite: intersect;
+    }
+    .ticket-main {
+      display: flex;
+      flex-direction: column;
+      padding: 1.25rem 1.5rem;
+      min-width: 0;
+    }
+    .ticket-when,
+    .ticket-venue,
+    .ticket-tour {
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: color-mix(in oklab, var(--paper), var(--ink) 30%);
+    }
+    .ticket-act {
+      margin-top: 0.75rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      line-height: 1;
+      text-wrap: balance;
+    }
+    .ticket-tour {
+      margin-top: 0.5rem;
+    }
+    .ticket-venue {
+      margin-top: auto;
+      padding-top: 1.25rem;
+      color: var(--paper);
+    }
+    .ticket-stub {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25rem;
+      padding: 1rem 0.75rem;
+      text-align: center;
+      border-left: 2px dashed color-mix(in oklab, var(--paper), var(--ink) 55%);
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .ticket-admit {
+      color: color-mix(in oklab, var(--paper), var(--ink) 30%);
+    }
+    .ticket-count {
+      font-family: inherit;
+      font-family: system-ui, sans-serif;
+      font-weight: 900;
+      font-size: 3rem;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      font-variant-numeric: tabular-nums;
+    }
+    .ticket-countdown {
+      margin-top: 0.375rem;
+      font-weight: 700;
+    }
+    .ticket-seat span {
+      display: block;
+    }
+    .ticket-seat {
+      color: color-mix(in oklab, var(--paper), var(--ink) 30%);
+    }
+    .ticket.is-tonight {
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+    .ticket.is-tonight :is(.ticket-when, .ticket-tour, .ticket-admit, .ticket-seat) {
+      color: color-mix(in oklab, var(--on-accent), var(--accent) 22%);
+    }
+    .ticket.is-tonight .ticket-venue {
+      color: var(--on-accent);
+    }
+    .ticket.is-tonight .ticket-stub {
+      border-left-color: color-mix(in oklab, var(--on-accent), var(--accent) 45%);
+    }
+
+    /* ---------- Shows per year ---------- */
+    .tally {
+      padding-block: clamp(2.5rem, 6vh, 4rem);
+      border-bottom: 1px solid var(--rule);
+    }
+    .tally-bars {
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(var(--years), minmax(0, 1fr));
+      gap: clamp(0.125rem, 0.6vw, 0.5rem);
+    }
+    .tally-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      font-variant-numeric: tabular-nums;
+      text-align: center;
+    }
+    button.tally-btn {
+      cursor: pointer;
+    }
+    .tally-num {
+      height: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .tally-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      height: clamp(6rem, 16vw, 10rem);
+      border-bottom: 2px solid var(--ink);
+    }
+    .tally-seen,
+    .tally-ahead {
+      display: block;
+      height: calc(var(--h) * 100%);
+      transform-origin: bottom;
+    }
+    .tally-seen {
+      background: var(--ink);
+      transition: background-color 0.2s var(--ease-out-quart);
+    }
+    .tally-ahead {
+      border: 1px solid var(--accent);
+      border-bottom: 0;
+      background-image: repeating-linear-gradient(-45deg, transparent, transparent 3px, var(--accent) 3px, var(--accent) 4px);
+    }
+    .tally-year {
+      margin-top: 0.5rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    @media (hover: hover) {
+      button.tally-btn:hover .tally-seen {
+        background: var(--accent);
+      }
+      button.tally-btn:hover :is(.tally-num, .tally-year) {
+        color: var(--accent);
+      }
+    }
+    button.tally-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .tally-note {
+      margin-top: 1.5rem;
+      line-height: 1.8;
+    }
+    @media (max-width: 40rem) {
+      .tally-item:nth-child(even) .tally-year {
+        visibility: hidden;
+      }
+      .tally-btn {
+        font-size: 0.625rem;
+      }
+    }
+
+    /* ---------- Filter ---------- */
+    .filter {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem 1.5rem;
+      padding-block: 1.25rem;
+      border-bottom: 1px solid var(--rule);
+      scroll-margin-top: 1rem;
+    }
+    .filter-label {
+      flex: none;
+    }
+    .filter-input {
+      flex: 1;
+      min-width: 0;
+      --ri-input-bg: transparent;
+      --ri-input-border: transparent;
+      --ri-input-radius: 0px;
+      --ri-input-color: var(--ink);
+      --ri-placeholder-color: #94a3b8;
+      --ri-primary: var(--accent);
+      --ri-focus-ring: transparent;
+      --ri-keyword-color: #64748b;
+      --ri-operator-color: var(--accent);
+      --ri-combinator-color: #7c3aed;
+      --ri-delimiter-color: #0284c7;
+      --ri-invalid-color: #ef4444;
+      --ri-clear-bg: #e2e8f0;
+      --ri-clear-color: #475569;
+      --ri-clear-hover-bg: #cbd5e1;
+      --ri-clear-hover-color: #0f172a;
+      --ri-popover-bg: var(--paper);
+      --ri-popover-border: var(--rule);
+      --ri-popover-radius: 8px;
+      --ri-popover-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.16);
+      --ri-header-bg: #f8fafc;
+      --ri-header-color: #64748b;
+      --ri-item-title-color: var(--ink);
+      --ri-item-desc-color: #64748b;
+      --ri-item-active-bg: #f1f5f9;
+      --ri-item-selected-bg: rgba(185, 28, 28, 0.08);
+    }
+    :global(.dark) .filter-input {
+      --ri-placeholder-color: #64748b;
+      --ri-keyword-color: #94a3b8;
+      --ri-combinator-color: #a78bfa;
+      --ri-delimiter-color: #38bdf8;
+      --ri-clear-bg: #1e293b;
+      --ri-clear-color: #94a3b8;
+      --ri-clear-hover-bg: #334155;
+      --ri-clear-hover-color: #f1f5f9;
+      --ri-popover-shadow: 0 16px 40px -8px rgba(0, 0, 0, 0.55);
+      --ri-header-bg: #1e293b;
+      --ri-header-color: #94a3b8;
+      --ri-item-desc-color: #94a3b8;
+      --ri-item-active-bg: #1e293b;
+      --ri-item-selected-bg: rgba(248, 113, 113, 0.14);
+    }
+    .filter-input::part(icon) {
+      display: none;
+    }
+    .filter-input::part(control) {
+      padding: 0;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      border-radius: 0;
+      box-shadow: none;
+      background: transparent;
+      transition: border-color 0.2s var(--ease-out-quart);
+    }
+    .filter-input:focus-within::part(control) {
+      border-bottom-color: var(--accent);
+      box-shadow: none;
+    }
+    .filter-input::part(input) {
+      padding: 0.25rem 0;
+      font-size: clamp(1.125rem, 2vw, 1.5rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    :global(::highlight(venue)),
+    :global(::highlight(artist)) {
+      background-color: oklch(0.93 0.06 20);
+      color: oklch(0.36 0.15 20);
+    }
+    :global(::highlight(type)) {
+      background-color: oklch(0.94 0.08 85);
+      color: oklch(0.36 0.12 85);
+    }
+    :global(::highlight(year)) {
+      background-color: oklch(0.92 0.06 250);
+      color: oklch(0.34 0.12 250);
+    }
+    :global(::highlight(city)) {
+      background-color: oklch(0.93 0.06 165);
+      color: oklch(0.33 0.11 165);
+    }
+    :global(.dark ::highlight(venue)),
+    :global(.dark ::highlight(artist)) {
+      background-color: oklch(0.33 0.1 20);
+      color: oklch(0.9 0.06 20);
+    }
+    :global(.dark ::highlight(type)) {
+      background-color: oklch(0.35 0.09 85);
+      color: oklch(0.92 0.06 85);
+    }
+    :global(.dark ::highlight(year)) {
+      background-color: oklch(0.32 0.08 250);
+      color: oklch(0.9 0.06 250);
+    }
+    :global(.dark ::highlight(city)) {
+      background-color: oklch(0.32 0.08 165);
+      color: oklch(0.9 0.06 165);
+    }
+    .filter-count {
+      flex: none;
+      font-variant-numeric: tabular-nums;
+    }
+    .filter-empty {
+      padding-block: 3rem;
+      color: var(--muted);
+    }
+    @media (max-width: 40rem) {
+      .filter {
+        flex-wrap: wrap;
+        padding: 1rem 1.25rem;
+      }
+      .filter-input {
+        order: 3;
+        flex-basis: 100%;
+      }
+      .filter-count {
+        margin-left: auto;
+      }
+    }
+
+    /* ---------- The run: year groups of stubs ---------- */
+    .year-head {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 2.5rem 2rem 1rem;
+    }
+    .year-num {
+      font-weight: 900;
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      line-height: 0.9;
+      letter-spacing: -0.04em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+    .year-hatch {
+      flex: 1;
+      height: 0.875rem;
+      border-block: 1px solid var(--rule);
+      background-image: repeating-linear-gradient(-45deg, transparent, transparent 4px, var(--hatch) 4px, var(--hatch) 5px);
+    }
+    .year-count {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+    .stubs {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--rule);
+    }
+    .stub {
+      display: grid;
+      grid-template-columns: 5.5rem minmax(0, 1fr) auto;
+      border-bottom: 1px solid var(--rule);
+      scroll-margin-top: 6rem;
+    }
+    .stub[hidden],
+    .year[hidden] {
+      display: none;
+    }
+    .stub-date {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.125rem;
+      margin-left: 2rem;
+      padding: 1.125rem 1rem 1.125rem 0;
+      border-right: 2px dashed var(--rule);
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+    /* Punched notches where the stub tears off */
+    .stub-date::before,
+    .stub-date::after {
+      content: "";
+      position: absolute;
+      right: -0.4375rem;
+      width: 0.75rem;
+      height: 0.375rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+    }
+    .stub-date::before {
+      top: -1px;
+      border-top: 0;
+      border-radius: 0 0 0.375rem 0.375rem;
+    }
+    .stub-date::after {
+      bottom: -1px;
+      border-bottom: 0;
+      border-radius: 0.375rem 0.375rem 0 0;
+    }
+    .stub-day {
+      font-family: system-ui, sans-serif;
+      font-weight: 900;
+      font-size: 1.75rem;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+    .stub-main {
+      min-width: 0;
+      padding: 1.125rem 1.5rem;
+    }
+    .stub-act {
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      font-size: clamp(1.25rem, 2.6vw, 1.75rem);
+      line-height: 1.05;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+    .stub-act.is-round {
+      font-size: clamp(1.0625rem, 2vw, 1.375rem);
+    }
+    .stub-meta,
+    .stub-bill {
+      margin-top: 0.375rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    .stub-meta {
+      color: color-mix(in oklab, var(--ink), var(--muted) 45%);
+    }
+    .stub-now {
+      color: var(--muted);
+    }
+    .stub-rotation {
+      margin-top: 0.625rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.25rem 0.875rem;
+      font-size: 0.875rem;
+    }
+    .stub-rotation-label {
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+    }
+    .stub-review {
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: var(--rule);
+      text-underline-offset: 0.2em;
+      transition: color 0.2s var(--ease-out-quart);
+    }
+    .stub-side {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 0.3rem;
+      padding: 1.125rem 2rem 1.125rem 0;
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      text-align: right;
+    }
+    .stub-type {
+      padding: 0.125rem 0.5rem;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .stub:target {
+      background: color-mix(in oklab, var(--accent), var(--paper) 92%);
+    }
+    .stub:target .stub-date::before,
+    .stub:target .stub-date::after {
+      background: var(--paper);
+    }
+    @media (hover: hover) {
+      .stub-review:hover {
+        color: var(--accent);
+        text-decoration-color: var(--accent);
+      }
+    }
+    .stub-review:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    @media (max-width: 40rem) {
+      .year-head {
+        padding: 2rem 1.25rem 0.875rem;
+      }
+      .stub {
+        grid-template-columns: 4.25rem minmax(0, 1fr);
+      }
+      .stub-date {
+        grid-row: span 2;
+        margin-left: 1.25rem;
+        padding-right: 0.75rem;
+      }
+      .stub-main {
+        padding: 1rem 1.25rem 0.5rem 1rem;
+      }
+      .stub-side {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0.375rem 0.75rem;
+        padding: 0 1.25rem 1rem 1rem;
+        text-align: left;
+      }
+      .stub-side:empty {
+        padding-bottom: 0.5rem;
+      }
+    }
+
+    /* ---------- Rooms ---------- */
+    .rooms,
+    .rotation {
+      padding-block: clamp(3rem, 8vh, 5rem);
+    }
+    .room-list {
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+      border-top: 1px solid var(--rule);
+    }
+    .room {
+      display: grid;
+      grid-template-columns: 2rem minmax(0, 1.1fr) minmax(0, 1fr) 2rem;
+      align-items: center;
+      gap: 1rem;
+      width: 100%;
+      padding: 0.875rem 0;
+      border: 0;
+      border-bottom: 1px solid var(--rule);
+      background: transparent;
+      color: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .room-num,
+    .room-count {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+    }
+    .room-count {
+      text-align: right;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .room-name {
+      display: block;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      font-size: clamp(1.0625rem, 2vw, 1.375rem);
+      line-height: 1.1;
+      color: var(--ink);
+      transition: color 0.2s var(--ease-out-quart);
+    }
+    .room-where {
+      display: block;
+      margin-top: 0.25rem;
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .room-bar {
+      height: 0.875rem;
+      width: calc(var(--w) * 100%);
+      min-width: 0.375rem;
+      background: var(--ink);
+      transform-origin: left;
+      transition: background-color 0.2s var(--ease-out-quart);
+    }
+    @media (hover: hover) {
+      .room:hover .room-name {
+        color: var(--accent);
+      }
+      .room:hover .room-bar {
+        background: var(--accent);
+      }
+      .once-room:hover {
+        color: var(--accent);
+      }
+    }
+    .room:focus-visible,
+    .once-room:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    @media (max-width: 40rem) {
+      .room {
+        grid-template-columns: 1.75rem minmax(0, 1fr) 1.5rem;
+        row-gap: 0.5rem;
+      }
+      .room-bar {
+        grid-column: 2;
+        grid-row: 2;
+        height: 0.5rem;
+      }
+    }
+    .once {
+      margin-top: 2.5rem;
+    }
+    .once-list {
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+      columns: 18rem;
+      column-gap: 2rem;
+    }
+    .once-list li {
+      break-inside: avoid;
+    }
+    .once-room {
+      padding: 0.3rem 0;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: color 0.2s var(--ease-out-quart);
+    }
+    .once-city {
+      font-weight: 400;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Seen live and in rotation ---------- */
+    .rotation-list {
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+      gap: 2rem 2.5rem;
+    }
+    .rotation-act {
+      padding-top: 1rem;
+      border-top: 2px solid var(--ink);
+    }
+    .rotation-name {
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      font-size: 1.25rem;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+    .rotation-shows {
+      margin-top: 0.375rem;
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .rotation-shows a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: var(--rule);
+      text-underline-offset: 0.25em;
+    }
+    .rotation-songs {
+      list-style: none;
+      margin: 0.75rem 0 0;
+      padding: 0;
+    }
+    .rotation-song {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      padding: 0.3rem 0;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      transition: color 0.2s var(--ease-out-quart);
+    }
+    .rotation-disc {
+      flex: none;
+      width: 1rem;
+      height: 1rem;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, var(--paper) 0 12%, var(--accent) 12% 38%, transparent 38%),
+        repeating-radial-gradient(circle, var(--ink) 0 1px, color-mix(in oklab, var(--ink), var(--paper) 25%) 1px 2px);
+    }
+    @media (hover: hover) {
+      .rotation-song:hover,
+      .rotation-shows a:hover {
+        color: var(--accent);
+      }
+      .rotation-song:hover .rotation-disc {
+        animation: disc-turn 1.2s linear infinite;
+      }
+    }
+    .rotation-song:focus-visible,
+    .rotation-shows a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    @keyframes disc-turn {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-disc,
+      .rotation-song:hover .rotation-disc {
+        animation: none;
+      }
+    }
+  </style>
+
+  <script>
+    import gsap from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+    import "rich-input";
+    import type { RichInput } from "rich-input";
+    import { compileRichFilter } from "@/lib/rich-filter";
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    /* ----- Keep "up next" honest between builds ----- */
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
+    const tickets = Array.from(document.querySelectorAll<HTMLElement>(".ticket"));
+    let live = 0;
+    for (const ticket of tickets) {
+      const date = ticket.dataset.date!;
+      if (date < today) {
+        ticket.hidden = true;
+        continue;
+      }
+      live++;
+      const days = Math.round((Date.parse(`${date}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86_400_000);
+      ticket.classList.toggle("is-tonight", days === 0);
+      const label = ticket.querySelector(".ticket-countdown");
+      if (label) label.textContent = days === 0 ? "Tonight" : days === 1 ? "Tomorrow" : `In ${days} days`;
+    }
+    const upnext = document.querySelector<HTMLElement>(".upnext");
+    const upnextCount = document.querySelector(".upnext-count");
+    if (upnext && live === 0) upnext.hidden = true;
+    if (upnextCount) upnextCount.textContent = String(live);
+
+    /* ----- Entrance choreography ----- */
+    const stubs = Array.from(document.querySelectorAll<HTMLElement>(".stub"));
+    if (!reduceMotion) {
+      const lines = document.querySelectorAll(".hero-line-inner");
+      const fades = document.querySelectorAll(".hero-fade");
+      gsap.set(lines, { yPercent: 110 });
+      gsap.set(fades, { opacity: 0, y: 16 });
+      gsap
+        .timeline({ defaults: { ease: "expo.out" } })
+        .to(lines, { yPercent: 0, duration: 1, stagger: 0.12 }, 0.1)
+        .to(fades, { opacity: 1, y: 0, duration: 0.7, stagger: 0.1 }, 0.55);
+
+      gsap.from(".ticket:not([hidden])", {
+        opacity: 0,
+        y: 24,
+        rotate: -1.5,
+        duration: 0.7,
+        ease: "power3.out",
+        stagger: 0.08,
+        delay: 0.7,
+      });
+
+      gsap.from(".tally-seen, .tally-ahead", {
+        scaleY: 0,
+        duration: 0.8,
+        ease: "power3.out",
+        stagger: 0.03,
+        scrollTrigger: { trigger: ".tally-bars", start: "top 88%", once: true },
+      });
+
+      gsap.from(".room-bar", {
+        scaleX: 0,
+        duration: 0.8,
+        ease: "power3.out",
+        stagger: 0.04,
+        scrollTrigger: { trigger: ".room-list", start: "top 88%", once: true },
+      });
+
+      gsap.set(stubs, { opacity: 0, y: 24 });
+      ScrollTrigger.batch(stubs, {
+        start: "top 95%",
+        once: true,
+        onEnter: (batch) =>
+          gsap.to(batch, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out", stagger: 0.04 }),
+      });
+    }
+
+    /* ----- Type-to-filter ----- */
+    const input = document.querySelector<RichInput>("#show-filter");
+    const count = document.querySelector<HTMLElement>(".filter-count");
+    const empty = document.querySelector<HTMLElement>(".filter-empty");
+    const filterBar = document.querySelector<HTMLElement>(".filter");
+    const years = Array.from(document.querySelectorAll<HTMLElement>(".year"));
+
+    if (input && count && empty) {
+      const total = stubs.length;
+      const anyOf = (value: string | undefined, needle: string) =>
+        (value ?? "").split("|").some((part) => part.includes(needle));
+
+      const matchField = (el: HTMLElement, field: string, value: string) => {
+        switch (field) {
+          case "artist":
+            return anyOf(el.dataset.artists, value);
+          case "venue":
+            return anyOf(el.dataset.venue, value);
+          case "city":
+            return (el.dataset.city ?? "").includes(value);
+          case "type":
+            return (el.dataset.type ?? "").includes(value);
+          case "year":
+            return (el.dataset.year ?? "").startsWith(value);
+          default:
+            return false;
+        }
+      };
+      const matchText = (el: HTMLElement, text: string) => (el.dataset.search ?? "").includes(text);
+
+      const apply = () => {
+        const { active, matches } = compileRichFilter(input.value ?? "", matchField, matchText);
+        let shown = 0;
+        for (const year of years) {
+          let inYear = 0;
+          for (const stub of year.querySelectorAll<HTMLElement>(".stub")) {
+            const hit = matches(stub);
+            stub.hidden = !hit;
+            if (hit) inYear++;
+          }
+          year.hidden = inYear === 0;
+          const label = year.querySelector(".year-count");
+          if (label) label.textContent = `${inYear} show${inYear === 1 ? "" : "s"}`;
+          shown += inYear;
+        }
+        empty.hidden = shown > 0;
+        count.textContent = active ? `${shown} of ${total} shows` : `${total} shows`;
+        if (active) gsap.set(stubs, { opacity: 1, y: 0 });
+        ScrollTrigger.refresh();
+      };
+
+      input.addEventListener("input", apply);
+      input.addEventListener("change", apply);
+
+      /* Bars and rooms are shortcuts into the same filter */
+      document.querySelectorAll<HTMLButtonElement>("button[data-filter]").forEach((button) => {
+        button.addEventListener("click", () => {
+          input.value = button.dataset.filter!;
+          apply();
+          filterBar?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+        });
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
+        const t = e.target;
+        if (
+          t instanceof HTMLElement &&
+          (t.isContentEditable || t.tagName === "RICH-INPUT" || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))
+        )
+          return;
+        e.preventDefault();
+        input.focus();
+      });
+    }
+  </script>
+</BaseLayout>
