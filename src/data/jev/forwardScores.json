@@ -4125,6 +4125,112 @@
         "input_tokens": 649,
         "output_tokens": 109
       }
+    },
+    "342": {
+      "model": "jev-1.16.0",
+      "scoredAt": "2026-12-20T16:22:54.481Z",
+      "state": {
+        "date": "2026-12-20",
+        "sport": "NFL",
+        "matchup": "Saints @ Buccaneers",
+        "pick": "Josh Williams Under 22.5 Rushing Yards",
+        "odds": "-108",
+        "recentForm": "3/3"
+      },
+      "answers": {
+        "will_hit": {
+          "type": "noul",
+          "noul": 0.58
+        },
+        "form_backs_pick": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "bet_type": {
+          "type": "choice",
+          "choice": "player_under",
+          "confidence": 1,
+          "probabilities": {
+            "moneyline": 0,
+            "spread": 0,
+            "game_total": 0,
+            "player_over": 0,
+            "player_under": 1
+          }
+        },
+        "lean": {
+          "type": "score",
+          "score": 0.53,
+          "confidence": 0.2,
+          "legend": {
+            "0": "Pass; the case doesn't justify the price",
+            "1": "Lean; some support, but a small stake at most",
+            "2": "Play; the case clearly beats the price"
+          },
+          "probabilities": {
+            "0": 0.54,
+            "1": 0.39,
+            "2": 0.07
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 651,
+        "output_tokens": 109
+      }
+    },
+    "343": {
+      "model": "jev-1.16.0",
+      "scoredAt": "2026-12-20T16:22:54.575Z",
+      "state": {
+        "date": "2026-12-20",
+        "sport": "NFL",
+        "matchup": "Colts @ Titans",
+        "pick": "Xavier Restrepo Under 3.5 Receptions",
+        "odds": "-135",
+        "recentForm": "4/6"
+      },
+      "answers": {
+        "will_hit": {
+          "type": "noul",
+          "noul": 0.64
+        },
+        "form_backs_pick": {
+          "type": "noul",
+          "noul": 0.45
+        },
+        "bet_type": {
+          "type": "choice",
+          "choice": "player_under",
+          "confidence": 1,
+          "probabilities": {
+            "moneyline": 0,
+            "spread": 0,
+            "game_total": 0,
+            "player_over": 0,
+            "player_under": 1
+          }
+        },
+        "lean": {
+          "type": "score",
+          "score": 0.5,
+          "confidence": 0.25,
+          "legend": {
+            "0": "Pass; the case doesn't justify the price",
+            "1": "Lean; some support, but a small stake at most",
+            "2": "Play; the case clearly beats the price"
+          },
+          "probabilities": {
+            "0": 0.56,
+            "1": 0.38,
+            "2": 0.06
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 648,
+        "output_tokens": 109
+      }
     }
   }
 }
