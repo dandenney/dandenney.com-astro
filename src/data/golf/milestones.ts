@@ -99,4 +99,14 @@ export const milestones: Milestone[] = [
     roundId: 10,
     annotate: true,
   },
+  {
+    id: 10,
+    player: "dan",
+    date: "2026-12-20",
+    kind: "decision",
+    title: "No tees and a real warmup",
+    detail: "Two things making the difference at Harpeth Valley: hitting off the turf with no tees and practicing before the round, a sleeve for chipping, driving those out, and a little putting.",
+    venueSlug: "harpeth-valley-golf-center",
+    roundId: 19,
+  },
 ];

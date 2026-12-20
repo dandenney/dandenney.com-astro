@@ -235,7 +235,7 @@ export const rounds: Round[] = [
     holes: [4, 5, 7, 5, 3, 5, 6, 4, 6],
     putts: 19,
     gir: { hit: 0, of: 9 },
-    note: "First loop of the day from the Whites, no tees again, after practicing chipping and putting. Missed every green and took a 7 on the third, but trimmed four putts off yesterday's round and got up and down from the fringe on the fifth for par.",
+    note: "First loop of the day from the Whites, no tees again, after warming up with a sleeve of chips, driving them out, and a little putting. Missed every green and took a 7 on the third, but trimmed four putts off yesterday's round and got up and down from the fringe on the fifth for par.",
   },
   {
     id: 19,
