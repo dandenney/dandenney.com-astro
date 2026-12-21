@@ -23,6 +23,7 @@
     "lately:sync": "node --experimental-strip-types --no-warnings scripts/lately/sync.ts",
     "golf:shots": "node --experimental-strip-types --no-warnings scripts/golf/import-shots.ts",
     "golf:yardages": "node --experimental-strip-types --no-warnings scripts/golf/import-yardages.ts",
+    "golf:sync": "node --experimental-strip-types --no-warnings scripts/golf/sync-chasing-par.ts",
     "lately:review": "node --experimental-strip-types --no-warnings scripts/lately/review.ts",
     "ui:generate": "node --experimental-strip-types --no-warnings scripts/ui/generate.ts",
     "ui:critique": "node --experimental-strip-types --no-warnings scripts/ui/critique.ts",
