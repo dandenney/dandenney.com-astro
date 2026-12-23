@@ -9,5 +9,7 @@ whyNow: "Capture: dead-simple offline PWA (Ball Flight dark look, IndexedDB + se
 kind: web
 url: "https://round-tape.netlify.app"
 repoUrl: "https://github.com/dandenney/the-possibility-factory/tree/main/projects/round-tape"
+image: "/factory/round-tape.png"
+imageAlt: "Round Tape preview"
 aiGenerated: true
 ---

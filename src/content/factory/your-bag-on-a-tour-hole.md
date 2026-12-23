@@ -9,6 +9,8 @@ whyNow: "Born while watching Korn Ferry Tour videos. Broadcasts throw out 470-ya
 kind: web
 url: "https://your-bag-on-a-tour-hole.netlify.app"
 repoUrl: "https://github.com/dandenney/the-possibility-factory/tree/main/projects/your-bag-on-a-tour-hole"
+image: "/factory/your-bag-on-a-tour-hole.png"
+imageAlt: "Your Bag on a Tour Hole preview"
 signals:
   - title: "Ball Flight on dandenney.com"
     url: "https://dandenney.com/golf"

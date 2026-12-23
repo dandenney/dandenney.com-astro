@@ -12,7 +12,7 @@
  *
  * Usage: node --experimental-strip-types --no-warnings scripts/sync-factory.ts [--dry-run] [--force] [--only <slug>]
  */
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const REPO = "dandenney/the-possibility-factory";
@@ -102,21 +102,63 @@ async function saveOgImage(slug: string, url: string): Promise<string | undefine
     const html = await (await fetch(url)).text();
     const tag = html.match(/<meta[^>]+property=["']og:image["'][^>]*>/i)?.[0];
     const content = tag?.match(/content=["']([^"']+)["']/i)?.[1];
-    if (!content) return undefined;
-    const imageUrl = new URL(content, url);
-    const res = await fetch(imageUrl);
-    if (!res.ok) return undefined;
-    const ext = (imageUrl.pathname.match(/\.(png|jpe?g|webp|gif)$/i)?.[1] ?? "png").toLowerCase();
-    const file = `${slug}.${ext}`;
-    if (!dryRun) {
-      mkdirSync(IMAGE_DIR, { recursive: true });
-      writeFileSync(join(IMAGE_DIR, file), new Uint8Array(await res.arrayBuffer()));
+    if (content) {
+      const imageUrl = new URL(content, url);
+      const res = await fetch(imageUrl);
+      if (res.ok && res.headers.get("content-type")?.startsWith("image/")) {
+        const ext = (imageUrl.pathname.match(/\.(png|jpe?g|webp|gif)$/i)?.[1] ?? "png").toLowerCase();
+        const file = `${slug}.${ext}`;
+        if (!dryRun) {
+          mkdirSync(IMAGE_DIR, { recursive: true });
+          writeFileSync(join(IMAGE_DIR, file), new Uint8Array(await res.arrayBuffer()));
+        }
+        return `/factory/${file}`;
+      }
     }
-    return `/factory/${file}`;
   } catch (err) {
-    console.warn(`  og:image for ${slug} failed: ${(err as Error).message}`);
-    return undefined;
+    console.warn(`  live og:image for ${slug} failed: ${(err as Error).message}`);
   }
+
+  for (const ext of ["png", "webp", "jpg"]) {
+    try {
+      const res = await fetch(`https://raw.githubusercontent.com/${REPO}/${BRANCH}/projects/${slug}/public/og.${ext}`);
+      if (!res.ok) continue;
+      const file = `${slug}.${ext}`;
+      if (!dryRun) {
+        mkdirSync(IMAGE_DIR, { recursive: true });
+        writeFileSync(join(IMAGE_DIR, file), new Uint8Array(await res.arrayBuffer()));
+      }
+      return `/factory/${file}`;
+    } catch (err) {
+      console.warn(`  raw og.${ext} for ${slug} failed: ${(err as Error).message}`);
+    }
+  }
+  return undefined;
+}
+
+async function backfillMissingImage(slug: string, file: string): Promise<boolean> {
+  const rawContent = readFileSync(file, "utf8");
+  const match = rawContent.match(/^(---\n)([\s\S]*?)(\n---[\s\S]*)$/);
+  if (!match) return false;
+  const [, open, fm, rest] = match;
+  if (!/^kind:\s*web\s*$/m.test(fm) || /^image:/m.test(fm)) return false;
+
+  const url = fm.match(/^url:\s*"([^"]+)"/m)?.[1];
+  if (!url) return false;
+  const rawTitle = fm.match(/^title:\s*("(?:[^"\\]|\\.)*")/m)?.[1];
+  const title = rawTitle ? (JSON.parse(rawTitle) as string) : slug;
+
+  const image = await saveOgImage(slug, url);
+  if (!image) return false;
+
+  const imageLines = `image: ${JSON.stringify(image)}\nimageAlt: ${JSON.stringify(`${title} preview`)}`;
+  const updatedFm = /^repoUrl:.*$/m.test(fm)
+    ? fm.replace(/^repoUrl:.*$/m, (line) => `${line}\n${imageLines}`)
+    : `${fm}\n${imageLines}`;
+
+  console.log(`${dryRun ? "would backfill" : "backfill"} src/content/factory/${slug}.md + ${image}`);
+  if (!dryRun) writeFileSync(file, `${open}${updatedFm}${rest}`);
+  return true;
 }
 
 type BoardIdea = { status: string; signals: Signal[] };
@@ -220,7 +262,10 @@ const dirs = (await gh<{ name: string; type: string }[]>("/contents/projects"))
 let written = 0;
 for (const slug of dirs) {
   const file = join(CONTENT_DIR, `${slug}.md`);
-  if (existsSync(file) && !force) continue;
+  if (existsSync(file) && !force) {
+    if (await backfillMissingImage(slug, file)) written++;
+    continue;
+  }
   const entry = await buildEntry(slug);
   if (!entry) {
     console.log(`skip ${slug} (not shipped yet)`);

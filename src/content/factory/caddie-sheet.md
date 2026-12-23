@@ -9,6 +9,8 @@ whyNow: "GolfKit just launched a pay-per-call REST and MCP golf API (30,000+ cou
 kind: web
 url: "https://caddie-sheet.netlify.app"
 repoUrl: "https://github.com/dandenney/the-possibility-factory/tree/main/projects/caddie-sheet"
+image: "/factory/caddie-sheet.png"
+imageAlt: "Pre-Round Caddie Sheet preview"
 signals:
   - title: "GolfKit: 69-tool Golf API & MCP server by Grassy"
     url: "https://golfkit.dev/docs"

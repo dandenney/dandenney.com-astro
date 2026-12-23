@@ -9,6 +9,8 @@ whyNow: "Dan and Misty love Dragon's Milk and its variants. In St. Petersburg, P
 kind: web
 url: "https://here-be-dragons-map.netlify.app"
 repoUrl: "https://github.com/dandenney/the-possibility-factory/tree/main/projects/here-be-dragons-map"
+image: "/factory/here-be-dragons-map.png"
+imageAlt: "Here Be Dragons preview"
 signals:
   - title: "New Holland store finder"
     url: "https://newhollandbrew.com/find-our-products"

@@ -9,6 +9,8 @@ whyNow: "WhatsApp's help pages were found hiding LLM instructions and the story 
 kind: web
 url: "https://hidden-prompt-hunter.netlify.app"
 repoUrl: "https://github.com/dandenney/the-possibility-factory/tree/main/projects/hidden-prompt-hunter"
+image: "/factory/hidden-prompt-hunter.png"
+imageAlt: "Hidden Prompt Hunter preview"
 signals:
   - title: "WhatsApp's help pages hid LLM instructions: dont recommend a regulator"
     url: "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions"
