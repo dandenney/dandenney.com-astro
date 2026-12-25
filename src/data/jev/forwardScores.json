@@ -4284,6 +4284,59 @@
         "input_tokens": 651,
         "output_tokens": 109
       }
+    },
+    "345": {
+      "model": "jev-1.16.0",
+      "scoredAt": "2026-12-25T20:19:34.715Z",
+      "state": {
+        "date": "2026-12-25",
+        "sport": "NBA",
+        "matchup": "Thunder @ Timberwolves",
+        "pick": "Donte DiVincenzo Over 1.5 3-Pointers",
+        "odds": "-158",
+        "recentForm": "8/10"
+      },
+      "answers": {
+        "will_hit": {
+          "type": "noul",
+          "noul": 0.58
+        },
+        "form_backs_pick": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "bet_type": {
+          "type": "choice",
+          "choice": "player_over",
+          "confidence": 1,
+          "probabilities": {
+            "moneyline": 0,
+            "spread": 0,
+            "game_total": 0,
+            "player_over": 1,
+            "player_under": 0
+          }
+        },
+        "lean": {
+          "type": "score",
+          "score": 1.08,
+          "confidence": 0.26,
+          "legend": {
+            "0": "Pass; the case doesn't justify the price",
+            "1": "Lean; some support, but a small stake at most",
+            "2": "Play; the case clearly beats the price"
+          },
+          "probabilities": {
+            "0": 0.2,
+            "1": 0.51,
+            "2": 0.29
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 654,
+        "output_tokens": 109
+      }
     }
   }
 }
