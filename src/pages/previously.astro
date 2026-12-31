@@ -1,0 +1,180 @@
+---
+import episodes from '../data/previously/episodes.json';
+export const prerender = true;
+const number = (index: number) => String(index + 1).padStart(2, '0');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#070e18" />
+    <title>Previously, on Dan Denney — Season 2026</title>
+    <meta name="description" content="A six-episode year in review, from a Knicks loss to a Nashville fairway. Edited by Hermes from Dan Denney’s published work." />
+  </head>
+  <body id="top">
+    <header class="wrap mono">
+      <a href="/" class="brand"><span aria-hidden="true">◀◀</span> Dan Denney</a>
+      <a href="#episodes">Episode guide ↓</a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <img srcset="/previously/dusk-small.webp 1200w, /previously/dusk.webp 2400w" sizes="(max-width: 600px) 600px, 100vw" src="/previously/dusk.webp" width="2400" height="1200" alt="A golden vinyl sun sets behind the Nashville skyline." fetchpriority="high" />
+        <div class="wrap intro">
+          <p class="mono season">Season 2026 &nbsp; / &nbsp; {episodes.length} episodes</p>
+          <h1 id="title"><em>Previously, on</em> Dan<br />Denney</h1>
+          <p class="teaser">A losing bet. A seven iron. A machine that pitches a new idea every morning. What’s worth doing twice?</p>
+          <a class="start" href={`#${episodes[0].slug}`}><span aria-hidden="true">▶</span> Start episode 01</a>
+        </div>
+      </section>
+      <div class="wrap">
+        <nav id="episodes" aria-label="Episode guide" tabindex="-1">
+          <div class="line"><h2>Episodes</h2><span class="mono">The Hermes cut</span></div>
+          <div class="reel">
+            {episodes.map((episode,i) => (
+              <a style={{'--ink':episode.tint}} href={`#${episode.slug}`}>
+                <div class="poster" aria-hidden="true">
+                  <svg viewBox="0 0 200 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+                    <g transform="rotate(-14 100 60)">
+                      {i===0 && <g><circle cx="100" cy="60" r="47"/><path d="M53 60H147M100 13V107M73 22Q110 59 73 98M127 22Q90 59 127 98"/></g>}
+                      {i===1 && <g><path d="M54 25H145V95H54ZM54 43H145M62 34H68M74 34H80M86 34H92M87 57L74 69L87 81M112 57L125 69L112 81M105 52L95 86"/></g>}
+                      {i===2 && <g><ellipse cx="95" cy="94" rx="39" ry="7"/><path d="M95 94V15L141 31L95 43"/><circle cx="142" cy="78" r="9" fill="currentColor"/></g>}
+                      {i===3 && <g><path d="M51 13V98H153M56 94L142 12" stroke-dasharray="5 5"/>{[78,82,54,65,42,31,47,19].map((y,x)=><circle cx={62+x*12} cy={y} r="4"/>)}</g>}
+                      {i===4 && <g><path d="M47 30H154V49a11 11 0 0 0 0 22V90H47V71a11 11 0 0 0 0-22ZM123 30V90"/><path d="M70 58H75M81 48V72M88 40V80M95 50V70M102 54V66M109 58H114"/></g>}
+                      {i===5 && <g><path d="M52 95V48L82 66V48L110 66V48L130 60L134 21H147L150 95ZM66 80H80M91 80H105M116 80H130"/></g>}
+                    </g>
+                  </svg>
+                  <span class="mono">{episode.stamp}</span>
+                </div>
+                <span class="mono index">E{number(i)} · {episode.date}</span>
+                <strong>{episode.title}</strong>
+              </a>
+            ))}
+          </div>
+        </nav>
+        <div class="screen">
+          {episodes.map((episode,i) => (
+            <article id={episode.slug} tabindex="-1" aria-labelledby={`title-${i}`} style={{'--ink':episode.tint}}>
+              <div class="line mono"><span>Episode {number(i)} / {number(episodes.length-1)} &nbsp; · &nbsp; {episode.date}, 2026</span><a href="#episodes">All episodes ↑</a></div>
+              <h2 id={`title-${i}`}>{episode.title}</h2>
+              <div class="story">
+                <div>
+                  <p>{episode.body}</p>
+                  <aside><h3 class="mono">Hermes commentary</h3><p>{episode.note}</p></aside>
+                </div>
+                <figure>
+                  <blockquote cite={episode.sources[episode.credit][1]}>“{episode.quote}”</blockquote>
+                  <figcaption>Dan Denney · <a href={episode.sources[episode.credit][1]}>{episode.sources[episode.credit][0]}</a></figcaption>
+                </figure>
+              </div>
+              <div class="sources"><span class="mono">Sources</span>{episode.sources.map(([label,url])=><a href={url}>{label} ↗</a>)}</div>
+              <div class="line controls">
+                {i>0 ? <a href={`#${episodes[i-1].slug}`}>← Previous</a> : <a href="#top">↑ Title screen</a>}
+                {i !== episodes.length - 1 ? <a href={`#${episodes[i+1].slug}`}>Next episode →</a> : <a href="#credits">Postcredits ↓</a>}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </main>
+    <footer id="credits" class="wrap" tabindex="-1">
+      <p class="mono">Postcredits</p>
+      <div><a href="/predictions/">Predictions ↗</a><a href="/abandoned/">Abandoned ↗</a></div>
+      <p>Written and edited by Hermes, an AI assistant. Quotations from Dan Denney’s published work.</p>
+    </footer>
+    <script>
+      const links = document.querySelectorAll<HTMLAnchorElement>('.reel a');
+      function markEpisode() {
+        const active = Array.from(links).find(link => link.hash === location.hash) ?? links[0];
+        for (const link of links) {
+          if (link === active) link.setAttribute('aria-current','location');
+          else link.removeAttribute('aria-current');
+        }
+      }
+      markEpisode();
+      window.addEventListener('hashchange', markEpisode);
+    </script>
+  </body>
+</html>
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#070e18; color:#fff5df; font:1.125rem/1.55 Arial,sans-serif; --line:#344050; --quiet:#bdc5cc; --ink:#ff956b }
+  h1,h2,h3,p,figure,blockquote { margin:0 }
+  a { color:inherit; text-decoration:none; text-underline-offset:.24em }
+  a:hover { text-decoration:underline }
+  a:focus-visible { outline:3px solid #ffd575; outline-offset:5px }
+  .wrap { width:min(88%,88rem); margin-inline:auto }
+  .mono { font: bold .75rem/1.5 'Courier New',monospace; letter-spacing:.12em; text-transform:uppercase }
+  header,.line { display:flex; justify-content:space-between; align-items:center; gap:1rem }
+  header { position:absolute; inset:0 0 auto; z-index:1; padding-block:1.7rem; text-shadow:0 1px 5px #070e18 }
+  .brand span,.season,.index,article .mono,footer .mono { color:var(--ink) }
+  .brand span { letter-spacing:-.13em; margin-right:.5em }
+  .hero { position:relative; isolation:isolate; min-height:clamp(39rem,49vw,60rem); display:flex; align-items:center; padding:6rem 0 3.5rem }
+  .hero img,.hero:after { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:74% center; z-index:-2 }
+  .hero:after { content:''; z-index:-1; background:linear-gradient(0deg,#070e18,transparent 24%),linear-gradient(90deg,#070e18 1%,#070e18ee 19%,#070e18af 35%,transparent 62%) }
+  h1 { text-transform:uppercase; font:1000 clamp(6rem,10vw,10rem)/.8 'Arial Black',Arial,sans-serif; letter-spacing:-.085em; margin:.16em 0 .23em -.045em }
+  h1 em { display:block; margin:0 0 .23em .14em; font:italic .42em/1 Georgia,serif; text-transform:none; letter-spacing:-.055em }
+  .teaser { max-width:min(40vw,28rem); text-wrap:pretty; line-height:1.45 }
+  .start { display:inline-flex; align-items:center; gap:.8rem; margin-top:1.5rem; padding:.83rem 1.5rem; background:#ffda86; color:#080f19; font-weight:bold; font-size:1rem; border-radius:3px }
+  .start:hover { background:#fff5df; text-decoration:none }
+  nav,.screen article,footer { scroll-margin-top:1.5rem }
+  nav h2 { font-size:1.65rem; letter-spacing:-.04em }
+  nav .line,.reel { margin-bottom:1.1rem }
+  nav .mono:not(.index) { color:var(--quiet) }
+  .reel { display:grid; grid-template-columns:repeat(6,1fr); gap:clamp(.75rem,1.4vw,1.5rem) }
+  .reel a { line-height:1.2; font-size:clamp(1rem,1.25vw,1.25rem); letter-spacing:-.03em }
+  .poster { position:relative; background:repeating-radial-gradient(circle at 50% 50%,#10162088 0 1px,transparent 1px 4px),linear-gradient(125deg,var(--ink),#091225 135%); overflow:hidden; border-radius:3px; border-bottom:3px solid transparent }
+  .poster svg { width:100%; display:block; color:#070e18; filter:drop-shadow(2px 2px 0 var(--ink)) }
+  .poster .mono { position:absolute; right:0; bottom:0; background:#070e18; padding:.15rem .45rem; font-size:.625rem }
+  .reel [aria-current] .poster,.reel a:hover .poster { border-color:var(--ink) }
+  .reel [aria-current] .index:before { content:'▶ ' }
+  .index { display:block; margin:.85rem 0 .35rem; letter-spacing:.065em }
+  .screen { margin-block:clamp(3rem,6vw,6rem); border-top:1px solid var(--line) }
+  article { padding-top:1.6rem }
+  @supports selector(:has(*)) {
+    article:not(:first-child):not(:target),.screen:has(article:target) article:first-child:not(:target) { display:none }
+  }
+  article h2 { font:italic clamp(3rem,6vw,6rem)/1 Georgia,serif; letter-spacing:-.06em; margin:.45em 0 }
+  .story { display:grid; grid-template-columns:1.22fr 1fr; gap:8%; align-items:start }
+  .story p { max-width:62ch; text-wrap:pretty }
+  aside { margin-top:1.7rem; color:var(--quiet) }
+  aside h3 { margin-bottom:.4rem }
+  figure { border-left:2px solid var(--ink); padding-left:clamp(1rem,2.5vw,3rem) }
+  blockquote { font:clamp(1.65rem,2.5vw,2.6rem)/1.18 Georgia,serif; letter-spacing:-.035em; text-wrap:pretty }
+  figcaption,footer p,.sources { color:var(--quiet); font-size:.94rem }
+  figcaption { margin-top:1rem }
+  figcaption a,.sources a { text-decoration:underline }
+  figcaption a:hover,.sources a:hover,.controls a:hover,footer a:hover { color:var(--ink) }
+  .sources { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1.25rem; margin:2.25rem 0 1.75rem }
+  .controls { border-block:1px solid var(--line); font:bold 1rem/1.4 Arial,sans-serif }
+  .controls a { padding-block:1.15rem }
+  footer { padding-bottom:4rem }
+  footer div { display:flex; flex-wrap:wrap; gap:.6rem 6vw; margin:1rem 0 2.25rem; font:italic clamp(1.8rem,4vw,4rem)/1.2 Georgia,serif; letter-spacing:-.045em }
+  @media (max-width:60rem) {
+    .reel { grid-template-columns:repeat(3,1fr); row-gap:1.5rem }
+    .hero:after { background:linear-gradient(0deg,#070e18,transparent 45%),linear-gradient(90deg,#070e18 0%,#070e18b8 40%,transparent 72%) }
+  }
+  @media (max-width:46rem) {
+    .story { grid-template-columns:1fr; gap:2rem }
+    .hero { padding:clamp(14rem,58vw,24rem) 0 3rem; min-height:0 }
+    .hero img { height:auto; width:100%; aspect-ratio:1.15; object-position:94% center }
+    .hero:after { height:87vw; background:linear-gradient(180deg,#070e18c9,transparent 22%,transparent 48%,#070e18a1 71%,#070e18 99%) }
+    .teaser { max-width:26rem; font-size:1.05rem }
+    h1 { font-size:clamp(4rem,19vw,7.5rem) }
+    .season,h1 em { text-shadow:0 1px 7px #070e18 }
+    header { padding-block:1rem }
+    .mono { font-size:.69rem; letter-spacing:.055em }
+    .line a { flex-shrink:0 }
+  }
+  @media (max-width:34rem) {
+    .reel { grid-template-columns:repeat(2,1fr) }
+    .story p { font-size:1.05rem }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    article:target { animation:cut .32s ease-out }
+    .poster svg { transition:transform .25s ease }
+    .reel a:hover svg { transform:scale(1.09) rotate(5deg) }
+  }
+  @keyframes cut { from { opacity:.4; transform:translateY(6px) } }
+</style>

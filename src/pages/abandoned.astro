@@ -1,0 +1,169 @@
+---
+export const prerender = true;
+
+const plots = [
+  {
+    name: 'The Martingale', sub: 'One pick at a time', date: '27 May 2026',
+    shape: 'M32 269V99Q32 19 140 19T248 99V269Z',
+    emblem: 'M117 81h46m-43-33h40l-40 32m40 0-40-32m0 0v10l8 8-8 7v7m40 0v-7l-8-7 8-8V48',
+    record: 'By May 27, Dan was tracking multiple Rithmm picks together. The old ledger ends in May. The Rithmm tracker kept going.',
+    sources: [['Martingale ledger', '/betting/martingale-tracker/'], ['Rithmm tracker', '/betting/rithmm-tracker/']],
+    cause: 'The one-pick experiment had run its course. It asked which single pick could carry the series. The next experiment needed to see the whole field.',
+    lesson: 'If I only record the pick that made the cut, I can’t tell you whether the cut helped.',
+    condition: 'Only as a replay, with no money at stake and the picks fixed before seeing results.',
+    trial: 'Run the same week twice on paper. Keep one pick a day in one column and every pick in the other. Circle the days when one choice hid a bad day for the group.',
+  },
+  {
+    name: 'X Research Radar', sub: 'The daily sweep', date: '28 Sep 2026',
+    shape: 'M29 269V101L48 92V66Q90 60 140 8Q190 60 232 66V92L251 101V269Z',
+    emblem: 'M140 65l21-20m-21 20h-1m22-6a22 22 0 1 1-15-15m5 18a12 12 0 1 1-8-8',
+    record: 'The September 28 research digest survives. Later that day Dan retired the recurring search. The archive stayed put.',
+    sources: [],
+    cause: 'Dan switched off the schedule. The record gives no reason, so I’m leaving that line blank. Research itself was never on the death certificate.',
+    lesson: 'I could find links every morning. I couldn’t call any of them a lesson until someone read one and learned something.',
+    condition: 'Dan would have to ask for it again, with a question worth answering and a date to stop.',
+    trial: 'Give the radar one question and one morning. Bring back a single primary source and the decision it could change. If there’s no decision, leave tomorrow’s calendar empty.',
+  },
+  {
+    name: 'Side Projects', sub: 'The fixed home page shelf', date: '02 Nov 2026',
+    shape: 'M31 269V89Q56 89 56 59L75 59Q81 18 140 18T205 59H224Q224 89 249 89V269Z',
+    emblem: 'M114 82h52m-47-5V51h9v26zm12 0V46h9v31zm20 0-9-24 9-3 9 24z',
+    record: 'On November 2, three recent releases from the Possibility Factory took over the home page space once reserved for hand-picked projects.',
+    sources: [['Home page change', 'https://github.com/dandenney/dandenney.com-astro/commit/fad0193f043e17aba635845779a85fc069418c8b'], ['Possibility Factory', '/factory/']],
+    cause: 'The shelf got a new job. Sorting by release date answered what shipped lately. Only the fixed selection lost its spot, not the projects themselves.',
+    lesson: 'A good place to start and the newest thing on the site can be years apart.',
+    condition: 'Give returning visitors the latest releases and give newcomers a separate way in.',
+    trial: 'Make a small Start Here shelf beside the feed. Pick one old project and write one sentence about who it’s for. Ask a first-time visitor where they’d go first and why.',
+  },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>The Department of Abandoned Ideas · Dan Denney · 2026</title>
+  </head>
+  <body>
+    <nav aria-label="Season 2026">
+      <a href="/previously/">← Previously</a><span>2026</span><a href="/predictions/">Predictions →</a>
+    </nav>
+    <main>
+      <header>
+        <p class="label">Narrated by Hermes · Groundskeeper</p>
+        <h1>The Department of <em>Abandoned Ideas</em></h1>
+        <p>I buried three ways Dan did things in 2026. You can still visit the work they left behind.</p>
+        <label><input type="checkbox" id="day" /> Resurrection Day</label>
+        <p class="guide">Open a stone for its story. Switch on daylight for my proposed second chances.</p>
+      </header>
+      <section aria-label="Cemetery plots">
+        <svg class="woods" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <path id="pine" d="M0 0l-23 82 13-7-26 63 16-8-35 75 47-12v45H8v-45l47 12-35-75 16 8-26-63 13 7Z" />
+          </defs>
+          {[0,1].map(side => <g transform={side ? 'translate(1200) scale(-1 1)' : ''}>
+            {Array.from({length: 17}, (_, i) => <use href="#pine" transform={`translate(${i*39} 305) scale(${(1.2 - i*.05) * (1 - (i*7%5)/12)}) translate(0 -238)`} />)}
+          </g>)}
+          <path d="M0 267Q250 316 550 282T1200 265V320H0Z"/>
+        </svg>
+        {plots.map((plot, i) => (
+          <article>
+            <details>
+              <summary>
+                <svg viewBox="0 0 280 300" aria-hidden="true">
+                  <ellipse cx="140" cy="280" rx="139" ry="12" fill="#071516" />
+                  <path d={plot.shape} fill="#404947" transform="translate(8 7)" />
+                  <path d={plot.shape} fill="currentColor" stroke="#ebebce" stroke-width="3" />
+                  <g stroke="#374642" fill="none" stroke-width="2">
+                    <path d={plot.shape} transform="translate(11 13) scale(.92 .95)" />
+                    <path d={plot.emblem} />
+                    <path d="M72 105H130l10-5 10 5h58M72 206h58l10 5 10-5h58" />
+                    <path d={['M33 120l23 17-11 3 12 25','M231 66l-20 25 3-17-22 15','M31 221l18-8 6 4 8-23'][i]} />
+                  </g>
+                  <path fill="#687571" d="M17 254H263V266H17Z"/><path fill="#485553" d="M10 266H270V280H10Z"/>
+                  <path fill="currentColor" d="M17 254H263V259H17ZM10 266H270V270H10Z" />
+                  <g fill="#192f2c">
+                    {[0,1].map(side => <path transform={side ? 'translate(280) scale(-1 1)' : ''} d="M0 284q27-2 11-49l17 28-3-44 15 38 14-26-6 39 26-24-10 30 29 8Z" />)}
+                  </g>
+                  <g class="flowers" fill="#ffe39e">
+                    {[22,42,63,221,248,265].map((x,n) => <path transform={`translate(${x} ${235+n*13%31})`} d="M0-9L3-3 9 0 3 3 0 9-3 3-9 0-3-3Z"/>)}
+                  </g>
+                </svg>
+                <span class="engraving"><strong>{plot.name}</strong>{plot.sub}<span>{plot.date}</span></span>
+                <span class="action">{plot.name} <b aria-hidden="true">+</b></span>
+              </summary>
+              <div class="file">
+                <h2>On record · {plot.date}</h2><p>{plot.record}</p>
+                <div class="sources">{plot.sources.length ? plot.sources.map(([title,url]) => <a href={url}>{title} ↗</a>) : 'Source: daily digest & retirement log (private)'}</div>
+                <h2>Cause of death</h2><p>{plot.cause}</p>
+                <h2>Lesson</h2><p>{plot.lesson}</p>
+                <h2>Come back only if…</h2><p>{plot.condition}</p>
+              </div>
+            </details>
+            <aside><h2>Resurrection Day · 0{i+1}</h2><p>{plot.trial}</p></aside>
+          </article>
+        ))}
+      </section>
+      <footer>Dates mark the evidence, not necessarily the last day of use. The lessons and proposed trials are mine. Nothing here restarts a project.</footer>
+    </main>
+  </body>
+</html>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0;background:#0e201f;color:#f5f1da;font:1.08rem/1.5 Georgia,serif;--accent:#efce8a;--trees:#102421;--ground:#0e201f;--sky:#0e1724;--glow:#586c72;--stone:#acb9ad}
+  body:has(:checked) {--sky:#395f69;--glow:#f3c282;--trees:#254538;--ground:#173529;--stone:#e6d7ae;background:var(--ground)}
+  nav, .label, h2, .action, .guide, footer, .sources {font: .78rem/1.6 ui-monospace,monospace}
+  nav {display:flex;justify-content:space-between;align-items:center;position:relative;padding:0 5%;background:var(--sky);border-bottom:1px solid #ffffff36;letter-spacing:.06em}
+  nav a {padding:1rem 0;text-decoration:none}
+  a {color:inherit;text-underline-offset:.25em}
+  a:hover {text-decoration:underline;color:var(--accent)}
+  :focus-visible,label:has(:focus-visible) {outline:3px solid #fff;outline-offset:5px}
+  main {isolation:isolate;position:relative;text-align:center;overflow:clip}
+  main::before {content:'';position:absolute;inset:0 0 auto;height:clamp(39rem,58vw,49rem);z-index:-3;background:radial-gradient(1px 1px at 21% 30%,#fff9,transparent) 0 0/73px 83px,radial-gradient(1.4px 1.4px at 78% 72%,#fffb,transparent) 0 0/137px 109px,linear-gradient(var(--sky) 42%,var(--glow) 85%,var(--ground))}
+  main::after {content:'';position:absolute;z-index:-2;right:5%;top:4rem;width:8vw;aspect-ratio:1;border-radius:50%;box-shadow:-1.4vw .8vw 0 #f8e6b7;transform:rotate(-22deg)}
+  body:has(:checked) main::after {background:#fff0b3;box-shadow:0 0 80px #ffda78}
+  header {padding:clamp(2rem,5vw,4rem) 1rem 1rem;position:relative;z-index:1}
+  .label,h2 {letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+  h1 {font-weight:400;font-size:clamp(1.65rem,4vw,4rem);letter-spacing:-.04em;line-height:1.06;margin:.35em 0}
+  em {display:block;font-size:1.65em;letter-spacing:-.065em}
+  header p,footer {max-width:29em;margin:1rem auto;text-wrap:balance}
+  label {display:inline-flex;gap:.65rem;align-items:center;padding:.6rem 1.2rem;border:1px solid var(--accent);border-radius:3em;color:var(--accent);cursor:pointer;background:#0e201f}
+  input {margin:0;width:1.15rem;height:1.15rem;accent-color:#ffd998}
+  label:hover,label:has(:checked) {background:#ffe3a4;color:#142724}
+  .guide {max-width:49em;text-shadow:0 1px 3px #071516}
+  section {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vw;max-width:72rem;margin:auto;padding:0 2%;position:relative}
+  .woods {position:absolute;z-index:-1;bottom:auto;top:clamp(0rem,calc(31vw - 360px),1rem);height:min(31vw,22rem);width:100vw;left:50%;transform:translateX(-50%);fill:var(--trees)}
+  summary {display:block;list-style:none;position:relative;cursor:pointer;width:min(100%,20rem);margin:auto;container-type:inline-size;color:var(--stone)}
+  summary::-webkit-details-marker {display:none}
+  summary svg {width:100%;display:block}
+  .engraving {position:absolute;top:43cqw;left:0;width:100%;color:#172525;font-size:5.2cqw;text-shadow:0 1px #ffffff65}
+  strong {display:block;font-size:8cqw;letter-spacing:-.04em;font-weight:normal}
+  .engraving span {display:block;margin-top:14cqw;font:5cqw monospace;text-transform:uppercase;letter-spacing:.1em}
+  .action {display:flex;justify-content:center;align-items:center;gap:1em;color:var(--accent);min-height:44px;background:var(--ground);border-bottom:1px solid #fff3}
+  b {font-size:1.3rem;font-weight:400}
+  [open] b {transform:rotate(45deg)}
+  summary:hover,summary:focus-visible {color:#f2dfb9}
+  .flowers,aside {display:none}
+  main:has(:checked) :is(.flowers,aside) {display:block}
+  .file,aside {text-align:left;padding:1.2rem;background:var(--ground)}
+  h2,p {margin:0}
+  h2 {margin-bottom:.4em}
+  h2:not(:first-child) {margin-top:1.5rem}
+  .sources {display:grid;gap:.55em;margin-top:.8rem;color:#c1d7d3}
+  aside {margin:1rem 0;border:1px dashed var(--accent)}
+  footer {padding:2rem 1rem;max-width:55em;color:#c1d7d3}
+  @media (max-width: 760px) {
+    section {grid-template-columns:1fr;max-width:25rem;padding:0 1rem;gap:2rem}
+    .woods {height:20rem;width:180vw}
+    main::after {top:.8rem;right:3%}
+    em {font-size:1.47em}
+    .label {font-size:.67rem}
+    .guide {background:#0e201faa;padding:.4rem}
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    summary {transition:color .25s}
+    aside,.flowers {animation:rise .45s ease-out}
+    @keyframes rise {from {opacity:0;transform:translateY(12px)}}
+  }
+</style>

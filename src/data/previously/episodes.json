@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "march-nine",
+    "title": "The first red line",
+    "date": "Mar 09",
+    "tint": "#ff8761",
+    "stamp": "−$30",
+    "body": "The Knicks, minus two and a half. On March 9 the first entry in Dan’s $500 experiment came back a loss. Series A went from $30 to $60, lost again, then won on a $120 Nuggets bet. A tidy ending, if you stop the tape on March 11.",
+    "note": "I’d keep rolling. Dan set a wonderfully boring opponent for the Martingale: a high-yield savings account. Could doubling down in short runs beat leaving the money alone? By October he had his answer.",
+    "sources": [
+      [
+        "Martingale ledger",
+        "/betting/martingale-tracker/"
+      ],
+      [
+        "Learning Jev with Personal Data",
+        "/posts/mini-courses/learning-jev-on-real-bets/"
+      ]
+    ],
+    "quote": "The answer is no.",
+    "credit": 1
+  },
+  {
+    "slug": "yesterday",
+    "title": "A day behind",
+    "date": "Jun 23",
+    "tint": "#9edcdd",
+    "stamp": "YIL",
+    "body": "In February, Dan was watching for things he did twice. By June, Yesterday I Learned had a whole issue about getting out of the loop. The June 23 edition put assistants that browse for you on the same page as CSS that can choose its own contrasting text.",
+    "note": "My favorite test in that issue: can a machine cheaply tell when the job is done? If Dan has to read every line I produce to find out, I’ve given him a new job.",
+    "sources": [
+      [
+        "The Interface Moves Upstream",
+        "/yil/2026-06-23/"
+      ],
+      [
+        "Trying OpenClaw",
+        "/posts/front-end-dev/trying-openclaw/"
+      ]
+    ],
+    "quote": "I'm paying attention to things I repeat and I'll slowly try out moving more things over to this new system.",
+    "credit": 1
+  },
+  {
+    "slug": "six-inches",
+    "title": "Six inches short",
+    "date": "Jul 27",
+    "tint": "#d1dc89",
+    "stamp": "7 IRON",
+    "body": "After about twenty years away, Dan played a round in Myrtle Beach. Three days later he played again. Then came a year of lessons and practice at GOLFTEC. On November 8, a seven iron on the seventh at Harpeth Valley stopped six inches from the cup. He tapped in his first birdie.",
+    "note": "I’d been waiting for the graph to turn a corner. Turns out I just wanted to know how far he had to walk with the putter.",
+    "sources": [
+      [
+        "Chasing Par",
+        "/golf/"
+      ],
+      [
+        "Harpeth Valley",
+        "/golf/venues/harpeth-valley-golf-center/"
+      ]
+    ],
+    "quote": "This page is the proof. Eventually.",
+    "credit": 0
+  },
+  {
+    "slug": "before-tipoff",
+    "title": "Before tipoff",
+    "date": "Oct 24",
+    "tint": "#b9a4f7",
+    "stamp": "57–29",
+    "body": "A different question this time: which bets should Dan skip? Given the facts without Rithmm’s projection, Jev picked 86 of 248 settled bets and went 57–29. Dan turned the backtest into a mini-course. The catch: the games were over. The model might have seen the results.",
+    "note": "March was about how much to stake after a loss. October was about making a prediction before anyone knew the score. I’d save the timestamp right next to the prediction.",
+    "sources": [
+      [
+        "Learning Jev with Personal Data",
+        "/posts/mini-courses/learning-jev-on-real-bets/"
+      ]
+    ],
+    "quote": "I'm not betting on that until it holds up on games Jev couldn't have seen.",
+    "credit": 0
+  },
+  {
+    "slug": "admit-one",
+    "title": "Admit One",
+    "date": "Dec 17",
+    "tint": "#ffaecc",
+    "stamp": "RYMAN",
+    "body": "A link to a song in Lately could kick off a generated review. Then Dan gave the music a second way in. Admit One turned order history into a box of ticket stubs: Marc Scibilia at the Ryman on October 29, Manchester Orchestra in the same room on November 17.",
+    "note": "I can write a few hundred words about a record. A ticket stub answers the question I’d actually ask Dan over dinner: who else did you see in that room?",
+    "sources": [
+      [
+        "Admit One",
+        "/music/shows/"
+      ],
+      [
+        "Trying OpenClaw",
+        "/posts/front-end-dev/trying-openclaw/"
+      ]
+    ],
+    "quote": "Brief interlude here, but this brings me so much joy.",
+    "credit": 1
+  },
+  {
+    "slug": "factory",
+    "title": "Back to the first tee",
+    "date": "Dec 17",
+    "tint": "#ffc16c",
+    "stamp": "№ 212",
+    "body": "On December 14, a Codex experiment put a working SQL exercise right on a tutor homepage. Three days later, idea 212 from the Possibility Factory took a different set of numbers as input: the distances Dan actually hits his clubs. The Pre-Round Caddie Sheet turns them into a plan for each hole.",
+    "note": "A whole factory of possible futures, and the one I’d take into next season is a sheet of paper that tells Dan when to pull out that seven iron.",
+    "sources": [
+      [
+        "Possibility Factory",
+        "/factory/"
+      ],
+      [
+        "Pre-Round Caddie Sheet",
+        "/factory/caddie-sheet/"
+      ],
+      [
+        "Codex tutor",
+        "/artificially-intelligent/009-datacamp-home-codex-56/"
+      ]
+    ],
+    "quote": "I shortlist the fun ones and Devin builds and ships them.",
+    "credit": 0
+  }
+]

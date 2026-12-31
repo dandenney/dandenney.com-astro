@@ -1,0 +1,104 @@
+---
+export const prerender = true;
+import { questions, sources, digest } from '../predictions/ballot.mjs';
+import '../predictions/paper.css';
+const titles = {2:'Posts',3:'Possibility Factory',4:'Blips',5:'No ReservAItions',7:'Admit One',8:'Heavy Rotation'};
+const dateLabel = (date: string) => new Date(date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>The Prediction Market of Me · Dan Denney · 2027</title>
+</head>
+<body>
+  <main>
+    <nav aria-label="Season"><a href="/previously/">← Previously</a><span>DD ⁄ 27</span><a href="/abandoned/">Abandoned →</a></nav>
+    <header>
+      <div>
+        <p class="tag rust">Annual forecast ballot &nbsp; / &nbsp; 2027</p>
+        <h1>The Prediction<br/>Market <em>of Me</em></h1>
+      </div>
+      <svg viewBox="0 0 300 178" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width=".8">
+          {Array.from({length:31},(_,i)=><path d={`M5 152 C ${70+i*4} 152 ${45+i*4} ${-113+i*4} 295 152`} />)}
+        </g>
+        <g stroke="var(--rust)" stroke-width=".85">
+          {Array.from({length:26},(_,i)=><path d={`M295 152 C ${215-i*4} 152 ${265-i*4} ${-50+i*4} 5 152`} />)}
+        </g>
+        <path d="M5 152H295M150 8V152" stroke="currentColor" stroke-dasharray="2 3" />
+        {Array.from({length:51},(_,i)=><path stroke="currentColor" d={`M${5+i*5.8} 157v${i%5?4:12}`}/>)}
+        <circle cx="150" cy="8" r="4" fill="var(--rust)"/>
+      </svg>
+    </header>
+    <div class="intro">
+      <p>Dan, who knows your next year better? You get the inside story. Hermes got the public record and has already sealed its answers.</p>
+      <p>Give each <strong>Yes</strong> a whole percentage from 0 to 100. Use 50 for a toss-up. Lock all six together to compare notes. Come back at each deadline to keep score.</p>
+    </div>
+    <noscript>JavaScript is required to save, lock and score a ballot.</noscript>
+    <section class="transfer" aria-label="Ballot storage">
+      <span id="storage" role="status"></span>
+      <details><summary>Backup &amp; transfer</summary>
+      <div class="tools">
+        <button type="button" id="download">Export ballot</button>
+        <button type="button" id="upload">Import ballot</button>
+        <input type="file" accept="application/json,.json" id="file" hidden />
+      </div>
+      <p>Saved only in this browser on this site. Export a JSON copy to move between sites or devices, or before clearing data.</p>
+      </details>
+      <p role="alert" id="message"></p>
+    </section>
+    <details>
+      <summary>Rules, deadlines &amp; the sealed copy</summary>
+      <p>For a clean contest, lock before January 1, 2027 (Nashville time). Later ballots are marked late. At the end of each listed day in Nashville, check the linked indexes and save a snapshot. Settle manually using the record at that cutoff, not later changes. Mark No if the test fails, or Void if the record can’t be verified.</p>
+      <p>Hermes fixed its numbers and reasons on December 31, 2026, before your entries. This static page hides them from casual view, not from source inspection. There’s no server, account, trusted clock or tamper-proof lock. Files and browser storage can be edited. Play on trust.</p>
+      <p>Keep the fingerprint with your ballot to check for changes. SHA-256 of the encoded envelope:</p><code>{digest}</code>
+      <p>Lower Brier score wins. For each side, divide the percentage by 100, subtract the result (Yes = 1, No = 0), square, then average over the same settled questions. Pending and void questions sit out.</p>
+    </details>
+    <section id="comparison" tabindex="-1" hidden>
+      <h2>Breaking the seal</h2>
+      <p id="timestamp"></p>
+      <p>Check each source at its deadline and select the result below. You can correct results, but your forecasts are fixed. Export again after each round.</p>
+      <p id="scores" role="status"></p>
+      <small>Mean Brier score · lower wins · pending and void excluded</small>
+    </section>
+    <form autocomplete="off" aria-label="2027 forecasts">
+      <div class="bar"><span id="phase">Forecasts / 2027</span><span id="count" role="status">0 of 6 entered</span></div>
+      {questions.map(({title,clue,refs,rule,date},i)=>(
+        <article aria-labelledby={`q${i}`}>
+          <span class="folio" aria-hidden="true">0{i+1}</span>
+          <div>
+            <time class="tag rust" datetime={date}>Settle · {dateLabel(date)}</time>
+            <h2 id={`q${i}`}>{title}</h2>
+            <p>{clue}{refs.map(ref=><a class="cite" href={sources[String(ref) as keyof typeof sources]} aria-label={`Source ${ref}: ${titles[ref as keyof typeof titles]}`}>[{ref}]</a>)}</p>
+            <p><strong>Ruling.</strong> {rule}</p>
+          </div>
+          <div class="entry">
+            <label for={`p${i}`}>Your chance of Yes</label>
+            <div class="ink"><input id={`p${i}`} aria-describedby={`q${i}`} type="number" min="0" max="100" step="1" inputmode="numeric" required placeholder="—" />%</div>
+            <div class="scale" role="group" aria-label={`Quick percentages for question ${i+1}`}>
+              {[0,25,50,75,100].map(p=><button type="button" value={p} aria-label={`${p} percent`}>{p}</button>)}
+            </div>
+            <div class="settle" hidden>
+              <label for={`r${i}`}>Result</label>
+              <select id={`r${i}`} aria-describedby={`q${i}`}><option value="">Pending</option><option value="1">Yes</option><option value="0">No</option><option value="void">Void</option></select>
+              <p class="early" hidden>Provisional. After the deadline, verify the source, choose Pending, then re-enter the result.</p>
+            </div>
+          </div>
+          <div class="note" hidden><strong></strong><p></p></div>
+        </article>
+      ))}
+      <div id="seal">
+        <p id="deadline">Seal before January 1, 2027 · Nashville time</p>
+        <button class="primary" type="submit">Lock all six &amp; reveal Hermes →</button>
+      </div>
+    </form>
+    <footer><h2>Sources</h2><p>Dan Denney’s public indexes · December 31, 2026</p>
+      <ol>{Object.entries(sources).map(([key,url])=><li><a href={url}>[{key}] {titles[Number(key) as keyof typeof titles]}</a></li>)}</ol>
+    </footer>
+  </main>
+  <script src="../predictions/client.mjs"></script>
+</body>
+</html>
