@@ -24,14 +24,15 @@ test('every 2026 episode has a stable distinct fragment and verifiable public so
 });
 
 
-test('static season includes episode targets, postcredits and no indexing', async () => {
+test('static season includes episode targets, postcredits and a public canonical URL', async () => {
   const file = 'src/pages/previously.astro';
   assert.ok(existsSync(file), 'page missing');
   const src = readFileSync(file,'utf8');
   const {transform} = await import('@astrojs/compiler');
   const {diagnostics} = await transform(src,{filename:file});
   assert.deepEqual(diagnostics.filter(d=>d.severity===1), []);
-  assert.match(src,/name="robots" content="noindex/);
+  assert.ok(src.includes('href="https://www.dandenney.com/previously/"'));
+  assert.doesNotMatch(src,/noindex/);
   for(const route of ['/predictions/', '/abandoned/']) assert.ok(src.includes(`href="${route}"`));
   assert.match(src,/id=\{episode.slug\}/);
   assert.match(src,/article:target/);

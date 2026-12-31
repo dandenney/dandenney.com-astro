@@ -1,7 +1,7 @@
 ---
 export const prerender = true;
-import { questions, sources, digest } from '../predictions/ballot.mjs';
-import '../predictions/paper.css';
+import { questions, sources, digest } from '@/predictions/ballot.mjs';
+import '@/predictions/paper.css';
 const titles = {2:'Posts',3:'Possibility Factory',4:'Blips',5:'No ReservAItions',7:'Admit One',8:'Heavy Rotation'};
 const dateLabel = (date: string) => new Date(date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
 ---
@@ -10,7 +10,7 @@ const dateLabel = (date: string) => new Date(date).toLocaleDateString('en-GB',{d
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="robots" content="noindex,nofollow" />
+    <link rel="canonical" href="https://www.dandenney.com/predictions/" />
   <title>The Prediction Market of Me · Dan Denney · 2027</title>
 </head>
 <body>

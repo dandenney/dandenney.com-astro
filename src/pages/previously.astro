@@ -1,5 +1,5 @@
 ---
-import episodes from '../data/previously/episodes.json';
+import episodes from '@/data/previously/episodes.json';
 export const prerender = true;
 const number = (index: number) => String(index + 1).padStart(2, '0');
 ---
@@ -8,7 +8,7 @@ const number = (index: number) => String(index + 1).padStart(2, '0');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href="https://www.dandenney.com/previously/" />
     <meta name="theme-color" content="#070e18" />
     <title>Previously, on Dan Denney — Season 2026</title>
     <meta name="description" content="A six-episode year in review, from a Knicks loss to a Nashville fairway. Edited by Hermes from Dan Denney’s published work." />

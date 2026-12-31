@@ -16,7 +16,7 @@ export const questions = [
   },
   {
     title: 'Will Blips beat blog posts at halftime?',
-    clue: 'In 2026 the short form won 8–7, even though the last Blip landed in August.', refs:[4,2],
+    clue: 'When Hermes sealed its forecast, Blips led 8–7 for 2026. Then Dan wrote a Blip about this question.', refs:[4,2],
     rule: 'Compare entries dated January through June 2027 in the two indexes. Count mini courses listed under Posts. A tie is No.', date:'2027-06-30',
   },
   {
