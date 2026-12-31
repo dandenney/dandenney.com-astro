@@ -1,0 +1,70 @@
+---
+// Two rates per row on a shared axis: a reference (gray dot) and what happened (blue dot,
+// red when it lands more than a point below the reference). HTML rows so labels stay
+// readable at phone widths; dots are positioned by percentage.
+import "@/styles/betting-year.css";
+import { pct } from "@/data/betting/yearInReview";
+
+interface Props {
+  kicker?: string;
+  title: string;
+  aLabel: string;
+  bLabel: string;
+  rows: { label: string; note?: string; a: number; b: number }[];
+  domain?: [number, number];
+  caption?: string;
+}
+
+const { kicker, title, aLabel, bLabel, rows, domain = [0.2, 0.9], caption } = Astro.props;
+
+const at = (v: number) => ((Math.min(Math.max(v, domain[0]), domain[1]) - domain[0]) / (domain[1] - domain[0])) * 100;
+const ticks: number[] = [];
+for (let t = Math.ceil(domain[0] * 10) / 10; t <= domain[1] + 1e-9; t += 0.1) ticks.push(Math.round(t * 10) / 10);
+---
+
+<figure class="by-figure">
+  {kicker && <div class="by-kicker">{kicker}</div>}
+  <div class="by-title">{title}</div>
+  <div class="by-legend">
+    <span data-kind="dot">{aLabel}</span>
+    <span data-kind="dot" data-tone="b">{bLabel}</span>
+  </div>
+  <div class="by-rows by-dumbbell" role="list">
+    <div class="by-row" aria-hidden="true">
+      <div></div>
+      <div class="by-row-track by-axis">
+        {ticks.map((t) => <span style={`left: ${at(t)}%`}>{pct(t)}</span>)}
+      </div>
+    </div>
+    {rows.map((row) => {
+      const below = row.b < row.a - 0.01;
+      return (
+        <div class="by-row" role="listitem" title={`${row.label}: ${aLabel} ${pct(row.a, 1)}, ${bLabel} ${pct(row.b, 1)}`}>
+          <div class="by-row-label">
+            {row.label}
+            {row.note && <small>{row.note}</small>}
+          </div>
+          <div class="by-row-track">
+            {ticks.map((t) => <i class="by-tick" style={`left: ${at(t)}%`} />)}
+            <i class="by-stem" style={`left: ${Math.min(at(row.a), at(row.b))}%; width: ${Math.abs(at(row.a) - at(row.b))}%`} />
+            <i class="by-dot" data-tone="a" style={`left: ${at(row.a)}%`} />
+            <i class="by-dot" data-tone={below ? "below" : "b"} style={`left: ${at(row.b)}%`} />
+            <span class="by-dot-label" data-side={below ? "left" : "right"} style={`left: ${at(row.b)}%`}>{pct(row.b)}</span>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+  <details>
+    <summary>Show as a table</summary>
+    <table>
+      <thead><tr><th></th><th>{aLabel}</th><th>{bLabel}</th></tr></thead>
+      <tbody>
+        {rows.map((row) => (
+          <tr><td>{row.label}{row.note && ` (${row.note})`}</td><td>{pct(row.a, 1)}</td><td>{pct(row.b, 1)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </details>
+  {caption && <figcaption class="by-caption">{caption}</figcaption>}
+</figure>

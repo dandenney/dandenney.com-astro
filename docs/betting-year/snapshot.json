@@ -1,0 +1,385 @@
+{
+  "asOf": "2026-12-07",
+  "pending": 1,
+  "headline": {
+    "start": 1000,
+    "final": 1932.7,
+    "net": 932.7,
+    "dan": 1015.07,
+    "gardenOf": 917.63,
+    "hysa": {
+      "dan": 515.62,
+      "gardenOf": 515.27
+    },
+    "low": {
+      "date": "2026-04-01",
+      "dan": 214.84,
+      "gardenOf": 163.34,
+      "combined": 378.18
+    },
+    "high": {
+      "date": "2026-12-06",
+      "dan": 1045.07,
+      "gardenOf": 947.63,
+      "combined": 1992.7
+    },
+    "bets": 234,
+    "staked": 12600
+  },
+  "martingale": {
+    "record": "56-48",
+    "hitRate": 0.538,
+    "net": 49.67,
+    "roi": 0.01,
+    "staked": 4890,
+    "low": {
+      "date": "2026-04-01",
+      "dan": 214.84,
+      "gardenOf": 163.34,
+      "combined": 378.18
+    },
+    "peakBeforeLow": {
+      "date": "2026-03-20",
+      "dan": 765.76,
+      "gardenOf": 654.25,
+      "combined": 1420.01
+    }
+  },
+  "draftKings": {
+    "record": "15-11-1",
+    "hitRate": 0.577,
+    "net": -633.31,
+    "roi": null
+  },
+  "sportsline": {
+    "nba": {
+      "record": "185-147-1",
+      "hitRate": 0.557
+    },
+    "mlb": {
+      "record": "88-96",
+      "hitRate": 0.478
+    },
+    "experts": 18
+  },
+  "rithmm": {
+    "board": {
+      "record": "198-127-3",
+      "hitRate": 0.609
+    },
+    "placed": {
+      "record": "79-49-2",
+      "hitRate": 0.617,
+      "net": 883.03,
+      "roi": 0.115,
+      "staked": 7710
+    },
+    "notPlaced": {
+      "record": "119-78-1",
+      "hitRate": 0.604
+    },
+    "placedBreakEven": 0.556
+  },
+  "bySport": {
+    "NBA": {
+      "board": {
+        "record": "73-35-2",
+        "hitRate": 0.676
+      },
+      "placed": {
+        "record": "36-14-1",
+        "hitRate": 0.72,
+        "net": 866.8,
+        "roi": 0.283,
+        "staked": 3060
+      }
+    },
+    "NFL": {
+      "board": {
+        "record": "30-16-1",
+        "hitRate": 0.652
+      },
+      "placed": {
+        "record": "28-15-1",
+        "hitRate": 0.651,
+        "net": 496.54,
+        "roi": 0.195,
+        "staked": 2550
+      }
+    },
+    "NCAAF": {
+      "board": {
+        "record": "4-1",
+        "hitRate": 0.8
+      },
+      "placed": {
+        "record": "4-1",
+        "hitRate": 0.8,
+        "net": 130.86,
+        "roi": 0.436,
+        "staked": 300
+      }
+    },
+    "WNBA": {
+      "board": {
+        "record": "6-5",
+        "hitRate": 0.545
+      },
+      "placed": {
+        "record": "6-5",
+        "hitRate": 0.545,
+        "net": -9.1,
+        "roi": -0.014,
+        "staked": 660
+      }
+    },
+    "MLB": {
+      "board": {
+        "record": "85-70",
+        "hitRate": 0.548
+      },
+      "placed": {
+        "record": "5-14",
+        "hitRate": 0.263,
+        "net": -602.07,
+        "roi": -0.528,
+        "staked": 1140
+      }
+    }
+  },
+  "byMarket": {
+    "Rushing yards unders": {
+      "record": "9-1",
+      "hitRate": 0.9,
+      "net": 375.97,
+      "roi": 0.696,
+      "staked": 540
+    },
+    "Assists unders": {
+      "record": "14-6-1",
+      "hitRate": 0.7,
+      "net": 285.28,
+      "roi": 0.226,
+      "staked": 1260
+    },
+    "Rush attempts unders": {
+      "record": "4-0",
+      "hitRate": 1,
+      "net": 211.7,
+      "roi": 0.882,
+      "staked": 240
+    },
+    "Assists overs": {
+      "record": "4-1",
+      "hitRate": 0.8,
+      "net": 124.5,
+      "roi": 0.415,
+      "staked": 300
+    },
+    "Combo unders (P+R+A etc.)": {
+      "record": "8-6",
+      "hitRate": 0.571,
+      "net": 69.37,
+      "roi": 0.083,
+      "staked": 840
+    },
+    "Receptions unders": {
+      "record": "14-12-1",
+      "hitRate": 0.538,
+      "net": 8.32,
+      "roi": 0.005,
+      "staked": 1620
+    },
+    "Combo overs": {
+      "record": "6-5",
+      "hitRate": 0.545,
+      "net": -9.84,
+      "roi": -0.015,
+      "staked": 660
+    },
+    "Rebounds unders": {
+      "record": "3-3",
+      "hitRate": 0.5,
+      "net": -47.96,
+      "roi": -0.133,
+      "staked": 360
+    },
+    "Moneylines": {
+      "record": "3-4",
+      "hitRate": 0.429,
+      "net": -114.61,
+      "roi": -0.273,
+      "staked": 420
+    },
+    "MLB run lines": {
+      "record": "1-6",
+      "hitRate": 0.143,
+      "net": -314.2,
+      "roi": -0.748,
+      "staked": 420
+    }
+  },
+  "confidence": {
+    "Under 60%": {
+      "count": 10,
+      "stated": 0.58,
+      "hit": 0.7
+    },
+    "60–65%": {
+      "count": 226,
+      "stated": 0.62,
+      "hit": 0.61
+    },
+    "65–70%": {
+      "count": 70,
+      "stated": 0.67,
+      "hit": 0.586
+    },
+    "70%+": {
+      "count": 18,
+      "stated": 0.719,
+      "hit": 0.556
+    }
+  },
+  "receptionSplit": {
+    "3.5 or lower": {
+      "record": "8-5-1",
+      "hitRate": 0.615,
+      "net": 106.41,
+      "roi": 0.127,
+      "staked": 840
+    },
+    "4.5 or higher": {
+      "record": "6-7",
+      "hitRate": 0.462,
+      "net": -98.09,
+      "roi": -0.126,
+      "staked": 780
+    }
+  },
+  "jev": {
+    "scored": 72,
+    "rule": {
+      "wins": 28,
+      "losses": 14,
+      "pushes": 0,
+      "hitRate": 0.6666666666666666,
+      "count": 42,
+      "units": 9.11
+    },
+    "passes": {
+      "count": 30,
+      "dodged": 9,
+      "missed": 21,
+      "units": -6.43
+    }
+  },
+  "monthly": {
+    "2026-03": {
+      "bets": 44,
+      "net": -501.82
+    },
+    "2026-04": {
+      "bets": 44,
+      "net": 399.31
+    },
+    "2026-05": {
+      "bets": 27,
+      "net": 40.71
+    },
+    "2026-06": {
+      "bets": 28,
+      "net": -271.22
+    },
+    "2026-09": {
+      "bets": 10,
+      "net": 89.8
+    },
+    "2026-10": {
+      "bets": 24,
+      "net": 488.78
+    },
+    "2026-11": {
+      "bets": 52,
+      "net": 562.91
+    },
+    "2026-12": {
+      "bets": 5,
+      "net": 124.23
+    }
+  },
+  "claims": [
+    {
+      "id": "net-positive",
+      "section": "intro",
+      "text": "We turned $1,000 into more than $1,000",
+      "holds": true
+    },
+    {
+      "id": "martingale-barely-even",
+      "section": "intro / We started with a Martingale",
+      "text": "The Martingale survived but barely broke even",
+      "holds": true
+    },
+    {
+      "id": "dk-lost-most",
+      "section": "The side quest that went sideways",
+      "text": "DraftKings lost most of its money (net worse than -$375)",
+      "holds": true
+    },
+    {
+      "id": "dk-winning-record",
+      "section": "The side quest that went sideways",
+      "text": "DraftKings had a winning record",
+      "holds": true
+    },
+    {
+      "id": "sportsline-coinflip",
+      "section": "SportsLine lost our trust",
+      "text": "SportsLine overall was near break-even at -110 (within 3 points)",
+      "holds": true
+    },
+    {
+      "id": "selection-barely-beat-board",
+      "section": "Rithmm became the source",
+      "text": "Picks we bet hit within 3 points of the picks we skipped, and above them",
+      "holds": true
+    },
+    {
+      "id": "mlb-worst",
+      "section": "Rithmm became the source",
+      "text": "MLB placed bets hit far below the MLB board and lost money",
+      "holds": true
+    },
+    {
+      "id": "nba-best",
+      "section": "Rithmm became the source",
+      "text": "NBA was the biggest money-maker",
+      "holds": true
+    },
+    {
+      "id": "confidence-inverted",
+      "section": "Higher confidence didn't mean more likely",
+      "text": "Hit rate falls as stated confidence rises (60-65 > 65-70 > 70+)",
+      "holds": true
+    },
+    {
+      "id": "reception-leak",
+      "section": "Football made the experiment real again",
+      "text": "4.5+ reception unders lost money while 3.5-or-lower made money",
+      "holds": true
+    },
+    {
+      "id": "jev-agrees-better",
+      "section": "The execution layer",
+      "text": "Jev's bet calls made units and its passes would have cost units",
+      "holds": true
+    },
+    {
+      "id": "low-on-martingale",
+      "section": "stat tiles",
+      "text": "The lowest point happened during the Martingale",
+      "holds": true
+    }
+  ]
+}
