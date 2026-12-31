@@ -17,6 +17,7 @@ Astro 6 / TypeScript / Tailwind CSS v4 / Netlify (SSR)
 - Preview: `yarn preview`
 - TinaCMS dev: `yarn tina`
 - Type check: `npx astro check` (no separate test suite — this is the gate)
+- Guardrails: `.diffrails.json` enforces repo conventions on every diff (`yarn guardrails check` locally, and `.github/workflows/diffrails.yml` in CI)
 
 ## Architecture
 
