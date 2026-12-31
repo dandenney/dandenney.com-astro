@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "use-at-alias",
+      "type": "line",
+      "message": "Import via the `@/` path alias instead of relative parent paths (`../`).",
+      "source": "CLAUDE.md: Always use `@/` path alias, not relative imports.",
+      "paths": [
+        "src/**/*.{ts,astro,tsx}"
+      ],
+      "exclude": [
+        "src/editor/**"
+      ],
+      "pattern": "(?:\\bfrom\\s+|\\bimport\\s*\\(\\s*|\\bimport\\s+)['\"]\\.\\./",
+      "severity": "error"
+    },
+    {
+      "id": "no-dark-variant-in-golf",
+      "type": "line",
+      "message": "Never use `dark:` Tailwind variants inside the dark-only Ball Flight (`/golf`) section.",
+      "source": "CLAUDE.md: Shared identity in `src/styles/golf.css` plus `src/layouts/Golf.astro`; never use `dark:` variants inside `.golf`.",
+      "paths": [
+        "src/styles/golf.css",
+        "src/layouts/Golf.astro",
+        "src/pages/golf/**",
+        "src/components/golf/**"
+      ],
+      "pattern": "\\bdark:",
+      "severity": "error"
+    },
+    {
+      "id": "no-env-files",
+      "type": "file",
+      "message": "Never commit .env or .env.local files.",
+      "source": "CLAUDE.md: `.env.local` — manually maintained, never commit.",
+      "paths": [
+        "**/.env",
+        "**/.env.*"
+      ],
+      "exclude": [
+        "**/.env.example"
+      ],
+      "on": [
+        "added",
+        "modified"
+      ],
+      "severity": "error"
+    },
+    {
+      "id": "no-private-show-exports",
+      "type": "file",
+      "message": "Never commit raw ticket-history exports (they contain order IDs and other people's names).",
+      "source": "CLAUDE.md: `shows.json`, `listening_room.json`, `remembered_shows.json` are gitignored because they hold order ids and other people's names.",
+      "paths": [
+        "shows.json",
+        "listening_room.json",
+        "remembered_shows.json"
+      ],
+      "exclude": [
+        "src/data/shows/**"
+      ],
+      "on": [
+        "added",
+        "modified"
+      ],
+      "severity": "error"
+    },
+    {
+      "id": "no-legacy-generate-review-workflow",
+      "type": "file",
+      "message": "generate-review.yml is legacy and out of scope; use the agent content pipeline or add-review skill instead.",
+      "source": "CLAUDE.md: `generate-review.yml` — legacy action being replaced; don't modify.",
+      "paths": [
+        ".github/workflows/generate-review.yml"
+      ],
+      "on": [
+        "modified"
+      ],
+      "severity": "warn"
+    },
+    {
+      "id": "no-conflict-markers",
+      "type": "line",
+      "message": "Resolve merge conflict markers before committing.",
+      "pattern": "^(<{7}|>{7})( |$)",
+      "severity": "error"
+    },
+    {
+      "id": "no-focused-tests",
+      "type": "line",
+      "message": "Remove .only() so the whole test suite runs.",
+      "paths": [
+        "**/*.test.{ts,mjs,js}"
+      ],
+      "pattern": "\\b(describe|it|test)\\.only\\(",
+      "severity": "error"
+    }
+  ]
+}

@@ -9,6 +9,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "guardrails": "npx --yes diffrails@0.1.0",
     "test:editor": "node --test src/editor/*.test.mjs src/editor/**/*.test.mjs src/editor/*/**/*.test.mjs",
     "test:editor:browser": "node src/editor/browser-smoke.mjs && node src/editor/browser-recovery-smoke.mjs",
     "tina": "yarn tinacms dev -c 'astro dev'",
