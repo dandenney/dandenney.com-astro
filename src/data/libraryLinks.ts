@@ -10,6 +10,13 @@ export interface LibraryLink {
 
 export const libraryLinks: LibraryLink[] = [
   {
+    title: "AI Is Making Us Build Too Much",
+    url: "https://sjg.io/writing/ai-is-making-us-build-too-much/?ref=sidebar",
+    description: "AI has made creating software and its support systems extremely cheap and easy. This leads to building too many rules, tests, and documents that are hard to manage and maintain. We need to focus on quality and limit…",
+    created: "2027-01-02",
+    kind: "read",
+  },
+  {
     title: "Google unveils Nano Banana 3 image model supporting transparency and layers",
     url: "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/?utm_source=chatgpt.com",
     description: "Google’s Nano Banana 3 image model is rolling out across its apps and tools. It offers more accurate edits, transparent backgrounds, and support for image layers. Users can also create several versions of an image from…",
